@@ -26,6 +26,7 @@ import html
 import os
 import re
 import sys
+import threading
 import unicodedata
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -33,7 +34,8 @@ from pathlib import Path
 
 import httpx
 
-from common import EDITIONS, edition_date, load_env, read_json, write_json
+from common import (EDITIONS, IN_ACTIONS, WHERE_TO_SET, edition_date, env_status,
+                    load_env, read_json, write_json, warn)
 
 API = "https://en.wikipedia.org/w/api.php"
 # Wikimedia's User-Agent policy (https://w.wiki/4wJS) requires scripts to name
@@ -203,6 +205,23 @@ def file_info(client: httpx.Client, filename: str) -> dict | None:
     }
 
 
+# Why lookups failed, for the end-of-run warning: kind -> (count, first example).
+ERRORS: dict[str, list] = {}
+_errors_lock = threading.Lock()
+
+
+def record_error(kind: str, example: str) -> None:
+    with _errors_lock:
+        ERRORS.setdefault(kind, [0, example])[0] += 1
+
+
+HINTS = {
+    "HTTP 403": "Wikimedia refused the request. Its User-Agent policy needs a contact URL "
+                "or email in WIKI_CONTACT; check the value is a real URL (https://...) or email.",
+    "HTTP 429": "Rate-limited by Wikimedia. It should pass on the next run.",
+}
+
+
 def find_image(client: httpx.Client, ev: dict, outlets: set[str], used: set[str]) -> dict | None:
     tries = []
     if ev.get("image_subject"):
@@ -218,7 +237,14 @@ def find_image(client: httpx.Client, ev: dict, outlets: set[str], used: set[str]
             if not hit or hit[1] in used:
                 continue
             info = file_info(client, hit[1])
-        except (httpx.HTTPError, KeyError, ValueError, IndexError):
+        except httpx.HTTPStatusError as e:
+            record_error(f"HTTP {e.response.status_code}", e.response.text[:160])
+            continue
+        except httpx.HTTPError as e:
+            record_error(type(e).__name__, str(e)[:160])
+            continue
+        except (KeyError, ValueError, IndexError) as e:
+            record_error(f"unexpected reply ({type(e).__name__})", str(e)[:160])
             continue
         if info:
             used.add(hit[1])
@@ -237,12 +263,18 @@ def main() -> int:
     CONTACT = os.environ.get("WIKI_CONTACT", "").strip()
     UA = f"MorgansNewsBriefing/1.0 ({CONTACT}) python-httpx/{httpx.__version__}"
     path = args.file or EDITIONS / f"{edition_date().isoformat()}.json"
+    print(f"WIKI_CONTACT: {env_status('WIKI_CONTACT')}")
     if not path.exists():
-        print(f"No edition at {path}.", file=sys.stderr)
+        warn(f"No edition at {path}, so there is nothing to add photos to. Did the "
+             "Summarize step fail?", "Photos skipped")
         return 1
     if not CONTACT:
-        print("WIKI_CONTACT not set: skipping photos (Wikimedia requires a contact "
-              "URL or email in the User-Agent).")
+        warn("WIKI_CONTACT is empty in this step, so photos were skipped (Wikimedia "
+             "requires a contact URL or email in the User-Agent). "
+             + ("In GitHub Actions, add WIKI_CONTACT under " + WHERE_TO_SET
+                + " The workflow reads vars.WIKI_CONTACT, falling back to secrets.WIKI_CONTACT."
+                if IN_ACTIONS else "Locally, add WIKI_CONTACT=... to .env in the repo root."),
+             "Photos skipped: WIKI_CONTACT missing")
         return 0
     ed = read_json(path)
 
@@ -268,6 +300,15 @@ def main() -> int:
                       f"{img['subject'] + ' | ' + img['license'] if img else ''}")
     write_json(path, ed)
     print(f"Photos: {found}/{total} stories got a Wikimedia Commons image.")
+    if ERRORS:
+        detail = "; ".join(f"{kind} x{n} (e.g. {ex!r})" for kind, (n, ex) in ERRORS.items())
+        hints = " ".join(HINTS[k] for k in ERRORS if k in HINTS)
+        warn(f"{sum(n for n, _ in ERRORS.values())} Wikipedia lookups failed: {detail}. {hints}",
+             "Photos: lookups failed" if found else "Photos: none found, lookups failed")
+    elif total and not found:
+        warn(f"No photos found for {total} stories, with no errors. Every candidate was "
+             "rejected (no free photo, logo/SVG, too small or not a matching article).",
+             "Photos: none matched")
     return 0
 
 

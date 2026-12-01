@@ -18,7 +18,7 @@ from pathlib import Path
 
 import httpx
 
-from common import EDITIONS, edition_date, load_yaml, read_json, write_json
+from common import EDITIONS, edition_date, load_yaml, read_json, warn, write_json
 
 CHART = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
 # A plain client name; no contact details are sent.
@@ -43,13 +43,23 @@ def daily_closes(client: httpx.Client, symbol: str, day: date) -> list[tuple[dat
     return out
 
 
+FAILED: list[str] = []  # "SYMBOL: reason", for the end-of-run warning
+
+
 def quote(client: httpx.Client, item: dict, day: date) -> dict | None:
     try:
         rows = daily_closes(client, item["symbol"], day)
-    except (httpx.HTTPError, KeyError, IndexError, TypeError, ValueError) as e:
-        print(f"  ! {item['symbol']}: {type(e).__name__}: {e}", file=sys.stderr)
+    except httpx.HTTPStatusError as e:
+        FAILED.append(f"{item['symbol']}: HTTP {e.response.status_code}")
+        return None
+    except httpx.HTTPError as e:
+        FAILED.append(f"{item['symbol']}: {type(e).__name__} {str(e)[:80]}")
+        return None
+    except (KeyError, IndexError, TypeError, ValueError) as e:
+        FAILED.append(f"{item['symbol']}: unexpected reply ({type(e).__name__}: {str(e)[:60]})")
         return None
     if len(rows) < 2:
+        FAILED.append(f"{item['symbol']}: fewer than 2 closes up to {day} (bad ticker or no data)")
         return None
     (d0, prev), (d1, close) = rows[-2], rows[-1]
     change = close - prev
@@ -70,7 +80,8 @@ def main() -> int:
     args = ap.parse_args()
     path = args.file or EDITIONS / f"{edition_date().isoformat()}.json"
     if not path.exists():
-        print(f"No edition at {path}.", file=sys.stderr)
+        warn(f"No edition at {path}, so there is nothing to add markets to. Did the "
+             "Summarize step fail?", "Markets skipped")
         return 1
     ed = read_json(path)
     day = date.fromisoformat(ed["date"])
@@ -86,7 +97,19 @@ def main() -> int:
                     print(f"  {q['name']:<14} {q['close']:>12,.2f}  {q['change_pct']:+6.2f}%  ({q['date']})")
     ed["markets"] = {"date": day.isoformat(), "groups": groups} if groups else None
     write_json(path, ed)
-    print(f"Markets: {sum(len(g['items']) for g in groups)} quotes for {day}.")
+    got = sum(len(g["items"]) for g in groups)
+    print(f"Markets: {got} quotes for {day}.")
+    if FAILED:
+        hint = ""
+        if not got:
+            hint = (" Every symbol failed: Yahoo Finance's unofficial chart endpoint may be "
+                    "down, blocking GitHub's servers, or changed. HTTP 429 = rate limited "
+                    "(retry later); HTTP 401/403 = blocked.")
+        elif any("fewer than 2" in f for f in FAILED):
+            hint = " Check those tickers in config/markets.yaml on finance.yahoo.com."
+        warn(f"{len(FAILED)} of {got + len(FAILED)} market quotes failed: "
+             + "; ".join(FAILED[:8]) + ("; ..." if len(FAILED) > 8 else "") + "." + hint,
+             "Markets: no quotes" if not got else "Markets: some quotes missing")
     return 0
 
 

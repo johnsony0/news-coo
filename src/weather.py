@@ -22,7 +22,8 @@ from pathlib import Path
 
 import httpx
 
-from common import EDITIONS, edition_date, load_env, read_json, write_json
+from common import (EDITIONS, IN_ACTIONS, WHERE_TO_SET, edition_date, env_status,
+                    load_env, read_json, warn, write_json)
 
 API = "https://api.open-meteo.com/v1/forecast"
 UA = f"MorgansNewsBriefing/1.0 python-httpx/{httpx.__version__}"
@@ -68,20 +69,46 @@ def main() -> int:
     args = ap.parse_args()
     load_env()
     path = args.file or EDITIONS / f"{edition_date().isoformat()}.json"
+    for name in ("WEATHER_PLACE", "WEATHER_LAT", "WEATHER_LON", "WEATHER_UNITS"):
+        print(f"{name}: {env_status(name)}")
     if not path.exists():
-        print(f"No edition at {path}.", file=sys.stderr)
+        warn(f"No edition at {path}, so there is nothing to add weather to. Did the "
+             "Summarize step fail?", "Weather skipped")
         return 1
     ed = read_json(path)
     place = os.environ.get("WEATHER_PLACE") or "New York"
-    lat = float(os.environ.get("WEATHER_LAT") or 40.71)
-    lon = float(os.environ.get("WEATHER_LON") or -74.01)
+    try:
+        lat = float(os.environ.get("WEATHER_LAT") or 40.71)
+        lon = float(os.environ.get("WEATHER_LON") or -74.01)
+    except ValueError:
+        warn("WEATHER_LAT / WEATHER_LON must be plain decimal numbers, e.g. 40.71 and "
+             "-74.01 (no degree signs or N/W letters). Weather skipped.", "Weather: bad location")
+        return 0
+    if not os.environ.get("WEATHER_LAT") or not os.environ.get("WEATHER_LON"):
+        warn("WEATHER_LAT / WEATHER_LON not set: showing New York's weather. "
+             + ("To use your city, add WEATHER_PLACE, WEATHER_LAT and WEATHER_LON under "
+                + WHERE_TO_SET if IN_ACTIONS else "Add them to .env to use your city."),
+             "Weather: using default location")
+    elif not (-90 <= lat <= 90 and -180 <= lon <= 180):
+        warn(f"WEATHER_LAT/LON out of range (lat {lat}, lon {lon}): latitude must be -90..90 "
+             "and longitude -180..180. Were they swapped?", "Weather: bad location")
+        return 0
     units = "celsius" if (os.environ.get("WEATHER_UNITS") or "").lower().startswith("c") else "fahrenheit"
     read_day = date.fromisoformat(ed["date"]) + timedelta(days=1)
     try:
         with httpx.Client(headers={"User-Agent": UA}, timeout=20) as client:
             days = forecast(client, lat, lon, units, [read_day, read_day + timedelta(days=1)])
-    except (httpx.HTTPError, KeyError, IndexError, TypeError, ValueError) as e:
-        print(f"Weather unavailable: {type(e).__name__}: {e}", file=sys.stderr)
+    except httpx.HTTPStatusError as e:
+        warn(f"Open-Meteo answered HTTP {e.response.status_code}: {e.response.text[:200]!r}. "
+             "400 usually means a bad location or date; 429 means rate-limited (retry later).",
+             "Weather unavailable")
+        return 0
+    except httpx.HTTPError as e:
+        warn(f"Could not reach Open-Meteo: {type(e).__name__}: {str(e)[:200]}", "Weather unavailable")
+        return 0
+    except (KeyError, IndexError, TypeError, ValueError) as e:
+        warn(f"Unexpected reply from Open-Meteo ({type(e).__name__}: {str(e)[:200]}); "
+             "the API format may have changed.", "Weather unavailable")
         return 0
     for label, day in zip(("Today", "Tomorrow"), days):
         day["label"] = label

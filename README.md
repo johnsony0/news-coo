@@ -177,10 +177,21 @@ No API key, but Wikimedia's [User-Agent policy](https://w.wiki/4wJS) requires sc
 .venv/Scripts/python src/images.py --file data/editions/2026-11-30.json   # add photos to an older edition
 ```
 
+## Troubleshooting a build
+
+Problems in the summary, photo, markets and weather steps never fail the build. Instead they show as **yellow warnings** at the top of the run's summary page (Actions tab > the run), each with the likely cause and fix. For example:
+
+- **Photos skipped: WIKI_CONTACT missing.** Add `WIKI_CONTACT` as a repository **Variable** or **Secret** (Settings > Secrets and variables > Actions). Values saved under Settings > Environments > github-pages don't reach the build job.
+- **Summaries: token missing / no AI summaries.** The warning quotes the first Claude error and says whether it looks like auth, an expired token, a usage limit, a CLI flag change or a timeout.
+- **Markets: some quotes missing.** Lists each failed ticker and why (HTTP status, bad ticker).
+- **Weather: using default location / bad location.** `WEATHER_LAT`/`WEATHER_LON` are missing, not plain numbers, or swapped.
+
+Each step's log also prints whether its settings arrived (e.g. `WIKI_CONTACT: set (36 chars)`) without printing the values. Locally the same warnings print as `WARNING [...]` lines.
+
 ## GitHub setup
 
 1. **Settings → Pages → Source:** GitHub Actions.
-2. **Settings → Secrets and variables → Actions:** add `CLAUDE_CODE_OAUTH_TOKEN` as a secret and `WIKI_CONTACT` as a variable. Never add `ANTHROPIC_API_KEY`.
+2. **Settings → Secrets and variables → Actions:** add `CLAUDE_CODE_OAUTH_TOKEN` as a secret, and `WIKI_CONTACT` plus optionally `WEATHER_PLACE`, `WEATHER_LAT`, `WEATHER_LON`, `WEATHER_UNITS` as variables (secrets also work for these). Use the **repository** tabs, not the github-pages environment. Never add `ANTHROPIC_API_KEY`.
 3. **Actions tab:** run `fetch`, then `build`, manually once (`workflow_dispatch`). `build` takes an optional date.
 
 `CLAUDE_CODE_OAUTH_TOKEN` comes from running `claude setup-token` on your own machine. It is valid for one year, so set a renewal reminder for 11 months after you create it.

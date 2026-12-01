@@ -30,8 +30,8 @@ import threading
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-from common import (EDITIONS, WORK, edition_date, load_env, load_yaml,
-                    read_json, write_json)
+from common import (EDITIONS, IN_ACTIONS, WORK, edition_date, env_status, load_env,
+                    load_yaml, read_json, warn, write_json)
 
 MODEL = os.environ.get("CLAUDE_MODEL", "haiku")
 # Most output tokens went to thinking at the default effort; the write-ups don't need it.
@@ -144,12 +144,22 @@ class Claude:
         self.usage = {"input_tokens": 0, "output_tokens": 0,
                       "cache_creation_input_tokens": 0, "cache_read_input_tokens": 0,
                       "thinking_tokens": 0, "cost_usd": 0.0}
-        if not self.bin:
-            print("Claude CLI not available: writing a blurb-only edition.")
+        self.errors: list[str] = []
+        if os.environ.get("NO_AI"):
+            print("NO_AI is set: writing a blurb-only edition.")
+        elif not self.bin:
+            warn("The claude CLI wasn't found, so the edition has outlet excerpts only. "
+                 + ("Check the 'Install Claude Code' step's log (npm install failed?)."
+                    if IN_ACTIONS else "Install Claude Code or set CLAUDE_BIN to its path."),
+                 "Summaries skipped: Claude CLI missing")
         else:
-            has_token = bool(os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"))
             print(f"Claude CLI: {self.bin}; model {MODEL}, effort {EFFORT}; "
-                  f"CLAUDE_CODE_OAUTH_TOKEN {'set' if has_token else 'NOT set (using local login)'}")
+                  f"CLAUDE_CODE_OAUTH_TOKEN {env_status('CLAUDE_CODE_OAUTH_TOKEN')}")
+            if IN_ACTIONS and not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):
+                warn("CLAUDE_CODE_OAUTH_TOKEN is empty in the Summarize step. Add it as a "
+                     "repository secret (Settings > Secrets and variables > Actions > Secrets, "
+                     "not Variables and not an environment secret), named exactly "
+                     "CLAUDE_CODE_OAUTH_TOKEN.", "Summaries: token missing")
 
     @property
     def enabled(self) -> bool:
@@ -182,6 +192,7 @@ class Claude:
             with self.lock:
                 self.failures += 1
                 n = self.failures
+                self.errors.append(f"{type(e).__name__}: {str(e)[:300]}")
             print(f"  ! claude call failed ({n} in a row): {type(e).__name__}: {e}",
                   file=sys.stderr)
             return None
@@ -203,6 +214,25 @@ class Claude:
                                                 "cache_creation_input_tokens",
                                                 "cache_read_input_tokens"))
         return u
+
+
+def failure_hint(errors: list[str]) -> str:
+    """A likely cause for common Claude CLI failures."""
+    text = " ".join(errors).lower()
+    if "timeout" in text:  # before "expired": the error is called TimeoutExpired
+        return f"Calls timed out after {TIMEOUT}s: Claude may be slow or overloaded."
+    if any(k in text for k in ("invalid api key", "/login", "not logged in", "authentication",
+                               "unauthorized", "401")):
+        return ("Looks like an auth problem: check the CLAUDE_CODE_OAUTH_TOKEN secret, or make "
+                "a new one with `claude setup-token`.")
+    if any(k in text for k in ("expired", "revoked")):
+        return "The OAuth token looks expired or revoked: run `claude setup-token` and replace the secret."
+    if any(k in text for k in ("rate limit", "usage limit", "429", "overloaded", "limit reached")):
+        return "Hit a usage or rate limit: the plan's limit may be used up; it should work on a later run."
+    if any(k in text for k in ("unknown option", "unknown argument", "error: option", "usage:")):
+        return ("The CLI rejected a flag, probably a newer or older Claude Code version: compare the "
+                "flags in summarize.py with `claude --help`.")
+    return "See the '! claude call failed' lines in the Summarize log for details."
 
 
 def parse_json(text: str) -> dict:
@@ -391,6 +421,13 @@ def main() -> int:
     })
     print(f"Edition {d}: {n_all} events, {n_ai} summarized by Claude "
           f"({claude.calls} calls).")
+    if claude.errors:
+        stopped = claude.failures >= MAX_CONSECUTIVE_FAILURES
+        warn(f"{len(claude.errors)} Claude call(s) failed"
+             + (f"; stopped after {MAX_CONSECUTIVE_FAILURES} failures in a row, so the rest use "
+                "outlet excerpts" if stopped else "")
+             + f". First error: {claude.errors[0]} {failure_hint(claude.errors)}",
+             "Summaries: no AI summaries" if not n_ai else "Summaries: some calls failed")
     if claude.calls:
         u = claude.usage_summary()
         print(f"Tokens: {u['input_tokens']:,} in + {u['output_tokens']:,} out "

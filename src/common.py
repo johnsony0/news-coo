@@ -24,6 +24,37 @@ RIGHT = {"Right", "Lean Right"}
 UA = "Mozilla/5.0 (compatible; morgans-news-reader/1.0)"
 
 
+IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
+
+# Where to set a value so the nightly build job can read it.
+WHERE_TO_SET = ("GitHub > Settings > Secrets and variables > Actions > Repository "
+                "Variables (or Secrets) tab. Values under Settings > Environments > "
+                "github-pages are NOT visible to the build job.")
+
+
+def warn(message: str, title: str = "Morgans") -> None:
+    """A warning that shows as a yellow annotation on the GitHub Actions run page,
+    or as a plain WARNING line locally. Never pass secret values in `message`."""
+    import sys
+
+    if IN_ACTIONS:
+        # Annotation messages are one line; %0A is a newline in them.
+        line, stream = f"::warning title={title}::{message.replace(chr(10), '%0A')}", sys.stdout
+    else:
+        line, stream = f"WARNING [{title}]: {message}", sys.stderr
+    try:
+        print(line, file=stream, flush=True)
+    except UnicodeEncodeError:  # e.g. a Windows console that can't show some character
+        enc = stream.encoding or "ascii"
+        print(line.encode(enc, "replace").decode(enc), file=stream, flush=True)
+
+
+def env_status(name: str) -> str:
+    """'set (N chars)' or 'NOT set': says whether a value arrived, never what it is."""
+    v = os.environ.get(name, "")
+    return f"set ({len(v.strip())} chars)" if v.strip() else "NOT set"
+
+
 def load_env() -> None:
     """Load .env for local runs; in Actions, secrets come from the step env."""
     try:
