@@ -1,84 +1,84 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-12-01T22:14:54+00:00",
+ "generated_at": "2026-12-01T22:43:39+00:00",
  "model": "haiku",
  "item_count": 83,
  "event_count": 59,
  "usage": {
   "input_tokens": 70,
-  "output_tokens": 53698,
-  "cache_creation_input_tokens": 47053,
+  "output_tokens": 57175,
+  "cache_creation_input_tokens": 48856,
   "cache_read_input_tokens": 0,
-  "thinking_tokens": 39260,
-  "cost_usd": 0.0363,
+  "thinking_tokens": 42537,
+  "cost_usd": 0.0384,
   "calls": 35,
-  "total_tokens": 100821
+  "total_tokens": 106101
  },
  "sections": [
   {
    "id": "top",
    "label": "Top stories",
-   "intro": "Spain's conservatives won a snap election, and Prime Minister Pedro Sánchez conceded, with the far right possibly getting a share of power for the first time in more than 50 years. Nvidia's new compliance chief will report straight to Jensen Huang, and Netflix has hired former Warner Bros. film chiefs Mike De Luca and Pam Abdy. Anthropic is also flagging a theoretical weakness in post-quantum encryption.",
+   "intro": "Good news for conservatives in Spain: the People's Party won snap elections and Pedro Sánchez conceded, with talk of Vox possibly joining a government. Over at Nvidia, a new compliance chief will report to Jensen Huang as he prepares to face lawmakers, and Netflix has brought on two former Warner Bros. film chiefs. Plus, Anthropic says it found a theoretical way to crack advanced encryption, though experts say there's no immediate risk to the public.",
    "overview": null,
    "quiz": [
     {
-     "q": "Who conceded after the People's Party won Spain's snap election?",
+     "q": "Which party won Spain's snap election?",
      "options": [
-      "Alberto Núñez Feijóo",
-      "Donald Trump",
-      "The Vox leadership",
-      "Pedro Sánchez"
+      "The Socialist Party",
+      "Sumar",
+      "Vox",
+      "The People's Party"
      ],
      "answer": 3,
-     "why": "Prime Minister Pedro Sánchez conceded shortly after polls closed and called Feijóo to congratulate him.",
+     "why": "Spain's conservative People's Party, led by Alberto Núñez Feijóo, won the snap elections, and Sánchez conceded shortly after polls closed.",
      "story": 1
     },
     {
-     "q": "Who will Nvidia's new compliance chief report directly to?",
+     "q": "What new role is Nvidia creating in response to the governance concerns around Jensen Huang?",
      "options": [
-      "Jensen Huang and the board",
-      "The New York Post",
-      "Only US lawmakers",
-      "Americans for Responsible Innovation"
+      "A new chief financial officer who reports to the board",
+      "A chief safety officer who reports to China",
+      "A compliance chief who reports directly to Huang and the board",
+      "A chief lobbyist who reports to Congress"
      ],
-     "answer": 0,
-     "why": "The new compliance head reports directly to CEO Jensen Huang and the company's board.",
+     "answer": 2,
+     "why": "Nvidia is creating a compliance chief who will report straight to Huang and the board, meant to police the kind of behavior that led to his ouster.",
      "story": 2
     },
     {
-     "q": "What do the People's Party and Vox need to do to reach a majority?",
+     "q": "What would make Spain's far right part of power for the first time in 51 years?",
      "options": [
-      "Hold another snap election",
-      "Pass new immigration laws",
-      "Agree to form a coalition",
-      "Win support from Donald Trump"
+      "A People's Party and Vox coalition",
+      "A People's Party and Sumar coalition",
+      "A Socialist and Vox coalition",
+      "A snap election won by Vox alone"
      ],
-     "answer": 2,
-     "why": "BBC News reports the two parties would need to agree on a coalition to reach a majority of seats.",
+     "answer": 0,
+     "why": "BBC News reports that the People's Party and Vox could hold a majority together, which would mark the far right's first role in power in Spain in 51 years.",
      "story": 3
     },
     {
-     "q": "Who will De Luca and Abdy report to at Netflix?",
+     "q": "Who will Mike De Luca and Pam Abdy report to at Netflix?",
      "options": [
-      "Warner Bros. Discovery",
-      "Jensen Huang",
+      "David Zaslav",
       "Peter Rice",
-      "Skydance"
+      "Ted Sarandos",
+      "Jensen Huang"
      ],
-     "answer": 2,
-     "why": "They will report to Netflix's new chief content officer, Peter Rice.",
+     "answer": 1,
+     "why": "According to the New York Post, De Luca and Abdy will report to Peter Rice, Netflix's new chief content officer.",
      "story": 4
     },
     {
-     "q": "What did NPR report about Anthropic's encryption finding?",
+     "q": "What do experts say about Anthropic's encryption finding?",
      "options": [
-      "A widely usable break-in already in use",
-      "A confirmed attack on public data",
-      "A theoretical way to crack advanced encryption",
-      "A new post-quantum encryption standard"
+      "It poses no immediate risk to the public",
+      "It has been confirmed to crack all encryption",
+      "It poses an immediate threat to the public",
+      "It has already been used in a real-world break-in"
      ],
-     "answer": 2,
-     "why": "NPR reports Anthropic found a theoretical way to crack advanced encryption, and the experts it cites say it poses no immediate risk to the public.",
+     "answer": 0,
+     "why": "NPR reports that experts say the theoretical attack poses no immediate risk to the public, though some worry it could eventually be exploited.",
      "story": 5
     }
    ],
@@ -120,17 +120,19 @@
      ],
      "kicker": "Spain",
      "headline": "Spain's conservatives win snap election as Sánchez concedes",
-     "lede": "Spain's Prime Minister Pedro Sánchez conceded after the conservative People's Party, led by Alberto Núñez Feijóo, won snap elections, a result that could open the door to far-right power for the first time in more than half a century.",
-     "why_it_matters": "The result could change who governs Spain and bring far-right parties into a share of power there for the first time in decades. Fox News framed the outcome as a question of its impact on Europe.",
+     "lede": "Spain's conservative People's Party, led by Alberto Núñez Feijóo, won snap elections, and Prime Minister Pedro Sánchez conceded shortly after polls closed.",
+     "why_it_matters": "The result could reshape Spain's governing balance and bring the far right closer to power than it has been in decades. Fox News frames the outcome as having an impact on Europe as a whole.",
      "what_next": null,
-     "framing": "Fox News (Right) centers Sánchez being ousted and asks readers for their opinions, NPR (Lean Left) leads with Sánchez conceding and congratulating Feijóo, and The Hill (Center) highlights Trump's reaction.",
+     "framing": "Right-rated Fox News invites readers to weigh in on the results and their impact on Europe, while lean-left NPR centers Sánchez's concession and his call to Feijóo.",
+     "image_subject": "Alberto Núñez Feijóo",
      "body": [
-      "Spain's conservative **People's Party (PP)** has won snap elections under leader Alberto Núñez Feijóo. NPR reported that Prime Minister Pedro Sánchez conceded shortly after polls closed and called Feijóo to congratulate him. Fox News reported that the vote gave conservatives a parliamentary majority, and The Hill reported that Sánchez resigned as a result of the election.",
-      "The outcome carries a notable implication for Spain's politics. According to the BBC, it opens the door to the **far-right taking a share of power** for the first time in more than half a century. The Hill also reported that Donald Trump praised the victory of Spain's right-wing parties in the elections.",
-      "Fox News invited readers to share their views on the results and their impact on Europe. The BBC has also published an explainer on the People's Party, covering who its members are and what the party stands for, for readers who want more background on the group now in position to lead."
+      "The **People's Party (PP)** won the snap elections, according to BBC News, which reports the result could open the door to the far right taking a share of power for the first time in more than half a century. Fox News reports that conservatives gained a parliamentary majority.",
+      "**Sánchez**, a Socialist, conceded shortly after polls closed and called Feijóo to congratulate him, NPR reports. Fox News describes voters as having ousted him from office.",
+      "**Donald Trump** praised the victory of Spain's right-wing parties, according to The Hill, which reports that the results led to Sánchez's resignation.",
+      "Taken together, the reports describe a sharp turn in Spanish politics, with the conservative win ending Sánchez's time as prime minister."
      ],
      "key_numbers": [
-      "**More than half a century**: the BBC's time frame for far-right parties taking a share of power in Spain for the first time"
+      "**More than half a century**: since the far right last shared power in Spain, per BBC News"
      ],
      "sources": [
       "Fox News",
@@ -175,15 +177,17 @@
       }
      ],
      "kicker": "Nvidia",
-     "headline": "Nvidia's new compliance chief will report directly to Jensen Huang",
-     "lede": "Nvidia's new compliance chief will report directly to CEO Jensen Huang and the board, a setup that is fueling governance concerns after Huang's ouster and reinstatement earlier this month.",
-     "why_it_matters": "The story puts a leading AI chipmaker's internal oversight and its handling of export controls under public scrutiny at the same time. Lawmakers and advocates are focused on whether the company's governance and compliance can be trusted.",
-     "what_next": "Huang will be questioned by US lawmakers behind closed doors during his Capitol Hill appearances this week.",
+     "headline": "Nvidia adds compliance chief reporting to Jensen Huang as Congress comes calling",
+     "lede": "Nvidia is creating a new compliance chief who will report straight to CEO Jensen Huang and the board, just as Huang prepares to face US lawmakers.",
+     "why_it_matters": "Nvidia's chips sit at the heart of the AI industry, so questions about its leadership and its compliance with export controls carry weight beyond one company. How Congress responds could influence how closely the sector is watched.",
+     "what_next": "Huang is scheduled to appear before lawmakers this week, where the questions about chip smuggling and export compliance are expected to come up.",
      "framing": null,
+     "image_subject": "Jensen Huang",
      "body": [
-      "The role is meant to **police the type of behavior** that the New York Post says led to Huang's ouster and reinstatement, which it describes as whiplash. The Post's reporting puts the spotlight on who the chief answers to, since the new compliance head reports to Huang himself and to the company's board.",
-      "Huang is also set to face US lawmakers, who will question him behind closed doors, according to BBC News. Rep. James Comer (R-Ky.) told The Hill on Sunday that he doesn't take issue with the reinstatement, as long as Huang did not give China any information or technology that would hurt American companies.",
-      "The AI safety group **Americans for Responsible Innovation (ARI)** wants lawmakers to press Huang on the company's knowledge of suspected smuggling of its advanced AI chips and on its compliance with chip export controls. In a letter shared first with The Hill, ARI urged that these questions be raised during Huang's Capitol Hill appearances this week."
+      "Huang was ousted as chief executive of the AI chipmaking company and then reinstated earlier this month, a whiplash reversal that the **New York Post** says has raised governance concerns. The new compliance chief is meant to police the kind of behavior that led to the ouster, and will report directly to Huang and the board.",
+      "Huang is now set to be questioned by US lawmakers, who will grill him behind closed doors, according to **BBC News**. The Hill reports that Rep. James Comer (R-Ky.) said Sunday he has no problem with the reinstatement, as long as Huang did not give China information or technology that would hurt American companies.",
+      "The pressure is not only coming from Congress. The AI safety advocacy group **Americans for Responsible Innovation** has urged lawmakers to press Huang on the company's knowledge of suspected smuggling of its advanced AI chips and its compliance with chip export controls. The group's letter was shared first with The Hill.",
+      "For now, the questions center on three areas: how Nvidia governs itself, what it has shared with China, and whether it has followed US export rules on its chips. The answers may shape how lawmakers view the company's leadership going forward."
      ],
      "key_numbers": [],
      "sources": [
@@ -234,21 +238,24 @@
       }
      ],
      "kicker": "Spain",
-     "headline": "Spain's conservatives and Vox on track for a majority",
-     "lede": "Spain's conservative People's Party and the far-right Vox party are on track for a majority of seats if they agree to form a coalition, which BBC News says could put the far right in power for the first time in 51 years.",
-     "why_it_matters": "Coverage suggests Spain's result could be part of a broader rightward shift in Europe, with analysts linking it to immigration and housing concerns. Whether that trend spreads depends on how voters in other countries respond.",
-     "what_next": "The two parties must now deepen their ties to form a new government, according to BBC News.",
+     "headline": "Spain's right moves toward power with far-right Vox",
+     "lede": "Spain's conservatives and the far-right Vox could soon govern together, a shift with big implications at home and across Europe.",
+     "why_it_matters": "Analysts cited by Fox News see a possible right-wing wave across the EU. BBC News notes that a series of elections could reshape the continent if voters elsewhere follow Spain's lead.",
+     "what_next": "The two parties must now intensify their ties to form a new government.",
      "framing": null,
+     "image_subject": "Vox (Spanish political party)",
      "body": [
-      "The Christian Science Monitor reports that Vox has become the **kingmaker** after Sunday's election, and that Spain's next government looks set to swing rightward. BBC News notes that the two parties would need to agree on a coalition to reach a majority.",
-      "The result has drawn attention beyond Spain. Fox News reports that analysts cite **immigration** and a deep **housing crisis** as key issues, and say a People's Party win with Vox could spark a right-wing wave across the European Union. BBC News argues that Spain is one of a series of elections that could reshape the continent if voters elsewhere embrace parties of the right.",
-      "Forming a government is not yet settled. BBC News reports that ties between the two forces must now **intensify**, and that their past relationship has been bumpy. Its coverage describes Spain's likely new leader as looking to his right as a coalition looms."
+      "BBC News reports that the conservative **People's Party** and Vox are on track to hold a majority of seats if they agree to a coalition. If that happens, it would mark the first time in 51 years that the far right has a role in power in Spain.",
+      "The Christian Science Monitor describes Vox as the **kingmaker** and says Spain's next government looks set to swing rightward. Fox News reports that analysts cite immigration and a deep housing crisis as key issues, and that a People's Party and Vox win could spark a right-wing wave across the European Union.",
+      "To form a government, the two parties must now intensify their ties, BBC News reports, though their past relationship has been **bumpy**. The broadcaster also notes that Spain's likely new leader is looking to his right as the coalition looms."
      ],
-     "key_numbers": [],
+     "key_numbers": [
+      "**51 years**: time since the far right last had a role in power in Spain, according to BBC News"
+     ],
      "sources": [
       "BBC News",
-      "Fox News",
-      "Christian Science Monitor"
+      "Christian Science Monitor",
+      "Fox News"
      ],
      "ai": true
     },
@@ -274,19 +281,19 @@
       }
      ],
      "kicker": "Hollywood",
-     "headline": "Netflix hires Warner Bros. film chiefs De Luca and Abdy",
-     "lede": "Netflix has hired former Warner Bros. film chiefs Mike De Luca and Pam Abdy, about a month after they left Warner Bros. Discovery.",
-     "why_it_matters": "The hires bring executives with a record of major hits into Netflix's film operation. They also land a few weeks after the Warner Bros. Discovery and Skydance merger.",
-     "what_next": null,
-     "framing": "The New York Post leans on the duo's ouster and their hit-making record, while CNBC emphasizes Netflix's hiring of seasoned Warner Bros. Discovery executives for a new film label.",
+     "headline": "Ousted Warner Bros. film chiefs De Luca and Abdy land at Netflix",
+     "lede": "Ousted Warner Bros. film chiefs Mike De Luca and Pam Abdy have landed at Netflix, where they will report to a new content chief.",
+     "why_it_matters": "The move shows how executive talent is changing hands after the Warner Bros. Discovery and Skydance merger. It also points to Netflix building out a film operation with experienced studio leaders.",
+     "what_next": "De Luca and Abdy will report to Netflix's new chief content officer, Peter Rice.",
+     "framing": "The New York Post (lean right) leads with the 'ousted' angle and the hits on the duo's record, while CNBC (lean left) centers on Netflix hiring seasoned executives for a new film label.",
+     "image_subject": "Netflix",
      "body": [
-      "Mike De Luca and Pam Abdy, the film executives who ran Warner Bros., are heading to **Netflix**. According to the New York Post, the duo championed hits at their previous job, including \"Sinners,\" \"Dune\" and \"Barbie.\" They will report to Netflix's new chief content officer, **Peter Rice**.",
-      "The move came about a month after the pair left **Warner Bros. Discovery**, which CNBC reports had merged into Skydance. The New York Post describes the two as ousted from Warner Bros., while CNBC frames the story around Netflix bringing in seasoned Warner Bros. Discovery executives for a new film label. Both outlets agree on the core facts: De Luca and Abdy are now at Netflix.",
-      "The New York Post highlights their role in films like \"Sinners,\" \"Dune\" and \"Barbie.\" Neither article lists the new label's upcoming projects or spells out the pair's specific roles beyond reporting to Rice, so those details aren't yet clear from the coverage."
+      "Mike De Luca and Pam Abdy ran film at **Warner Bros.**, where the New York Post reports they championed hits including *Sinners*, *Dune* and *Barbie*. Their exit came after **Warner Bros. Discovery** merged into Skydance, according to CNBC.",
+      "CNBC describes the move as Netflix bringing in seasoned **WBD executives** for a new film label, roughly a month after the pair left the company. The New York Post, by contrast, emphasizes that the two were ousted from their roles.",
+      "At Netflix, the two will report to **Peter Rice**, the streamer's new chief content officer, per the New York Post. Rice's role places him over the content team the duo is joining.",
+      "Both outlets report the core facts the same way: De Luca and Abdy left Warner Bros. Discovery and are now working at Netflix. The differences lie mainly in how each frames the story."
      ],
-     "key_numbers": [
-      "**1 month**: gap between the pair's exit from Warner Bros. Discovery and their Netflix hire"
-     ],
+     "key_numbers": [],
      "sources": [
       "New York Post",
       "CNBC"
@@ -315,15 +322,16 @@
       }
      ],
      "kicker": "AI security",
-     "headline": "Anthropic flags potential weakness in post-quantum encryption",
-     "lede": "AI firm Anthropic is set to announce a potential vulnerability in post-quantum encryption, the scrambling methods that help keep online data private.",
-     "why_it_matters": "Encryption protects everyday data, so any reported weakness in it draws attention, even when experts say the immediate risk is low. The story highlights how new AI-related research can raise questions about digital security.",
-     "what_next": "Anthropic is set to make an announcement about the vulnerability, though the articles do not say when.",
-     "framing": "The New York Post (Lean Right) emphasizes the days of panicked rumors surrounding the news, while NPR (Lean Left) emphasizes that the attack is theoretical and poses no immediate risk to the public.",
+     "headline": "Anthropic finds theoretical way to crack advanced encryption",
+     "lede": "AI company Anthropic says it has found a theoretical way to crack advanced encryption, though experts say the attack poses no immediate risk to the public.",
+     "why_it_matters": "Encryption protects much of the data people rely on every day, so any weakness in it draws close attention, even when the risk is not immediate. The story shows how quickly AI research can raise questions about internet security.",
+     "what_next": "Anthropic is set to make an announcement about the potential vulnerability.",
+     "framing": "The New York Post (Lean Right) centers the days of panicked rumors and the upcoming announcement, while NPR (Lean Left) centers the expert view that the attack poses no immediate risk.",
+     "image_subject": "Anthropic",
      "body": [
-      "The news involves **Anthropic**, an AI company whose work touches on encryption. According to the New York Post, the announcement follows what it called **days of panicked rumors** about the issue, though the outlet's coverage focuses on the buzz around the news rather than technical detail.",
-      "NPR reports that Anthropic has found a **theoretical way** to crack advanced encryption. That word matters: the reporting describes a concept rather than a demonstrated, widely usable break-in, and the experts NPR cites say the attack poses no immediate risk to the public.",
-      "NPR also says the finding reveals a **potential vulnerability** that some people worry could eventually be exploited. The two outlets agree on the core facts, but they start from different places, with one centering the rumors and the other centering the expert view of limited near-term danger."
+      "**Encryption** is the scrambling that keeps online information unreadable to anyone without the right key. According to the New York Post, AI firm Anthropic is set to announce a potential vulnerability in **post-quantum encryption**, and the news came after days of panicked rumors about what the company would reveal.",
+      "NPR reports that Anthropic has found a **theoretical** way to crack advanced encryption. That means the method is described as a concept rather than a confirmed, real-world break-in, and NPR's coverage stresses that distinction.",
+      "Experts quoted by NPR say the attack poses **no immediate risk to the public**. Still, NPR reports that the finding reveals a potential vulnerability that some worry could eventually be exploited. The Post leans on the rumors and the coming announcement, while NPR focuses on what experts say about the risk."
      ],
      "key_numbers": [],
      "sources": [
@@ -339,9 +347,8 @@
    "label": "Politics",
    "intro": null,
    "overview": [
-    "Fox News reports that HHS Secretary Robert F. Kennedy Jr. reshuffled FDA leadership, bringing back Dr. Sara Brenner and naming a new acting commissioner.",
-    "Fox News reports that Rep. Brian Jack's Muhammad Ali American Boxing Revival Act, which would set fighter pay floors and health insurance minimums, has passed and is headed to President Trump.",
-    "Kennedy also picked an oncologist to lead the FDA's drug division, which Fox News says is part of the MAHA agenda."
+    "Health and Human Services Secretary Robert F. Kennedy Jr. has reshuffled FDA leadership again, naming a new acting chief and an oncologist to lead the drug division, according to Fox News.",
+    "A boxing overhaul named after Muhammad Ali, the Muhammad Ali American Boxing Revival Act, is heading to President Trump's desk, setting minimum pay and health insurance rules for fighters."
    ],
    "quiz": [],
    "events": [
@@ -360,14 +367,15 @@
       }
      ],
      "kicker": "FDA leadership",
-     "headline": "RFK Jr. reshuffles FDA leadership, names new acting chief",
-     "lede": "Health Secretary Robert F. Kennedy Jr. has reshuffled leadership at the Food and Drug Administration again, bringing back Dr. Sara Brenner and sending out Kyle Diamantas.",
-     "why_it_matters": "The FDA plays a major role in deciding which medicines reach patients, so changes at the top of the agency and its drug division affect drug policy. The moves also connect to the MAHA agenda, a health initiative tied to Kennedy's department.",
+     "headline": "Kennedy Shakes Up FDA Leadership Again, Names New Acting Chief",
+     "lede": "Health and Human Services Secretary Robert F. Kennedy Jr. has reshuffled leadership at the Food and Drug Administration again, naming a new acting chief and an oncologist to lead the drug division.",
+     "why_it_matters": "Leadership changes at the FDA, which regulates drugs, can shape how the agency approaches its work. Fox News presents these moves as tied to the MAHA agenda.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Robert F. Kennedy Jr.",
      "body": [
-      "Kennedy, who leads the Department of Health and Human Services, has named a new **acting commissioner** to run the Food and Drug Administration, the federal agency that oversees drug approvals. Dr. Sara Brenner is returning to the agency, while Kyle Diamantas is leaving it.",
-      "Kennedy also picked an oncologist, a doctor who treats cancer, to lead the agency's drug division. Fox News reports that the changes are part of a push for the **MAHA agenda**, short for \"Make America Healthy Again.\" The report is the only source for this story."
+      "Kennedy is making another round of changes at the **Food and Drug Administration**, the agency that oversees drug approvals. According to Fox News, Dr. Sara Brenner is returning, while Kyle Diamantas is leaving the agency's top ranks.",
+      "Fox News reports that the moves are part of a push for Kennedy's **MAHA agenda**. The article describes the shake-up as the latest in a series of FDA leadership changes, but it gives few details beyond the appointments themselves."
      ],
      "key_numbers": [],
      "sources": [
@@ -390,14 +398,15 @@
       }
      ],
      "kicker": "Boxing",
-     "headline": "Boxing bill with fighter pay floors and health minimums heads to Trump",
-     "lede": "Rep. Brian Jack's Muhammad Ali American Boxing Revival Act is headed to President Trump's desk, a move Fox News calls a major shake-up for the sport.",
-     "why_it_matters": "Fox News frames the bill as a major shake-up for boxing, with its provisions focused on how fighters are paid and insured. How those rules work in practice would shape the sport's business and its athletes.",
-     "what_next": "According to Fox News, the bill now heads to President Trump's desk.",
+     "headline": "Landmark boxing bill heads to Trump's desk",
+     "lede": "A boxing overhaul named after Muhammad Ali is now on its way to President Trump's desk, with new rules for how fighters are paid and insured.",
+     "why_it_matters": "The bill would change the basic financial protections for professional boxers and the structure of boxing organizations, a sport the article describes as one of the country's oldest.",
+     "what_next": "The bill is heading to President Trump's desk.",
      "framing": null,
+     "image_subject": null,
      "body": [
-      "**Boxing** is getting a potential rulebook overhaul. Fox News reports that Rep. Brian Jack's bill, the Muhammad Ali American Boxing Revival Act, has passed on its way to President Trump. The outlet describes it as a landmark measure for one of the country's oldest sports.",
-      "According to Fox News, the act would set **fighter pay floors**, which are minimum pay levels for boxers, and establish health insurance minimums. It also creates a new path for boxing organizations. Fox News is the only outlet supplying these details, so the specifics here reflect its reporting alone."
+      "The **Muhammad Ali American Boxing Revival Act**, introduced by Rep. Brian Jack, would set a minimum pay level for fighters and require minimum health insurance coverage for them. Fox News reports that the bill also creates a new path for boxing organizations.",
+      "Fox News describes the bill as a major shake-up for one of America's oldest sports. The article does not give further details on how the new path for organizations would work or how the pay and insurance minimums would be enforced."
      ],
      "key_numbers": [],
      "sources": [
@@ -412,11 +421,11 @@
    "label": "Business",
    "intro": null,
    "overview": [
-    "The DWP's online pensions and benefits systems remain offline after a cyber attack that began Thursday, and BBC News reports Burnham said it was likely carried out using AI.",
-    "The DWP has deployed 600 extra staff while systems are down, and claimants with late payments are being told to call the government helpline.",
-    "Chancellor John Healey is advising households to consider fixing energy prices ahead of a substantial price cap increase in January, a rare intervention according to BBC News.",
-    "The US has issued a rare warning about the risks of doing business in China, even as Donald Trump touts his strong ties with Xi Jinping, per BBC News.",
-    "Forbes launched a 'Hall of Shame' spinoff of its 30 Under 30 list naming former honorees charged with crimes, including Sam Bankman-Fried and Martin Shkreli."
+    "The UK's Department for Work and Pensions is still dealing with a cyber attack that has left its online pensions and benefits systems offline, with 600 extra staff deployed to keep services running.",
+    "BBC News reports that UK Chancellor John Healey is advising households to consider fixing their energy prices ahead of a substantial price cap increase in January.",
+    "BBC News reports the US has issued a rare warning about the risks companies face when doing business in China, even as Donald Trump touts his ties with Xi Jinping.",
+    "According to the New York Post, Icahn Enterprises raised base pay for its top two executives by a combined 75%, to $8.75 million.",
+    "Forbes published a 'Hall of Shame' list of '30 Under 30' honorees who have been charged with crimes, including FTX founder Sam Bankman-Fried, according to The Hill."
    ],
    "quiz": [],
    "events": [
@@ -442,18 +451,17 @@
       }
      ],
      "kicker": "Forbes",
-     "headline": "Forbes launches 'Hall of Shame' for former 30 Under 30 honorees charged with crimes",
-     "lede": "Forbes has rolled out a new \"30 Under 30 Hall of Shame\" that spotlights people from its prestigious lists who later ran into serious legal trouble.",
-     "why_it_matters": "The list puts a spotlight on the risks of early fame and the reputational cost of high-profile legal trouble. It also shows how a publication can turn years of criticism into its own punchline.",
+     "headline": "Forbes launches 'Hall of Shame' for charged '30 Under 30' honorees",
+     "lede": "Forbes has published a 'Hall of Shame' list of people from its '30 Under 30' rankings who have been charged with crimes.",
+     "why_it_matters": "The list puts Forbes's own award alumni under a public spotlight, turning a long-running criticism of its rankings into an official feature.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Forbes",
      "body": [
-      "The list, published on a Sunday, is a spin-off of Forbes's long-running \"30 Under 30\" rankings, which spotlight young people making a name for themselves in business and other fields. According to The Hill, the outlet's \"Dirty 30\" section includes \"listees who've been charged with crimes, from crypto cons to identity theft.\" The New York Post framed the list as embracing years of mockery over the high-profile figures who ended up in jail.",
-      "Among those named are **FTX founder Sam Bankman-Fried** and **MSMB Capital founder Martin Shkreli**. The Hill reported that three of those on the list were directly involved in massive cryptocurrency schemes, though the articles do not detail the rest of the roster."
+      "The list, published Sunday, is a ranking of **\"30 Under 30\" honorees** that Forbes's \"Dirty 30\" describes as \"listees who've been charged with crimes, from crypto cons to identity theft,\" according to The Hill. FTX founder Sam Bankman-Fried and MSMB Capital founder Martin Shkreli are among those named.",
+      "The New York Post frames the list as Forbes **embracing years of mockery** over the high-profile people it has selected who later ended up in jail. The Post's description is its own characterization of the list."
      ],
-     "key_numbers": [
-      "**30**: the number of people in the \"Dirty 30\" ranking"
-     ],
+     "key_numbers": [],
      "sources": [
       "New York Post",
       "The Hill"
@@ -481,17 +489,18 @@
       }
      ],
      "kicker": "Cyber attack",
-     "headline": "Pensions and benefits systems still offline after cyber attack",
-     "lede": "Online pensions and benefits systems remain offline following a cyber attack that began on Thursday.",
-     "why_it_matters": "The attack has left pensions and benefits services offline, affecting people who rely on those payments. Reports that AI may have been used add a new dimension to government cyber defence.",
+     "headline": "Pensions and benefits systems still offline after DWP cyber attack",
+     "lede": "The Department for Work and Pensions is still dealing with a cyber attack that has left its online pensions and benefits systems offline.",
+     "why_it_matters": "Pensions and benefits are payments many people depend on, so an outage in the systems that deliver them affects claimants directly.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Department for Work and Pensions",
      "body": [
-      "The attack hit systems run by the Department for Work and Pensions (DWP), which handles pensions and benefits payments. According to BBC News, Burnham has said the attack was **likely carried out using AI**.",
-      "To keep services running, the DWP has deployed **600 extra staff** while the systems remain down. Claimants whose payments are late, or who are worried about the attack, are being told to call the government helpline."
+      "The attack on the Department for Work and Pensions (DWP) began on Thursday, and its **online pensions and benefits systems** remain offline. To keep services running while the systems are down, the DWP has deployed 600 extra staff.",
+      "Burnham, as reported by BBC News, has said the attack was **likely carried out using AI**. Claimants whose payments are late, or who are worried about the attack, have been told to call the government helpline."
      ],
      "key_numbers": [
-      "**600**: extra DWP staff deployed while services are offline"
+      "**600**: extra DWP staff deployed while services remain offline"
      ],
      "sources": [
       "BBC News"
@@ -520,13 +529,14 @@
      ],
      "kicker": "Energy bills",
      "headline": "Chancellor urges households to consider fixing energy prices before January rise",
-     "lede": "Chancellor John Healey is advising households to consider fixing their energy prices ahead of a substantial increase in the price cap in January.",
-     "why_it_matters": "A rise in the energy price cap affects household budgets across the country, so official advice on whether to fix prices is a notable signal for families weighing their options.",
-     "what_next": "The price cap is due to increase substantially in January, the point at which households will feel the change.",
+     "lede": "Households are being urged to think about fixing their energy prices as a substantial increase in the price cap looms in January.",
+     "why_it_matters": "Energy bills affect nearly every household budget, so a rise in the price cap is a concern for many people. The advice shows the government is encouraging households to plan ahead.",
+     "what_next": "The price cap is due to increase substantially in January, so households weighing a fixed price will need to decide before then.",
      "framing": null,
+     "image_subject": "John Healey",
      "body": [
-      "**Healey's intervention** is rare, according to BBC News, and it comes as household energy bills are about to rise. The price cap is set to increase substantially in January, and the Chancellor's advice is aimed at households deciding how to handle that change.",
-      "A companion BBC News explainer, \"Should I fix my energy bill?\", sets out **four things to consider** as prices soar. It also points to ways households can keep a lid on their energy spending as the increase approaches."
+      "The **Chancellor**, John Healey, is advising households to consider fixing their energy prices, a rare intervention from him on the issue, according to BBC News. The advice comes ahead of a substantial increase in the price cap due in January.",
+      "Household energy bills are about to rise, but BBC News reports that there are ways to keep spending under control. Its guidance piece sets out four things to consider for anyone deciding whether to **fix their energy bill**."
      ],
      "key_numbers": [],
      "sources": [
@@ -548,16 +558,17 @@
        "bias": "Center"
       }
      ],
-     "kicker": "US-China",
+     "kicker": "China",
      "headline": "US issues rare warning over risks of doing business in China",
-     "lede": "The US has issued a rare warning about the risks of doing business in China, even as Donald Trump touts his strong ties with Chinese leader Xi Jinping.",
-     "why_it_matters": "Companies and investors weighing exposure to China have a clear signal from Washington, even as leaders stress their personal ties. The contrast shows that official caution and high-profile diplomacy can run side by side.",
+     "lede": "The US has issued a rare warning about the risks of doing business in China, even as Donald Trump touts his strong ties with Xi Jinping.",
+     "why_it_matters": "The warning shows official US concern about doing business in China being voiced even while leaders present close personal ties. It puts business risk at the centre of the conversation about the two countries.",
      "what_next": null,
      "framing": null,
+     "image_subject": null,
      "body": [
-      "The US government has put out a **rare warning** about the risks of doing business in China, according to BBC News. Warnings of this kind are not common, which makes the move notable.",
-      "The timing stands out. Donald Trump has been touting his strong ties with Chinese leader **Xi Jinping**, yet the warning was still issued, as BBC News reports.",
-      "The story puts a government caution about business risks alongside a president's public praise of his relationship with China's leader, and that contrast sits at the heart of the report."
+      "The US government has put out a **warning about the risks companies face** when doing business in China, which BBC News describes as rare. Warnings of this kind are not issued often, so the move stands out.",
+      "It comes despite **Donald Trump** touting his strong ties with Chinese leader **Xi Jinping**, according to BBC News. The apparent gap between public warmth at the top and official caution on the ground is what makes the story notable.",
+      "Trump and Xi have both been central figures in US-China relations, and this warning puts business risk squarely in the spotlight."
      ],
      "key_numbers": [],
      "sources": [
@@ -580,17 +591,18 @@
       }
      ],
      "kicker": "Restaurants",
-     "headline": "Iconic California Popeyes Closes After 40-Year Run",
-     "lede": "A Popeyes in California that ran for 40 years has shut its doors, and the New York Post calls it a local legend.",
-     "why_it_matters": "Long-running local restaurants often become community landmarks, so a closure like this can matter beyond the menu. The available reporting focuses on the closure itself.",
+     "headline": "Iconic California Popeyes closes after 40-year run",
+     "lede": "A long-running Popeyes in California has closed its doors, according to the New York Post.",
+     "why_it_matters": "Long-standing local restaurants often matter to the neighbourhoods that have visited them for decades. Their closure can be felt well beyond the dining room.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Popeyes",
      "body": [
-      "The **iconic California Popeyes** location has closed, ending a run of about **40 years**, according to the New York Post.",
-      "The New York Post describes the restaurant as a **local legend**. The report is brief, and the available details are limited to the closure and the length of its run."
+      "The **New York Post** reports that an iconic Popeyes in California has closed after operating for about 40 years. The outlet calls the restaurant a local legend, a description that points to how long it had been a fixture in its community.",
+      "The source material for this item is brief, so it offers little beyond the headline and a short deck. Anyone looking for more on the closure will need to check other coverage."
      ],
      "key_numbers": [
-      "**40 years**: how long the California Popeyes operated before closing"
+      "**40 years**: how long the restaurant operated before closing"
      ],
      "sources": [
       "New York Post"
@@ -612,19 +624,21 @@
       }
      ],
      "kicker": "Corporate pay",
-     "headline": "Carl Icahn's battered firm raises top executives' pay on Black Friday",
-     "lede": "Icahn Enterprises raised base pay for its top two executives by a combined 75% around Black Friday, days after Carl Icahn's fortune fell to $1.7 billion, according to the New York Post.",
-     "why_it_matters": "The report puts a pay increase at a company the Post describes as battered alongside a recent debt warning, which raises questions about how executive compensation is set during financial strain.",
+     "headline": "Icahn's battered firm gives top executives Black Friday raises",
+     "lede": "Carl Icahn's struggling company has raised base pay for its two top executives, a move reported just days after his fortune fell to $1.7 billion.",
+     "why_it_matters": "The report highlights a contrast between rising executive pay and a company the Post describes as battered. Readers can weigh that tension for themselves.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Carl Icahn",
      "body": [
-      "Icahn Enterprises, the firm of billionaire investor **Carl Icahn**, lifted base pay for its top two executives to a combined $8.75 million, according to the New York Post. The raises came around Black Friday, days after Icahn's fortune reportedly sank to $1.7 billion.",
-      "The Post, a right-leaning outlet, describes the company as battered and reports that the pay increases came weeks after Icahn Enterprises issued a debt warning. These characterizations are the outlet's own, drawn from its reporting."
+      "Icahn Enterprises, Carl Icahn's firm, raised base pay for its top two executives by a combined **75%**, to $8.75 million, according to the New York Post. The increases were reported as Black Friday raises.",
+      "The Post describes the firm as battered and places the raises against a rough stretch for Icahn's wealth. His fortune dropped to $1.7 billion days before the pay increases, and the bump came weeks after the company issued a **debt warning**, which the Post's summary mentions without detailing.",
+      "Because the Post is the only source behind this write-up, the pay figures, the fortune drop and the debt warning reflect its reporting and have not been independently confirmed here."
      ],
      "key_numbers": [
-      "**75%**: combined jump in base pay for the company's top two executives",
-      "**$8.75 million**: combined base pay for those two executives after the increase",
-      "**$1.7B**: reported size of Carl Icahn's fortune after it sank"
+      "**75%**: combined increase in base pay for the top two executives",
+      "**$8.75 million**: combined base pay for the two executives after the raise",
+      "**$1.7B**: Carl Icahn's reported fortune after its decline"
      ],
      "sources": [
       "New York Post"
@@ -638,11 +652,11 @@
    "label": "Economy",
    "intro": null,
    "overview": [
-    "Black Friday and Cyber Monday sales are up this holiday weekend, according to The Hill, despite worries about the rising cost of living.",
+    "Holiday shoppers kept spending over Black Friday and Cyber Monday weekend despite cost-of-living worries, per The Hill citing Mastercard SpendingPulse.",
     "Mastercard's SpendingPulse reported in-store spending rose 3.8 percent this year, the highest increase since 2022.",
-    "NPR reports that Thanksgiving weekend shopping data points to a holiday season that could set a new spending record.",
-    "The Bank of Japan says monthly core inflation could exceed 3% in 2027, raising expectations of an interest rate hike, according to CNBC.",
-    "CNBC reports India's economy grew 7.9%, giving its central bank more room to tighten policy as inflation rises."
+    "New Thanksgiving weekend shopping data points to a holiday season on track to break spending records, according to NPR.",
+    "India's economy grew 7.9%, a strong reading that gives its central bank more room to raise interest rates against rising inflation, per CNBC.",
+    "The Bank of Japan says monthly core inflation could exceed 3% in 2027, pushing up expectations of a rate hike, according to CNBC."
    ],
    "quiz": [],
    "events": [
@@ -667,18 +681,19 @@
        "bias": "Lean Left"
       }
      ],
-     "kicker": "Holiday spending",
-     "headline": "Black Friday and Cyber Monday sales rise despite affordability worries",
-     "lede": "Holiday shoppers kept spending this Black Friday weekend, even as worries about the rising cost of living lingered.",
-     "why_it_matters": "The early holiday numbers are being read as a signal of how shoppers feel and how the broader economy is doing. NPR's discussion focuses on that question.",
+     "kicker": "Holiday shopping",
+     "headline": "Black Friday sales rise despite affordability worries",
+     "lede": "Holiday shoppers kept spending over the Black Friday and Cyber Monday weekend, even with concerns about the rising cost of living.",
+     "why_it_matters": "NPR frames early holiday shopping data as a window into consumer sentiment and the health of the economy. Strong spending despite affordability concerns is the key tension to watch.",
      "what_next": null,
      "framing": null,
+     "image_subject": null,
      "body": [
-      "Sales on **Black Friday and Cyber Monday** are up this holiday weekend, according to The Hill, despite concerns about the rising cost of living and affordability. Mastercard's SpendingPulse reported that in-store traffic picked up on Friday, even as shoppers worked around stormier weather in parts of the country.",
-      "In-store spending rose **3.8 percent** this year, the highest increase since 2022. NPR's Steve Inskeep spoke with David Wessel of the Brookings Institution about what early holiday shopping data say about consumer sentiment and the health of the economy."
+      "**Mastercard's SpendingPulse** reported that in-store traffic picked up on Friday, even as shoppers navigated stormier weather in parts of the country, according to The Hill. The report says in-store spending rose 3.8 percent this year, the highest increase since 2022.",
+      "The backdrop is worries about the rising cost of living and affordability, which The Hill notes are weighing on shoppers. NPR's Steve Inskeep spoke with **David Wessel** of the Brookings Institution about what early holiday shopping data say about consumer sentiment and the health of the economy."
      ],
      "key_numbers": [
-      "**3.8%**: rise in in-store spending this year, the highest since 2022"
+      "**3.8%**: rise in in-store spending this year, the highest since 2022 (Mastercard SpendingPulse, via The Hill)"
      ],
      "sources": [
       "The Hill",
@@ -701,17 +716,18 @@
       }
      ],
      "kicker": "India economy",
-     "headline": "India's economy grows 7.9%, giving its central bank room to raise rates",
-     "lede": "India's economy expanded 7.9%, a strong result that could give the country's central bank more room to tighten policy as inflation rises, CNBC reports.",
-     "why_it_matters": "A strong growth print can give a central bank more flexibility to act against rising inflation. That makes India's growth figure relevant to anyone watching how policymakers respond to prices.",
+     "headline": "India's economy grows 7.9%, giving central bank room to hike rates",
+     "lede": "India's economy expanded 7.9%, a strong result that gives its central bank more room to raise interest rates against rising inflation.",
+     "why_it_matters": "Strong growth can give a central bank room to act against inflation, which affects borrowing costs and everyday prices. The reading shows how economic momentum can shape monetary policy decisions.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Reserve Bank of India",
      "body": [
-      "According to CNBC, India's economy grew **7.9%**, a strong growth figure that gives the country's central bank more room to tighten monetary policy. Tightening means making borrowing more expensive, usually by raising interest rates, which is one of the main tools a central bank uses to rein in prices.",
-      "The **backdrop** is inflation, which the article describes as rising. The central bank is the institution that would make the call on rates, and the growth number is what gives it that room. The article is a short summary, so it doesn't spell out further details of the decision or its timing."
+      "India's economy expanded **7.9%**, which CNBC describes as a strong growth reading. That matters because prices in the country have been rising, and policymakers are looking for ways to curb that inflation.",
+      "That backdrop gives India's central bank more room to **tighten monetary policy**, typically by raising interest rates to make borrowing more expensive and slow spending. A healthy economy gives the bank more flexibility to take that step while it works to bring price increases under control."
      ],
      "key_numbers": [
-      "**7.9%**: India's economic expansion, per CNBC"
+      "**7.9%**: rate at which India's economy expanded, per CNBC"
      ],
      "sources": [
       "CNBC"
@@ -733,14 +749,16 @@
       }
      ],
      "kicker": "Holiday spending",
-     "headline": "Holiday Spending Is on Track to Break Records",
-     "lede": "Thanksgiving weekend shopping data suggests the holiday season is on track to break spending records, according to NPR.",
-     "why_it_matters": "Holiday spending is a closely watched signal of consumer demand, and a record season would point to continued willingness to spend.",
+     "headline": "Holiday season spending on track to break records",
+     "lede": "Thanksgiving weekend shopping data suggests the holiday season is on track to set new spending records.",
+     "why_it_matters": "Holiday spending is a closely watched gauge of consumer activity. A record season would signal that shoppers are still spending freely during the year-end period.",
      "what_next": null,
      "framing": null,
+     "image_subject": null,
      "body": [
-      "NPR reports that **Thanksgiving weekend shopping data** points to a holiday season that could set a new high for spending. The report centers on that weekend's figures, which are the first major read on how holiday shoppers are spending this year.",
-      "Holiday spending is closely watched because it offers a snapshot of how much consumers are willing to spend heading into the final weeks of the year. The NPR report presents the data as a sign that the season is tracking ahead of previous records."
+      "New **Thanksgiving weekend** shopping data points to a holiday season that is on track to break spending records, according to NPR.",
+      "The Thanksgiving weekend is traditionally the kickoff of the **holiday shopping season**, which is why early sales figures from that stretch draw attention from shoppers and retailers alike.",
+      "Holiday sales can make up a large share of the year's consumer spending, so this period is often watched closely as a sign of how people are spending."
      ],
      "key_numbers": [],
      "sources": [
@@ -764,18 +782,18 @@
      ],
      "kicker": "Japan inflation",
      "headline": "Bank of Japan warns inflation could top 3% in 2027",
-     "lede": "The Bank of Japan says monthly core inflation could exceed 3% in 2027, a warning that is raising expectations of an interest rate hike.",
-     "why_it_matters": "Inflation and interest rate expectations are closely linked, so this outlook bears on where Japan's rates may head.",
+     "lede": "Japan's central bank says monthly core inflation could exceed 3% in 2027, which is pushing up expectations of an interest rate hike.",
+     "why_it_matters": "Persistent price pressure in Japan could shape how the central bank sets interest rates. The factors cited, including AI demand and energy costs, also point to pressures that reach beyond one country.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Bank of Japan",
      "body": [
-      "The Bank of Japan has flagged that monthly core inflation could exceed 3% in 2027, according to CNBC, a development that is raising **rate hike expectations**.",
-      "Ueda pointed out that Japan's producer price index has remained high at about 7%. CNBC reports the figure is tied to **AI-related demand**, high oil prices and yen depreciation, pressures that feed into the outlook for prices.",
-      "Taken together, the two points show price pressure in Japan rising, according to the report."
+      "The **Bank of Japan** has flagged that monthly core inflation could rise above 3% in 2027, according to CNBC. That outlook is raising expectations that the central bank could raise interest rates. Core inflation excludes volatile items such as fresh food, so it is watched as a gauge of the underlying trend in prices.",
+      "Ueda pointed out that Japan's **producer price index**, which tracks prices companies receive for their goods, has stayed high at about 7%. CNBC reports that this reflects AI-related demand, high oil prices, and a weaker yen."
      ],
      "key_numbers": [
-      "**3%**: level monthly core inflation could exceed in 2027, per the Bank of Japan",
-      "**7%**: approximate level of Japan's producer price index, per Ueda"
+      "**3%**: level monthly core inflation could exceed in 2027",
+      "**About 7%**: level at which Japan's producer price index has remained"
      ],
      "sources": [
       "CNBC"
@@ -789,11 +807,11 @@
    "label": "World",
    "intro": null,
    "overview": [
-    "Israel's cabinet approved an initial pilot for an international stabilization force to enter Gaza, with the stated mission of disarming Hamas, after US pressure.",
-    "Kim Jong Un is on a state visit to China, where Xi Jinping pledged closer ties and the trip is expected to focus on expanding cooperation.",
-    "Former Philippine president Rodrigo Duterte pleaded not guilty at the International Criminal Court in The Hague to crimes against humanity linked to his war on drugs.",
-    "A US military aircraft destroyed a sea drone that was trying to lay mines in the Strait of Hormuz, according to U.S. Central Command.",
-    "SpaceX and Elon Musk dispute a Washington Post report that Iran used Starlink during its retaliation against US forces."
+    "Israel approved a limited pilot allowing international stabilization forces into Gaza, with the force's defined mission being to disarm Hamas.",
+    "A U.S. military aircraft destroyed an Iranian sea drone that was trying to lay mines in the Strait of Hormuz, according to U.S. Central Command.",
+    "Former Philippine president Rodrigo Duterte pleaded not guilty at the International Criminal Court in The Hague to crimes against humanity tied to his war on drugs.",
+    "Xi Jinping pledged closer ties with North Korea's Kim Jong Un during Kim's state visit to Beijing, according to NPR.",
+    "The Washington Post reported that Iran used Starlink during its retaliation against U.S. forces, a claim SpaceX calls grossly inaccurate."
    ],
    "quiz": [],
    "events": [
@@ -825,15 +843,15 @@
       }
      ],
      "kicker": "North Korea",
-     "headline": "Kim Jong Un visits China as Xi pledges closer ties",
-     "lede": "North Korean leader Kim Jong Un is in China on a state visit, where Xi Jinping gave him a lavish welcome in Beijing.",
-     "why_it_matters": "The visit touches on China's relationship with North Korea, which has been questioned as Kim turns toward Russia. The BBC frames it as a possible factor in US-North Korean relations.",
+     "headline": "Xi pledges closer ties as Kim Jong Un visits Beijing",
+     "lede": "North Korean leader Kim Jong Un is on a state visit to China, where President Xi Jinping gave him a lavish welcome.",
+     "why_it_matters": "China is North Korea's largest source of diplomatic support and economic links, so the state of this relationship shapes how North Korea deals with the wider world. The visit comes as questions about that relationship have grown.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Kim Jong Un",
      "body": [
-      "Both countries announced the trip on Monday, and it is expected to focus on **expanding their cooperation**. NPR reports that Xi pledged closer ties during the visit.",
-      "**China has long been North Korea's main diplomatic backer and economic pipeline.** NPR notes, however, that there have been questions about the countries' ties in recent years, as Kim has shifted his foreign policy focus to Russia.",
-      "BBC China correspondent Laura Bicker asks whether the visit could **set up a meeting with Trump**, and what it could mean for US-North Korean relations."
+      "China has long been North Korea's **main diplomatic backer** and economic pipeline, which makes the relationship between the two countries closely watched. In recent years, though, there have been questions about their ties as Kim shifted his foreign policy focus to Russia. Both countries announced Monday that the trip is expected to focus on further expanding their cooperation.",
+      "In Beijing, Xi pledged **closer ties** with Kim, according to NPR. The BBC's China correspondent, Laura Bicker, is examining what the visit could mean for US-North Korean relations, including whether it could set up a meeting with Trump."
      ],
      "key_numbers": [],
      "sources": [
@@ -864,15 +882,15 @@
       }
      ],
      "kicker": "Gaza",
-     "headline": "Israel agrees to foreign security forces in Gaza, under US pressure",
-     "lede": "After months of delay, Israel has agreed to let an international stabilization force into the Gaza Strip, with one stated mission: disarming Hamas.",
-     "why_it_matters": "The decision moves foreign forces closer to a role in Gaza after a long delay. The stated purpose of the force centers on Hamas, which is a central part of the conflict.",
+     "headline": "Israel approves pilot of international forces to enter Gaza",
+     "lede": "Israel has approved a limited pilot of international security forces entering Gaza, after months of delay and pressure from the United States.",
+     "why_it_matters": "The decision moves foreign security forces closer to operating in Gaza, with a mission focused on disarming Hamas. It is framed by Israel's foreign ministry as an initial, limited pilot.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Gaza Strip",
      "body": [
-      "Israel's government has agreed to let international security forces into the Gaza Strip after months of delay. The **International Stabilization Force (ISF)** is the group in question, and the Christian Science Monitor reports the decision came under US pressure.",
-      "On Sunday, Israel's cabinet approved an \"initial pilot\" of the ISF's entry into Gaza. According to Israel's foreign ministry, which announced the decision in a social media post, the force has **one defined mission: disarming Hamas**.",
-      "The Hill reports the cabinet made the decision Sunday evening, quoting the foreign ministry's statement directly."
+      "Israel's cabinet decided Sunday to allow an \"initial pilot\" of the **International Stabilization Force (ISF)** to enter Gaza, according to a post from Israel's foreign ministry on social media, as reported by The Hill. The ministry said the force has one defined mission: **disarming Hamas**.",
+      "The Christian Science Monitor reported that the approval came after months of delay and under pressure from the United States. It is a concrete step toward foreign security forces operating inside the Gaza Strip, a question that had been stalled for a long time."
      ],
      "key_numbers": [],
      "sources": [
@@ -903,14 +921,15 @@
       }
      ],
      "kicker": "Philippines",
-     "headline": "Former Philippine president Duterte pleads not guilty at The Hague",
-     "lede": "Rodrigo Duterte, the former Philippine president, has pleaded not guilty at the International Criminal Court in a trial that is drawing wide attention.",
-     "why_it_matters": "The case tests whether the ICC can hold a former head of state to account for alleged abuses tied to a national anti-drug campaign. Its outcome could shape how international justice is viewed.",
-     "what_next": "NPR reports that the trial begins Monday at the International Criminal Court.",
+     "headline": "Former Philippine leader Duterte pleads not guilty at ICC trial",
+     "lede": "Former Philippine president Rodrigo Duterte has pleaded not guilty at the International Criminal Court in The Hague, opening a closely watched case over his war on drugs.",
+     "why_it_matters": "The trial is being watched as a test of the ICC's ability to hold a former national leader to account. NPR frames it as a possible measure of faith in international justice.",
+     "what_next": "According to NPR, the trial begins Monday.",
      "framing": null,
+     "image_subject": "International Criminal Court",
      "body": [
-      "Duterte appeared at The Hague, where the **International Criminal Court** is based, and entered a not-guilty plea. BBC News describes the case as the most high-profile trial the court has held so far.",
-      "NPR reports that the trial begins Monday. Duterte is accused of **crimes against humanity** linked to his years-long war on drugs, which was a central part of his time as president. NPR asks whether the case can restore faith in international justice, a question that observers will be watching closely as proceedings get underway."
+      "The case centres on Duterte's years-long **war on drugs**. NPR reports that he is accused of **crimes against humanity** in connection with that campaign, and the trial begins Monday.",
+      "The ICC sits in The Hague. BBC News describes the trial as the most high-profile case the court has seen. NPR asks whether it can **restore faith in international justice**, a question the outlet raises rather than answers."
      ],
      "key_numbers": [],
      "sources": [
@@ -940,15 +959,16 @@
        "bias": "Right"
       }
      ],
-     "kicker": "Middle East",
-     "headline": "US aircraft destroys sea drone laying mines in Strait of Hormuz",
-     "lede": "A U.S. military aircraft destroyed a sea drone that was trying to lay mines in the Strait of Hormuz, U.S. Central Command announced.",
-     "why_it_matters": "The strike shows U.S. forces stepping in to stop mines from being placed in the Strait of Hormuz before they went down. It is a reported military action in a sensitive waterway.",
+     "kicker": "Strait of Hormuz",
+     "headline": "US military aircraft destroys Iranian sea drone laying mines in Hormuz",
+     "lede": "A U.S. military aircraft destroyed a sea drone that was trying to lay mines in the Strait of Hormuz, U.S. Central Command announced late Sunday.",
+     "why_it_matters": "Both outlets report that U.S. forces intercepted a mine-laying attempt in the Strait of Hormuz before any mines were placed. The episode shows how quickly the situation in the waterway can escalate.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Strait of Hormuz",
      "body": [
-      "U.S. Central Command (Centcom), which **oversees U.S. forces in the Middle East**, announced late Sunday that the strike hit the drone in the Strait of Hormuz. The Hill reports the vessel belonged to Iran's Revolutionary Guard, while Fox News describes it as an Iranian unmanned vessel.",
-      "U.S. forces spotted the surface vessel, and the aircraft fired a **precision munition** before any sea mines were laid. Fox News reports that Centcom said the strike kept the routes clear."
+      "U.S. Central Command (Centcom), which oversees American forces in the Middle East, announced the strike late Sunday. According to **The Hill**, the target was a Revolutionary Guard sea drone attempting to lay **sea mines** in the Strait of Hormuz. U.S. forces spotted the surface vessel, and an unidentified aircraft fired a precision munition before any mines went down.",
+      "**Fox News** described the same event, identifying the vessel as an Iranian unmanned vessel. That outlet reported that the strike came before any sea mines were laid, and that it helped keep **routes clear**."
      ],
      "key_numbers": [],
      "sources": [
@@ -979,17 +999,18 @@
       }
      ],
      "kicker": "Starlink",
-     "headline": "Musk and SpaceX dispute report that Iran used Starlink in attacks",
-     "lede": "SpaceX and Elon Musk are pushing back against a Washington Post report that Iran used Starlink during its retaliation against U.S. forces.",
-     "why_it_matters": "The dispute puts a commercial satellite network at the center of a wartime claim that the company says is false. It also shows how quickly a single report can draw political responses.",
+     "headline": "Musk and SpaceX push back on report that Iran used Starlink",
+     "lede": "The Washington Post reports that Iran used Starlink during its retaliation against U.S. forces, a claim SpaceX calls grossly inaccurate.",
+     "why_it_matters": "The dispute centres on whether a commercial satellite internet network was used in an active military conflict. The accuracy of the report itself is now being contested.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Starlink",
      "body": [
-      "The **Washington Post** reported Saturday that Iran used Starlink, SpaceX's satellite internet service, during its retaliatory campaign against U.S. forces after joint U.S.-Israeli strikes in late February. The paper cited four people familiar with Iranian military operations.",
-      "SpaceX and Musk have disputed the account. Musk wrote on X that the Post \"should get a fiction award\" and called the report \"fake news,\" while the company called it \"grossly inaccurate.\" Rep. Jim Himes (D-Conn.) said Sunday that Musk must answer for the reported exploitation."
+      "The **Washington Post** reported Saturday that Iran used Starlink during its retaliatory campaign against U.S. forces following joint U.S.-Israeli strikes in late February. The paper cited four people familiar with Iranian military operations.",
+      "Rep. Jim Himes (D-Conn.) said Sunday that SpaceX CEO Elon Musk **must answer for the report**. SpaceX has denied it, calling the report \"grossly inaccurate,\" while Musk wrote on X that the paper \"should get a fiction award\" and labelled the story \"fake news.\""
      ],
      "key_numbers": [
-      "**4**: people familiar with Iranian military operations, cited by the Washington Post"
+      "**Four**: people familiar with Iranian military operations cited by the Washington Post"
      ],
      "sources": [
       "The Hill",
@@ -1013,14 +1034,14 @@
      ],
      "kicker": "Germany",
      "headline": "German police arrest student after threat closes Trier Christmas market",
-     "lede": "German police arrested a 22-year-old Jordanian student over online posts, and a Christmas market in Trier was temporarily shut as a result.",
-     "why_it_matters": "The episode shows how online posts can lead to a police arrest and a closure at a busy public holiday event. It is a reminder that authorities may act quickly when they see a potential threat.",
+     "lede": "A 22-year-old Jordanian student was arrested in Germany over online posts, briefly shutting a Christmas market in Trier.",
+     "why_it_matters": "The case shows how online posts can lead to real-world security measures at public events. It also shows how quickly a holiday gathering can be affected when authorities respond to a perceived threat.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Trier",
      "body": [
-      "Fox News reported that police arrested the student over his online posts. The report describes the **\"serious threat\"** as the reason the Trier Christmas market was closed, and the market reopened at 6 p.m.",
-      "The details come from a single outlet, Fox News, so they rest on its account. The report does not describe the market's closure beyond the temporary shutdown and the reopening time.",
-      "Those involved are the 22-year-old suspect, German police, and the Trier Christmas market. The suspect is described as a student from Jordan who was living in Germany."
+      "**German police** arrested a 22-year-old Jordanian student over online posts, a move that led to the temporary closure of the Christmas market in Trier. Fox News described the situation as a \"serious threat\" that prompted the shutdown.",
+      "The market was shut for a period before reopening at 6 p.m. **Fox News** is the only outlet cited in this briefing, so the account of the threat and the arrest comes from that single report, and the details are limited to what it states."
      ],
      "key_numbers": [
       "**22**: age of the arrested student",
@@ -1038,11 +1059,11 @@
    "label": "Tech",
    "intro": null,
    "overview": [
-    "Anthropic CEO Dario Amodei proposed five principles for AI rules, focused mainly on blocking recursive self-improvement, as Congress weighs regulation.",
-    "Anthropic will adopt a 14-day waiting period before deploying new frontier models, according to the New York Post.",
-    "House Minority Leader Hakeem Jeffries accused Republicans of obstructing a probe into Nvidia CEO Jensen Huang, per The Hill.",
-    "Cleverbridge says hackers copied card numbers, expiration dates and CVV codes, and is offering credit monitoring, per Fox News.",
-    "Nintendo's Switch 2 is on sale, with Cyber Monday bundles and deals set to end soon, per the New York Post."
+    "Anthropic CEO Dario Amodei proposed five principles for AI legislation, centered on blocking recursive self-improvement, and said Anthropic will adopt a 14-day waiting period before deploying new frontier models used to improve future AI.",
+    "House Minority Leader Hakeem Jeffries accused Republicans of trying to bury the truth in an investigation into Nvidia CEO Jensen Huang and his ties to a suspected Chinese spy, per The Hill.",
+    "Hackers copied credit card numbers, expiration dates and CVV codes in a breach at Cleverbridge, which is offering affected cardholders credit monitoring, according to Fox News.",
+    "The Nintendo Switch 2 is now on sale, with bundles and games part of Cyber Monday deals that are set to end soon, per the New York Post.",
+    "Theia3D, a markerless motion-capture tool, is being used to study how walking changes with age and detect hidden changes, according to Fox News."
    ],
    "quiz": [],
    "events": [
@@ -1074,17 +1095,20 @@
       }
      ],
      "kicker": "AI regulation",
-     "headline": "Anthropic CEO Outlines Speed Limit and Five Principles for AI Rules",
-     "lede": "Anthropic CEO Dario Amodei laid out a plan on Monday to slow how AI models can improve themselves, as Congress weighs regulation of the technology.",
-     "why_it_matters": "The proposals show how a leading AI company is shaping the debate over rules for powerful models while Congress considers regulation.",
+     "headline": "Anthropic CEO proposes five principles to block AI self-improvement",
+     "lede": "Anthropic CEO Dario Amodei laid out five principles for AI legislation, centered on stopping AI systems from improving themselves, as Congress weighs regulation of the technology.",
+     "why_it_matters": "The question of whether AI systems should be allowed to improve themselves is becoming part of the debate over how Congress regulates the technology. Amodei's principles add a leading AI company's proposals to that discussion.",
      "what_next": null,
      "framing": null,
+     "image_subject": "Dario Amodei",
      "body": [
-      "Amodei shared the proposals in one of his notoriously lengthy essays, outlining five principles to guide legislation amid a push in Congress to regulate emerging AI. The Hill reports that the principles focus primarily on blocking **recursive self-improvement**, meaning AI models developing without any human input.\n\nThe New York Post reports that Anthropic will adopt a **14-day waiting period** before deploying any new frontier models meant to improve the capabilities of future AI models. The same outlet also reported that Anthropic's stock rose above $100 a share for the first time since its IPO."
+      "Amodei outlined the principles in one of his notably lengthy essays on Monday, offering guidelines for laws that would curb the rollout of powerful new models. The proposals come amid a push in Congress to regulate the emerging technology. The main target is **recursive self-improvement**, which The Hill describes as AI models developing without any human input.",
+      "Amodei also said Anthropic will adopt a **14-day waiting period** before deploying any new frontier model used to improve the capabilities of future AI models. Separately, the New York Post reported that Anthropic's share price rose above $100 for the first time since its IPO."
      ],
      "key_numbers": [
-      "**14 days**: waiting period before deploying new frontier models meant to improve future AI models",
-      "**$100+**: Anthropic share price, the first time above that level since its IPO"
+      "**14-day**: waiting period Anthropic will observe before deploying new frontier models used to improve future AI",
+      "**$100+**: Anthropic share price, its first time above that level since its IPO",
+      "**Five**: principles Amodei proposed for AI legislation"
      ],
      "sources": [
       "New York Post",
@@ -1107,14 +1131,15 @@
       }
      ],
      "kicker": "Gaming",
-     "headline": "Nintendo Switch 2 is on sale, with Cyber Monday deals ending soon",
-     "lede": "Nintendo's Switch 2 is now on sale, and the Cyber Monday bundles, games and other deals tied to it are set to end soon, according to the New York Post.",
-     "why_it_matters": "For shoppers considering a gift or upgrade, the report signals that Switch 2 is available now and that the attached deals won't last. It's a reminder that holiday sale windows can be short.",
-     "what_next": "The bundles, games and other Cyber Monday deals are set to end soon, according to the New York Post.",
+     "headline": "Switch 2 is finally on sale, but Cyber Monday deals end soon",
+     "lede": "Nintendo's Switch 2 is now on sale, and the bundles, games and other Cyber Monday deals around it are set to end soon, according to the New York Post.",
+     "why_it_matters": "For anyone weighing a console purchase this season, the story is a reminder that the Switch 2 promotions are time-limited. It is a snapshot of how holiday retail promotions drive when people buy.",
+     "what_next": null,
      "framing": null,
+     "image_subject": "Nintendo Switch 2",
      "body": [
-      "The **Nintendo Switch 2** is now on sale, according to the New York Post, which says the console has finally arrived for shoppers. The outlet points readers to bundles, games and other Cyber Monday deals tied to the launch.",
-      "The main push is timing. The Post says these **Cyber Monday deals** end soon and calls it the **last chance** to shop consoles on sale. The piece is a brief item, and the offers are presented as time-limited, with readers urged to act before they expire."
+      "The **Nintendo Switch 2** is now on sale, according to a New York Post article that describes the console as finally available to shoppers. The piece is framed around holiday shopping, pointing readers toward console deals as the Cyber Monday promotions wind down.",
+      "Alongside the console, the article highlights **bundles and games** as part of the wider set of Cyber Monday offers. It presents them as a last chance to shop consoles on sale and urges readers to act before the deals expire."
      ],
      "key_numbers": [],
      "sources": [
@@ -1137,14 +1162,15 @@
       }
      ],
      "kicker": "Congress",
-     "headline": "Jeffries accuses GOP of obstructing probe into Nvidia's Huang",
-     "lede": "House Minority Leader Hakeem Jeffries says Republicans are obstructing an investigation into Nvidia CEO Jensen Huang and his ties to a suspected Chinese spy.",
-     "why_it_matters": "The clash highlights partisan tension over how Congress handles an inquiry involving a major tech executive and a suspected Chinese spy.",
-     "what_next": "Republicans plan to interview Huang this week behind closed doors.",
+     "headline": "Jeffries accuses GOP of trying to bury truth in Huang spy probe",
+     "lede": "House Minority Leader Hakeem Jeffries accused Republicans on Monday of obstructing an investigation into Nvidia CEO Jensen Huang and his ties to a suspected Chinese spy.",
+     "why_it_matters": "The dispute shows how a probe into a leading tech company's CEO and his ties to a suspected Chinese spy has become a partisan fight over how it is conducted.",
+     "what_next": "Republicans are set to interview Huang this week behind closed doors.",
      "framing": null,
+     "image_subject": "Jensen Huang",
      "body": [
-      "House Minority Leader **Hakeem Jeffries** (D-N.Y.) made the accusation on Monday, according to The Hill. He pointed to Republicans' decision to interview Huang this week behind closed doors, arguing that it suggests they want to protect the billionaire tech executive.",
-      "The dispute centers on how the inquiry is being run. The Hill's report reflects Jeffries's account, and the excerpt available does not include a Republican response."
+      "Hakeem Jeffries, the House Minority Leader from New York, made the charge on Monday, saying Republicans are trying to **bury the truth** about the matter. The investigation concerns Jensen Huang, the Nvidia chief executive, and his connections to a suspected Chinese spy.",
+      "The dispute centers on a decision by House Republicans to interview Huang this week behind closed doors. Jeffries said that choice suggests Republicans want to **protect** Huang, described as a billionaire tech titan. These are Jeffries's allegations, as reported by The Hill."
      ],
      "key_numbers": [],
      "sources": [
@@ -1168,13 +1194,14 @@
      ],
      "kicker": "Data breach",
      "headline": "Hackers copy card numbers and CVV codes in Cleverbridge breach",
-     "lede": "Hackers have stolen credit card numbers, expiration dates and CVV security codes in a data breach at Cleverbridge, according to Fox News.",
-     "why_it_matters": "Stolen card numbers paired with CVV codes can be used for fraudulent purchases, which makes breaches like this one a direct risk to shoppers. It also shows how a single company's data gaps can expose cardholders' financial details.",
-     "what_next": "Cleverbridge is offering credit monitoring to affected cardholders.",
+     "lede": "Hackers copied credit card numbers, expiration dates and CVV codes in a breach at Cleverbridge, which is offering affected cardholders credit monitoring.",
+     "why_it_matters": "Card numbers paired with security codes can put cardholders at risk, so the credit monitoring offer is the main step the company has announced so far.",
+     "what_next": null,
      "framing": null,
+     "image_subject": "Cleverbridge",
      "body": [
-      "**Cleverbridge** says attackers copied card numbers, expiration dates and CVV codes from its systems. The company is offering credit monitoring to cardholders affected by the breach, which Fox News reported.",
-      "The articles provided do not say how many people were affected, how the hackers got in, or when the breach was discovered. Anyone who used a card through the company's platform may want to watch their statements closely and check whether they have been offered monitoring."
+      "Fox News reports the account from **Cleverbridge**, which says it was the target of the data breach. The company says the stolen information includes card numbers, expiration dates and CVV codes, the three-digit security codes printed on cards.",
+      "To help affected cardholders, Cleverbridge is offering **credit monitoring**, a service that tracks credit files for unusual activity. The story is a single report from one outlet, so the details rest on the company's account as relayed by Fox News."
      ],
      "key_numbers": [],
      "sources": [
@@ -1197,15 +1224,15 @@
       }
      ],
      "kicker": "AI dating",
-     "headline": "Man secretly records dates with 'AI wingmen' and finds a different relationship",
-     "lede": "A highly eligible man secretly recorded his dates while using 'AI wingmen,' and the relationship he found was not the one he hoped for, according to the New York Post.",
-     "why_it_matters": "The story highlights AI tools aimed at dating, a use case where the promised benefit is artificial and emotional intelligence. It shows how these tools can play out in a real person's romantic life.",
+     "headline": "Man secretly records dates for AI wingmen and finds a different relationship",
+     "lede": "A highly eligible man secretly recorded his dates for \"AI wingmen,\" and the relationship he uncovered was not the one he had hoped for.",
+     "why_it_matters": "The story points to AI products marketed for dating, where artificial and emotional intelligence are promoted as selling points. It shows how these tools can play out in real romantic situations.",
      "what_next": null,
      "framing": null,
+     "image_subject": null,
      "body": [
-      "The New York Post reports that a highly eligible man secretly recorded his dates while using **AI wingmen**, services the story says offer artificial and emotional intelligence.",
-      "The central thread of the story is the gap between what he expected and the **relationship he actually found**. The article is a personal account of that experience.",
-      "AI wingmen are presented as dating helpers, and the piece focuses on how his secret recording effort turned out for him personally, rather than on the technology in general."
+      "The **New York Post** reports that a highly eligible man secretly recorded his dates for \"AI wingmen,\" a service the outlet describes as offering artificial and emotional intelligence. The story centers on the relationship he found, which the headline says was not the one he hoped for.",
+      "The account comes from a single outlet, the **New York Post**, so the details of the recordings and the relationship reflect that paper's reporting alone."
      ],
      "key_numbers": [],
      "sources": [
@@ -1227,16 +1254,16 @@
        "bias": "Right"
       }
      ],
-     "kicker": "Health",
-     "headline": "AI tool tracks subtle walking changes in older adults",
-     "lede": "A markerless motion capture system called Theia3D is being used to detect how the way people walk changes with age.",
-     "why_it_matters": "The story highlights a way to measure how walking changes with age using everyday clothing, rather than a lab-style setup.",
+     "kicker": "AI",
+     "headline": "AI tool tracks hidden changes in how older adults walk",
+     "lede": "A motion-tracking system called Theia3D is being used to study how walking changes as people get older, according to Fox News.",
+     "why_it_matters": "It shows AI-based motion analysis being applied to something as ordinary as walking, and to how that movement shifts over a lifetime.",
      "what_next": null,
      "framing": null,
+     "image_subject": null,
      "body": [
-      "**Theia3D** uses markerless motion capture to study how walking changes as people get older. The system tracks joint movement in older adults wearing everyday clothes.",
-      "The 'markerless' part refers to tracking movement without the reflective markers typically placed on the body in traditional motion capture. The report from **Fox News** describes the technology as a way to spot hidden changes in how people walk.",
-      "Markerless systems skip that setup, which is part of why the approach stands out in the coverage and why it is being tested on people in ordinary clothing."
+      "The tool at the center of this story is **Theia3D**, which uses markerless motion capture. That means it tracks the body's movement without requiring the reflective markers usually attached to a person's skin or suit. Fox News reports it is being used to study how walking changes with age.",
+      "The system follows joint movement in older adults who are wearing everyday clothes, so participants don't need special gear. The goal is to detect **hidden changes** in the way people walk."
      ],
      "key_numbers": [],
      "sources": [
