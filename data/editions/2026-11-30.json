@@ -1,0 +1,954 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-12-01T21:10:18+00:00",
+ "model": null,
+ "item_count": 83,
+ "event_count": 59,
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "overview": null,
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "NPR",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "WHAT DO YOU THINK? Spain ousts socialist PM in key election",
+       "url": "https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Who are Spain's People's Party and what do they stand for?",
+       "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+       "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump cheers Pedro Sánchez's loss in Spain national election",
+       "url": "https://thehill.com/policy/international/6247975-donald-trump-pedro-sanchez-spanish-prime-minister-election-loss/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "headline": "WHAT DO YOU THINK? Spain ousts socialist PM in key election",
+     "what_happened": "Voters in Spain ousted socialist Prime Minister Pedro Sánchez as conservatives gained a parliamentary majority. Give us your thoughts on the results and its impact on Europe.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "BBC News",
+      "Fox News",
+      "NPR",
+      "The Hill"
+     ],
+     "ai": false
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Nvidia’s new compliance chief to report directly to Jensen Huang, fueling governance concerns",
+       "url": "https://nypost.com/2026/11/30/business/nvidias-new-compliance-chief-to-report-directly-to-jensen-huang-fueling-governance-concerns/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+       "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Comer: No problem with Huang return as long as he didn't share information that hurts US",
+       "url": "https://thehill.com/policy/technology/6248911-comer-nvidia-reinstatement-china-concerns/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "AI safety group urges lawmakers to press Huang on Nvidia chip diversions",
+       "url": "https://thehill.com/policy/technology/6249674-ari-urges-lawmakers-nvidias-huang/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "headline": "Nvidia’s new compliance chief to report directly to Jensen Huang, fueling governance concerns",
+     "what_happened": "Nvidia’s new compliance chief – intended to police the type of behavior that led to CEO Jensen Huang’s whiplash ouster and reinstatement earlier this month – will report directly to Huang himself and the company's board.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "BBC News",
+      "New York Post",
+      "The Hill"
+     ],
+     "ai": false
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "Christian Science Monitor",
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Spain's far right eyeing role in power for first time in 51 years",
+       "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
+       "url": "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "With Vox as kingmaker, Spain’s government set for pivot to far right",
+       "url": "https://www.csmonitor.com/World/Europe/2026/1130/spain-election-vox-far-right-socialists-sanchez-popular-party?icid=rss",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "What Spain's election means for Europe",
+       "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Spain's likely new leader looks to his right as coalition looms",
+       "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "headline": "Spain's far right eyeing role in power for first time in 51 years",
+     "what_happened": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "BBC News",
+      "Christian Science Monitor",
+      "Fox News"
+     ],
+     "ai": false
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Ousted Warner Bros. film chiefs Mike De Luca and Pam Abdy head to Netflix; duo championed hits like ‘Sinners’ and ‘Barbie’",
+       "url": "https://nypost.com/2026/11/30/media/ousted-warner-bros-film-chiefs-mike-de-luca-and-pam-abdy-head-to-netflix/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Netflix taps seasoned WBD execs for new film label",
+       "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "headline": "Ousted Warner Bros. film chiefs Mike De Luca and Pam Abdy head to Netflix; duo championed hits like ‘Sinners’ and ‘Barbie’",
+     "what_happened": "The duo -- who championed hits like \"Sinners,\" \"Dune\" and \"Barbie\" at their previous gig -- will report to Netflix's new chief content officer Peter Rice.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "CNBC",
+      "New York Post"
+     ],
+     "ai": false
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "NPR",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Anthropic to make announcement about AI and the future of internet security — after days of panicked rumors",
+       "url": "https://nypost.com/2026/11/30/tech/anthropic-to-make-announcement-about-ai-and-the-future-of-internet-security-after-days-of-panicked-rumors/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Anthropic has found a theoretical way to crack advanced encryption",
+       "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "headline": "Anthropic to make announcement about AI and the future of internet security — after days of panicked rumors",
+     "what_happened": "AI firm Anthropic is set to announce a potential vulnerability in post-quantum encryption.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "NPR",
+      "New York Post"
+     ],
+     "ai": false
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "overview": null,
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "RFK Jr names new acting FDA chief and picks oncologist to lead drug division in push for MAHA agenda",
+       "url": "https://www.foxnews.com/politics/rfk-jr-names-acting-fda-chief-picks-oncologist-lead-drug-division-push-maha-agenda",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "headline": "RFK Jr names new acting FDA chief and picks oncologist to lead drug division in push for MAHA agenda",
+     "what_happened": "Health and Human Services Secretary Robert F. Kennedy Jr. is shaking up FDA leadership again as Dr. Sara Brenner returns and Kyle Diamantas exits.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "Fox News"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "One of America's oldest sports faces major shake-up as landmark bill heads to Trump's desk",
+       "url": "https://www.foxnews.com/politics/americas-oldest-sports-faces-major-shake-up-landmark-bill-heads-trumps-desk",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "headline": "One of America's oldest sports faces major shake-up as landmark bill heads to Trump's desk",
+     "what_happened": "Rep. Brian Jack's Muhammad Ali American Boxing Revival Act creates fighter pay floors, health insurance minimums and a new path for boxing organizations.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "Fox News"
+     ],
+     "ai": false
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "overview": null,
+   "events": [
+    {
+     "score": 2,
+     "outlets": [
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Forbes’ new ‘Hall of Shame’ highlights biz people who went from being hailed to getting jailed",
+       "url": "https://nypost.com/2026/11/30/business/forbes-new-hall-of-shame-highlights-biz-people-who-went-from-being-hailed-to-getting-jailed/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Bankman-Fried, Shkreli among Forbes ‘30 Under 30 Hall of Shame' list",
+       "url": "https://thehill.com/media/6248184-bankman-fried-shkreli-forbes-hall-shame/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "headline": "Forbes’ new ‘Hall of Shame’ highlights biz people who went from being hailed to getting jailed",
+     "what_happened": "Forbes is embracing years of mockery over the uncanny knack some of the most high-profile men and women it's selected for its \"30 Under 30\" lists have for ending up in the clink.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "New York Post",
+      "The Hill"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "DWP cyber attack likely carried out using AI, says Burnham",
+       "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+       "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "headline": "DWP cyber attack likely carried out using AI, says Burnham",
+     "what_happened": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "BBC News"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Should I fix my energy bill? Four things to consider as prices soar",
+       "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "headline": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+     "what_happened": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "BBC News"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "US issues rare warning over risks of doing business in China",
+       "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "headline": "US issues rare warning over risks of doing business in China",
+     "what_happened": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "BBC News"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Iconic California Popeyes closes down after 40-year run",
+       "url": "https://nypost.com/2026/11/30/business/san-francisco-popeyes-at-divisadero-and-hayes-closes/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "headline": "Iconic California Popeyes closes down after 40-year run",
+     "what_happened": "A local legend has fallen.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "New York Post"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Carl Icahn’s battered firm hands bosses Black Friday raises days after his fortune sinks to $1.7B",
+       "url": "https://nypost.com/2026/11/30/business/carl-icahns-firm-gives-ceo-86-pay-raise-on-black-friday-amid-losses/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "headline": "Carl Icahn’s battered firm hands bosses Black Friday raises days after his fortune sinks to $1.7B",
+     "what_happened": ": Base pay for Icahn Enterprises’ top two executives jumps 75% combined to $8.75 million — weeks after the company’s debt warnin",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "New York Post"
+     ],
+     "ai": false
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "overview": null,
+   "events": [
+    {
+     "score": 2,
+     "outlets": [
+      "NPR",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Black Friday sales up despite affordability concerns",
+       "url": "https://thehill.com/business/6249075-black-friday-cyber-monday-sales-up/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "What Black Friday spending surge says about the state of the U.S. economy",
+       "url": "https://www.npr.org/2026/11/30/nx-s1-6055662/what-black-friday-spending-surge-says-about-the-state-of-the-u-s-economy",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "headline": "Black Friday sales up despite affordability concerns",
+     "what_happened": "Sales on Black Friday and Cyber Monday are up this holiday weekend despite concerns over the rising cost of living and affordability. Mastercard’s SpendingPulse reported that in-store traffic picked up on Friday as shoppers worked around stormier weather in parts of the country. In-store spending rose 3.8 percent this year, the highest since 2022. Apparel...",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "NPR",
+      "The Hill"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+       "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
+     "what_happened": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "CNBC"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Holiday season spending expected to break records",
+       "url": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "headline": "Holiday season spending expected to break records",
+     "what_happened": "Thanksgiving weekend shopping data shows that the holiday season is on track to break spending records.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "NPR"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+       "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+     "what_happened": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "CNBC"
+     ],
+     "ai": false
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "overview": null,
+   "events": [
+    {
+     "score": 2,
+     "outlets": [
+      "BBC News",
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+       "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+       "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
+       "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "headline": "Will Kim Jong Un's visit to China set up Trump meeting?",
+     "what_happened": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "BBC News",
+      "NPR"
+     ],
+     "ai": false
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Christian Science Monitor",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Under US pressure, Israel approves multinational forces for Gaza",
+       "url": "https://www.csmonitor.com/World/Middle-East/2026/1130/gaza-isf-israel-peace-security-hamas?icid=rss",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "Israel greenlights 'initial pilot' of foreign peacekeepers in Gaza",
+       "url": "https://thehill.com/policy/defense/6249506-trump-peace-plan-gaza-security/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "headline": "Under US pressure, Israel approves multinational forces for Gaza",
+     "what_happened": "After months of delay, Israel’s government has agreed to allow international security forces into the Gaza Strip.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "Christian Science Monitor",
+      "The Hill"
+     ],
+     "ai": false
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "BBC News",
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+       "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+       "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "headline": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+     "what_happened": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "BBC News",
+      "NPR"
+     ],
+     "ai": false
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Fox News",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "US military aircraft destroys Revolutionary Guard sea drone attempting to lay mines in Strait of Hormuz",
+       "url": "https://thehill.com/policy/defense/6249082-us-military-drone-mines-strait-of-hormuz-iran-war/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
+       "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "headline": "US military aircraft destroys Revolutionary Guard sea drone attempting to lay mines in Strait of Hormuz",
+     "what_happened": "A U.S. military aircraft destroyed a Revolutionary Guard sea drone that attempted to lay sea mines in the Strait of Hormuz, the U.S. Central Command (Centcom), which oversees U.S. forces in the Middle East, announced late Sunday. U.S. forces spotted the surface vessel and the unidentified aircraft fired a precision munition before any sea mines...",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "Fox News",
+      "The Hill"
+     ],
+     "ai": false
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "House Democrat: Musk must answer for reported Iranian Starlink exploitation",
+       "url": "https://thehill.com/homenews/house/6248410-himes-demands-spacex-answers-iran/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "SpaceX denies ‘grossly inaccurate’ report claiming Iran used Starlink in attacks against US",
+       "url": "https://nypost.com/2026/11/30/us-news/spacex-denies-report-claiming-iran-used-starlink-in-attacks-against-us/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "headline": "House Democrat: Musk must answer for reported Iranian Starlink exploitation",
+     "what_happened": "Rep. Jim Himes (D-Conn.) said Sunday that SpaceX CEO Elon Musk must answer for a report alleging Iran exploited Starlink. The Washington Post reported Saturday that Iran used Starlink during its retaliatory campaign against U.S. forces following the joint U.S.-Israeli strikes in late February, citing four people familiar with Iranian military operations. When asked about...",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "New York Post",
+      "The Hill"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
+       "url": "https://www.foxnews.com/world/jordanian-student-arrested-serious-threat-forces-german-christmas-market-close",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "headline": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
+     "what_happened": "German police arrested a 22-year-old Jordanian student over online posts, temporarily shutting the Trier Christmas market before it reopened at 6 p.m.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "Fox News"
+     ],
+     "ai": false
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "overview": null,
+   "events": [
+    {
+     "score": 2,
+     "outlets": [
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself",
+       "url": "https://nypost.com/2026/11/30/business/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Anthropic jumps above $100 a share for first time since IPO",
+       "url": "https://nypost.com/2026/11/30/business/anthropic-jumps-above-100-a-share-for-first-time-since-ipo/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Anthropic CEO outlines 5 principles for AI legislation",
+       "url": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "headline": "Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself",
+     "what_happened": "Anthropic will adopt a 14-day waiting period before deploying any new frontier models to improve the capabilities of future AI models, Amodei said.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "New York Post",
+      "The Hill"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Nintendo Switch 2 is finally on sale — but bundles, games and more Cyber Monday deals end soon",
+       "url": "https://nypost.com/shopping/nintendo-switch-cyber-monday-deals-2026/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "headline": "Nintendo Switch 2 is finally on sale — but bundles, games and more Cyber Monday deals end soon",
+     "what_happened": "Last chance to shop consoles on sale.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "New York Post"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Jeffries accuses GOP of trying to 'bury' truth about Huang spy scandal",
+       "url": "https://thehill.com/homenews/house/6249726-hakeem-jeffries-republicans-jensen-huang-nvidia-scandal/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "headline": "Jeffries accuses GOP of trying to 'bury' truth about Huang spy scandal",
+     "what_happened": "House Minority Leader Hakeem Jeffries (D-N.Y.) on Monday accused House Republicans of obstructing the investigation into Nvidia CEO Jensen Huang and his ties to a suspected Chinese spy. Jeffries said the Republicans’ decision to interview Huang this week behind closed doors suggests they want to protect the billionaire tech titan — and close ally of...",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "The Hill"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Hackers steal credit card numbers and CVV codes in major breach",
+       "url": "https://www.foxnews.com/tech/hackers-steal-credit-card-numbers-cvv-codes-major-breach",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "headline": "Hackers steal credit card numbers and CVV codes in major breach",
+     "what_happened": "Cleverbridge says hackers copied card numbers, expiration dates and CVV codes in a data breach, and it offers credit monitoring to affected cardholders.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "Fox News"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Highly-eligible man secretly records dates for ‘AI wingmen’ — but the relationship he found wasn’t the one he hoped",
+       "url": "https://nypost.com/2026/11/30/lifestyle/ny-mans-attempt-to-use-ai-wingman-backfires-horribly-amid-growing-concerns/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "headline": "Highly-eligible man secretly records dates for ‘AI wingmen’ — but the relationship he found wasn’t the one he hoped",
+     "what_happened": "It offers artificial and emotional intelligence.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "New York Post"
+     ],
+     "ai": false
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "AI can spot hidden changes in the way you walk",
+       "url": "https://www.foxnews.com/tech/ai-spot-hidden-changes-way-you-walk",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "headline": "AI can spot hidden changes in the way you walk",
+     "what_happened": "Theia3D uses markerless motion capture to study how walking changes with age, tracking joint movement in older adults wearing everyday clothes.",
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "framing": null,
+     "sources": [
+      "Fox News"
+     ],
+     "ai": false
+    }
+   ]
+  }
+ ]
+}
