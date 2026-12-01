@@ -71,6 +71,7 @@ def normalize(ed: dict) -> dict:
                 e["body"] = [e["what_happened"]] if e.get("what_happened") else []
             e.setdefault("lede", None)
             e.setdefault("kicker", None)
+            e.setdefault("image", None)
             seen: dict[str, str] = {}
             for link in e["links"]:
                 seen.setdefault(link["source"], link["bias"])

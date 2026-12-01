@@ -24,10 +24,10 @@
 <section class="rundown" aria-label="{{ 'The rundown' if is_top or not sec.overview else 'At a glance' }}">
   {% if sec.overview and not is_top %}
   <div class="label">At a glance</div>
-  <ul>{% for b in sec.overview %}<li>{{ b | bold }}</li>{% endfor %}</ul>
+  <ul>{% for b in sec.overview %}<li style="--i: {{ loop.index0 }}">{{ b | bold }}</li>{% endfor %}</ul>
   {% else %}
   <div class="label">The rundown</div>
-  <ol>{% for e in sec.events %}<li><a href="#{{ e.anchor }}">{{ e.headline }}</a></li>{% endfor %}</ol>
+  <ol>{% for e in sec.events %}<li style="--i: {{ loop.index0 }}"><a href="#{{ e.anchor }}">{{ e.headline }}</a></li>{% endfor %}</ol>
   {% endif %}
   {% if sec.quiz %}<p class="quiz-cta"><a href="#quiz">Then test yourself: {{ sec.quiz | length }}-question morning quiz ↓</a></p>{% endif %}
 </section>
@@ -40,6 +40,17 @@
     <span class="tag">{{ e.kicker or sec.label }}</span>
   </div>
   <h2>{{ e.headline }}</h2>
+  {% if e.image %}{% set im = e.image %}
+  <figure class="photo">
+    <img src="{{ im.src }}" width="{{ im.width }}" height="{{ im.height }}" alt="{{ im.subject }}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+    <figcaption>
+      <a href="{{ im.article }}" rel="noopener noreferrer" target="_blank">{{ im.subject }}</a> (file photo) ·
+      <a href="{{ im.file_page }}" rel="noopener noreferrer" target="_blank">{{ im.author }}</a>,
+      {% if im.license_url %}<a href="{{ im.license_url }}" rel="noopener noreferrer license" target="_blank">{{ im.license }}</a>{% else %}{{ im.license }}{% endif %},
+      via Wikimedia Commons
+    </figcaption>
+  </figure>
+  {% endif %}
   {% if e.lede %}<p class="lede">{{ e.lede | bold }}</p>{% endif %}
   {% for p in e.body %}<p>{{ p | bold }}</p>{% endfor %}
   {% if e.key_numbers %}
@@ -97,6 +108,7 @@
     {% endfor %}
   </ol>
   <div class="quiz-score" hidden aria-live="polite">
+    {{ m.bird("bird score-bird") }}
     <div class="score-num"></div>
     <p class="score-msg"></p>
     <p class="score-streak"></p>

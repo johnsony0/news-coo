@@ -9,6 +9,7 @@ A morning news briefing: yesterday's news grouped by section, with friendly, Mor
 | Fetch RSS + Guardian + NYT into `data/raw/` | `src/fetch.py` | every 4 h (`fetch.yml`) and once more at build time |
 | Filter to day D, embed (fastembed, local), cluster, rank, attach Guardian full text | `src/cluster.py` | nightly (`build.yml`) |
 | Summarize each event and each section with `claude -p` (all tools disabled) | `src/summarize.py` | nightly |
+| Find an openly licensed Wikimedia Commons photo per story (no key) | `src/images.py` | nightly |
 | Render HTML from `data/editions/*.json`: home page = top stories + morning quiz, one page per section | `src/render.py` | nightly |
 
 - **Committed:** only `data/editions/YYYY-MM-DD.json`, the archive.
@@ -129,10 +130,21 @@ Useful environment variables for `summarize.py`:
 - `CLAUDE_MODEL`: model alias, `haiku` by default.
 - `CLAUDE_EFFORT`: `low` by default; higher levels spend more thinking tokens.
 
+## Photos
+
+Story photos come from Wikimedia Commons, matched to the story's main person, organisation or place (the AI suggests a Wikipedia article and Python also extracts names from the text). Only freely licensed photos are used (CC BY, CC BY-SA, CC0, public domain); SVG flags/logos, small images and "fair use" files are skipped, and a story with no good match shows no photo. Each photo is captioned as a file photo of the subject, with the author, license and a link to its Commons page, as the licenses require. Images load from Wikimedia's servers; nothing is copied into the repo.
+
+No API key, but Wikimedia's [User-Agent policy](https://w.wiki/4wJS) requires scripts to include a contact (a URL or email), or the API answers 403. Set `WIKI_CONTACT` in `.env` for local runs and as a repository **variable** (Settings → Secrets and variables → Actions → Variables) for the workflow. Without it, the photo step is skipped.
+
+```sh
+.venv/Scripts/python src/images.py                          # yesterday's edition
+.venv/Scripts/python src/images.py --file data/editions/2026-11-30.json   # add photos to an older edition
+```
+
 ## GitHub setup
 
 1. **Settings → Pages → Source:** GitHub Actions.
-2. **Settings → Secrets and variables → Actions:** add `GUARDIAN_API_KEY`, `NYT_API_KEY` and `CLAUDE_CODE_OAUTH_TOKEN`. Never add `ANTHROPIC_API_KEY`.
+2. **Settings → Secrets and variables → Actions:** add `GUARDIAN_API_KEY`, `NYT_API_KEY` and `CLAUDE_CODE_OAUTH_TOKEN` as secrets, and `WIKI_CONTACT` as a variable. Never add `ANTHROPIC_API_KEY`.
 3. **Actions tab:** run `fetch`, then `build`, manually once (`workflow_dispatch`). `build` takes an optional date.
 
 `CLAUDE_CODE_OAUTH_TOKEN` comes from running `claude setup-token` on your own machine. It is valid for one year, so set a renewal reminder for 11 months after you create it.

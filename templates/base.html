@@ -23,6 +23,12 @@
     try { t = localStorage.getItem("theme"); } catch (e) {}
     if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
     document.documentElement.dataset.theme = t;
+    // Animations only when the reader hasn't asked for reduced motion.
+    if (matchMedia("(prefers-reduced-motion: no-preference)").matches && "IntersectionObserver" in window) {
+      document.documentElement.classList.add("motion");
+      // Safety net: if the page script never runs, show everything without motion.
+      setTimeout(function () { if (!window.morgansReady) document.documentElement.classList.remove("motion"); }, 2000);
+    }
   })();
 </script>
 <style>
@@ -122,7 +128,11 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .page-head h1 { font: 700 clamp(2rem, 6vw, 2.7rem)/1.1 var(--serif); margin: 6px 0 12px; letter-spacing: -.01em; }
 .intro { font: 400 1.14rem/1.6 var(--serif); margin: 0 0 12px; }
 .meta { font-size: 13.5px; color: var(--muted); }
-.waves { display: block; width: 100%; height: 10px; color: var(--line); margin: 22px 0; }
+.waves {
+  display: block; height: 10px; margin: 22px 0; background: var(--line);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 10'%3E%3Cpath d='M0 5C5 5 5 2 10 2s5 3 10 3 5 3 10 3 5-3 10-3' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x 0 0 / 40px 10px;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 10'%3E%3Cpath d='M0 5C5 5 5 2 10 2s5 3 10 3 5 3 10 3 5-3 10-3' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x 0 0 / 40px 10px;
+}
 
 .rundown { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px 10px; margin: 0 0 10px; }
 .rundown ol, .rundown ul { margin: 8px 0 0; padding-left: 1.3em; }
@@ -141,6 +151,13 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .kicker .rank { font: 700 12px/1 var(--sans); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 4px 8px; }
 .story h2 { font: 700 clamp(1.45rem, 4.6vw, 1.8rem)/1.2 var(--serif); margin: 10px 0 12px; letter-spacing: -.005em; }
 .story p { margin: 0 0 14px; }
+.photo { margin: 2px 0 16px; }
+.photo img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 18%;
+  border-radius: 12px; background: var(--wash);
+}
+.photo figcaption { margin-top: 7px; font-size: 12px; line-height: 1.45; color: var(--muted); }
+.photo figcaption a { color: inherit; }
 .story .lede { font-size: 1.1rem; font-weight: 500; }
 .story strong { font-weight: 700; }
 .lead-in { color: var(--accent); }
@@ -198,6 +215,49 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .score-streak { margin: 0 0 12px; color: var(--muted); font-size: 14.5px; }
 .retry { font: 600 14px/1 var(--sans); color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 9px 16px; cursor: pointer; }
 
+.score-bird { display: none; width: 60px; height: 24px; color: var(--accent); margin: 0 auto 6px; }
+.perfect .score-bird { display: block; }
+
+/* ---- motion (only with .motion: JS on and no reduced-motion preference) ----
+   Only transform and opacity animate, so it stays smooth on phones. */
+@keyframes glide-in { from { opacity: 0; transform: translate(-18px, 4px) rotate(-6deg); } }
+@keyframes bob { 50% { transform: translateY(-2.5px) rotate(-2deg); } }
+@keyframes drift { to { -webkit-mask-position: 40px 0; mask-position: 40px 0; } }
+@keyframes spin-in { from { opacity: 0; transform: rotate(-120deg) scale(.5); } }
+@keyframes pop { 40% { transform: scale(1.035); } }
+@keyframes shake { 20%, 60% { transform: translateX(-5px); } 40%, 80% { transform: translateX(5px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(12px) scale(.98); } }
+@keyframes fly-across { 0% { transform: translate(-140px, 10px) rotate(-8deg); opacity: 0; } 25% { opacity: 1; } 100% { transform: none; } }
+
+.motion .brand .bird { animation: glide-in .9s cubic-bezier(.2, .7, .2, 1) both; }
+.motion .brand:hover .bird, .motion .side-note:hover .side-bird, .motion .colophon:hover .bird { animation: bob 1.4s ease-in-out infinite; }
+.motion .waves { animation: drift 6s linear infinite; }
+.motion .theme-btn.spin svg { animation: spin-in .5s cubic-bezier(.2, .7, .2, 1); }
+
+.motion .page-head, .motion .rundown, .motion .story, .motion .quiz, .motion .keep-reading, .motion .archive li {
+  opacity: 0; transform: translateY(16px);
+  transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+}
+.motion .in { opacity: 1 !important; transform: none !important; }
+.motion .rundown li { opacity: 0; transform: translateX(-8px); transition: opacity .5s ease, transform .5s ease; transition-delay: calc(var(--i, 0) * 70ms + 150ms); }
+.motion .rundown.in li { opacity: 1; transform: none; }
+.motion .divider .bird { opacity: 0; transform: translateX(-36px); transition: opacity .8s ease, transform 1.1s cubic-bezier(.2, .7, .2, 1); }
+.motion .divider.in .bird { opacity: .55; transform: none; }
+
+.motion .desks a, .motion .side-more a, .motion .icon-btn, .motion .keep-reading a, .motion .opt, .motion .retry {
+  transition: background-color .2s ease, border-color .2s ease, color .2s ease, transform .2s ease;
+}
+.motion .keep-reading a:hover, .motion .opt:hover:not(:disabled) { transform: translateY(-2px); }
+.motion .icon-btn:active, .motion .opt:active:not(:disabled) { transform: scale(.96); }
+.motion .just .opt.right { animation: pop .4s ease; }
+.motion .just .opt.wrong { animation: shake .4s ease; }
+.motion .just .q-why { animation: rise .4s ease both; }
+.motion .quiz-score.show { animation: rise .55s cubic-bezier(.2, .7, .2, 1) both; }
+.motion .perfect .score-bird { animation: fly-across 1.4s cubic-bezier(.2, .7, .2, 1) both, bob 1.6s ease-in-out 1.4s infinite; }
+
+/* Smooth colour change when switching light/dark. */
+.theming, .theming * { transition: background-color .35s ease, border-color .35s ease, color .35s ease, fill .35s ease !important; }
+
 /* ---- bottom of page ---- */
 .keep-reading { margin-top: 44px; }
 .keep-reading ul { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -241,11 +301,30 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 <script>
   (function () {
     var root = document.documentElement, body = document.body;
-    document.querySelector("[data-theme-toggle]").addEventListener("click", function () {
+    var motion = root.classList.contains("motion");
+    var themeBtn = document.querySelector("[data-theme-toggle]");
+    themeBtn.addEventListener("click", function () {
       var t = root.dataset.theme === "dark" ? "light" : "dark";
+      if (motion) {
+        root.classList.add("theming");
+        themeBtn.classList.remove("spin"); void themeBtn.offsetWidth; themeBtn.classList.add("spin");
+        setTimeout(function () { root.classList.remove("theming"); }, 400);
+      }
       root.dataset.theme = t;
       try { localStorage.setItem("theme", t); } catch (e) {}
     });
+
+    // Fade sections in as they scroll into view.
+    if (motion) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+        });
+      }, { rootMargin: "0px 0px -6% 0px" });
+      document.querySelectorAll(".page-head, .rundown, .story, .divider, .quiz, .keep-reading, .archive li")
+        .forEach(function (el) { io.observe(el); });
+    }
+    window.morgansReady = true;
     var btn = document.querySelector("[data-menu]");
     function setNav(open) {
       body.classList.toggle("nav-open", open);
@@ -286,11 +365,27 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
       while (done.indexOf(t.toISOString().slice(0, 10)) >= 0) { n++; t.setUTCDate(t.getUTCDate() - 1); }
       return n;
     }
-    function score() {
+    function countUp(el, to, total) {
+      var start = null;
+      function step(ts) {
+        if (start === null) start = ts;
+        var k = Math.min(1, (ts - start) / 700);
+        el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))) + " / " + total;
+        if (k < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+    function score(animate) {
       if (Object.keys(picks).length < qs.length) return;
       var right = qs.filter(function (li, i) { return picks[i] === +li.dataset.answer; }).length;
       var share = right / qs.length;
-      box.querySelector(".score-num").textContent = right + " / " + qs.length;
+      var num = box.querySelector(".score-num");
+      num.textContent = right + " / " + qs.length;
+      box.classList.toggle("perfect", share === 1);
+      if (animate && document.documentElement.classList.contains("motion")) {
+        box.classList.remove("show"); void box.offsetWidth; box.classList.add("show");
+        countUp(num, right, qs.length);
+      }
       box.querySelector(".score-msg").textContent =
         share === 1 ? "Perfect score. Big news, fully digested." :
         share >= 0.6 ? "Smooth flying. You were paying attention." :
@@ -307,8 +402,9 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
           if (i in picks) return;
           picks[i] = +b.dataset.i;
           save(key, picks);
+          li.classList.add("just");
           reveal(li, picks[i]);
-          score();
+          score(true);
         });
       });
     });
@@ -316,7 +412,7 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
       picks = {};
       save(key, picks);
       qs.forEach(function (li) {
-        li.classList.remove("is-right", "is-wrong");
+        li.classList.remove("is-right", "is-wrong", "just");
         li.querySelector(".q-why").hidden = true;
         li.querySelectorAll(".opt").forEach(function (b) { b.disabled = false; b.classList.remove("right", "wrong"); });
       });

@@ -72,6 +72,9 @@ Return JSON with exactly these keys:
 - "what_next": 1 sentence on what happens next, or null if the articles don't say
 - "framing": {framing_rule}
 - "sources": list of the outlet names your write-up draws on
+- "image_subject": exact title of the English Wikipedia article about the story's
+  main person, organisation or place, whichever makes the best photo (prefer a
+  specific person or place over a whole country), or null if there isn't one
 
 <articles>
 {articles}
@@ -129,6 +132,10 @@ class Claude:
                       "thinking_tokens": 0, "cost_usd": 0.0}
         if not self.bin:
             print("Claude CLI not available: writing a blurb-only edition.")
+        else:
+            has_token = bool(os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"))
+            print(f"Claude CLI: {self.bin}; model {MODEL}, effort {EFFORT}; "
+                  f"CLAUDE_CODE_OAUTH_TOKEN {'set' if has_token else 'NOT set (using local login)'}")
 
     @property
     def enabled(self) -> bool:
@@ -147,7 +154,12 @@ class Claude:
         try:
             proc = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
                                   encoding="utf-8", timeout=TIMEOUT, env=env)
-            out = json.loads(proc.stdout)
+            try:
+                out = json.loads(proc.stdout)
+            except json.JSONDecodeError:
+                # Not a JSON reply (e.g. a login or CLI error): show what it said.
+                said = " | ".join(x.strip() for x in (proc.stderr, proc.stdout) if x.strip())
+                raise RuntimeError(f"exit {proc.returncode}: {said[:400] or 'no output'}")
             if proc.returncode != 0 or out.get("is_error"):
                 raise RuntimeError(str(out.get("result") or out.get("subtype"))[:200])
             result = parse_json(out["result"])
@@ -231,7 +243,8 @@ def summarize_event(claude: Claude, ev: dict, section: str, allow_ai: bool) -> d
     if not res or not res.get("headline") or not body:
         return {**base, **fallback(ev)}
     out = {k: text_or_none(res.get(k)) for k in
-           ("kicker", "headline", "lede", "why_it_matters", "what_next", "framing")}
+           ("kicker", "headline", "lede", "why_it_matters", "what_next", "framing",
+            "image_subject")}
     if not ev["both_sides"]:
         out["framing"] = None
     out["body"] = body

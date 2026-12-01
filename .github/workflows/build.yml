@@ -79,6 +79,14 @@ jobs:
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
 
+      # Openly licensed photos from Wikimedia Commons (no key). WIKI_CONTACT is a
+      # repo *variable* (not a secret): a URL or email for Wikimedia's User-Agent policy.
+      - name: Find photos
+        run: python src/images.py
+        continue-on-error: true
+        env:
+          WIKI_CONTACT: ${{ vars.WIKI_CONTACT }}
+
       - name: Render site
         run: python src/render.py
 
