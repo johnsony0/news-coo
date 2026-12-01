@@ -1,17 +1,21 @@
 {% extends "base.html" %}
-{% block title %}Morgans · Archive{% endblock %}
+{% block title %}Archive · Morgans{% endblock %}
+{% block sidebar %}{{ m.sidebar(editions[0], none, "archive") }}{% endblock %}
 {% block body %}
-<header class="mast">
-  <a class="brand" href="index.html">Morgans</a>
+<header class="page-head">
+  <div class="label">Every edition</div>
   <h1>Archive</h1>
-  <div class="meta">{{ editions | length }} edition{{ 's' if editions | length != 1 }}</div>
+  <p class="intro">{{ editions | length }} morning edition{{ 's' if editions | length != 1 }} so far. Pick a day to read its top stories.</p>
 </header>
+
+{{ m.waves() }}
+
 <ul class="archive">
   {% for ed in editions %}
   <li>
-    <a href="{{ ed.date }}.html"><strong>{{ ed.date | long_date }}</strong></a>
+    <a class="day" href="{{ href('top', ed.date) }}">{{ ed.date | long_date }}</a>
     {% set top = ed.sections[0].events[:3] if ed.sections else [] %}
-    {% if top %}<div class="small">{% for e in top %}{{ e.headline }}{% if not loop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+    {% if top %}<p class="heads">{% for e in top %}{{ e.headline }}{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
   </li>
   {% endfor %}
 </ul>

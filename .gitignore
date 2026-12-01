@@ -226,3 +226,7 @@ __marimo__/
 data/raw/
 data/work/
 site/
+
+# Local-only notes for Claude Code sessions
+CLAUDE.md
+CLAUDE.local.md

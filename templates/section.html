@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% set is_top = sec.id == "top" %}
+{% block title %}{{ "Morgans" if is_top else sec.label ~ " · Morgans" }} · {{ ed.date | short_date }}{% endblock %}
+{% block sidebar %}{{ m.sidebar(ed, day, sec.id, prev) }}{% endblock %}
+{% block body %}
+<header class="page-head">
+  <div class="label">{{ ed.date | long_date }}</div>
+  <h1>{{ "Good morning." if is_top else sec.label }}</h1>
+  {% if sec.intro %}
+  <p class="intro">{{ sec.intro | bold }}</p>
+  {% elif is_top %}
+  <p class="intro">Here are the {{ sec.events | length }} stories that got the most coverage yesterday, from outlets left, right and center.</p>
+  {% else %}
+  <p class="intro">The {{ sec.events | length }} {{ sec.label | lower }} stories with the most coverage yesterday.</p>
+  {% endif %}
+  <div class="meta">
+    {{ ed.item_count }} articles · {{ ed.event_count }} stories tracked
+    {% if ed.model %} · summaries by Claude{% endif %}
+  </div>
+</header>
+
+{{ m.waves() }}
+
+<section class="rundown" aria-label="{{ 'The rundown' if is_top or not sec.overview else 'At a glance' }}">
+  {% if sec.overview and not is_top %}
+  <div class="label">At a glance</div>
+  <ul>{% for b in sec.overview %}<li>{{ b | bold }}</li>{% endfor %}</ul>
+  {% else %}
+  <div class="label">The rundown</div>
+  <ol>{% for e in sec.events %}<li><a href="#{{ e.anchor }}">{{ e.headline }}</a></li>{% endfor %}</ol>
+  {% endif %}
+  {% if sec.quiz %}<p class="quiz-cta"><a href="#quiz">Then test yourself: {{ sec.quiz | length }}-question morning quiz ↓</a></p>{% endif %}
+</section>
+
+{% for e in sec.events %}
+<div class="divider">{{ m.bird("bird") }}</div>
+<article class="story" id="{{ e.anchor }}">
+  <div class="kicker">
+    {% if is_top %}<span class="rank">{{ loop.index }}</span>{% endif %}
+    <span class="tag">{{ e.kicker or sec.label }}</span>
+  </div>
+  <h2>{{ e.headline }}</h2>
+  {% if e.lede %}<p class="lede">{{ e.lede | bold }}</p>{% endif %}
+  {% for p in e.body %}<p>{{ p | bold }}</p>{% endfor %}
+  {% if e.key_numbers %}
+  <div class="numbers">
+    <div class="label">By the numbers</div>
+    <ul>{% for n in e.key_numbers %}<li>{{ n | bold }}</li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+  {% if e.why_it_matters %}<p><strong class="lead-in">Zoom out:</strong> {{ e.why_it_matters | bold }}</p>{% endif %}
+  {% if e.what_next %}<p><strong class="lead-in">What's next:</strong> {{ e.what_next | bold }}</p>{% endif %}
+  {% if e.framing %}
+  <aside class="framing">
+    <div class="label">How it's playing</div>
+    <p>{{ e.framing | bold }}</p>
+  </aside>
+  {% endif %}
+  <details class="sources">
+    <summary>
+      <span>{{ e.links | length }} article{{ 's' if e.links | length != 1 }}:</span>
+      {% for o in e.outlet_bias %}<span class="outlet {{ o.bias | bias_class }}"><span class="dot"></span><span class="name">{{ o.source }}</span></span>{% endfor %}
+    </summary>
+    <ul>
+      {% for l in e.links %}
+      <li><a href="{{ l.url }}" rel="noopener noreferrer" target="_blank">{{ l.title }}</a>
+        <span class="small">{{ l.source }}<span class="bias {{ l.bias | bias_class }}">{{ l.bias }}</span></span></li>
+      {% endfor %}
+    </ul>
+  </details>
+  {% if not e.ai %}<p class="noai">Outlet excerpt, not yet summarized.</p>{% endif %}
+</article>
+{% endfor %}
+
+{% if sec.quiz %}
+<div class="divider">{{ m.bird("bird") }}</div>
+{# Shown by the script in base.html; answers are kept in localStorage per edition. #}
+<section class="quiz" id="quiz" data-quiz="{{ ed.date }}" hidden>
+  <div class="quiz-head">
+    {{ m.bird("bird quiz-bird") }}
+    <div>
+      <div class="label">Morning quiz</div>
+      <h2>Did it stick?</h2>
+      <p>{{ sec.quiz | length }} quick questions on today's top stories.</p>
+    </div>
+  </div>
+  <ol class="qs">
+    {% for q in sec.quiz %}
+    <li class="q" data-answer="{{ q.answer }}">
+      <p class="q-text">{{ q.q }}</p>
+      <div class="opts" role="group" aria-label="Answers">
+        {% for o in q.options %}<button type="button" class="opt" data-i="{{ loop.index0 }}">{{ o }}</button>{% endfor %}
+      </div>
+      <p class="q-why" hidden aria-live="polite"><strong class="verdict"></strong> {{ q.why or "" }}
+        {% if q.story %}<a href="#top-{{ q.story }}">Back to the story ↑</a>{% endif %}</p>
+    </li>
+    {% endfor %}
+  </ol>
+  <div class="quiz-score" hidden aria-live="polite">
+    <div class="score-num"></div>
+    <p class="score-msg"></p>
+    <p class="score-streak"></p>
+    <button type="button" class="retry">Try again</button>
+  </div>
+</section>
+{% endif %}
+
+{{ m.desk_links(ed, day, sec.id) }}
+
+<nav class="pager" aria-label="Other editions">
+  <span>{% if prev %}<a href="{{ prev.href }}">← {{ prev.date | short_date }}</a>{% endif %}</span>
+  <span>{% if next %}<a href="{{ next.href }}">{{ next.date | short_date }} →</a>{% elif not is_latest %}<a href="index.html">Latest →</a>{% endif %}</span>
+</nav>
+{% endblock %}
