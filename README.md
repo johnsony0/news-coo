@@ -6,10 +6,12 @@ A morning news briefing: yesterday's news grouped by section, with friendly, Mor
 
 | Step | Script | Runs |
 | --- | --- | --- |
-| Fetch RSS + Guardian + NYT into `data/raw/` | `src/fetch.py` | every 4 h (`fetch.yml`) and once more at build time |
-| Filter to day D, embed (fastembed, local), cluster, rank, attach Guardian full text | `src/cluster.py` | nightly (`build.yml`) |
+| Fetch RSS feeds into `data/raw/` | `src/fetch.py` | every 4 h (`fetch.yml`) and once more at build time |
+| Filter to day D, embed (fastembed, local), cluster, rank | `src/cluster.py` | nightly (`build.yml`) |
 | Summarize each event and each section with `claude -p` (all tools disabled) | `src/summarize.py` | nightly |
 | Find an openly licensed Wikimedia Commons photo per story (no key) | `src/images.py` | nightly |
+| Add the day's market closes for `config/markets.yaml` (no key) | `src/markets.py` | nightly |
+| Add today's and tomorrow's weather (Open-Meteo, no key) | `src/weather.py` | nightly |
 | Render HTML from `data/editions/*.json`: home page = top stories + morning quiz, one page per section | `src/render.py` | nightly |
 
 - **Committed:** only `data/editions/YYYY-MM-DD.json`, the archive.
@@ -18,7 +20,7 @@ A morning news briefing: yesterday's news grouped by section, with friendly, Mor
 
 ## Notes
 
-- The top stories page ends with a short multiple-choice quiz on the day's stories, written in the same Claude call as the morning note (no extra usage). Answers and the daily streak are saved in the browser. Blurb-only editions have no quiz.
+- The top stories page ends with a short multiple-choice quiz on the day's stories, written in one Claude call. Answers and the daily streak are saved in the browser. Blurb-only editions have no quiz.
 
 - Repo is `morgans`, not `morning-news`.
 - Embeddings use `fastembed` (ONNX) instead of `sentence-transformers`: same MiniLM model, no PyTorch install.
@@ -30,7 +32,7 @@ A morning news briefing: yesterday's news grouped by section, with friendly, Mor
 ```sh
 py -3.12 -m venv .venv
 .venv/Scripts/pip install -r requirements.txt      # macOS/Linux: .venv/bin/pip
-cp .env.example .env                               # add your Guardian / NYT keys
+echo WIKI_CONTACT=<your URL or email> > .env       # optional: needed for photos (see Photos)
 
 .venv/Scripts/python src/fetch.py
 .venv/Scripts/python src/cluster.py                # EDITION_DATE=YYYY-MM-DD to pick a day
@@ -86,7 +88,7 @@ Git Bash:
 ```sh
 export EDITION_DATE=2026-11-30                 # a day you have raw items for (data/raw/)
 .venv/Scripts/python src/cluster.py
-SUMMARIZE_LIMIT=3 .venv/Scripts/python src/summarize.py    # 3 stories + 1 call for the morning note and quiz
+SUMMARIZE_LIMIT=3 .venv/Scripts/python src/summarize.py    # 3 stories + 1 call for the quiz
 
 mkdir -p data/work/ai-test && mv data/editions/$EDITION_DATE.json data/work/ai-test/
 git checkout -- data/editions                  # put back the committed edition
@@ -130,9 +132,43 @@ Useful environment variables for `summarize.py`:
 - `CLAUDE_MODEL`: model alias, `haiku` by default.
 - `CLAUDE_EFFORT`: `low` by default; higher levels spend more thinking tokens.
 
+## Reading features
+
+- **How it's playing:** when outlets on both sides covered a story, one sentence on how their emphasis differs. It names the outlets but not their bias ratings, since the colour-coded source list already shows those.
+- **Coverage bar:** under each headline, how many left / center / right outlets covered the story (AllSides ratings).
+- **Read tracking:** a story counts as read once you've scrolled to its end. Read stories get a tick in the rundown and "Read ✓" by their label, and section counts in the sidebar and "Keep reading" switch to "N left" (then ✓) once you've started a section. Saved per edition in the browser (`localStorage` key `morgans:read:<date>`), like the quiz streak.
+
+## Home page extras
+
+The top stories page opens with a short note on today's **weather** and yesterday's **markets** (built from the data below with plain Python: no AI, and no recap of the news, since the page is already the summary), then the weather and markets boxes. It ends with the quiz and **Ahead today**.
+
+**Weather:** today's and tomorrow's forecast ("today" is the morning you read it) from [Open-Meteo](https://open-meteo.com): free, no key, one request per build. The location isn't in the code: set `WEATHER_PLACE` (label), `WEATHER_LAT`, `WEATHER_LON` and optionally `WEATHER_UNITS=celsius` in `.env` and as repository **variables**. It defaults to New York in °F.
+
+**Markets:** each symbol's close and daily change on the edition day, in four groups of five:
+
+| Group | Symbols |
+| --- | --- |
+| US | S&P 500, Nasdaq, Dow, 10-year and 30-year Treasury yields (change in basis points) |
+| World | KOSPI, Nikkei 225, Shanghai Composite, Hang Seng, Euro Stoxx 50 |
+| Vanguard | VTI, VOO, VXUS, VT, BND |
+| Commodities | Gold, Brent crude, WTI crude, natural gas, copper |
+
+Edit them in [config/markets.yaml](config/markets.yaml) (Yahoo Finance tickers; `kind: yield`, `prefix` and `unit` control formatting). Each market's day is its own local trading day; on weekends and holidays the last close is shown with its date. Data comes from Yahoo Finance's public chart endpoint: free and keyless, about 20 small requests and a few seconds per build. It's unofficial and undocumented, so it could change or be blocked; if it fails, the box is left out.
+
+**Ahead today:** 3–6 upcoming events (votes, hearings, data releases, deadlines) picked by one Claude call from every story's "What's next", each linking to its story. Only timings stated in the reporting are used.
+
+```sh
+.venv/Scripts/python src/markets.py --file data/editions/2026-11-30.json   # add closes to an edition
+.venv/Scripts/python src/weather.py --file data/editions/2026-11-30.json   # add the forecast
+```
+
+## AI usage per night
+
+About 50 Claude calls: one per story (5 top + 6 each for Politics, Business, Economy, World, Tech + 4 each for Science and Health), one per section for the quiz (top stories) or "at a glance" bullets, and one for Ahead today. At about 8–9K tokens per call that's roughly **400–430K tokens a night** (about $0.10–0.13 at API list prices). On the subscription it counts against your plan's usage limits rather than being billed. Weather, markets and photos use no AI. Each edition's `usage` field records the real numbers.
+
 ## Photos
 
-Story photos come from Wikimedia Commons, matched to the story's main person, organisation or place (the AI suggests a Wikipedia article and Python also extracts names from the text). Only freely licensed photos are used (CC BY, CC BY-SA, CC0, public domain); SVG flags/logos, small images and "fair use" files are skipped, and a story with no good match shows no photo. Each photo is captioned as a file photo of the subject, with the author, license and a link to its Commons page, as the licenses require. Images load from Wikimedia's servers; nothing is copied into the repo.
+Story photos come from Wikimedia Commons, matched to the story's main person, organisation or place (the AI suggests a Wikipedia article and Python also extracts names from the text). Only freely licensed photos are used (CC BY, CC BY-SA, CC0, public domain); SVG flags/logos, small images and "fair use" files are skipped, and a story with no good match shows no photo. Each photo shows as a small square beside the story's headline, with a credit line underneath (subject as a file photo, author, license, link to its Commons page), as the licenses require. Images load from Wikimedia's servers; nothing is copied into the repo.
 
 No API key, but Wikimedia's [User-Agent policy](https://w.wiki/4wJS) requires scripts to include a contact (a URL or email), or the API answers 403. Set `WIKI_CONTACT` in `.env` for local runs and as a repository **variable** (Settings → Secrets and variables → Actions → Variables) for the workflow. Without it, the photo step is skipped.
 
@@ -144,7 +180,7 @@ No API key, but Wikimedia's [User-Agent policy](https://w.wiki/4wJS) requires sc
 ## GitHub setup
 
 1. **Settings → Pages → Source:** GitHub Actions.
-2. **Settings → Secrets and variables → Actions:** add `GUARDIAN_API_KEY`, `NYT_API_KEY` and `CLAUDE_CODE_OAUTH_TOKEN` as secrets, and `WIKI_CONTACT` as a variable. Never add `ANTHROPIC_API_KEY`.
+2. **Settings → Secrets and variables → Actions:** add `CLAUDE_CODE_OAUTH_TOKEN` as a secret and `WIKI_CONTACT` as a variable. Never add `ANTHROPIC_API_KEY`.
 3. **Actions tab:** run `fetch`, then `build`, manually once (`workflow_dispatch`). `build` takes an optional date.
 
 `CLAUDE_CODE_OAUTH_TOKEN` comes from running `claude setup-token` on your own machine. It is valid for one year, so set a renewal reminder for 11 months after you create it.

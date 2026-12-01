@@ -21,7 +21,7 @@
   <ul>
     {% for s in ed.sections %}
     <li><a href="{{ href(s.id, day) }}"{% if s.id == active %} aria-current="page"{% endif %}>
-      <span>{{ s.label }}</span><span class="count">{{ s.events | length }}</span>
+      <span>{{ s.label }}</span><span class="count" data-sec="{{ s.id }}" data-total="{{ s.events | length }}">{{ s.events | length }}</span>
     </a></li>
     {% endfor %}
   </ul>
@@ -44,8 +44,9 @@
   <div class="label">Keep reading</div>
   <ul>
     {% for s in ed.sections if s.id != active %}
-    <li><a href="{{ href(s.id, day) }}">{{ s.label }} <span class="count">{{ s.events | length }}</span></a></li>
+    <li><a href="{{ href(s.id, day) }}">{{ s.label }} <span class="count" data-sec="{{ s.id }}" data-total="{{ s.events | length }}">{{ s.events | length }}</span></a></li>
     {% endfor %}
   </ul>
 </nav>
 {%- endmacro %}
+

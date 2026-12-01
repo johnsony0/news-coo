@@ -81,11 +81,12 @@ def select(events: list[dict], cfg: dict) -> dict[str, list[dict]]:
         if ev["score"] >= 2:  # top stories need more than one outlet
             picked["top"].append(ev)
             used.add(i)
+    limits = {s["id"]: s.get("max", cfg["per_section"]) for s in cfg["sections"]}
     for i, ev in enumerate(events):
         sec = ev["section"]
         if i in used or sec not in picked or sec == "top":
             continue
-        if len(picked[sec]) < cfg["per_section"]:
+        if len(picked[sec]) < limits[sec]:
             picked[sec].append(ev)
     return picked
 

@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block title %}Archive · Morgans{% endblock %}
+{% block edition %}{{ editions[0].date }}{% endblock %}
 {% block sidebar %}{{ m.sidebar(editions[0], none, "archive") }}{% endblock %}
 {% block body %}
 <header class="page-head">

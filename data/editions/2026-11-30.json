@@ -140,7 +140,19 @@
       "NPR",
       "The Hill"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/960px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1440,
+      "file_page": "https://commons.wikimedia.org/wiki/File:ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg",
+      "author": "Partido Popular PP",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Alberto Núñez Feijóo",
+      "file": "ALBERTO_NÚÑEZ_FEIJÓO.jpg",
+      "article": "https://en.wikipedia.org/wiki/Alberto_Núñez_Feijóo"
+     }
     },
     {
      "score": 4,
@@ -195,7 +207,19 @@
       "BBC News",
       "The Hill"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
     },
     {
      "score": 3,
@@ -257,7 +281,8 @@
       "Christian Science Monitor",
       "Fox News"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 3,
@@ -298,7 +323,8 @@
       "New York Post",
       "CNBC"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 3,
@@ -338,7 +364,19 @@
       "New York Post",
       "NPR"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/960px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 989,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "author": "HaeB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Anthropic",
+      "file": "Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "article": "https://en.wikipedia.org/wiki/Anthropic"
+     }
     }
    ]
   },
@@ -381,7 +419,19 @@
      "sources": [
       "Fox News"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Robert_F._Kennedy_Jr.%2C_official_portrait_%282025%29_%28cropped_3-4%29_%28b%29.jpg/960px-Robert_F._Kennedy_Jr.%2C_official_portrait_%282025%29_%28cropped_3-4%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1182,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Jr.,_official_portrait_(2025)_(cropped_3-4)_(b).jpg",
+      "author": "U.S. Department of Health and Human Services",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Robert F. Kennedy Jr.",
+      "file": "Robert_F._Kennedy_Jr.,_official_portrait_(2025)_(cropped_3-4)_(b).jpg",
+      "article": "https://en.wikipedia.org/wiki/Robert_F._Kennedy_Jr."
+     }
     },
     {
      "score": 1,
@@ -412,7 +462,19 @@
      "sources": [
       "Fox News"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Muhammad_Ali_NYWTS.jpg/960px-Muhammad_Ali_NYWTS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1201,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
+      "author": "Ira Rosenberg",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Muhammad Ali",
+      "file": "Muhammad_Ali_NYWTS.jpg",
+      "article": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+     }
     }
    ]
   },
@@ -466,7 +528,8 @@
       "New York Post",
       "The Hill"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 1,
@@ -505,7 +568,8 @@
      "sources": [
       "BBC News"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 1,
@@ -542,7 +606,19 @@
      "sources": [
       "BBC News"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/John_Healey_Official_Cabinet_Portrait%2C_July_2024_%28cropped%29_2.jpg/960px-John_Healey_Official_Cabinet_Portrait%2C_July_2024_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:John_Healey_Official_Cabinet_Portrait,_July_2024_(cropped)_2.jpg",
+      "author": "Lauren Hurley / No 10 Downing Street",
+      "license": "OGL 3",
+      "license_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+      "subject": "John Healey",
+      "file": "John_Healey_Official_Cabinet_Portrait,_July_2024_(cropped)_2.jpg",
+      "article": "https://en.wikipedia.org/wiki/John_Healey"
+     }
     },
     {
      "score": 1,
@@ -574,7 +650,19 @@
      "sources": [
       "BBC News"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
     },
     {
      "score": 1,
@@ -607,7 +695,19 @@
      "sources": [
       "New York Post"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Popeyes_Louisiana_Kitchen_%2851195358373%29.jpg/960px-Popeyes_Louisiana_Kitchen_%2851195358373%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Popeyes_Louisiana_Kitchen_(51195358373).jpg",
+      "author": "Phillip Pessar",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Popeyes",
+      "file": "Popeyes_Louisiana_Kitchen_(51195358373).jpg",
+      "article": "https://en.wikipedia.org/wiki/Popeyes"
+     }
     },
     {
      "score": 1,
@@ -643,7 +743,19 @@
      "sources": [
       "New York Post"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Carl_Icahn%2C_1980s.jpg/960px-Carl_Icahn%2C_1980s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1042,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Carl_Icahn,_1980s.jpg",
+      "author": "AviateHistory",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Carl Icahn",
+      "file": "Carl_Icahn,_1980s.jpg",
+      "article": "https://en.wikipedia.org/wiki/Carl_Icahn"
+     }
     }
    ]
   },
@@ -699,7 +811,8 @@
       "The Hill",
       "NPR"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 1,
@@ -732,7 +845,8 @@
      "sources": [
       "CNBC"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 1,
@@ -764,7 +878,8 @@
      "sources": [
       "NPR"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 1,
@@ -798,7 +913,19 @@
      "sources": [
       "CNBC"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Bank_of_Japan_2010.jpg/960px-Bank_of_Japan_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 700,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_2010.jpg",
+      "author": "Wiiii",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Bank of Japan",
+      "file": "Bank_of_Japan_2010.jpg",
+      "article": "https://en.wikipedia.org/wiki/Bank_of_Japan"
+     }
     }
    ]
   },
@@ -858,7 +985,19 @@
       "BBC News",
       "NPR"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg",
+      "author": "Владимир Смирнов / ТАСС",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Kim Jong Un",
+      "file": "Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Kim_Jong_Un"
+     }
     },
     {
      "score": 2,
@@ -897,7 +1036,8 @@
       "Christian Science Monitor",
       "The Hill"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 2,
@@ -936,7 +1076,19 @@
       "BBC News",
       "NPR"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/President_Rodrigo_Duterte_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1278,
+      "file_page": "https://commons.wikimedia.org/wiki/File:President_Rodrigo_Duterte_portrait_(cropped).jpg",
+      "author": "Government of the Philippines",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Rodrigo Duterte",
+      "file": "President_Rodrigo_Duterte_portrait_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Rodrigo_Duterte"
+     }
     },
     {
      "score": 2,
@@ -975,7 +1127,19 @@
       "The Hill",
       "Fox News"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/960px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 770,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "author": "MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Strait of Hormuz",
+      "file": "Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "article": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+     }
     },
     {
      "score": 2,
@@ -1016,7 +1180,8 @@
       "The Hill",
       "New York Post"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 1,
@@ -1050,7 +1215,19 @@
      "sources": [
       "Fox News"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Trier-Blick-vom_Weishaus.JPG/960px-Trier-Blick-vom_Weishaus.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 638,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Trier-Blick-vom_Weishaus.JPG",
+      "author": "CTHOE",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Trier",
+      "file": "Trier-Blick-vom_Weishaus.JPG",
+      "article": "https://en.wikipedia.org/wiki/Trier"
+     }
     }
    ]
   },
@@ -1114,7 +1291,19 @@
       "New York Post",
       "The Hill"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg/960px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1242,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg",
+      "author": "TechCrunch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Dario Amodei",
+      "file": "Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Dario_Amodei"
+     }
     },
     {
      "score": 1,
@@ -1145,7 +1334,8 @@
      "sources": [
       "New York Post"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 1,
@@ -1176,7 +1366,19 @@
      "sources": [
       "The Hill"
      ],
-     "ai": true
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
     },
     {
      "score": 1,
@@ -1207,7 +1409,8 @@
      "sources": [
       "Fox News"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 1,
@@ -1238,7 +1441,8 @@
      "sources": [
       "New York Post"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     },
     {
      "score": 1,
@@ -1269,9 +1473,238 @@
      "sources": [
       "Fox News"
      ],
-     "ai": true
+     "ai": true,
+     "image": null
     }
    ]
   }
- ]
+ ],
+ "markets": {
+  "date": "2026-11-30",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-11-30",
+      "close": 7344.73,
+      "change": 47.24,
+      "change_pct": 0.65
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-11-30",
+      "close": 24479.211,
+      "change": 349.711,
+      "change_pct": 1.45
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-11-30",
+      "close": 50823.73,
+      "change": 48.789,
+      "change_pct": 0.1
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-11-30",
+      "close": 4.923,
+      "change": -0.013,
+      "change_pct": -0.26,
+      "kind": "yield",
+      "change_bp": -1
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-11-30",
+      "close": 5.301,
+      "change": -0.024,
+      "change_pct": -0.45,
+      "kind": "yield",
+      "change_bp": -2
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-11-30",
+      "close": 5221.17,
+      "change": 305.49,
+      "change_pct": 6.21
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-11-30",
+      "close": 60070.75,
+      "change": 1359.641,
+      "change_pct": 2.32
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-11-30",
+      "close": 3674.492,
+      "change": 68.005,
+      "change_pct": 1.89
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-11-30",
+      "close": 22902.43,
+      "change": 207.66,
+      "change_pct": 0.92
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-11-30",
+      "close": 6092.09,
+      "change": 2.89,
+      "change_pct": 0.05
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-11-30",
+      "close": 361.08,
+      "change": 1.68,
+      "change_pct": 0.47
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-11-30",
+      "close": 672.84,
+      "change": 3.05,
+      "change_pct": 0.46
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-11-30",
+      "close": 80.08,
+      "change": 0.56,
+      "change_pct": 0.7
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-11-30",
+      "close": 150.92,
+      "change": 0.74,
+      "change_pct": 0.49
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-11-30",
+      "close": 71.37,
+      "change": -0.01,
+      "change_pct": -0.01
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-11-30",
+      "close": 3665.8,
+      "change": 26.2,
+      "change_pct": 0.72,
+      "prefix": "$",
+      "unit": "/oz"
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-11-30",
+      "close": 95.66,
+      "change": 0.22,
+      "change_pct": 0.23,
+      "prefix": "$",
+      "unit": "/bbl"
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-11-30",
+      "close": 82.4,
+      "change": -0.68,
+      "change_pct": -0.82,
+      "prefix": "$",
+      "unit": "/bbl"
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-11-30",
+      "close": 3.383,
+      "change": -0.108,
+      "change_pct": -3.09,
+      "prefix": "$",
+      "unit": "/MMBtu"
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-11-30",
+      "close": 5.462,
+      "change": -0.055,
+      "change_pct": -1.0,
+      "prefix": "$",
+      "unit": "/lb"
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-01",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 50,
+    "lo": 35,
+    "rain": 0,
+    "wind": 9,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-02",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 48,
+    "lo": 33,
+    "rain": 2,
+    "wind": 6,
+    "label": "Tomorrow"
+   }
+  ]
+ }
 }

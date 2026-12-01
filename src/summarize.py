@@ -3,8 +3,9 @@ with `claude -p`, then write data/editions/YYYY-MM-DD.json.
 
 Style: Morning Brew-like write-ups (kicker, headline, hook lede, a few
 conversational paragraphs, numbers, "zoom out", "what's next"). Top stories
-get longer write-ups; the top section also gets a short morning note and a
-multiple-choice quiz, both from the same single call.
+get longer write-ups; the top section also gets a multiple-choice quiz (the
+page's opening note is built from weather/markets in render.py). A last call picks the
+coming days' key events ("Ahead today") from every story's what_next.
 
 Claude runs with every tool disabled: it only reads the prompt and returns
 text, so instructions hidden in a news article can't make it do anything.
@@ -80,28 +81,41 @@ Return JSON with exactly these keys:
 {articles}
 </articles>"""
 
-FRAMING_BOTH = ('one sentence on how left-rated and right-rated outlets differ in '
-                'emphasis, naming them; null if there is no real difference')
+FRAMING_BOTH = ('one sentence on how the outlets covering it differ in emphasis, naming '
+                'the outlets but not their bias ratings (the page already shows those); '
+                'null if there is no real difference')
 FRAMING_NONE = 'null'
 
-TOP_INTRO_PROMPT = """Below are today's numbered top stories, already written up.
+QUIZ_PROMPT = """Below are today's numbered top stories, already written up.
 
-1. Write the 2-3 sentence morning note that opens the briefing: warm and
-   friendly, previewing the biggest stories in plain language. No greeting (the
-   page already says "Good morning"), no opinions.
-2. Write a short quiz that helps the reader remember what they just read: one
-   multiple-choice question per story. Test something worth remembering (who,
-   what, where, a key number or consequence), not trivia or trick wording.
-   Give 3 or 4 short options with plausible wrong answers, and a one-sentence
-   explanation of the right answer.
-
-Use only what is stated below.
+Write a short quiz that helps the reader remember what they just read: one
+multiple-choice question per story. Test something worth remembering (who,
+what, where, a key number or consequence), not trivia or trick wording.
+Give 3 or 4 short options with plausible wrong answers, and a one-sentence
+explanation of the right answer. Use only what is stated below.
 
 Return JSON:
-{{"intro": "...",
-  "quiz": [{{"story": 1, "q": "question", "options": ["...", "..."],
+{{"quiz": [{{"story": 1, "q": "question", "options": ["...", "..."],
             "answer": 0, "why": "one sentence"}}]}}
 "answer" is the 0-based index of the correct option.
+
+<articles>
+{articles}
+</articles>"""
+
+AHEAD_PROMPT = """Below are today's stories, each with what the reporting says happens next.
+Pick the 3-6 most important upcoming events a reader should know about for the
+coming days: scheduled votes, hearings, rulings, decisions, data releases,
+deadlines, launches, trials. Most imminent and important first. Use only what
+is stated below; never invent or guess dates.
+
+For each give:
+- "when": the timing as stated, short (e.g. "Tuesday", "This week", "Dec 10"),
+  or "Soon" if the text gives none
+- "what": one plain sentence
+- "story": the story's id in square brackets
+
+Return JSON: {{"ahead": [{{"when": "...", "what": "...", "story": "politics-2"}}]}}
 
 <articles>
 {articles}
@@ -279,16 +293,15 @@ def clean_quiz(raw, n_events: int, seed: str) -> list[dict]:
     return out[:6]
 
 
-def summarize_top(claude: Claude, events: list[dict], seed: str) -> tuple[str | None, list]:
-    """The friendly note that opens the home page, plus the end-of-page quiz."""
+def summarize_quiz(claude: Claude, events: list[dict], seed: str) -> list[dict]:
+    """The end-of-page quiz on the top stories. (The page's opening note is built
+    from weather and markets data in render.py, without AI.)"""
     if sum(e["ai"] for e in events) < 2:
-        return None, []
+        return []
     text = "\n\n".join(f"{i}. {e['headline']}: {e['lede'] or ''} {' '.join(e['body'])}"
                        for i, e in enumerate(events, 1) if e["ai"])
-    res = claude.ask(TOP_INTRO_PROMPT.format(articles=text))
-    if not res:
-        return None, []
-    return text_or_none(res.get("intro")), clean_quiz(res.get("quiz"), len(events), seed)
+    res = claude.ask(QUIZ_PROMPT.format(articles=text))
+    return clean_quiz(res.get("quiz"), len(events), seed) if res else []
 
 
 def summarize_section(claude: Claude, label: str, events: list[dict]) -> list[str] | None:
@@ -297,6 +310,28 @@ def summarize_section(claude: Claude, label: str, events: list[dict]) -> list[st
     res = claude.ask(SECTION_PROMPT.format(label=label, articles=section_text(events)))
     bullets = res.get("bullets") if res else None
     return [str(b) for b in bullets][:5] if isinstance(bullets, list) and bullets else None
+
+
+def summarize_ahead(claude: Claude, sections: list[dict]) -> list[dict]:
+    """'Ahead today': the coming days' key events, from every story's what_next."""
+    lines, ids = [], set()
+    for sec in sections:
+        for i, e in enumerate(sec["events"], 1):
+            if e["ai"] and e.get("what_next"):
+                sid = f"{sec['id']}-{i}"  # matches the page anchors render.py makes
+                ids.add(sid)
+                lines.append(f"[{sid}] {e['headline']}. Next: {e['what_next']}")
+    if len(lines) < 2:
+        return []
+    res = claude.ask(AHEAD_PROMPT.format(articles="\n".join(lines)))
+    out = []
+    for item in (res or {}).get("ahead") or []:
+        if not isinstance(item, dict) or not text_or_none(item.get("what")):
+            continue
+        story = str(item.get("story") or "").strip("[] ")
+        out.append({"when": text_or_none(item.get("when")) or "Soon",
+                    "what": text_or_none(item["what"]), "story": story if story in ids else None})
+    return out[:6]
 
 
 def main() -> int:
@@ -323,21 +358,24 @@ def main() -> int:
     for (sec, _), res in zip(jobs, results):
         by_sec.setdefault(sec, []).append(res)
 
-    # Pass 2: one call per section (a morning note for top stories, bullets elsewhere).
+    # Pass 2: one call per section (the quiz for top stories, bullets elsewhere).
     sections = []
     for sec in cfg["sections"]:
         events = by_sec.get(sec["id"], [])
         if not events:
             continue
         is_top = sec["id"] == "top"
-        intro, quiz = summarize_top(claude, events, d.isoformat()) if is_top else (None, [])
+        quiz = summarize_quiz(claude, events, d.isoformat()) if is_top else []
         sections.append({
             "id": sec["id"], "label": sec["label"],
-            "intro": intro,
+            "intro": None,
             "overview": None if is_top else summarize_section(claude, sec["label"], events),
             "quiz": quiz,
             "events": events,
         })
+
+    # Pass 3: one call for "Ahead today" across all sections.
+    ahead = summarize_ahead(claude, sections)
 
     n_ai = sum(e["ai"] for s in sections for e in s["events"])
     n_all = sum(len(s["events"]) for s in sections)
@@ -348,6 +386,7 @@ def main() -> int:
         "item_count": work["item_count"],
         "event_count": work["event_count"],
         "usage": claude.usage_summary() if claude.calls else None,
+        "ahead": ahead,
         "sections": sections,
     })
     print(f"Edition {d}: {n_all} events, {n_ai} summarized by Claude "

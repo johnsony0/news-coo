@@ -7,14 +7,16 @@ sections:
   - {id: economy, label: Economy}
   - {id: world, label: World}
   - {id: tech, label: Tech}
+  - {id: science, label: Science, max: 4}   # max: fewer stories, fewer AI calls
+  - {id: health, label: Health, max: 4}
 
 top_stories: 5        # events in "Top stories"
-per_section: 6        # events in each other section
+per_section: 6        # events in each other section (a section's `max` overrides)
 
 # Cosine distance thresholds for agglomerative clustering (average linkage).
 # story: same story from different outlets. event: same event, any angle.
 thresholds:
   story: 0.25
-  event: 0.45
+  event: 0.50   # was 0.45; 0.50 merges e.g. two Spain-election groups (checked on Nov 29-Dec 1, 2026)
 
 enrich_words: 1500    # max words of full text attached to one event

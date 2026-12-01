@@ -2,7 +2,7 @@
 {% set dark_vars %}
   --bg: #0c1524; --surface: #131f35; --surface-2: #182844; --ink: #e6ecf5; --muted: #95a3b8;
   --line: #22324f; --accent: #74b9e3; --accent-ink: #0c1524; --warm: #f2a65e;
-  --wash: #15243d; --left: #86b0ec; --center: #a3afc2; --right: #f0918a;
+  --wash: #15243d; --left: #86b0ec; --center: #a3afc2; --right: #f0918a; --up: #5cc48a; --down: #f0918a;
   --shadow: 0 12px 40px rgba(0, 0, 0, .5);
   color-scheme: dark;
 {% endset %}
@@ -30,12 +30,13 @@
       setTimeout(function () { if (!window.morgansReady) document.documentElement.classList.remove("motion"); }, 2000);
     }
   })();
+
 </script>
 <style>
 :root {
   --bg: #f5f1e8; --surface: #fffdf8; --surface-2: #fbf7ef; --ink: #14233b; --muted: #5b6878;
   --line: #e2dccf; --accent: #1c5f8c; --accent-ink: #ffffff; --warm: #d9772b;
-  --wash: #e6eef3; --left: #2d5d9f; --center: #5b6878; --right: #a8392d;
+  --wash: #e6eef3; --left: #2d5d9f; --center: #5b6878; --right: #a8392d; --up: #2f8f5b; --down: #b8382b;
   --shadow: 0 12px 40px rgba(20, 35, 59, .18);
   --serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -151,14 +152,22 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .kicker .rank { font: 700 12px/1 var(--sans); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 4px 8px; }
 .story h2 { font: 700 clamp(1.45rem, 4.6vw, 1.8rem)/1.2 var(--serif); margin: 10px 0 12px; letter-spacing: -.005em; }
 .story p { margin: 0 0 14px; }
-.photo { margin: 2px 0 16px; }
-.photo img {
-  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 18%;
-  border-radius: 12px; background: var(--wash);
+/* Story photos: a small square file photo beside the headline (credit line below). */
+.story-head { position: relative; margin-bottom: 14px; }
+.story-head .lede { margin-bottom: 0; }
+.story-head h2:last-child { margin-bottom: 0; }
+.has-photo { display: grid; grid-template-columns: minmax(0, 1fr) 92px; column-gap: 14px; align-items: start; }
+/* Kicker, headline and coverage bar sit left of the photo; the lede runs full width below. */
+.has-photo .story-head-text { display: contents; }
+.has-photo .kicker, .has-photo h2, .has-photo .spectrum { grid-column: 1; }
+.has-photo .lede { grid-column: 1 / -1; margin-top: 2px; }
+.story-img {
+  grid-column: 2; grid-row: 1 / span 3; width: 92px; height: 92px; margin-top: 26px; border-radius: 14px;
+  display: block; object-fit: cover; object-position: 50% 18%; background: var(--wash);
 }
-.photo figcaption { margin-top: 7px; font-size: 12px; line-height: 1.45; color: var(--muted); }
-.photo figcaption a { color: inherit; }
-.story .lede { font-size: 1.1rem; font-weight: 500; }
+@media (min-width: 700px) { .has-photo { grid-template-columns: minmax(0, 1fr) 128px; } .story-img { width: 128px; height: 128px; } }
+.photo-credit { margin: -6px 0 14px !important; font-size: 11.5px; line-height: 1.45; color: var(--muted); }
+.photo-credit a { color: inherit; }
 .story strong { font-weight: 700; }
 .lead-in { color: var(--accent); }
 .numbers { background: var(--wash); border-radius: 12px; padding: 14px 16px; margin: 4px 0 16px; }
@@ -258,6 +267,61 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 /* Smooth colour change when switching light/dark. */
 .theming, .theming * { transition: background-color .35s ease, border-color .35s ease, color .35s ease, fill .35s ease !important; }
 
+/* ---- weather (top stories page, before markets) ---- */
+.weather { margin: 18px 0 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); font-family: var(--sans); }
+.wx-days { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.wx-day { display: flex; gap: 10px; align-items: flex-start; }
+.wx-icon { font-size: 30px; line-height: 1; flex: none; }
+.wx-label { font: 700 11px/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.wx-label span { letter-spacing: 0; text-transform: none; font-weight: 500; }
+.wx-temp { font-size: 17px; margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+.wx-temp b { font-size: 21px; font-family: var(--serif); }
+.wx-sub { font-size: 12.5px; color: var(--muted); line-height: 1.35; }
+.weather + .markets { margin-top: 12px; }
+
+/* ---- ahead today (end of top stories page) ---- */
+.ahead .label { color: var(--accent); }
+.ahead h2 { font: 700 1.6rem/1.2 var(--serif); margin: 4px 0 14px; }
+.ahead ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.ahead li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+.ahead li:last-child { border-bottom: 1px solid var(--line); }
+.ahead-when { font: 700 12.5px/1.4 var(--sans); color: var(--accent); text-transform: uppercase; letter-spacing: .04em; padding-top: 2px; }
+.ahead-what { line-height: 1.5; }
+.ahead-what a { font-size: 13.5px; color: var(--accent); white-space: nowrap; margin-left: 4px; }
+
+/* ---- markets box (top stories page) ---- */
+.markets { margin: 18px 0 0; padding: 14px 16px 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); font-family: var(--sans); }
+.mk-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin-bottom: 10px; }
+.mk-head .label { color: var(--accent); }
+.mk-when { font-size: 12px; color: var(--muted); }
+.mk-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px; }
+@media (min-width: 640px) { .mk-groups { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.mk-label { font: 700 11px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-bottom: 6px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.mk-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.mk-group li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 6px; line-height: 1.25; }
+.mk-name { font-weight: 700; font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mk-chg { font-weight: 700; font-size: 12.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mk-close { grid-column: 1 / -1; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.up .mk-chg { color: var(--up); } .down .mk-chg { color: var(--down); } .flat .mk-chg { color: var(--muted); }
+.mk-close small { font-size: 10.5px; margin-left: 1px; }
+
+/* ---- coverage bar: left / center / right outlets per story ---- */
+.spectrum { display: flex; align-items: center; gap: 10px; margin: -4px 0 12px; font: 600 12px/1 var(--sans); }
+.spec-bar { display: flex; gap: 2px; width: 88px; height: 6px; border-radius: 999px; overflow: hidden; flex: none; background: var(--line); }
+.spec-bar i { display: block; background: currentColor; }
+.spec-legend .zero { color: var(--muted); opacity: .6; }
+
+/* ---- opening sentence: regular-weight serif, quieter than the headline ---- */
+.story .lede { font: 400 1.13rem/1.58 var(--serif); color: color-mix(in srgb, var(--ink) 88%, var(--muted)); }
+.story .lede strong { font-weight: 700; color: var(--ink); }
+
+/* ---- read tracking ---- */
+.rundown li.is-read a { color: var(--muted); font-weight: 500; }
+.rundown li.is-read::after { content: " ✓"; color: #2f8f5b; font-weight: 700; }
+.story.is-read .kicker::after { content: "Read ✓"; margin-left: auto; font: 600 11.5px/1 var(--sans); color: #2f8f5b; }
+.count.all-read { color: #2f8f5b; font-weight: 700; }
+.desks a[aria-current] .count.all-read { color: inherit; }
+
 /* ---- bottom of page ---- */
 .keep-reading { margin-top: 44px; }
 .keep-reading ul { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -275,7 +339,7 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .archive .heads { margin: 6px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.5; }
 </style>
 </head>
-<body>
+<body data-edition="{% block edition %}{% endblock %}">
 <a class="skip" href="#main">Skip to stories</a>
 <header class="topbar">
   <button class="icon-btn menu-btn" type="button" aria-label="Sections" aria-controls="sidebar" aria-expanded="false" data-menu>
@@ -324,6 +388,41 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
       document.querySelectorAll(".page-head, .rundown, .story, .divider, .quiz, .keep-reading, .archive li")
         .forEach(function (el) { io.observe(el); });
     }
+    // Read tracking: a story is read once its end has been on screen. Per edition, in localStorage.
+    (function () {
+      var day = body.dataset.edition, key = "morgans:read:" + day, read = {};
+      if (!day) return;
+      try { read = JSON.parse(localStorage.getItem(key)) || {}; } catch (e) {}
+      function paint() {
+        document.querySelectorAll(".story").forEach(function (el) { el.classList.toggle("is-read", !!read[el.id]); });
+        document.querySelectorAll('.rundown a[href^="#"]').forEach(function (a) {
+          a.parentNode.classList.toggle("is-read", !!read[a.getAttribute("href").slice(1)]);
+        });
+        document.querySelectorAll(".count[data-sec]").forEach(function (c) {
+          var total = +c.dataset.total, n = 0;
+          for (var i = 1; i <= total; i++) if (read[c.dataset.sec + "-" + i]) n++;
+          var left = total - n;
+          // Plain total until you've started a section, then "N left", then a tick.
+          c.textContent = n ? (left ? left + " left" : "✓") : total;
+          c.classList.toggle("all-read", !left);
+        });
+      }
+      if ("IntersectionObserver" in window) {
+        var seen = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (!e.isIntersecting) return;
+            var story = e.target.closest(".story");
+            if (!story || read[story.id]) return;
+            read[story.id] = 1;
+            try { localStorage.setItem(key, JSON.stringify(read)); } catch (err) {}
+            seen.unobserve(e.target);
+            paint();
+          });
+        });
+        document.querySelectorAll(".story").forEach(function (s) { if (s.lastElementChild) seen.observe(s.lastElementChild); });
+      }
+      paint();
+    })();
     window.morgansReady = true;
     var btn = document.querySelector("[data-menu]");
     function setNav(open) {

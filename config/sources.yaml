@@ -44,6 +44,8 @@ sources:
       - {url: "https://feeds.npr.org/1017/rss.xml", section: economy}
       - {url: "https://feeds.npr.org/1004/rss.xml", section: world}
       - {url: "https://feeds.npr.org/1019/rss.xml", section: tech}
+      - {url: "https://feeds.npr.org/1007/rss.xml", section: science}
+      - {url: "https://feeds.npr.org/1128/rss.xml", section: health}
 
   - name: The Hill
     bias: Center
@@ -53,6 +55,7 @@ sources:
       - {url: "https://thehill.com/business/feed/", section: business}
       - {url: "https://thehill.com/policy/international/feed/", section: world}
       - {url: "https://thehill.com/policy/technology/feed/", section: tech}
+      - {url: "https://thehill.com/policy/healthcare/feed/", section: health}
 
   - name: BBC News
     bias: Center  # verify
@@ -61,6 +64,8 @@ sources:
       - {url: "https://feeds.bbci.co.uk/news/world/rss.xml", section: world}
       - {url: "https://feeds.bbci.co.uk/news/business/rss.xml", section: business}
       - {url: "https://feeds.bbci.co.uk/news/technology/rss.xml", section: tech}
+      - {url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", section: science}
+      - {url: "https://feeds.bbci.co.uk/news/health/rss.xml", section: health}
 
   - name: Christian Science Monitor
     bias: Center  # verify
@@ -75,6 +80,7 @@ sources:
       - {url: "https://www.cnbc.com/id/100003114/device/rss/rss.html", section: null, top: true}
       - {url: "https://www.cnbc.com/id/10001147/device/rss/rss.html", section: business}
       - {url: "https://www.cnbc.com/id/20910258/device/rss/rss.html", section: economy}
+      - {url: "https://www.cnbc.com/id/10000108/device/rss/rss.html", section: health}
 
   - name: Fox News
     bias: Right
@@ -83,12 +89,15 @@ sources:
       - {url: "https://moxie.foxnews.com/google-publisher/politics.xml", section: politics}
       - {url: "https://moxie.foxnews.com/google-publisher/world.xml", section: world}
       - {url: "https://moxie.foxnews.com/google-publisher/tech.xml", section: tech}
+      - {url: "https://moxie.foxnews.com/google-publisher/health.xml", section: health}
+      # science.xml exists but hasn't updated since mid-2026 (checked Dec 1, 2026)
 
   - name: Washington Examiner
     bias: Lean Right
     feeds:
       - {url: "https://www.washingtonexaminer.com/section/news/feed/", section: null}
       - {url: "https://www.washingtonexaminer.com/section/policy/feed/", section: politics}
+      - {url: "https://www.washingtonexaminer.com/section/policy/healthcare/feed/", section: health}
 
   - name: New York Post
     bias: Lean Right  # verify
@@ -96,9 +105,12 @@ sources:
       - {url: "https://nypost.com/news/feed/", section: null}
       - {url: "https://nypost.com/business/feed/", section: business}
       - {url: "https://nypost.com/tech/feed/", section: tech}
+      - {url: "https://nypost.com/science/feed/", section: science}
+      - {url: "https://nypost.com/health/feed/", section: health}
 
   - name: Washington Times
     bias: Lean Right  # verify
     feeds:
       - {url: "https://www.washingtontimes.com/rss/headlines/news/politics/", section: politics}
       - {url: "https://www.washingtontimes.com/rss/headlines/news/world/", section: world}
+      - {url: "https://www.washingtontimes.com/rss/headlines/culture/health/", section: health}

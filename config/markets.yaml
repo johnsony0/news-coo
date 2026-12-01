@@ -1,0 +1,35 @@
+# Markets box on the home page: each symbol's close and daily change on the
+# edition day (in the exchange's own time zone). Symbols are Yahoo Finance
+# tickers; edit freely. Groups show in this order.
+# Optional per item:
+#   kind: yield     value is a yield in %; change is shown in basis points
+#   prefix / unit   shown around the value, e.g. "$" and "/oz"
+groups:
+  - label: US
+    items:
+      - {symbol: "^GSPC", name: "S&P 500"}
+      - {symbol: "^IXIC", name: "Nasdaq"}
+      - {symbol: "^DJI", name: "Dow"}
+      - {symbol: "^TNX", name: "10Y Treasury", kind: yield}
+      - {symbol: "^TYX", name: "30Y Treasury", kind: yield}
+  - label: World
+    items:
+      - {symbol: "^KS11", name: "KOSPI"}
+      - {symbol: "^N225", name: "Nikkei 225"}
+      - {symbol: "000001.SS", name: "Shanghai"}
+      - {symbol: "^HSI", name: "Hang Seng"}
+      - {symbol: "^STOXX50E", name: "Stoxx 50"}       # Euro Stoxx 50
+  - label: Vanguard
+    items:
+      - {symbol: "VTI", name: "VTI"}     # Total US stock market
+      - {symbol: "VOO", name: "VOO"}     # S&P 500
+      - {symbol: "VXUS", name: "VXUS"}   # Total international stock
+      - {symbol: "VT", name: "VT"}       # Total world stock
+      - {symbol: "BND", name: "BND"}     # Total US bond market
+  - label: Commodities
+    items:
+      - {symbol: "GC=F", name: "Gold", prefix: "$", unit: "/oz"}
+      - {symbol: "BZ=F", name: "Brent crude", prefix: "$", unit: "/bbl"}
+      - {symbol: "CL=F", name: "WTI crude", prefix: "$", unit: "/bbl"}
+      - {symbol: "NG=F", name: "Natural gas", prefix: "$", unit: "/MMBtu"}
+      - {symbol: "HG=F", name: "Copper", prefix: "$", unit: "/lb"}

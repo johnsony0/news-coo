@@ -44,7 +44,8 @@ UA = f"MorgansNewsBriefing/1.0 ({CONTACT}) python-httpx/{httpx.__version__}"
 THUMB_WIDTH = 960
 MIN_WIDTH = 500
 PHOTO_EXT = (".jpg", ".jpeg", ".png", ".webp")
-FREE_HINTS = ("cc0", "cc by", "cc-by", "public domain", "pd", "attribution", "gfdl")
+FREE_HINTS = ("cc0", "cc by", "cc-by", "public domain", "pd", "attribution", "gfdl",
+              "ogl", "open government licence")  # OGL: UK government, attribution required
 
 # Words that start sentences or name roles, not subjects worth a photo.
 STOP = set("""

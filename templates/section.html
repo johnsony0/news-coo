@@ -1,13 +1,15 @@
 {% extends "base.html" %}
 {% set is_top = sec.id == "top" %}
 {% block title %}{{ "Morgans" if is_top else sec.label ~ " · Morgans" }} · {{ ed.date | short_date }}{% endblock %}
+{% block edition %}{{ ed.date }}{% endblock %}
 {% block sidebar %}{{ m.sidebar(ed, day, sec.id, prev) }}{% endblock %}
 {% block body %}
 <header class="page-head">
   <div class="label">{{ ed.date | long_date }}</div>
   <h1>{{ "Good morning." if is_top else sec.label }}</h1>
-  {% if sec.intro %}
-  <p class="intro">{{ sec.intro | bold }}</p>
+  {# Top page: weather and markets in plain words (render.opening), not a news summary. #}
+  {% if is_top and ed.opening %}
+  <p class="intro">{{ ed.opening | bold }}</p>
   {% elif is_top %}
   <p class="intro">Here are the {{ sec.events | length }} stories that got the most coverage yesterday, from outlets left, right and center.</p>
   {% else %}
@@ -18,6 +20,54 @@
     {% if ed.model %} · summaries by Claude{% endif %}
   </div>
 </header>
+
+{% if is_top and ed.weather %}{% set wx = ed.weather %}
+<section class="weather" aria-label="Weather in {{ wx.place }}">
+  <div class="mk-head">
+    <span class="label">Weather</span>
+    <span class="mk-when">{{ wx.place }}</span>
+  </div>
+  <div class="wx-days">
+    {% for d in wx.days %}
+    <div class="wx-day">
+      <span class="wx-icon" aria-hidden="true">{{ d.icon }}</span>
+      <div>
+        <div class="wx-label">{{ d.label }} <span>{{ d.date | short_date }}</span></div>
+        <div class="wx-temp"><b>{{ d.hi }}°</b> / {{ d.lo }}°{{ wx.units }}</div>
+        <div class="wx-sub">{{ d.summary }}{% if d.rain is not none %} · {{ d.rain }}% rain{% endif %} · wind {{ d.wind }} {{ wx.wind_units }}</div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if is_top and ed.markets %}{% set mk = ed.markets %}
+<section class="markets" aria-label="Markets">
+  <div class="mk-head">
+    <span class="label">Markets</span>
+    <span class="mk-when">{% if mk.closed %}Closed · last close shown{% else %}Daily change at the close, {{ mk.date | short_date }}{% endif %}</span>
+  </div>
+  <div class="mk-groups">
+    {% for g in mk.groups %}
+    <div class="mk-group">
+      <div class="mk-label">{{ g.label }}</div>
+      <ul>
+        {% for q in g["items"] %}
+        {% set dir = "up" if q.change > 0 else ("down" if q.change < 0 else "flat") %}
+        <li class="{{ dir }}">
+          <span class="mk-name">{{ q.name }}</span>
+          <span class="mk-chg"><span aria-hidden="true">{{ "▲" if dir == "up" else ("▼" if dir == "down" else "•") }}</span>
+            {% if q.kind == "yield" %}{{ "%+d" | format(q.change_bp) }} bp{% else %}{{ q.change_pct | pct }}{% endif %}</span>
+          <span class="mk-close">{% if q.kind == "yield" %}{{ "%.2f" | format(q.close) }}%{% else %}{{ q.prefix or "" }}{{ q.close | num }}{% if q.unit %}<small>{{ q.unit }}</small>{% endif %}{% endif %}{% if q.date != mk.date %} · {{ q.date | short_date }}{% endif %}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
 
 {{ m.waves() }}
 
@@ -35,23 +85,31 @@
 {% for e in sec.events %}
 <div class="divider">{{ m.bird("bird") }}</div>
 <article class="story" id="{{ e.anchor }}">
-  <div class="kicker">
-    {% if is_top %}<span class="rank">{{ loop.index }}</span>{% endif %}
-    <span class="tag">{{ e.kicker or sec.label }}</span>
-  </div>
-  <h2>{{ e.headline }}</h2>
-  {% if e.image %}{% set im = e.image %}
-  <figure class="photo">
-    <img src="{{ im.src }}" width="{{ im.width }}" height="{{ im.height }}" alt="{{ im.subject }}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-    <figcaption>
-      <a href="{{ im.article }}" rel="noopener noreferrer" target="_blank">{{ im.subject }}</a> (file photo) ·
-      <a href="{{ im.file_page }}" rel="noopener noreferrer" target="_blank">{{ im.author }}</a>,
-      {% if im.license_url %}<a href="{{ im.license_url }}" rel="noopener noreferrer license" target="_blank">{{ im.license }}</a>{% else %}{{ im.license }}{% endif %},
-      via Wikimedia Commons
-    </figcaption>
-  </figure>
+  {% set im = e.image %}
+  {# Story head: kicker, headline and lede, with a small photo beside them. #}
+  <header class="story-head{% if im %} has-photo{% endif %}">
+    {% if im %}<img class="story-img" src="{{ im.src }}" width="{{ im.width }}" height="{{ im.height }}" alt="{{ im.subject }} (file photo)" loading="lazy" decoding="async" referrerpolicy="no-referrer">{% endif %}
+    <div class="story-head-text">
+      <div class="kicker">
+        {% if is_top %}<span class="rank">{{ loop.index }}</span>{% endif %}
+        <span class="tag">{{ e.kicker or sec.label }}</span>
+      </div>
+      <h2>{{ e.headline }}</h2>
+      {% set sp = e.spectrum %}
+      <div class="spectrum" role="img" aria-label="Covered by {{ sp.left }} left-leaning, {{ sp.center }} center and {{ sp.right }} right-leaning outlet{{ 's' if sp.left + sp.center + sp.right != 1 }}">
+        <span class="spec-bar" aria-hidden="true">{% for g in ["left", "center", "right"] %}{% if sp[g] %}<i class="b-{{ g }}" style="flex-grow: {{ sp[g] }}"></i>{% endif %}{% endfor %}</span>
+        <span class="spec-legend" aria-hidden="true">{% for g in ["left", "center", "right"] %}<span class="b-{{ g }}{% if not sp[g] %} zero{% endif %}">{{ sp[g] }} {{ g }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</span>
+      </div>
+      {% if e.lede %}<p class="lede">{{ e.lede | bold }}</p>{% endif %}
+    </div>
+  </header>
+  {% if im %}
+  <p class="photo-credit">Photo:
+    <a href="{{ im.article }}" rel="noopener noreferrer" target="_blank">{{ im.subject }}</a> (file photo) ·
+    <a href="{{ im.file_page }}" rel="noopener noreferrer" target="_blank">{{ im.author }}</a>,
+    {% if im.license_url %}<a href="{{ im.license_url }}" rel="noopener noreferrer license" target="_blank">{{ im.license }}</a>{% else %}{{ im.license }}{% endif %},
+    via Wikimedia Commons</p>
   {% endif %}
-  {% if e.lede %}<p class="lede">{{ e.lede | bold }}</p>{% endif %}
   {% for p in e.body %}<p>{{ p | bold }}</p>{% endfor %}
   {% if e.key_numbers %}
   <div class="numbers">
@@ -114,6 +172,23 @@
     <p class="score-streak"></p>
     <button type="button" class="retry">Try again</button>
   </div>
+</section>
+{% endif %}
+
+{% if is_top and ed.ahead %}
+<div class="divider">{{ m.bird("bird") }}</div>
+<section class="ahead" id="ahead" aria-label="Ahead today">
+  <div class="label">Ahead today</div>
+  <h2>What's coming up</h2>
+  <ol>
+    {% for a in ed.ahead %}
+    <li>
+      <span class="ahead-when">{{ a.when }}</span>
+      <span class="ahead-what">{{ a.what | bold }}{% if a.story %}{% set sid = a.story.rsplit("-", 1)[0] %}
+        <a href="{{ "" if sid == "top" else href(sid, day) }}#{{ a.story }}">Story →</a>{% endif %}</span>
+    </li>
+    {% endfor %}
+  </ol>
 </section>
 {% endif %}
 

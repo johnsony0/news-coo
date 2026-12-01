@@ -87,6 +87,22 @@ jobs:
         env:
           WIKI_CONTACT: ${{ vars.WIKI_CONTACT }}
 
+      # Daily closes for config/markets.yaml (Yahoo Finance chart data, no key).
+      - name: Market closes
+        run: python src/markets.py
+        continue-on-error: true
+
+      # Today's and tomorrow's weather (Open-Meteo, no key). Location comes from
+      # repo variables so it isn't in the public code; defaults to New York.
+      - name: Weather
+        run: python src/weather.py
+        continue-on-error: true
+        env:
+          WEATHER_PLACE: ${{ vars.WEATHER_PLACE }}
+          WEATHER_LAT: ${{ vars.WEATHER_LAT }}
+          WEATHER_LON: ${{ vars.WEATHER_LON }}
+          WEATHER_UNITS: ${{ vars.WEATHER_UNITS }}
+
       - name: Render site
         run: python src/render.py
 

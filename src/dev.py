@@ -33,6 +33,11 @@ P = "[Sample] "
 def make_sample(ed: dict) -> dict:
     """Fill an edition with placeholder text shaped like real AI output."""
     ed = copy.deepcopy(ed)
+    ed["ahead"] = ed.get("ahead") or [
+        {"when": "Tuesday", "what": P + "A scheduled vote or hearing, in one plain sentence.", "story": "top-1"},
+        {"when": "This week", "what": P + "A data release or decision readers should watch for.", "story": "top-2"},
+        {"when": "Dec 10", "what": P + "A deadline mentioned in a section story.", "story": None},
+    ]
     ed["model"] = ed.get("model") or "haiku"
     para = (P + "A conversational paragraph explaining what happened, with "
             "**one key phrase bolded**, who is involved and enough background "
@@ -40,9 +45,6 @@ def make_sample(ed: dict) -> dict:
     for s in ed["sections"]:
         top = s["id"] == "top"
         if top:
-            s["intro"] = s.get("intro") or (
-                P + "A warm two-sentence note previewing the day's biggest stories, "
-                "with **a bolded phrase** or two. It sets the scene before the rundown.")
             s["quiz"] = s.get("quiz") or [
                 {"q": f"{P}Question about story {i}: {e['headline'][:60]}?",
                  "options": ["The right answer", "A plausible wrong answer",
