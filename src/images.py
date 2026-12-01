@@ -34,7 +34,7 @@ from pathlib import Path
 
 import httpx
 
-from common import (EDITIONS, IN_ACTIONS, WHERE_TO_SET, edition_date, env_status,
+from common import (EDITIONS, IN_ACTIONS, edition_date, env_status,
                     load_env, read_json, write_json, warn)
 
 API = "https://en.wikipedia.org/w/api.php"
@@ -271,8 +271,9 @@ def main() -> int:
     if not CONTACT:
         warn("WIKI_CONTACT is empty in this step, so photos were skipped (Wikimedia "
              "requires a contact URL or email in the User-Agent). "
-             + ("In GitHub Actions, add WIKI_CONTACT under " + WHERE_TO_SET
-                + " The workflow reads vars.WIKI_CONTACT, falling back to secrets.WIKI_CONTACT."
+             + ("In GitHub Actions, add WIKI_CONTACT as a repository Variable (not a Secret): "
+                "Settings > Secrets and variables > Actions > Variables tab. Values under "
+                "Settings > Environments > github-pages are NOT visible to the build job."
                 if IN_ACTIONS else "Locally, add WIKI_CONTACT=... to .env in the repo root."),
              "Photos skipped: WIKI_CONTACT missing")
         return 0

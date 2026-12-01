@@ -80,13 +80,13 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
 
       # Openly licensed photos from Wikimedia Commons (no key). WIKI_CONTACT (a URL or
-      # email for Wikimedia's User-Agent policy) is read from repository Variables, or
-      # Secrets as a fallback. Environment-level values (github-pages) don't reach this job.
+      # email for Wikimedia's User-Agent policy) is a repository Variable, not a secret:
+      # it's sent openly to Wikimedia. Environment-level values (github-pages) don't reach this job.
       - name: Find photos
         run: python src/images.py
         continue-on-error: true
         env:
-          WIKI_CONTACT: ${{ vars.WIKI_CONTACT || secrets.WIKI_CONTACT }}
+          WIKI_CONTACT: ${{ vars.WIKI_CONTACT }}
 
       # Daily closes for config/markets.yaml (Yahoo Finance chart data, no key).
       - name: Market closes
