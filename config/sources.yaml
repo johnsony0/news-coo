@@ -1,0 +1,104 @@
+# News sources. Each source has an AllSides bias rating and either RSS feeds
+# or an API. `section` is one of the ids in sections.yaml, or null for
+# general news. `top: true` marks an outlet's top-stories feed (ranking bonus).
+#
+# AllSides ratings change: review a few times a year at
+# https://www.allsides.com/media-bias. Ratings marked "verify" were added
+# when Reuters, AP and WSJ feeds turned out to be dead (Dec 2026).
+#
+# Dropped (checked Dec 1, 2026):
+#   Reuters  - no public RSS (feeds.reuters.com gone, reutersagency 404)
+#   AP       - apnews.com RSS returns 403
+#   WSJ      - feeds.a.dj.com last updated Jan 2025; politics/economy 403
+
+sources:
+  - name: The Guardian
+    bias: Left
+    api: guardian
+    # Guardian sectionId -> our section
+    section_map:
+      us-news: null
+      world: world
+      business: business
+      technology: tech
+
+  - name: New York Times
+    bias: Lean Left
+    api: nyt
+    # Times Newswire section/subsection -> our section (subsection wins)
+    section_map:
+      Politics: politics
+      Economy: economy
+      World: world
+      Business: business
+      Business Day: business
+      Technology: tech
+      U.S.: null
+
+  - name: NPR
+    bias: Lean Left
+    feeds:
+      - {url: "https://feeds.npr.org/1001/rss.xml", section: null, top: true}
+      - {url: "https://feeds.npr.org/1014/rss.xml", section: politics}
+      - {url: "https://feeds.npr.org/1006/rss.xml", section: business}
+      - {url: "https://feeds.npr.org/1017/rss.xml", section: economy}
+      - {url: "https://feeds.npr.org/1004/rss.xml", section: world}
+      - {url: "https://feeds.npr.org/1019/rss.xml", section: tech}
+
+  - name: The Hill
+    bias: Center
+    feeds:
+      - {url: "https://thehill.com/news/feed/", section: null, top: true}
+      - {url: "https://thehill.com/homenews/feed/", section: politics}
+      - {url: "https://thehill.com/business/feed/", section: business}
+      - {url: "https://thehill.com/policy/international/feed/", section: world}
+      - {url: "https://thehill.com/policy/technology/feed/", section: tech}
+
+  - name: BBC News
+    bias: Center  # verify
+    feeds:
+      - {url: "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml", section: null, top: true}
+      - {url: "https://feeds.bbci.co.uk/news/world/rss.xml", section: world}
+      - {url: "https://feeds.bbci.co.uk/news/business/rss.xml", section: business}
+      - {url: "https://feeds.bbci.co.uk/news/technology/rss.xml", section: tech}
+
+  - name: Christian Science Monitor
+    bias: Center  # verify
+    feeds:
+      - {url: "https://rss.csmonitor.com/feeds/usa", section: null}
+      - {url: "https://rss.csmonitor.com/feeds/politics", section: politics}
+      - {url: "https://rss.csmonitor.com/feeds/world", section: world}
+
+  - name: CNBC
+    bias: Lean Left  # verify
+    feeds:
+      - {url: "https://www.cnbc.com/id/100003114/device/rss/rss.html", section: null, top: true}
+      - {url: "https://www.cnbc.com/id/10001147/device/rss/rss.html", section: business}
+      - {url: "https://www.cnbc.com/id/20910258/device/rss/rss.html", section: economy}
+
+  - name: Fox News
+    bias: Right
+    feeds:
+      - {url: "https://moxie.foxnews.com/google-publisher/latest.xml", section: null, top: true}
+      - {url: "https://moxie.foxnews.com/google-publisher/politics.xml", section: politics}
+      - {url: "https://moxie.foxnews.com/google-publisher/world.xml", section: world}
+      - {url: "https://moxie.foxnews.com/google-publisher/tech.xml", section: tech}
+
+  - name: Washington Examiner
+    bias: Lean Right
+    feeds:
+      - {url: "https://www.washingtonexaminer.com/section/news/feed/", section: null}
+      - {url: "https://www.washingtonexaminer.com/section/policy/feed/", section: politics}
+
+  - name: New York Post
+    bias: Lean Right  # verify
+    feeds:
+      - {url: "https://nypost.com/news/feed/", section: null}
+      - {url: "https://nypost.com/business/feed/", section: business}
+      - {url: "https://nypost.com/tech/feed/", section: tech}
+
+  - name: Washington Times
+    bias: Lean Right  # verify
+    feeds:
+      - {url: "https://www.washingtontimes.com/rss/headlines/news/politics/", section: politics}
+      - {url: "https://www.washingtontimes.com/rss/headlines/news/world/", section: world}

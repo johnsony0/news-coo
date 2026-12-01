@@ -1,0 +1,108 @@
+name: build
+
+# Nightly: final fetch -> cluster -> summarize -> render -> commit edition -> deploy.
+# 05:15 UTC = 12:15 AM EST / 1:15 AM EDT. The scripts compute "yesterday" in
+# America/New_York, so the edition is always for the right day.
+on:
+  schedule:
+    - cron: "15 5 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Edition date YYYY-MM-DD (default: yesterday, New York time)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: morgans-pipeline
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      EDITION_DATE: ${{ inputs.date }}
+      FASTEMBED_CACHE_PATH: ${{ github.workspace }}/.cache/fastembed
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Restore raw items
+        uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}
+          restore-keys: raw-
+
+      - name: Final fetch (catches the last hours of day D)
+        run: python src/fetch.py
+        continue-on-error: true  # cached items from earlier fetches are still usable
+        env:
+          GUARDIAN_API_KEY: ${{ secrets.GUARDIAN_API_KEY }}
+          NYT_API_KEY: ${{ secrets.NYT_API_KEY }}
+
+      - name: Save raw items
+        uses: actions/cache/save@v4
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Cache embedding model
+        uses: actions/cache@v4
+        with:
+          path: .cache/fastembed
+          key: fastembed-all-MiniLM-L6-v2
+
+      - name: Group, rank and enrich
+        run: python src/cluster.py
+        env:
+          GUARDIAN_API_KEY: ${{ secrets.GUARDIAN_API_KEY }}
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      # The only step that sees the Claude token. Never set ANTHROPIC_API_KEY here.
+      - name: Summarize
+        run: python src/summarize.py
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+
+      - name: Render site
+        run: python src/render.py
+
+      - name: Commit edition
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/editions
+          if git diff --cached --quiet; then
+            echo "No edition changes."
+          else
+            git commit -m "Edition $(git diff --cached --name-only | xargs -n1 basename | sed 's/\.json$//' | tr '\n' ' ')"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

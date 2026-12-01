@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{% block title %}Morgans{% endblock %}</title>
+<style>
+:root {
+  --bg: #faf8f4; --surface: #ffffff; --ink: #1d1b18; --muted: #6b665e;
+  --line: #e4dfd6; --accent: #8a3b12; --chip: #f1ece3;
+  --left: #2f5d9e; --center: #6b665e; --right: #a33a2e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161513; --surface: #1f1d1a; --ink: #ece8e1; --muted: #a39d93;
+    --line: #34312c; --accent: #e08a5a; --chip: #2a2723;
+    --left: #7fa7e0; --center: #a39d93; --right: #e58a7e;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.55 Georgia, "Iowan Old Style", "Times New Roman", serif;
+  padding: 0 16px;
+}
+.wrap { max-width: 42rem; margin: 0 auto; padding-block: 28px 64px; }
+a { color: inherit; }
+header.mast { border-bottom: 3px double var(--line); padding-bottom: 14px; margin-bottom: 8px; }
+.brand { font: 700 13px/1 system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); text-decoration: none; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 8px 0 4px; font-weight: 700; }
+.meta, .small { font: 13px/1.5 system-ui, sans-serif; color: var(--muted); }
+nav.sections {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 2; background: var(--bg);
+  display: flex; gap: 6px; overflow-x: auto; padding: 10px 0; margin-bottom: 8px;
+  border-bottom: 1px solid var(--line); scrollbar-width: none;
+}
+nav.sections a {
+  font: 600 13px/1 system-ui, sans-serif; white-space: nowrap; text-decoration: none;
+  background: var(--chip); padding: 7px 11px; border-radius: 999px;
+}
+section.sec { scroll-margin-top: 56px; margin-top: 28px; }
+h2 { font: 700 13px/1 system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 12px; }
+.overview { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px 12px 34px; margin: 0 0 16px; }
+.overview li { margin: 4px 0; }
+article { border-top: 1px solid var(--line); padding: 16px 0; }
+article h3 { font-size: 1.2rem; line-height: 1.3; margin: 0 0 6px; }
+article p { margin: 6px 0; }
+.label { font: 700 11px/1 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 6px; }
+.nums { margin: 6px 0; padding-left: 20px; }
+.framing { border-left: 3px solid var(--accent); padding: 4px 0 4px 12px; margin: 10px 0; font-style: italic; }
+details { margin-top: 8px; font: 14px/1.5 system-ui, sans-serif; }
+summary { cursor: pointer; color: var(--muted); }
+details ul { list-style: none; padding: 0; margin: 6px 0 0; }
+details li { margin: 6px 0; }
+.bias { font: 600 11px/1 system-ui, sans-serif; padding: 2px 6px; border-radius: 4px; border: 1px solid currentColor; margin-left: 4px; white-space: nowrap; }
+.b-left { color: var(--left); } .b-center { color: var(--center); } .b-right { color: var(--right); }
+.noai { font: 12px/1 system-ui, sans-serif; color: var(--muted); }
+footer.pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 36px; padding-top: 14px; border-top: 3px double var(--line); font: 14px/1.4 system-ui, sans-serif; }
+ul.archive { list-style: none; padding: 0; }
+ul.archive li { border-top: 1px solid var(--line); padding: 12px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+{% block body %}{% endblock %}
+</div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# Section order and labels on the site. "top" is filled with the day's
+# highest-ranked events from any section; the rest are filled by section.
+sections:
+  - {id: top, label: Top stories}
+  - {id: politics, label: Politics}
+  - {id: business, label: Business}
+  - {id: economy, label: Economy}
+  - {id: world, label: World}
+  - {id: tech, label: Tech}
+
+top_stories: 5        # events in "Top stories"
+per_section: 6        # events in each other section
+
+# Cosine distance thresholds for agglomerative clustering (average linkage).
+# story: same story from different outlets. event: same event, any angle.
+thresholds:
+  story: 0.25
+  event: 0.45
+
+enrich_words: 1500    # max words of full text attached to one event
