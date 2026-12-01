@@ -13,10 +13,8 @@ on:
         required: false
         default: ""
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+# Each job gets only what it needs (see the jobs below).
+permissions: {}
 
 concurrency:
   group: morgans-pipeline
@@ -26,9 +24,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: write   # commit the edition back to data/editions/
     env:
       EDITION_DATE: ${{ inputs.date }}
       FASTEMBED_CACHE_PATH: ${{ github.workspace }}/.cache/fastembed
@@ -98,11 +95,24 @@ jobs:
             git push
           fi
 
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
+  # Deploy in its own job, as GitHub's Pages examples do: the site artifact is
+  # fully uploaded before deploy-pages looks it up (avoids "No artifacts named
+  # github-pages were found").
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
