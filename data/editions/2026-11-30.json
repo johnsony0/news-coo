@@ -1,14 +1,17 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-12-01T21:10:18+00:00",
+ "generated_at": "2026-12-01T22:01:22+00:00",
  "model": null,
  "item_count": 83,
  "event_count": 59,
+ "usage": null,
  "sections": [
   {
    "id": "top",
    "label": "Top stories",
+   "intro": null,
    "overview": null,
+   "quiz": [],
    "events": [
     {
      "score": 5,
@@ -45,8 +48,12 @@
        "bias": "Center"
       }
      ],
+     "kicker": null,
      "headline": "WHAT DO YOU THINK? Spain ousts socialist PM in key election",
-     "what_happened": "Voters in Spain ousted socialist Prime Minister Pedro Sánchez as conservatives gained a parliamentary majority. Give us your thoughts on the results and its impact on Europe.",
+     "lede": null,
+     "body": [
+      "Voters in Spain ousted socialist Prime Minister Pedro Sánchez as conservatives gained a parliamentary majority. Give us your thoughts on the results and its impact on Europe."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -93,8 +100,12 @@
        "bias": "Center"
       }
      ],
+     "kicker": null,
      "headline": "Nvidia’s new compliance chief to report directly to Jensen Huang, fueling governance concerns",
-     "what_happened": "Nvidia’s new compliance chief – intended to police the type of behavior that led to CEO Jensen Huang’s whiplash ouster and reinstatement earlier this month – will report directly to Huang himself and the company's board.",
+     "lede": null,
+     "body": [
+      "Nvidia’s new compliance chief – intended to police the type of behavior that led to CEO Jensen Huang’s whiplash ouster and reinstatement earlier this month – will report directly to Huang himself and the company's board."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -146,8 +157,12 @@
        "bias": "Center"
       }
      ],
+     "kicker": null,
      "headline": "Spain's far right eyeing role in power for first time in 51 years",
-     "what_happened": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+     "lede": null,
+     "body": [
+      "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -180,8 +195,12 @@
        "bias": "Lean Left"
       }
      ],
+     "kicker": null,
      "headline": "Ousted Warner Bros. film chiefs Mike De Luca and Pam Abdy head to Netflix; duo championed hits like ‘Sinners’ and ‘Barbie’",
-     "what_happened": "The duo -- who championed hits like \"Sinners,\" \"Dune\" and \"Barbie\" at their previous gig -- will report to Netflix's new chief content officer Peter Rice.",
+     "lede": null,
+     "body": [
+      "The duo -- who championed hits like \"Sinners,\" \"Dune\" and \"Barbie\" at their previous gig -- will report to Netflix's new chief content officer Peter Rice."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -213,8 +232,12 @@
        "bias": "Lean Left"
       }
      ],
+     "kicker": null,
      "headline": "Anthropic to make announcement about AI and the future of internet security — after days of panicked rumors",
-     "what_happened": "AI firm Anthropic is set to announce a potential vulnerability in post-quantum encryption.",
+     "lede": null,
+     "body": [
+      "AI firm Anthropic is set to announce a potential vulnerability in post-quantum encryption."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -230,7 +253,9 @@
   {
    "id": "politics",
    "label": "Politics",
+   "intro": null,
    "overview": null,
+   "quiz": [],
    "events": [
     {
      "score": 1,
@@ -246,8 +271,12 @@
        "bias": "Right"
       }
      ],
+     "kicker": null,
      "headline": "RFK Jr names new acting FDA chief and picks oncologist to lead drug division in push for MAHA agenda",
-     "what_happened": "Health and Human Services Secretary Robert F. Kennedy Jr. is shaking up FDA leadership again as Dr. Sara Brenner returns and Kyle Diamantas exits.",
+     "lede": null,
+     "body": [
+      "Health and Human Services Secretary Robert F. Kennedy Jr. is shaking up FDA leadership again as Dr. Sara Brenner returns and Kyle Diamantas exits."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -271,8 +300,12 @@
        "bias": "Right"
       }
      ],
+     "kicker": null,
      "headline": "One of America's oldest sports faces major shake-up as landmark bill heads to Trump's desk",
-     "what_happened": "Rep. Brian Jack's Muhammad Ali American Boxing Revival Act creates fighter pay floors, health insurance minimums and a new path for boxing organizations.",
+     "lede": null,
+     "body": [
+      "Rep. Brian Jack's Muhammad Ali American Boxing Revival Act creates fighter pay floors, health insurance minimums and a new path for boxing organizations."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -287,7 +320,9 @@
   {
    "id": "business",
    "label": "Business",
+   "intro": null,
    "overview": null,
+   "quiz": [],
    "events": [
     {
      "score": 2,
@@ -310,8 +345,12 @@
        "bias": "Center"
       }
      ],
+     "kicker": null,
      "headline": "Forbes’ new ‘Hall of Shame’ highlights biz people who went from being hailed to getting jailed",
-     "what_happened": "Forbes is embracing years of mockery over the uncanny knack some of the most high-profile men and women it's selected for its \"30 Under 30\" lists have for ending up in the clink.",
+     "lede": null,
+     "body": [
+      "Forbes is embracing years of mockery over the uncanny knack some of the most high-profile men and women it's selected for its \"30 Under 30\" lists have for ending up in the clink."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -342,8 +381,12 @@
        "bias": "Center"
       }
      ],
+     "kicker": null,
      "headline": "DWP cyber attack likely carried out using AI, says Burnham",
-     "what_happened": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+     "lede": null,
+     "body": [
+      "Online pensions and benefits systems are still offline following an attack which began on Thursday."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -373,8 +416,12 @@
        "bias": "Center"
       }
      ],
+     "kicker": null,
      "headline": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-     "what_happened": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+     "lede": null,
+     "body": [
+      "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -398,8 +445,12 @@
        "bias": "Center"
       }
      ],
+     "kicker": null,
      "headline": "US issues rare warning over risks of doing business in China",
-     "what_happened": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+     "lede": null,
+     "body": [
+      "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -423,8 +474,12 @@
        "bias": "Lean Right"
       }
      ],
+     "kicker": null,
      "headline": "Iconic California Popeyes closes down after 40-year run",
-     "what_happened": "A local legend has fallen.",
+     "lede": null,
+     "body": [
+      "A local legend has fallen."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -448,8 +503,12 @@
        "bias": "Lean Right"
       }
      ],
+     "kicker": null,
      "headline": "Carl Icahn’s battered firm hands bosses Black Friday raises days after his fortune sinks to $1.7B",
-     "what_happened": ": Base pay for Icahn Enterprises’ top two executives jumps 75% combined to $8.75 million — weeks after the company’s debt warnin",
+     "lede": null,
+     "body": [
+      ": Base pay for Icahn Enterprises’ top two executives jumps 75% combined to $8.75 million — weeks after the company’s debt warnin"
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -464,7 +523,9 @@
   {
    "id": "economy",
    "label": "Economy",
+   "intro": null,
    "overview": null,
+   "quiz": [],
    "events": [
     {
      "score": 2,
@@ -487,8 +548,12 @@
        "bias": "Lean Left"
       }
      ],
+     "kicker": null,
      "headline": "Black Friday sales up despite affordability concerns",
-     "what_happened": "Sales on Black Friday and Cyber Monday are up this holiday weekend despite concerns over the rising cost of living and affordability. Mastercard’s SpendingPulse reported that in-store traffic picked up on Friday as shoppers worked around stormier weather in parts of the country. In-store spending rose 3.8 percent this year, the highest since 2022. Apparel...",
+     "lede": null,
+     "body": [
+      "Sales on Black Friday and Cyber Monday are up this holiday weekend despite concerns over the rising cost of living and affordability. Mastercard’s SpendingPulse reported that in-store traffic picked up on Friday as shoppers worked around stormier weather in parts of the country. In-store spending rose 3.8 percent this year, the highest since 2022. Apparel..."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -513,8 +578,12 @@
        "bias": "Lean Left"
       }
      ],
+     "kicker": null,
      "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
-     "what_happened": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+     "lede": null,
+     "body": [
+      "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -538,8 +607,12 @@
        "bias": "Lean Left"
       }
      ],
+     "kicker": null,
      "headline": "Holiday season spending expected to break records",
-     "what_happened": "Thanksgiving weekend shopping data shows that the holiday season is on track to break spending records.",
+     "lede": null,
+     "body": [
+      "Thanksgiving weekend shopping data shows that the holiday season is on track to break spending records."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -563,8 +636,12 @@
        "bias": "Lean Left"
       }
      ],
+     "kicker": null,
      "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-     "what_happened": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+     "lede": null,
+     "body": [
+      "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -579,7 +656,9 @@
   {
    "id": "world",
    "label": "World",
+   "intro": null,
    "overview": null,
+   "quiz": [],
    "events": [
     {
      "score": 2,
@@ -608,8 +687,12 @@
        "bias": "Lean Left"
       }
      ],
+     "kicker": null,
      "headline": "Will Kim Jong Un's visit to China set up Trump meeting?",
-     "what_happened": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+     "lede": null,
+     "body": [
+      "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -641,8 +724,12 @@
        "bias": "Center"
       }
      ],
+     "kicker": null,
      "headline": "Under US pressure, Israel approves multinational forces for Gaza",
-     "what_happened": "After months of delay, Israel’s government has agreed to allow international security forces into the Gaza Strip.",
+     "lede": null,
+     "body": [
+      "After months of delay, Israel’s government has agreed to allow international security forces into the Gaza Strip."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -674,8 +761,12 @@
        "bias": "Lean Left"
       }
      ],
+     "kicker": null,
      "headline": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
-     "what_happened": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
+     "lede": null,
+     "body": [
+      "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -707,8 +798,12 @@
        "bias": "Right"
       }
      ],
+     "kicker": null,
      "headline": "US military aircraft destroys Revolutionary Guard sea drone attempting to lay mines in Strait of Hormuz",
-     "what_happened": "A U.S. military aircraft destroyed a Revolutionary Guard sea drone that attempted to lay sea mines in the Strait of Hormuz, the U.S. Central Command (Centcom), which oversees U.S. forces in the Middle East, announced late Sunday. U.S. forces spotted the surface vessel and the unidentified aircraft fired a precision munition before any sea mines...",
+     "lede": null,
+     "body": [
+      "A U.S. military aircraft destroyed a Revolutionary Guard sea drone that attempted to lay sea mines in the Strait of Hormuz, the U.S. Central Command (Centcom), which oversees U.S. forces in the Middle East, announced late Sunday. U.S. forces spotted the surface vessel and the unidentified aircraft fired a precision munition before any sea mines..."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -740,8 +835,12 @@
        "bias": "Lean Right"
       }
      ],
+     "kicker": null,
      "headline": "House Democrat: Musk must answer for reported Iranian Starlink exploitation",
-     "what_happened": "Rep. Jim Himes (D-Conn.) said Sunday that SpaceX CEO Elon Musk must answer for a report alleging Iran exploited Starlink. The Washington Post reported Saturday that Iran used Starlink during its retaliatory campaign against U.S. forces following the joint U.S.-Israeli strikes in late February, citing four people familiar with Iranian military operations. When asked about...",
+     "lede": null,
+     "body": [
+      "Rep. Jim Himes (D-Conn.) said Sunday that SpaceX CEO Elon Musk must answer for a report alleging Iran exploited Starlink. The Washington Post reported Saturday that Iran used Starlink during its retaliatory campaign against U.S. forces following the joint U.S.-Israeli strikes in late February, citing four people familiar with Iranian military operations. When asked about..."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -766,8 +865,12 @@
        "bias": "Right"
       }
      ],
+     "kicker": null,
      "headline": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
-     "what_happened": "German police arrested a 22-year-old Jordanian student over online posts, temporarily shutting the Trier Christmas market before it reopened at 6 p.m.",
+     "lede": null,
+     "body": [
+      "German police arrested a 22-year-old Jordanian student over online posts, temporarily shutting the Trier Christmas market before it reopened at 6 p.m."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -782,7 +885,9 @@
   {
    "id": "tech",
    "label": "Tech",
+   "intro": null,
    "overview": null,
+   "quiz": [],
    "events": [
     {
      "score": 2,
@@ -811,8 +916,12 @@
        "bias": "Center"
       }
      ],
+     "kicker": null,
      "headline": "Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself",
-     "what_happened": "Anthropic will adopt a 14-day waiting period before deploying any new frontier models to improve the capabilities of future AI models, Amodei said.",
+     "lede": null,
+     "body": [
+      "Anthropic will adopt a 14-day waiting period before deploying any new frontier models to improve the capabilities of future AI models, Amodei said."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -837,8 +946,12 @@
        "bias": "Lean Right"
       }
      ],
+     "kicker": null,
      "headline": "Nintendo Switch 2 is finally on sale — but bundles, games and more Cyber Monday deals end soon",
-     "what_happened": "Last chance to shop consoles on sale.",
+     "lede": null,
+     "body": [
+      "Last chance to shop consoles on sale."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -862,8 +975,12 @@
        "bias": "Center"
       }
      ],
+     "kicker": null,
      "headline": "Jeffries accuses GOP of trying to 'bury' truth about Huang spy scandal",
-     "what_happened": "House Minority Leader Hakeem Jeffries (D-N.Y.) on Monday accused House Republicans of obstructing the investigation into Nvidia CEO Jensen Huang and his ties to a suspected Chinese spy. Jeffries said the Republicans’ decision to interview Huang this week behind closed doors suggests they want to protect the billionaire tech titan — and close ally of...",
+     "lede": null,
+     "body": [
+      "House Minority Leader Hakeem Jeffries (D-N.Y.) on Monday accused House Republicans of obstructing the investigation into Nvidia CEO Jensen Huang and his ties to a suspected Chinese spy. Jeffries said the Republicans’ decision to interview Huang this week behind closed doors suggests they want to protect the billionaire tech titan — and close ally of..."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -887,8 +1004,12 @@
        "bias": "Right"
       }
      ],
+     "kicker": null,
      "headline": "Hackers steal credit card numbers and CVV codes in major breach",
-     "what_happened": "Cleverbridge says hackers copied card numbers, expiration dates and CVV codes in a data breach, and it offers credit monitoring to affected cardholders.",
+     "lede": null,
+     "body": [
+      "Cleverbridge says hackers copied card numbers, expiration dates and CVV codes in a data breach, and it offers credit monitoring to affected cardholders."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -912,8 +1033,12 @@
        "bias": "Lean Right"
       }
      ],
+     "kicker": null,
      "headline": "Highly-eligible man secretly records dates for ‘AI wingmen’ — but the relationship he found wasn’t the one he hoped",
-     "what_happened": "It offers artificial and emotional intelligence.",
+     "lede": null,
+     "body": [
+      "It offers artificial and emotional intelligence."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
@@ -937,8 +1062,12 @@
        "bias": "Right"
       }
      ],
+     "kicker": null,
      "headline": "AI can spot hidden changes in the way you walk",
-     "what_happened": "Theia3D uses markerless motion capture to study how walking changes with age, tracking joint movement in older adults wearing everyday clothes.",
+     "lede": null,
+     "body": [
+      "Theia3D uses markerless motion capture to study how walking changes with age, tracking joint movement in older adults wearing everyday clothes."
+     ],
      "key_numbers": [],
      "why_it_matters": null,
      "what_next": null,
