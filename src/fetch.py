@@ -23,6 +23,11 @@ RAW_KEEP_DAYS = 3      # today, D, and one spare
 MAX_AGE = timedelta(days=2)
 BLURB_CHARS = 600
 
+# Query params that only track where a click came from. WSJ's `mod` and BBC's
+# `at_*` differ per feed, so without this one article is stored once per feed.
+TRACKING_PREFIXES = ("utm_", "cmpid", "taid", "syn-", "at_")
+TRACKING_KEYS = {"mod", "icid"}
+
 TAG_RE = re.compile(r"<[^>]+>")
 WS_RE = re.compile(r"\s+")
 
@@ -37,7 +42,8 @@ def clean(text: str | None, limit: int = BLURB_CHARS) -> str:
 def norm_url(url: str) -> str:
     """Drop fragments and tracking params so the same article dedupes."""
     p = urlsplit(url.strip())
-    q = [(k, v) for k, v in parse_qsl(p.query) if not k.lower().startswith(("utm_", "cmpid", "taid", "syn-"))]
+    q = [(k, v) for k, v in parse_qsl(p.query)
+         if not k.lower().startswith(TRACKING_PREFIXES) and k.lower() not in TRACKING_KEYS]
     return urlunsplit((p.scheme, p.netloc.lower(), p.path, urlencode(q), ""))
 
 

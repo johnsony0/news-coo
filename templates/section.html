@@ -155,16 +155,25 @@
   </div>
   <ol class="qs">
     {% for q in sec.quiz %}
-    <li class="q" data-answer="{{ q.answer }}">
-      <p class="q-text">{{ q.q }}</p>
+    <li class="q" data-answer="{{ q.answer }}" aria-label="Question {{ loop.index }} of {{ sec.quiz | length }}">
+      <p class="q-text"><span class="q-num">{{ loop.index }}.</span> {{ q.q }}</p>
       <div class="opts" role="group" aria-label="Answers">
         {% for o in q.options %}<button type="button" class="opt" data-i="{{ loop.index0 }}">{{ o }}</button>{% endfor %}
       </div>
       <p class="q-why" hidden aria-live="polite"><strong class="verdict"></strong> {{ q.why or "" }}
         {% if q.story %}<a href="#top-{{ q.story }}">Back to the story ↑</a>{% endif %}</p>
+      <button type="button" class="q-next" hidden>Next question →</button>
     </li>
     {% endfor %}
   </ol>
+  {# One question at a time: arrows and dots step through them (script in base.html). #}
+  <nav class="quiz-nav" aria-label="Quiz questions">
+    <button type="button" class="qnav prev" aria-label="Previous question">←</button>
+    <div class="q-dots">
+      {% for q in sec.quiz %}<button type="button" class="q-dot" aria-label="Question {{ loop.index }}">{{ loop.index }}</button>{% endfor %}
+    </div>
+    <button type="button" class="qnav next" aria-label="Next question">→</button>
+  </nav>
   <div class="quiz-score" hidden aria-live="polite">
     {{ m.bird("bird score-bird") }}
     <div class="score-num"></div>

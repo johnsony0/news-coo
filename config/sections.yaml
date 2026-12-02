@@ -18,4 +18,12 @@ per_section: 4        # events in each other section (add `max: N` to a section 
 thresholds:
   story: 0.25
   event: 0.50   # was 0.45; 0.50 merges e.g. two Spain-election groups (checked on Nov 29-Dec 1, 2026)
+  # Cosine *similarity* between two events' centroids at or above which the
+  # lower-ranked one is skipped as a repeat. Same-news pairs measured 0.73-0.75,
+  # distinct top stories at most 0.46 (Nov 30-Dec 1, 2026).
+  duplicate: 0.60
+  # An event from general feeds only (no section) joins the section whose
+  # articles it most resembles, if at least this similar. News scored 0.40+,
+  # sport/celebrity/local crime 0.35 or less (Nov 30-Dec 1, 2026).
+  section_guess: 0.40
 

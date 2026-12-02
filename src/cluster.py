@@ -6,6 +6,7 @@ summarize.py. No AI here; embeddings run locally via fastembed (ONNX).
 from __future__ import annotations
 
 import os
+import re
 import sys
 from collections import Counter
 from datetime import datetime
@@ -17,6 +18,15 @@ from common import (LEFT, RIGHT, ROOT, WORK, edition_date, load_env,
                     load_yaml, ny_date, raw_path, read_jsonl, write_json)
 
 MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+
+# Opinion columns and editorials, not news: NYT/WSJ /opinion/, Guardian
+# /commentisfree/, and titles like "Opinion | ...".
+OPINION_URL_RE = re.compile(r"/(opinion|opinions|commentisfree)/")
+OPINION_TITLE_RE = re.compile(r"^\s*opinion\s*[|:]", re.I)
+
+
+def is_opinion(it: dict) -> bool:
+    return bool(OPINION_URL_RE.search(it["url"]) or OPINION_TITLE_RE.match(it["title"]))
 
 
 def embed(texts: list[str]) -> np.ndarray:
@@ -55,7 +65,9 @@ def build_events(items: list[dict], vecs: np.ndarray, cfg: dict) -> list[dict]:
         is_top = any(m["top"] for m in members)
         sections = Counter(m["section"] for m in members if m["section"])
         score = len(outlets) + (1 if is_top else 0) + (1 if both_sides else 0)
+        centroid = vecs[idx].mean(axis=0)
         events.append({
+            "_vec": centroid / max(float(np.linalg.norm(centroid)), 1e-9),
             "score": score,
             "outlets": outlets,
             "both_sides": both_sides,
@@ -70,22 +82,58 @@ def build_events(items: list[dict], vecs: np.ndarray, cfg: dict) -> list[dict]:
     return events
 
 
+def assign_sections(events: list[dict], items: list[dict], vecs: np.ndarray,
+                    min_sim: float) -> None:
+    """Give events built only from general/top-stories feeds (no section) the
+    section whose articles they most resemble, so they aren't dropped."""
+    labelled: dict[str, list[int]] = {}
+    for i, it in enumerate(items):
+        if it["section"]:
+            labelled.setdefault(it["section"], []).append(i)
+    if not labelled:
+        return
+    names = list(labelled)
+    cents = np.array([vecs[labelled[n]].mean(axis=0) for n in names])
+    cents /= np.linalg.norm(cents, axis=1, keepdims=True).clip(min=1e-9)
+    for ev in events:
+        if ev["section"] is None:
+            sims = cents @ ev["_vec"]
+            best = int(np.argmax(sims))
+            # Below this the event isn't really about any section (sport,
+            # celebrity, local crime): leave it out, as before.
+            if sims[best] >= min_sim:
+                ev["section"] = names[best]
+                ev["section_guessed"] = True
+
+
 def select(events: list[dict], cfg: dict) -> dict[str, list[dict]]:
     picked: dict[str, list[dict]] = {s["id"]: [] for s in cfg["sections"]}
+    chosen: list[np.ndarray] = []
+    dup = cfg["thresholds"]["duplicate"]
+
+    def is_dup(ev: dict) -> bool:
+        # Two events about the same news (e.g. "Spain votes" and "Spain's far
+        # right eyes power") that clustering kept apart: keep only the first.
+        return any(float(c @ ev["_vec"]) >= dup for c in chosen)
+
     used = set()
     for i, ev in enumerate(events):
         if len(picked["top"]) >= cfg["top_stories"]:
             break
-        if ev["score"] >= 2:  # top stories need more than one outlet
+        if ev["score"] < 2:  # top stories need more than one outlet
+            continue
+        used.add(i)
+        if not is_dup(ev):
             picked["top"].append(ev)
-            used.add(i)
+            chosen.append(ev["_vec"])
     limits = {s["id"]: s.get("max", cfg["per_section"]) for s in cfg["sections"]}
     for i, ev in enumerate(events):
         sec = ev["section"]
-        if i in used or sec not in picked or sec == "top":
+        if i in used or sec not in picked or sec == "top" or len(picked[sec]) >= limits[sec]:
             continue
-        if len(picked[sec]) < limits[sec]:
+        if not is_dup(ev):
             picked[sec].append(ev)
+            chosen.append(ev["_vec"])
     return picked
 
 
@@ -95,7 +143,8 @@ def main() -> int:
     d = edition_date()
     # An item for day D can sit in D's file; filter strictly by NY date anyway.
     items = [it for it in read_jsonl(raw_path(d))
-             if ny_date(datetime.fromisoformat(it["published"])) == d]
+             if ny_date(datetime.fromisoformat(it["published"])) == d
+             and not is_opinion(it)]
     print(f"Day {d}: {len(items)} items")
     if not items:
         print("No items for this day.", file=sys.stderr)
@@ -103,7 +152,11 @@ def main() -> int:
 
     vecs = embed([f"{it['title']}. {it['blurb']}" for it in items])
     events = build_events(items, vecs, cfg)
+    assign_sections(events, items, vecs, cfg["thresholds"]["section_guess"])
     picked = select(events, cfg)
+    for evs in picked.values():
+        for ev in evs:
+            del ev["_vec"]
 
     for sec, evs in picked.items():
         print(f"  {sec}: {len(evs)} events")

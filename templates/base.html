@@ -200,10 +200,33 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .quiz-head p { margin: 0; color: var(--muted); font-size: 15px; }
 .quiz-head .label { color: var(--accent); }
 .quiz-bird { flex: none; width: 54px; height: 22px; margin-top: 6px; color: var(--accent); }
-.qs { list-style: none; counter-reset: q; margin: 18px 0 0; padding: 0; display: grid; gap: 22px; }
-.q { counter-increment: q; padding-top: 18px; border-top: 1px solid var(--line); }
+.qs { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 22px; }
+.q { padding-top: 18px; border-top: 1px solid var(--line); }
 .q-text { margin: 0 0 10px; font-weight: 650; line-height: 1.45; }
-.q-text::before { content: counter(q) ". "; color: var(--accent); }
+.q-num { color: var(--accent); }
+/* Paged: one question at a time (class added by the script). */
+.paged .q:not(.current) { display: none; }
+.q-next {
+  margin-top: 14px; font: 600 15px/1 var(--sans); color: var(--accent-ink); background: var(--accent);
+  border: 0; border-radius: 999px; padding: 11px 18px; cursor: pointer;
+}
+.quiz-nav { display: none; align-items: center; justify-content: space-between; gap: 10px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+.paged .quiz-nav { display: flex; }
+.qnav {
+  flex: none; width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+  font: 600 18px/1 var(--sans); color: var(--accent); background: var(--bg); border: 1.5px solid var(--line);
+}
+.qnav:hover:not(:disabled) { border-color: var(--accent); }
+.qnav:disabled { opacity: .35; cursor: default; }
+.q-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.q-dot {
+  width: 30px; height: 30px; border-radius: 50%; cursor: pointer; padding: 0;
+  font: 600 13px/1 var(--sans); color: var(--muted); background: var(--bg); border: 1.5px solid var(--line);
+}
+.q-dot:disabled { cursor: default; opacity: .45; }
+.q-dot.is-right { color: #fff; background: #2f8f5b; border-color: #2f8f5b; }
+.q-dot.is-wrong { color: #fff; background: var(--right); border-color: var(--right); }
+.q-dot.current { outline: 2px solid var(--accent); outline-offset: 2px; }
 .opts { display: grid; gap: 8px; }
 .opt {
   font: 500 15.5px/1.35 var(--sans); text-align: left; color: var(--ink); cursor: pointer;
@@ -260,7 +283,8 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .motion .icon-btn:active, .motion .opt:active:not(:disabled) { transform: scale(.96); }
 .motion .just .opt.right { animation: pop .4s ease; }
 .motion .just .opt.wrong { animation: shake .4s ease; }
-.motion .just .q-why { animation: rise .4s ease both; }
+.motion .just .q-why, .motion .just .q-next { animation: rise .4s ease both; }
+.motion .paged .q.current { animation: rise .35s ease both; }
 .motion .quiz-score.show { animation: rise .55s cubic-bezier(.2, .7, .2, 1) both; }
 .motion .perfect .score-bird { animation: fly-across 1.4s cubic-bezier(.2, .7, .2, 1) both, bob 1.6s ease-in-out 1.4s infinite; }
 
@@ -446,6 +470,31 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
     picks = load(key, {});
     var qs = [].slice.call(quiz.querySelectorAll(".q"));
     var box = quiz.querySelector(".quiz-score");
+    var dots = [].slice.call(quiz.querySelectorAll(".q-dot"));
+    var prev = quiz.querySelector(".qnav.prev"), next = quiz.querySelector(".qnav.next");
+    var cur = 0;
+    quiz.classList.add("paged");
+
+    // You can go back to any question, and forward as far as the first one
+    // you haven't answered yet.
+    function reach() {
+      var i = 0;
+      while (i < qs.length - 1 && i in picks) i++;
+      return i;
+    }
+    function show(i) {
+      cur = Math.max(0, Math.min(i, qs.length - 1));
+      var max = reach();
+      qs.forEach(function (li, j) { li.classList.toggle("current", j === cur); });
+      dots.forEach(function (d, j) {
+        d.classList.toggle("current", j === cur);
+        d.disabled = j > max;
+        d.setAttribute("aria-current", j === cur ? "step" : "false");
+      });
+      prev.disabled = cur === 0;
+      next.disabled = cur >= max;
+      qs.forEach(function (li, j) { li.querySelector(".q-next").hidden = !(j in picks) || j === qs.length - 1; });
+    }
 
     function reveal(li, pick) {
       var ans = +li.dataset.answer, ok = pick === ans;
@@ -454,6 +503,7 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
         if (i === ans) b.classList.add("right"); else if (i === pick) b.classList.add("wrong");
       });
       li.classList.add(ok ? "is-right" : "is-wrong");
+      dots[qs.indexOf(li)].classList.add(ok ? "is-right" : "is-wrong");
       li.querySelector(".verdict").textContent = ok ? "Nice!" : "Not quite.";
       li.querySelector(".q-why").hidden = false;
     }
@@ -503,9 +553,19 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
           save(key, picks);
           li.classList.add("just");
           reveal(li, picks[i]);
+          show(i);
           score(true);
+          if (i === qs.length - 1 && !box.hidden) box.scrollIntoView({ behavior: "smooth", block: "nearest" });
         });
       });
+      li.querySelector(".q-next").addEventListener("click", function () { show(i + 1); });
+    });
+    prev.addEventListener("click", function () { show(cur - 1); });
+    next.addEventListener("click", function () { show(cur + 1); });
+    dots.forEach(function (d, j) { d.addEventListener("click", function () { show(j); }); });
+    quiz.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft" && !prev.disabled) { show(cur - 1); prev.focus(); }
+      else if (e.key === "ArrowRight" && !next.disabled) { show(cur + 1); next.focus(); }
     });
     quiz.querySelector(".retry").addEventListener("click", function () {
       picks = {};
@@ -515,9 +575,12 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
         li.querySelector(".q-why").hidden = true;
         li.querySelectorAll(".opt").forEach(function (b) { b.disabled = false; b.classList.remove("right", "wrong"); });
       });
+      dots.forEach(function (d) { d.classList.remove("is-right", "is-wrong"); });
+      show(0);
       box.hidden = true;
       quiz.scrollIntoView({ behavior: "smooth" });
     });
+    show(reach());
     score();
   })();
 </script>
