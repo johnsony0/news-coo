@@ -1,0 +1,3177 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-02T05:36:53+00:00",
+ "model": "haiku",
+ "item_count": 644,
+ "event_count": 296,
+ "usage": {
+  "input_tokens": 86,
+  "output_tokens": 50874,
+  "cache_creation_input_tokens": 71434,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 30000,
+  "cost_usd": 0.0397,
+  "calls": 43,
+  "total_tokens": 122394
+ },
+ "ahead": [
+  {
+   "when": "This week",
+   "what": "Jensen Huang is set to face questions from Congress, and the Wall Street Journal reports the hearings will test whether lawmakers can hold the company accountable.",
+   "story": "top-1"
+  },
+  {
+   "when": "This week",
+   "what": "The White House says Commerce Secretary Lutnick will testify on AI chips at a rescheduled Senate Banking hearing, with no new date given.",
+   "story": "top-5"
+  },
+  {
+   "when": "This week",
+   "what": "The White House plans to release proposed school lunch requirements that would add more protein and cut sugar.",
+   "story": "health-1"
+  },
+  {
+   "when": "Soon",
+   "what": "The bill now heads to the Senate for final passage after the House passed a second Epstein files bill.",
+   "story": "top-6"
+  },
+  {
+   "when": "Soon",
+   "what": "A vote and transition of power in Israel could come within days, according to the New York Times, as Netanyahu nears ouster.",
+   "story": "world-3"
+  }
+ ],
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "What did Jensen Huang tell lawmakers about sharing sensitive information with Alice Huang?",
+     "options": [
+      "He said he did not believe he had shared sensitive company information with her.",
+      "He said Nvidia's board had already approved all of their conversations.",
+      "He admitted sharing sensitive chip designs with her in a hotel meeting.",
+      "He said he shared information only after a request from President Trump."
+     ],
+     "answer": 0,
+     "why": "Huang told lawmakers he doesn't believe he gave sensitive company information to Alice Huang, the woman he had an affair with and who has been alleged to be a Chinese intelligence asset.",
+     "story": 1
+    },
+    {
+     "q": "How old was Warren Buffett when he died?",
+     "options": [
+      "91",
+      "96",
+      "86",
+      "101"
+     ],
+     "answer": 1,
+     "why": "The articles report that Warren Buffett died at age 96, and that he had stepped down as Berkshire Hathaway's chairman in September.",
+     "story": 2
+    },
+    {
+     "q": "Who challenged Chuck Schumer's leadership of Senate Democrats?",
+     "options": [
+      "Vice President Vance",
+      "Sen. John Kennedy of Louisiana",
+      "Sen. Tim Scott of South Carolina",
+      "Sen. Chris Van Hollen of Maryland"
+     ],
+     "answer": 3,
+     "why": "Schumer was re-elected as Senate Democratic leader after turning back a challenge from Maryland Sen. Chris Van Hollen, who was backed by progressive activists.",
+     "story": 3
+    },
+    {
+     "q": "How did the House vote on the permitting overhaul bill, BAAJA?",
+     "options": [
+      "419-4, with Democrats and Republicans united",
+      "176-249, with the bill failing in the House",
+      "249-176, with 46 Democrats joining Republicans",
+      "218-211, with only Republicans voting yes"
+     ],
+     "answer": 2,
+     "why": "The House passed the Bipartisan American Affordability and Jobs Act 249-176, and 46 Democrats joined Republicans in voting for it.",
+     "story": 4
+    },
+    {
+     "q": "What prompted the Senate Banking Committee's subpoena threat against Commerce Secretary Howard Lutnick?",
+     "options": [
+      "His refusal to testify, after he was said to be 'no longer willing' to appear",
+      "His failure to file a required financial disclosure",
+      "A dispute over the committee's budget",
+      "A leaked memo about Nvidia's chip exports"
+     ],
+     "answer": 0,
+     "why": "Sen. John Kennedy said Lutnick was 'no longer willing' to testify, and he said he would vote to subpoena him, before the White House said Lutnick would agree to a rescheduled hearing.",
+     "story": 5
+    },
+    {
+     "q": "What vote count did the House give the second Epstein files bill?",
+     "options": [
+      "221-213",
+      "419-4",
+      "249-176",
+      "350-80"
+     ],
+     "answer": 1,
+     "why": "The House passed the Epstein Files Transparency Act II by a 419-4 vote, sending it to the Senate for final passage.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 12,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+       "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jensen Huang told lawmakers he doesn’t think he gave sensitive information about Nvidia to Alice Huang, defending himself from allegations that his affair compromised national security",
+       "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=rss_socialpoliticsfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+       "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+       "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=rss_Technology",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+       "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang told lawmakers he doesn’t think he gave sensitive information about Nvidia to Alice Huang, defending himself from allegations that his affair compromised national security",
+       "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia scrutiny puts spotlight on Trump administration divisions",
+       "url": "https://thehill.com/homenews/administration/6252400-jensen-huang-nvidia-trump-administration/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Read: Jensen Huang's opening statement to Congress",
+       "url": "https://thehill.com/homenews/house/6250733-nvidia-ceo-jensen-huang-opening-statement-read-here/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang appeared before Congress on Tuesday to answer questions about his affair with a suspected Chinese intelligence asset. Here’s what’s to know.",
+       "url": "https://www.wsj.com/politics/policy/whats-at-stake-in-jensen-huangs-closed-door-testimony-454c236a?mod=rss_socialpoliticsfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang is back. But for how long?",
+       "url": "https://www.ft.com/content/ffbc7a2b-c91e-4c79-b33c-f5593ea294f9",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang appeared before Congress on Tuesday to answer questions about his affair with a suspected Chinese intelligence asset. Here’s what’s to know.",
+       "url": "https://www.wsj.com/politics/policy/whats-at-stake-in-jensen-huangs-closed-door-testimony-454c236a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Republicans say Jensen Huang was evasive in hearing and had 'willful blindness' in Chinese spy scandal",
+       "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+       "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Lawmakers blast Jensen Huang’s 12-hour testimony as CEO eludes questions",
+       "url": "https://www.washingtonexaminer.com/news/4819745/jensen-huang-12-hour-testimony/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
+       "url": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
+       "url": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a?mod=rss_Technology",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
+       "url": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang's long day",
+       "url": "https://thehill.com/newsletters/technology/6252791-huangs-long-day/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia’s Huang faces the music on Capitol Hill",
+       "url": "https://thehill.com/policy/technology/6252497-nvidia-ceo-jensen-huang-house-briefing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+       "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Warren Buffett dies, Nvidia’s CEO is in D.C. answering lawmakers’ questions, and Google faces a class-action lawsuit. Read more in today’s What’s News newsletter:",
+       "url": "https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170?mod=rss_socialpoliticsfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett dies, Nvidia’s CEO is in D.C. answering lawmakers’ questions, and Google faces a class-action lawsuit. Read more in today’s What’s News newsletter:",
+       "url": "https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia's Huang dodges crowds before facing questions from lawmakers",
+       "url": "https://www.bbc.co.uk/news/videos/cq98x9l42z0ro?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia's Huang dodges crowds before facing questions from lawmakers",
+       "url": "https://www.bbc.co.uk/news/videos/cq98x9l42z0ro",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Meet Tim Teter: Jensen Huang’s $14M legal ‘pit bull’ facing scrutiny over his own DC dealings",
+       "url": "https://nypost.com/2026/12/01/business/who-is-jensen-huangs-top-nvidia-lawyer-tim-teter/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+       "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The three crucial questions facing Jensen Huang on Capitol Hill",
+       "url": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump should be at center of Huang probe, House Dem insists as party prepares strategy for majority",
+       "url": "https://www.foxnews.com/politics/trump-should-center-huang-probe-house-dem-insists-party-prepares-strategy-majority",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "House Republican: Trump administration 'not being transparent' about scandal involving Huang",
+       "url": "https://thehill.com/homenews/house/6250433-brian-fitzpatrick-jensen-huang-trump-administration-transparency/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Senate Republican: Trump, Blanche not 'completely in sync' on Huang remarks",
+       "url": "https://thehill.com/homenews/senate/6250734-cramer-questions-trump-blanche-huang-probe/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump and Huang can’t save each other",
+       "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Most Americans against Trump's role in Huang reinstatement: Poll",
+       "url": "https://thehill.com/homenews/administration/6252576-americans-oppose-trump-huang-role/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "House lawmakers leave marathon Huang briefing with more questions",
+       "url": "https://thehill.com/policy/technology/6253087-nvidia-ceo-house-hearing-national-security/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Jon Stewart questions why society is 'bending the rules' on 'possible treason-ishness' for Nvidia",
+       "url": "https://thehill.com/blogs/in-the-know/6251364-jon-stewart-daily-show-nvidia-jensen-huang/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Vance pressured Nvidia board to reinstate Jensen Huang, Khanna says after marathon testimony",
+       "url": "https://www.washingtonexaminer.com/news/house/4819756/vance-nvidia-board-jensen-huang-testimony-ro-khanna/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Former federal prosecutor: Huang should plead the Fifth in Congress",
+       "url": "https://thehill.com/homenews/house/6251403-elie-honig-jensen-huang-fifth-amendment-house-senate-hearings-nvidia-scandal/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "House Speaker Johnson says Nvidia's Jensen Huang viewed as 'indispensable figure' in tech industry",
+       "url": "https://www.foxnews.com/politics/house-speaker-johnson-says-nvidias-jensen-huang-viewed-indispensable-figure-tech-industry",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Jensen Huang tells Congress he didn't think he shared sensitive information",
+     "lede": "Nvidia CEO Jensen Huang told lawmakers on Capitol Hill that he doesn't believe he gave sensitive company information to Alice Huang, a woman he had an affair with and who has been alleged to be a Chinese intelligence asset.",
+     "why_it_matters": "The hearings test whether lawmakers can hold Nvidia accountable, and they put a spotlight on the company's central role in the chip market and U.S. national security debates. They also expose divisions inside the Trump administration over how much risk Huang poses.",
+     "what_next": "The Wall Street Journal reported that the hearings this week will test whether lawmakers can hold the company accountable.",
+     "framing": "The Financial Times and The Hill emphasize the hostile reception and administration divisions, while the Wall Street Journal and BBC News focus on Huang's defense and his direct responses to lawmakers.",
+     "image_subject": "Jensen Huang",
+     "body": [
+      "Huang appeared Tuesday before members of two congressional committees, including the heads of the House Foreign Affairs and China Select Committees, to answer questions about the relationship. According to the Wall Street Journal, he defended himself against allegations that the affair compromised national security. The Financial Times reported that he was set to tell Congress he did not believe the woman was an intelligence asset.",
+      "The questioning comes after a **controversial return** to the helm of the chipmaking giant just over a week earlier. The Hill reported that his reinstatement, which followed a push from President Trump, sparked bipartisan backlash. Huang was also expected to apologize for his extramarital affairs, according to The Hill's coverage of his prepared opening statement.",
+      "The hearings also touch on **chip smuggling** into China. Wall Street Journal coverage said lawmakers were looking into allegations that the company knew about such smuggling. The Hill reported that the Trump administration is split over Huang, with President Trump, Vice President Vance and Attorney General Todd Blanche saying he poses no risk to the U.S.",
+      "The Financial Times described the scene as Huang facing a **hostile Congress**, while the BBC framed the session as Huang facing questions from lawmakers on both committees."
+     ],
+     "key_numbers": [
+      "**Tuesday**: day Huang testified behind closed doors before House committee heads",
+      "**Just over a week**: time between Huang's reinstatement as CEO and his testimony"
+     ],
+     "sources": [
+      "BBC News",
+      "Wall Street Journal",
+      "Financial Times",
+      "The Hill",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
+    },
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Legendary investor Warren Buffett dies",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Warren Buffett dies at 96",
+       "url": "https://thehill.com/business/6252610-warren-buffett-dies-berkshire-hathaway/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett: Key milestones in the life of the billionaire investor",
+       "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Legendary investor Warren Buffett dead at 96",
+       "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4819613/legendary-investor-warren-buffett-dead/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Business titans pay tribute to Warren Buffett after legendary investor’s death at 96",
+       "url": "https://nypost.com/2026/12/01/business/business-titans-pay-tribute-to-warren-buffett-after-legendary-investors-death-at-96/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Warren Buffett, legendary investor and Berkshire Hathaway exec, dead at 96",
+       "url": "https://nypost.com/2026/12/01/business/legendary-investor-warren-buffett-dead-at-96/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+       "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+       "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+       "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_worldnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett, America’s legendary investor, dies at 96",
+       "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett: Key milestones in the life of the billionaire investor",
+       "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+       "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+       "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+       "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+       "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Buffett in his own words",
+       "url": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Industry titans from Jamie Dimon to Bill Gates remember Buffett",
+       "url": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Ex-NFL star Ndamukong Suh pays heartfelt tribute to mentor Warren Buffett",
+       "url": "https://nypost.com/2026/12/01/sports/ndamukong-suh-pays-heartfelt-tribute-to-mentor-warren-buffett/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Warren Buffett’s key milestones from his historic business career — from Coca-Cola to Goldman Sachs",
+       "url": "https://nypost.com/2026/12/01/business/warren-buffetts-key-milestones-from-his-historic-business-career-from-coca-cola-to-goldman-sachs/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Warren Buffett Wanted Most People Investing in Index Funds",
+       "url": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Warren Buffett, investor and philanthropist, 1930-2026",
+       "url": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Legendary Investor Warren Buffett Dead at 96",
+       "url": "https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett leaves behind $160B fortune — where it all goes next",
+       "url": "https://nypost.com/2026/12/01/us-news/warren-buffett-leaves-behind-160b-fortune-where-it-all-goes-next/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
+       "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Warren Buffett’s investing philosophy and other words of wisdom: ‘Never lose money’",
+       "url": "https://nypost.com/2026/12/01/business/warren-buffetts-investing-philosophy-and-other-words-of-wisdom/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Warren Buffett",
+     "headline": "Warren Buffett, legendary Berkshire Hathaway investor, dies at 96",
+     "lede": "Warren Buffett, the billionaire investor who turned Berkshire Hathaway into one of the world's most valuable companies, has died at age 96.",
+     "why_it_matters": "Buffett's death marks what the Financial Times called the end of an era for Berkshire Hathaway, the company he shaped into one of the world's most valuable. His investing approach has been widely copied by professionals and amateurs alike.",
+     "what_next": null,
+     "framing": "Outlets largely shared the same core facts, with the Wall Street Journal and Financial Times focusing on his legacy at Berkshire, while the New York Post and CNBC emphasized tributes and his personal character.",
+     "image_subject": "Warren Buffett",
+     "body": [
+      "Berkshire Hathaway said in a statement that Buffett died peacefully on Tuesday. He had stepped down as the company's chairman in September after decades leading it. The company's statement, quoted by The Hill, described the loss to his family, saying, \"Today, our family lost a father.\" No cause of death was revealed, according to the Washington Examiner.",
+      "Buffett built his reputation over a career that spanned roughly 70 years, according to the Wall Street Journal. Known as the \"Oracle of Omaha,\" he was admired by **Main Street and Wall Street alike**, as the New York Times put it, for his financial acumen and practical investment philosophies. The BBC described him as a US magnate and philanthropist whose business career made him one of the wealthiest people on the planet.",
+      "Tributes have come from across the business world. The New York Post reported that global business leaders were honoring him, and his son Howard Buffett, who chairs Berkshire's board, shared a statement. NPR described him as an unpretentious son of Omaha despite his accolades, while CNBC called him an affable tycoon and philanthropist."
+     ],
+     "key_numbers": [
+      "**96**: Buffett's age at his death",
+      "**70 years**: length of his career, per the Wall Street Journal"
+     ],
+     "sources": [
+      "NPR",
+      "The Hill",
+      "BBC News",
+      "CNBC",
+      "Washington Examiner",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+      "author": "USA International Trade Administration",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Warren Buffett",
+      "file": "Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Warren_Buffett"
+     }
+    },
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Christian Science Monitor",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Senate Democrats go with Schumer over Van Hollen for majority leader",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Chuck Schumer elected Senate majority leader",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Live updates: Schumer beats Van Hollen to lead Senate Dems; House passes permitting reform bill",
+       "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Democrats select Chuck Schumer as US Senate majority leader",
+       "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Eyeing ‘ambitious’ goals, Senate Democrats stay with Schumer as leader",
+       "url": "https://www.csmonitor.com/USA/Politics/2026/1201/schumer-democrats-senate?icid=rss",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+       "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen",
+       "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Senate Democrats re-elected Chuck Schumer as their leader, sticking with the longtime senator over a challenger who said the party needed to act more forcefully",
+       "url": "https://www.wsj.com/politics/policy/chuck-schumer-defeats-chris-van-hollen-for-senate-majority-leader-a68f83d5?mod=rss_socialpoliticsfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "How senators and senators-elect voted for the next majority leader—and which haven’t said",
+       "url": "https://www.wsj.com/politics/policy/inside-the-secret-ballot-how-divided-senate-democrats-voted-4a4b91aa?mod=rss_socialpoliticsfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Democrats select Chuck Schumer as US Senate majority leader",
+       "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Eyeing ‘ambitious’ goals, Senate Democrats stay with Schumer as leader",
+       "url": "https://www.csmonitor.com/USA/Politics/2026/1201/schumer-democrats-senate",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "Senate Democrats re-elected Chuck Schumer as their leader, sticking with the longtime senator over a challenger who said the party needed to act more forcefully",
+       "url": "https://www.wsj.com/politics/policy/chuck-schumer-defeats-chris-van-hollen-for-senate-majority-leader-a68f83d5",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "How senators and senators-elect voted for the next majority leader—and which haven’t said",
+       "url": "https://www.wsj.com/politics/policy/inside-the-secret-ballot-how-divided-senate-democrats-voted-4a4b91aa",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "What the fight between Chuck Schumer and Chris Van Hollen for the Senate majority leader tells us about Democrats. Read more in today’s WSJ Politics newsletter:",
+       "url": "https://www.wsj.com/politics/policy/what-the-schumer-vs-van-hollen-fight-tells-us-about-democrats-754bbadd?mod=rss_socialpoliticsfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "What the fight between Chuck Schumer and Chris Van Hollen for the Senate majority leader tells us about Democrats. Read more in today’s WSJ Politics newsletter:",
+       "url": "https://www.wsj.com/politics/policy/what-the-schumer-vs-van-hollen-fight-tells-us-about-democrats-754bbadd",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Schumer promises ‘economic populism’ agenda as next US Senate leader",
+       "url": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+       "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Playing the Inside Game, Schumer Returns as Majority Leader",
+       "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Battle lines form among Senate Democrats after rare contested leadership vote",
+       "url": "https://www.foxnews.com/politics/battle-lines-form-among-senate-democrats-after-rare-contested-leadership-vote",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump reacts to learning Schumer staying on as Dem leader: 'He deserves it'",
+       "url": "https://www.foxnews.com/politics/trump-reacts-learning-schumer-staying-dem-leader-deserves-it",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Senate",
+     "headline": "Senate Democrats keep Schumer as majority leader over progressive challenge",
+     "lede": "Senate Democrats re-elected Chuck Schumer as their leader on Tuesday, turning back a challenge from Maryland's Chris Van Hollen.",
+     "why_it_matters": "The result shows how the Democratic caucus is weighing calls for fresh leadership against the value of an experienced leader after a strong midterm showing. It also signals how the party plans to approach its next Senate session.",
+     "what_next": "The new Congress begins in January with Democrats holding 56 Senate seats.",
+     "framing": "The New York Times and NPR focus on the progressive push and the divisions it exposed, while CNBC emphasizes the midterm results and the party's 56-seat majority, and the Christian Science Monitor frames the vote around the party's \"ambitious\" goals.",
+     "image_subject": "Chuck Schumer",
+     "body": [
+      "Schumer, the New York Democrat who has long led the party in the Senate, faced a challenge from Maryland Sen. Chris Van Hollen, who was backed by progressive activists. Van Hollen argued that Americans wanted a **new wave of leadership** in the party, according to the BBC, while The Wall Street Journal reported that he said the party needed to act more forcefully.",
+      "The vote came after Democrats' midterm victories, which the CNBC reported gave the party a **solid majority of 56 seats** in the Senate when the new Congress begins in January. Senate Democrats elected Schumer for the 120th Congress by secret ballot, according to The Hill and the Wall Street Journal. The Christian Science Monitor noted that Van Hollen's challenge was the first for Democrats in three decades.",
+      "The contest exposed divisions within the Democratic caucus, the New York Times reported, with Schumer prevailing over a challenger who had support from the party's progressive wing. Some senators and senators-elect did not say publicly who they backed, the Wall Street Journal reported."
+     ],
+     "key_numbers": [
+      "**38**: votes Schumer received",
+      "**12**: votes Van Hollen received",
+      "**56**: Democratic seats in the Senate starting in January"
+     ],
+     "sources": [
+      "NPR",
+      "The Hill",
+      "BBC News",
+      "Christian Science Monitor",
+      "CNBC",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/960px-Chuck_Schumer_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
+      "author": "U.S. Senate Photographic Studio/Jeff McEvoy",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Chuck Schumer",
+      "file": "Chuck_Schumer_official_photo.jpg",
+      "article": "https://en.wikipedia.org/wiki/Chuck_Schumer"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "CNBC",
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "House passes landmark permitting reform bill, sending it to Trump's desk",
+       "url": "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "House passes landmark bill to slash red tape on energy and infrastructure projects",
+       "url": "https://www.washingtonexaminer.com/policy/4818809/house-passes-landmark-bill-to-slash-red-tape-on-energy-and-infrastructure-projects/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The House passed a sweeping permitting overhaul bill designed to ease the process of building energy and other infrastructure projects",
+       "url": "https://www.wsj.com/politics/policy/house-passes-sweeping-permitting-overhaul-in-final-weeks-of-gop-control-76e4278c?mod=rss_socialpoliticsfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "The House passed a sweeping permitting overhaul bill designed to ease the process of building energy and other infrastructure projects",
+       "url": "https://www.wsj.com/politics/policy/house-passes-sweeping-permitting-overhaul-in-final-weeks-of-gop-control-76e4278c",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "The 46 Democrats who joined Republicans to pass permitting reform in the House",
+       "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4819419/46-democrats-joined-republicans-pass-permitting-reform-in-the-house/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "House sends BAAJA to Trump's desk",
+       "url": "https://thehill.com/newsletters/energy-environment/6252825-house-sends-baaja-to-trumps-desk/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
+       "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+       "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Permitting reform",
+     "headline": "House passes sweeping permitting overhaul, sending it to Trump's desk",
+     "lede": "The House has passed a landmark bill meant to speed up energy and infrastructure projects by limiting environmental challenges, and it now heads to President Trump.",
+     "why_it_matters": "The bill would change how long and how hard it is to get major energy and infrastructure projects approved. Critics and supporters disagree on whether that trade-off protects or weakens environmental safeguards.",
+     "what_next": "The bill now heads to President Trump, who is expected to sign it.",
+     "framing": "The Washington Examiner and The Hill focus on the bipartisan win and the end of a long effort, while NPR and the New York Times stress the environmental rollbacks and intense lobbying behind the bill.",
+     "image_subject": "United States House of Representatives",
+     "body": [
+      "The measure is the **Bipartisan American Affordability and Jobs Act (BAAJA)**, which the House passed 249-176. Supporters say it will make it easier to build renewable energy projects, pipelines, power lines, data centers, and highways. The Washington Examiner described it as the end of a decade-long push for permitting reform.",
+      "The bill split Democrats: 46 of them joined Republicans in voting for it. The New York Times called it the biggest rewrite of environmental laws in a generation and said it was the target of intense lobbying. NPR reported that it weakens several bedrock environmental and historic preservation laws, and that it is meant to speed construction of both clean energy and fossil fuel projects.",
+      "The Wall Street Journal reported that the bill overcame concerns that it would weaken environmental protections. CNBC noted that the energy and technology industries are among those most eager for the bill, with their fortunes linked by the rise of artificial intelligence. President Trump is expected to sign it, according to the New York Times."
+     ],
+     "key_numbers": [
+      "**249-176**: House vote to pass BAAJA",
+      "**46**: Democrats who voted for the bill"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "Wall Street Journal",
+      "New York Times",
+      "NPR",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Katsura_Imperial_Villa_in_Spring.jpg/960px-Katsura_Imperial_Villa_in_Spring.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Katsura_Imperial_Villa_in_Spring.jpg",
+      "author": "John Chang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "House",
+      "file": "Katsura_Imperial_Villa_in_Spring.jpg",
+      "article": "https://en.wikipedia.org/wiki/House"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "CNBC",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Lutnick reverses decision to pull out of Senate hearing",
+       "url": "https://thehill.com/homenews/senate/6253104-lutnick-reverses-decision-to-pull-out-of-senate-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "GOP senator says Lutnick pulled out of scheduled hearing",
+       "url": "https://thehill.com/homenews/administration/6252218-lutnick-refuses-ai-testimony-kennedy/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Lutnick will testify after Tim Scott’s subpoena threat, White House says",
+       "url": "https://www.washingtonexaminer.com/news/senate/4819723/lutnick-testify-tim-scott-subpoena-threat-letter-compel-him-to-do-so/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Howard Lutnick refusing to testify in front of Senate banking committee: John Kennedy",
+       "url": "https://www.washingtonexaminer.com/news/senate/4819409/lutnick-refusing-testify-senate-banking-committee-john-kennedy/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "White House Confirms Lutnick Will Testify, Reversing Earlier Refusal",
+       "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Commerce Secretary Howard Lutnick refuses to testify about China chip sales, senator says",
+       "url": "https://nypost.com/2026/12/01/business/commerce-secretary-howard-lutnick-refuses-to-testify-about-china-chip-sales-senator-says/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+       "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Lutnick to testify on AI chips after earlier refusal, White House says",
+     "lede": "Commerce Secretary Howard Lutnick will testify before a Senate committee after all, reversing an earlier decision to back out of the hearing.",
+     "why_it_matters": "Oversight of how advanced AI chips are sold touches a high-stakes part of the tech industry. The back-and-forth also shows lawmakers and the administration disagreeing over who questions top officials on the issue.",
+     "what_next": "Lutnick is expected to appear at a rescheduled Senate Banking hearing, though no new date is given in the articles.",
+     "framing": "The Hill and the New York Times lead with the White House's reversal, the Washington Examiner and New York Post focus on Sen. Kennedy's account of Lutnick backing out, and CNBC emphasizes the committee chair's readiness to compel testimony.",
+     "image_subject": "Howard Lutnick",
+     "body": [
+      "Commerce Secretary Howard Lutnick was scheduled to testify before the Senate Banking, Housing, and Urban Affairs Committee on Dec. 10 about his agency's role in regulating advanced AI chip sales. The topic has drawn intense scrutiny amid the **Nvidia controversy**, which CNBC reports centers on CEO Jensen Huang's relations with a Megaspeed executive.",
+      "The plan then hit a snag. Sen. John Kennedy (R-La.) said Lutnick was \"no longer willing\" to testify and that he would vote to subpoena him. CNBC reported that committee chair Tim Scott was \"prepared to compel\" Lutnick, while the Washington Examiner framed the dispute around a **subpoena threat** from Scott. The White House has since said Lutnick will agree to a rescheduled hearing, and The Hill reported that a White House official said the Commerce secretary would \"agree to a rescheduled hearing.\"",
+      "The New York Post described the matter as Lutnick refusing to testify about **AI chip sales to China**. The articles do not give a new hearing date, so the timing of his appearance remains unannounced."
+     ],
+     "key_numbers": [
+      "**Dec. 10**: original date for Lutnick's scheduled Senate Banking testimony"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "New York Times",
+      "New York Post",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/960px-Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1242,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Howard Lutnick",
+      "file": "Howard_Lutnick_2025.jpg",
+      "article": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "House passes second Epstein files bill almost unanimously",
+       "url": "https://www.washingtonexaminer.com/news/house/4819373/house-passes-second-epstein-files-bill/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "House passes second Epstein files bill brought by Rep. Thomas Massie as ‘enforcement mechanism’",
+       "url": "https://nypost.com/2026/12/01/us-news/house-passes-second-epstein-files-bill-brought-by-massie-as-enforcement-mechanism/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders",
+       "url": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The House passed a bill that would allow state prosecutors and survivors of Jeffrey Epstein to sue the DOJ over records related to the convicted sex offender that it has withheld or redacted",
+       "url": "https://www.wsj.com/politics/policy/house-passes-bill-promising-more-access-to-epstein-files-2932cc39?mod=rss_socialpoliticsfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "The House passed a bill that would allow state prosecutors and survivors of Jeffrey Epstein to sue the DOJ over records related to the convicted sex offender that it has withheld or redacted",
+       "url": "https://www.wsj.com/politics/policy/house-passes-bill-promising-more-access-to-epstein-files-2932cc39",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Who voted against the second Epstein files bill?",
+       "url": "https://www.washingtonexaminer.com/news/house/4819680/who-voted-against-second-epstein-files-bill/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Epstein files",
+     "headline": "House passes second Epstein files bill, sending it to the Senate",
+     "lede": "The House has passed a second bill aimed at tightening how the Justice Department releases files related to Jeffrey Epstein, and it now heads to the Senate.",
+     "why_it_matters": "The bill shows continued bipartisan pressure to make the Justice Department disclose Epstein-related records, and it would give outside parties a legal route to challenge redactions and withholding. Its path depends on the Senate.",
+     "what_next": "The bill now heads to the Senate for final passage.",
+     "framing": "The New York Post and Washington Examiner emphasized Massie's authorship and the bill's enforcement powers, while the New York Times focused on Republicans breaking with their leadership, and the Wall Street Journal stressed the lawsuit provisions for survivors and state prosecutors.",
+     "image_subject": "Jeffrey Epstein",
+     "body": [
+      "A year after a law compelled the release of millions of files tied to Jeffrey Epstein, lawmakers are trying again to fix problems with how those records were handled. The House passed the **Epstein Files Transparency Act II** by a 419-4 vote, sending it to the Senate for final passage. The bill builds on the disclosure requirements from the first measure and is meant to strengthen them.",
+      "The new bill would give state attorneys general, Epstein survivors, and members of Congress the ability to sue the U.S. attorney general to demand records. According to the Wall Street Journal, it would let state prosecutors and survivors sue the Justice Department over records it has withheld or redacted. The New York Post described the measure as an **\"enforcement mechanism\"** and said it was authored by outgoing Rep. Thomas Massie (R-Ky.).",
+      "The vote was notable for its cross-party support. The New York Times reported that rank-and-file Republicans joined Democrats to force action, defying G.O.P. leaders. It was the second time this has happened on an Epstein files measure. Four House Republicans voted no: Reps. Clay Higgins (R-LA), Tom McClintock (R-CA), John Rutherford (R-FL), and Pete Sessions (R-TX), according to the Washington Examiner."
+     ],
+     "key_numbers": [
+      "**419-4**: House vote on the Epstein Files Transparency Act II",
+      "**4**: House Republicans who voted against the bill"
+     ],
+     "sources": [
+      "NPR",
+      "Washington Examiner",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png/960px-Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 625,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+      "author": "Cesare Maccari",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Senate",
+      "file": "Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+      "article": "https://en.wikipedia.org/wiki/Senate"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "Vance says Republicans should have pushed harder on healthcare and taken wealth inequality seriously after losing big in the midterms, according to The Hill and Fox News.",
+    "The Supreme Court heard arguments on whether Alaska went too far by seizing a pilot's plane over alcohol he was carrying into a dry village, and the justices seemed split, per NPR.",
+    "The US is on track to lose population for the first time in 100 years, as net migration turns negative amid an immigration crackdown, according to a Brookings Institution study reported by Fox News.",
+    "Trump says Turkey has agreed to give up its Russian-made S-400 air defense system in exchange for U.S.-made F-35 fighter jets."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Vance says GOP 'should have addressed the healthcare crisis' before midterms",
+       "url": "https://thehill.com/homenews/administration/6252637-vance-blames-midterm-loss-health-care/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Vance Says Republicans Sent Message Only ‘Communists’ Could Fix Health Care",
+       "url": "https://www.nytimes.com/2026/12/01/us/politics/vance-republicans-health-care-alabama.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "El-Sayed, Vance meet for 'polite' conversation after bruising campaign attacks",
+       "url": "https://www.foxnews.com/politics/el-sayed-vance-meet-polite-conversation-after-bruising-campaign-attacks",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Vance: GOP can't ignore 'wealth inequality'",
+       "url": "https://thehill.com/homenews/administration/6252925-vance-urges-gop-address-wealth-inequality/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Vance declares GOP lawmakers 'should have listened to the American people' on key issue",
+       "url": "https://www.foxnews.com/politics/vance-declares-gop-lawmakers-should-have-listened-american-people-key-issue",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Vance",
+     "headline": "Vance says GOP should have focused more on healthcare before midterms",
+     "lede": "Vice President JD Vance says Republicans should have pushed harder on healthcare, and urged the party to take wealth inequality seriously, after losing big in the midterm elections.",
+     "why_it_matters": "Vance's comments are a candid look at how Republicans are reassessing their message after the midterms. How the party handles healthcare and economic inequality could shape its path to winning back voters.",
+     "what_next": null,
+     "framing": "The New York Times framed Vance's speech as he navigates a precarious political terrain while weighing a presidential run, while The Hill focused on the policy message about wealth inequality and Fox News emphasized his call to stop dismissing healthcare.",
+     "image_subject": "JD Vance",
+     "body": [
+      "Speaking in Alabama, Vance said Republicans \"should have addressed the healthcare crisis\" when they had the chance, according to The Hill. He recounted an Oval Office meeting where President Trump told \"several Republican congressmen\" that the health care system needed fixing. Fox News reported that Vance said the midterms \"smacked\" Republicans upside the head and urged the GOP to stop dismissing healthcare as a \"Democrat issue.\"",
+      "Vance also argued at Samford University in Birmingham that the party's ability to win back voters **hinges on addressing the financial struggles of working-class Americans**, per The Hill. He said strong economic growth under Trump has not reached everyone. Separately, Fox News reported that Michigan Sen.-elect Abdul El-Sayed and Vance held a \"polite conversation\" on healthcare after a bruising Senate race marked by insults."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "New York Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg/960px-March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1198,
+      "file_page": "https://commons.wikimedia.org/wiki/File:March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg",
+      "author": "Emily J. Higgins",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "JD Vance",
+      "file": "March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg",
+      "article": "https://en.wikipedia.org/wiki/JD_Vance"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "NPR",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Supreme Court Asks: Should a Pilot Lose His Plane Over Illegal Beer?",
+       "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-alaska-cessna-beer.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Kagan invokes deadly risks of beer as pilot fights to reclaim plane seized by state: 'Even a drop'",
+       "url": "https://www.foxnews.com/politics/kagan-invokes-deadly-risks-beer-pilot-fights-reclaim-plane-seized-state-even-drop",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Supreme Court",
+     "headline": "Justices Weigh Whether Seizing a Pilot's Plane Over Beer Is Excessive",
+     "lede": "The Supreme Court heard arguments on whether Alaska went too far by seizing a pilot's plane over alcohol he was carrying into a dry village.",
+     "why_it_matters": "The case tests how far states can go in penalizing alcohol offenses when the property used in the crime is worth far more than the fine itself. The ruling could shape how excessive-fines protections apply to seized property.",
+     "what_next": "The Supreme Court will decide whether the seizure was an excessive fine, but the articles do not say when a ruling will come.",
+     "framing": "The New York Times framed the story around Jouppi's constitutional claim, Fox News put Justice Kagan's skepticism at the center, and NPR emphasized that the justices appeared divided.",
+     "image_subject": "Supreme Court of the United States",
+     "body": [
+      "Kenneth Jouppi was convicted of trying to transport alcohol into a dry Alaskan village, and the state seized his Cessna as part of the punishment. Jouppi argues that taking the plane violates constitutional protections against **excessive fines**, according to the New York Times.",
+      "Fox News reported that Justice Elena Kagan voiced skepticism during the arguments, pointing to the dangers alcohol can pose in dry communities. NPR reported that the justices seemed split on the question, so the outcome remains open. Jouppi is the one asking the court to reclaim the aircraft."
+     ],
+     "key_numbers": [
+      "**$95,000**: reported value of the Cessna the state seized"
+     ],
+     "sources": [
+      "New York Times",
+      "Fox News",
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Fox News"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "US population set to fall for first time in 100 years after immigration crackdown",
+       "url": "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump’s immigration crackdown puts US on brink of historic population reversal: study",
+       "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+       "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Immigration",
+     "headline": "US population set to shrink for first time in a century",
+     "lede": "The United States is on track to lose population for the first time in 100 years, as an immigration crackdown pushes net migration below zero.",
+     "why_it_matters": "A shrinking population would be only the second such decline since 1790, and CNBC links the trend to slower economic growth. The reporting makes the immigration crackdown's effects on both population and the economy the central story.",
+     "what_next": null,
+     "framing": "The Financial Times emphasizes how rare a population decline would be, Fox News frames it as a Brookings projection on the brink of a historic reversal, and CNBC focuses on the hit to economic growth.",
+     "image_subject": "Brookings Institution",
+     "body": [
+      "Fox News reports that a Brookings Institution study projects the US population will shrink in 2026, as **net migration turns negative** amid Trump's immigration crackdown. The Financial Times notes that the population has declined only once before since census records began in 1790.",
+      "CNBC reports that the same trend is weighing on the economy. With **fewer immigrants arriving and more people leaving**, the report says US GDP growth will be reduced by about 0.2 percentage points this year."
+     ],
+     "key_numbers": [
+      "**100 years**: time since the US population last fell, per the Financial Times",
+      "**0.2 percentage points**: estimated reduction in US GDP growth this year, per CNBC"
+     ],
+     "sources": [
+      "Financial Times",
+      "Fox News",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Brookings_Institution_%2853822779298%29.jpg/960px-The_Brookings_Institution_%2853822779298%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:The_Brookings_Institution_(53822779298).jpg",
+      "author": "ajay_suresh",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Brookings Institution",
+      "file": "The_Brookings_Institution_(53822779298).jpg",
+      "article": "https://en.wikipedia.org/wiki/Brookings_Institution"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump says Turkey will give up Russian missile system",
+       "url": "https://thehill.com/newsletters/defense-national-security/6252897-trump-says-turkey-will-give-up-russian-missile-system/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump gives Turkey F-35s in exchange for dropping Russian missile contract",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4819216/trump-reversal-from-first-administration-turkey-f35s-dropping-russian-missile-contract/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "President Trump pledged to sell Turkey the F-35 advanced jet fighter in exchange for Ankara giving up a Russian-made air-defense system",
+       "url": "https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185?mod=rss_socialpoliticsfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump Says Turkey Giving Up Russian Missile System to Get F-35",
+       "url": "https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185?mod=rss_worldnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "President Trump pledged to sell Turkey the F-35 advanced jet fighter in exchange for Ankara giving up a Russian-made air-defense system",
+       "url": "https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Turkey",
+     "headline": "Trump says Turkey will drop Russian missile system for F-35 jets",
+     "lede": "President Trump said Turkey has agreed to give up its Russian-made S-400 air defense system in exchange for U.S.-made F-35 fighter jets.",
+     "why_it_matters": "If the arrangement goes through as Trump described it, it could resolve a long-running dispute between two NATO allies over military equipment.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Donald Trump",
+     "body": [
+      "The S-400 is a Russian-made air missile defense system, and Trump's announcement ties its removal directly to the sale of advanced fighter jets. According to the Washington Examiner, the move is a **reversal from Trump's first term**, when his administration expelled Turkey from the F-35 program over concerns about its purchase of Russian military equipment.",
+      "Turkey and the U.S. are both NATO allies, and the Wall Street Journal reported that the announcement could end a **long-running dispute** between them. The Hill reported that Trump made the remarks on Tuesday, describing the arrangement as Turkey agreeing to give up the system in order to buy the jets."
+     ],
+     "key_numbers": [
+      "**2019**: year Turkey was expelled from the F-35 program, per the Washington Examiner"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "Ford plans to end car production at its Cologne, Germany, plant from mid-2028, affecting about 2,300 jobs.",
+    "Job openings rose in October to 7.74 million, the highest level in more than two years, according to the Bureau of Labor Statistics.",
+    "Trump Accounts have reached about $9 billion in assets, but millions of families still haven't claimed theirs, the New York Times reported.",
+    "Prada Group is renaming itself 1913 Group, effective immediately, to separate the parent company from its luxury brands, including Versace."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Ford to end car production in Germany after more than 100 years",
+       "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+       "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Ford to End a Century of Vehicle Production in Germany",
+       "url": "https://www.wsj.com/business/autos/ford-motor-to-end-vehicle-production-in-germany-f638d6eb?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Ford to end German car production after 100-year history",
+       "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Ford to end car production in Germany after more than 100 years",
+       "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Ford to End a Century of Vehicle Production in Germany",
+       "url": "https://www.wsj.com/business/autos/ford-motor-to-end-vehicle-production-in-germany-f638d6eb",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Ford’s Closure of Nearly Century-Old Plant Shows Global Industry’s Turmoil",
+       "url": "https://www.wsj.com/business/autos/fords-closure-of-nearly-century-old-plant-shows-global-industrys-turmoil-f2f7f6cf?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Ford’s Closure of Nearly Century-Old Plant Shows Global Industry’s Turmoil",
+       "url": "https://www.wsj.com/business/autos/fords-closure-of-nearly-century-old-plant-shows-global-industrys-turmoil-f2f7f6cf",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+       "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Ford",
+     "headline": "Ford to end car production in Germany after more than 100 years",
+     "lede": "Ford plans to stop making cars at its Cologne factory, ending a production history in Germany that stretches back about a century.",
+     "why_it_matters": "The closure is a sign of wider pressure on carmakers in Europe as cheaper Chinese brands gain ground and the shift to electric vehicles proves costly. Ford's move shows how quickly production economics can change for long-established plants.",
+     "what_next": "Vehicle production at the Cologne plant is set to end from mid-2028, according to the Financial Times.",
+     "framing": null,
+     "image_subject": "Ford Cologne plant",
+     "body": [
+      "Ford said it cannot see a way to make its Cologne plant profitable, so it plans to end vehicle production there from mid-2028, according to the Financial Times. The **Cologne Niehl plant** currently builds two electric vehicles for Ford, and about 2,300 jobs will be affected when production stops.",
+      "The U.S. automaker has been selling fewer cars in Europe as Chinese brands expand with more affordable electric and hybrid vehicles, the New York Times reported. Wall Street Journal said Ford cited the cost of production in Germany and rising competition as reasons there was no viable path to profitable manufacturing. The **$2 billion** investment in the German factory is being written off, after a bumpy shift to EVs, cost inflation and growth in Chinese exports."
+     ],
+     "key_numbers": [
+      "**2,300**: jobs affected when production ends at the Cologne plant",
+      "**$2.2 billion**: maximum charges Ford expects to take, per CNBC",
+      "**$2 billion**: investment in the German factory being written off, per the Wall Street Journal"
+     ],
+     "sources": [
+      "BBC News",
+      "New York Times",
+      "Wall Street Journal",
+      "Financial Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Prada rebrands as 1913 Group after Versace acquisition",
+       "url": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Prada Rebrands as 1913 Group",
+       "url": "https://www.wsj.com/business/retail/prada-rebrands-as-1913-group-1180fbec?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Prada Group changes its name to 1913",
+       "url": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Prada Rebrands as 1913 Group",
+       "url": "https://www.wsj.com/business/retail/prada-rebrands-as-1913-group-1180fbec",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Luxury",
+     "headline": "Prada Group renames itself 1913 Group after Versace deal",
+     "lede": "Italian luxury giant Prada Group is changing its corporate name to 1913 Group, effective immediately.",
+     "why_it_matters": "The rename shows how a luxury parent company is shaping its identity around a broader group of brands rather than a single label.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Prada",
+     "body": [
+      "The move separates the parent company from its growing family of luxury brands. According to the **Wall Street Journal**, the Italian group said the change reflects its evolution and expanded portfolio, which now includes Versace following its acquisition.",
+      "The **Financial Times** reports that the renaming is meant to differentiate the brands from the parent company, while paying homage to the origins of the Italian luxury label. CNBC describes the new name as a way of separating the parent from its expanding luxury brand portfolio."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC",
+      "Wall Street Journal",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Prada_milano.JPG/960px-Prada_milano.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Prada_milano.JPG",
+      "author": "Pavel Gromov (Pagan)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "subject": "Prada",
+      "file": "Prada_milano.JPG",
+      "article": "https://en.wikipedia.org/wiki/Prada"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Job openings rose in October to highest level in more than two years",
+       "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Job openings in October hit highest level in more than two years",
+       "url": "https://nypost.com/2026/12/01/business/job-openings-in-october-hit-highest-level-in-more-than-two-years/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Labor market",
+     "headline": "Job openings climb to highest level in over two years",
+     "lede": "Job openings rose in October to their highest level in more than two years, according to federal labor data released Tuesday.",
+     "why_it_matters": "Job openings show how many positions employers have available, so a two-year high is a notable snapshot of the labor market.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Bureau of Labor Statistics",
+     "body": [
+      "The **Bureau of Labor Statistics** said Tuesday that available positions reached 7.74 million in October, up from September.",
+      "The jump was about 214,000 positions from September, which the New York Post put at 7.5 million. CNBC and the New York Post both reported the October figure, with the New York Post crediting the Bureau of Labor Statistics as the source.",
+      "In the reports' terms, job openings are the available positions being tracked, so the figure measures how many roles were open in October."
+     ],
+     "key_numbers": [
+      "**7.74 million**: job openings in October",
+      "**214,000**: increase in openings from September",
+      "**7.5 million**: job openings in September, per the New York Post"
+     ],
+     "sources": [
+      "CNBC",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
+       "url": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money",
+       "url": "https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+       "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Trump Accounts",
+     "headline": "Trump Accounts pass $9 billion, but many children haven't claimed theirs",
+     "lede": "Trump Accounts have reached about $9 billion in assets a year after a $6.25 billion pledge from the Dell family, yet millions of families still haven't claimed their accounts.",
+     "why_it_matters": "The figures show how much money is flowing into children's savings accounts through private donations. The number of unclaimed accounts suggests that many families have yet to take part.",
+     "what_next": "The articles do not say what happens next.",
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "Trump Accounts, also known as **530A accounts**, are savings vehicles for children. According to the Trump administration, as reported by the New York Times, they have accumulated a total of $9 billion. CNBC reports that this total follows a $6.25 billion pledge from the Dells, one of the major donors backing the accounts.",
+      "Even with that money building up, millions of families have not yet claimed their accounts. The New York Times reports that many of these accounts are already collecting money despite going unclaimed. CNBC also reports on a new **\"Invest America Fund\"** that will let donors pledge smaller amounts, pooling them for distribution to eligible account holders."
+     ],
+     "key_numbers": [
+      "**$9 billion**: total assets in Trump Accounts, according to the Trump administration",
+      "**$6.25 billion**: the Dells' pledge to the accounts"
+     ],
+     "sources": [
+      "CNBC",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "Euro zone inflation eased to 3.7% in November, faster than expected, but remains far above the ECB's 2% target, according to the Financial Times.",
+    "Australia's economy grew 1.9% in the third quarter, slower than expected, which complicates the central bank's push to curb inflation, per CNBC.",
+    "South Korea's consumer prices rose 2.7% from a year earlier in November, slightly less than October, while exports more than doubled on a surge in chip shipments, per CNBC.",
+    "The Financial Times reports Nvidia's Jensen Huang is in Washington and set to face Congress over a reported affair with a suspected spy."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Eurozone Inflation Cools Quicker Than Expected",
+       "url": "https://www.wsj.com/economy/global/eurozone-inflation-cools-quicker-than-expected-852956f4?mod=rss_socialeconomyfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Eurozone Inflation Cools Quicker Than Expected",
+       "url": "https://www.wsj.com/economy/global/eurozone-inflation-cools-quicker-than-expected-852956f4",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Eurozone inflation eases to 3.7% in November",
+       "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+       "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Inflation",
+     "headline": "Euro zone inflation eases faster than expected, but stays well above target",
+     "lede": "Inflation in the euro zone cooled faster than expected in November, slipping to 3.7%, though it is still far above the European Central Bank's target.",
+     "why_it_matters": "Energy costs tied to the Iran and Russia-Ukraine wars are still weighing on European prices. CNBC reports that a rate hike still looms despite the easing.",
+     "what_next": "The Wall Street Journal expects inflation to rebound over the coming months as businesses pass on higher costs.",
+     "framing": null,
+     "image_subject": "European Central Bank",
+     "body": [
+      "Consumer price growth in the **euro zone** eased to 3.7% in November, according to the Financial Times, and remains far above the European Central Bank's 2% target. The Wall Street Journal reports that inflation cooled more rapidly than projected as oil prices fell.",
+      "Europe has been hit hard by an **energy price shock** tied to the Iran war and the ongoing Russia-Ukraine war, CNBC reports. The Wall Street Journal expects inflation to rebound in the coming months as businesses pass on the higher costs they have faced since the start of the war between the U.S. and Iran."
+     ],
+     "key_numbers": [
+      "**3.7%**: euro zone consumer price growth in November, per the Financial Times",
+      "**2%**: the European Central Bank's inflation target"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "Financial Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Australia’s Economic Growth More Sluggish Than Expected",
+       "url": "https://www.wsj.com/economy/australias-economic-growth-more-sluggish-than-expected-f4e7c407?mod=rss_socialeconomyfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Australia’s Economic Growth More Sluggish Than Expected",
+       "url": "https://www.wsj.com/economy/australias-economic-growth-more-sluggish-than-expected-f4e7c407",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+       "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Australia economy",
+     "headline": "Australia's Economic Growth Slows More Than Expected in Third Quarter",
+     "lede": "Australia's economy grew more slowly than expected in the third quarter, adding a complication to the central bank's fight against inflation.",
+     "why_it_matters": "Slower growth complicates the case for further rate increases meant to curb inflation, according to CNBC. The Wall Street Journal links the slowdown to the rate rises themselves.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Economy of Australia",
+     "body": [
+      "The slowdown was driven in part by **aggressive interest-rate increases**, which the Wall Street Journal says weighed on activity alongside a rise in tech-related imports. Growth in the third quarter reached 1.9%, a pace CNBC reports as missing estimates and the slowest in more than a year.",
+      "The softer data also complicates the case for the central bank to press ahead with its **policy tightening**, which is aimed at curbing inflation, per CNBC. Both outlets describe the figure as weaker than expected."
+     ],
+     "key_numbers": [
+      "**1.9%**: economic growth in the third quarter, missing estimates"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Sydney_CBD_skyline_during_the_Multi-National_VBSS_Training_during_Talisman_Sabre_25_%289199823%29.jpg/960px-Sydney_CBD_skyline_during_the_Multi-National_VBSS_Training_during_Talisman_Sabre_25_%289199823%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 437,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Sydney_CBD_skyline_during_the_Multi-National_VBSS_Training_during_Talisman_Sabre_25_(9199823).jpg",
+      "author": "U.S. Navy photo by Petty Officer 2nd Class David Rowe",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Economy of Australia",
+      "file": "Sydney_CBD_skyline_during_the_Multi-National_VBSS_Training_during_Talisman_Sabre_25_(9199823).jpg",
+      "article": "https://en.wikipedia.org/wiki/Economy_of_Australia"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "South Korea’s Inflation Eases in November",
+       "url": "https://www.wsj.com/economy/south-koreas-inflation-eases-in-november-fa517104?mod=rss_socialeconomyfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "South Korea’s Inflation Eases in November",
+       "url": "https://www.wsj.com/economy/south-koreas-inflation-eases-in-november-fa517104",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "South Korea exports more than double in November as chip shipments surge 265%",
+       "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "South Korea",
+     "headline": "South Korea's inflation eases as exports more than double in November",
+     "lede": "South Korea's consumer prices rose a little less in November, while exports more than doubled, led by a surge in chip shipments.",
+     "why_it_matters": "The export jump shows how strongly chip shipments drove South Korea's trade in November. At the same time, consumer prices rose a little less than they had the month before.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "South Korea's inflation eased slightly in November. The **consumer-price index** rose 2.7% from a year earlier, according to the Wall Street Journal, compared with a 2.8% increase in October. The change was small, but it marked a slight slowdown in price growth from the previous month.",
+      "Trade data showed a much bigger jump. CNBC reported that South Korea's exports more than doubled from a year earlier in November. The surge was driven by **semiconductor shipments**, which rose 265%, according to the outlet. Both reports cover November data, with the Wall Street Journal focusing on prices and CNBC on trade."
+     ],
+     "key_numbers": [
+      "**2.7%**: rise in the consumer-price index from a year earlier in November",
+      "**2.8%**: rise in the consumer-price index in October",
+      "**265%**: surge in semiconductor shipments"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "FirstFT: Jensen Huang in Washington",
+       "url": "https://www.ft.com/content/6294f840-f46d-4653-9f9e-c549f841022d",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang to be grilled by Congress over affair with suspected spy",
+       "url": "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Congress",
+     "headline": "Jensen Huang in Washington, Faces Congress Over Reported Spy Affair",
+     "lede": "Jensen Huang is in Washington, where the Financial Times reports he is set to face questions from Congress over a reported affair with a suspected spy.",
+     "why_it_matters": "A high-profile figure's time in Washington is now tied to a congressional appearance over a reported link to a suspected spy. The story shows how personal ties can draw lawmakers' attention.",
+     "what_next": "Huang is set to be questioned by Congress, according to the Financial Times.",
+     "framing": null,
+     "image_subject": "Jensen Huang",
+     "body": [
+      "Jensen Huang is in Washington, according to the Financial Times' FirstFT newsletter. A separate FT story reports that **Huang is set to be grilled by Congress** over an affair with a suspected spy. Both items come from the Financial Times, which is the only outlet supplying these teasers.",
+      "The same FirstFT edition also covers doubts growing among OpenAI investors and how a cartel took over Mexico's 'Hamptons'. A second FT newsletter raises a separate question: whether **America's fracking boom is over**."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Canada says hackers appear to be using AI-enabled tools to breach government networks, and some public websites and services could be taken offline.",
+    "Attackers set fire to churches in the occupied West Bank as the Christmas season begins, and U.S. Ambassador Mike Huckabee called the acts disgusting.",
+    "Netanyahu is nearing ouster as Gadi Eisenkot's rival bloc, which holds 48 of 120 Knesset seats, moves toward forming a government.",
+    "A suspicious package delivered to RAF Molesworth, a UK air base used by U.S. forces, tested positive for a chemical substance and is under investigation."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Canadian government detects suspected AI-assisted cyberattack",
+       "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Canada warns some public websites may go offline after AI cyber threats",
+       "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Canada may take government websites offline after ‘malicious’ AI attacks",
+       "url": "https://nypost.com/2026/12/01/world-news/canada-may-take-government-websites-offline-after-ai-attacks/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Canada warns some public websites may go offline after AI cyber threats",
+       "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+       "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Canada",
+     "headline": "Canada warns some government websites may go offline after suspected AI cyberattack",
+     "lede": "Canada's government says hackers appear to be using AI-enabled tools to breach its networks, and some public websites and services could be taken offline.",
+     "why_it_matters": "The warning shows how AI tools may be being used to target government systems, and how quickly officials may need to cut off services to contain a breach. Public users could feel the effects if sites go down.",
+     "what_next": "The articles do not say whether any websites have been taken offline.",
+     "framing": "NPR, BBC News, the New York Post and the New York Times all report the core warning, with the New York Post quoting the government's \"malicious\" language and the New York Times emphasizing the apparent use of AI tools against online services.",
+     "image_subject": null,
+     "body": [
+      "The Government of Canada said it has detected **unauthorized activity** within its networks over the past several weeks that appears to be the result of malicious cyber threat actors using AI-enabled tools. BBC News reported that the activity was detected on one of the government's web-based systems last week, prompting new precautions.",
+      "Hackers apparently using \"A.I.-enabled tools\" have been compromising online government services and sites, according to The New York Times. The New York Post reported that the government warned it may have to shut down official websites and online services as a result. NPR also reported that the government's warning covers some public websites and services."
+     ],
+     "key_numbers": [
+      "**Several weeks**: how long the unauthorized activity has apparently been going on",
+      "**Last week**: when the activity was detected on one web-based system, per BBC News"
+     ],
+     "sources": [
+      "NPR",
+      "BBC News",
+      "New York Post",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "Christian Science Monitor",
+      "Fox News",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+       "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests: ‘Terrorists’",
+       "url": "https://www.foxnews.com/world/west-bank-church-attacks-before-christmas-draw-us-envoys-scathing-rebuke-israel-vows-arrests-terrorists",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Israeli Extremists Attack 2 Churches in West Bank",
+       "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+       "url": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "West Bank Christians are the latest targets in a surge of Israeli settler violence",
+       "url": "https://www.csmonitor.com/World/Middle-East/2026/1201/israel-palestinian-christian-taybeh-settlers-church?icid=rss",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "West Bank Christians are the latest targets in a surge of Israeli settler violence",
+       "url": "https://www.csmonitor.com/World/Middle-East/2026/1201/israel-palestinian-christian-taybeh-settlers-church",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "West Bank",
+     "headline": "Churches in West Bank set on fire, drawing US envoy's condemnation",
+     "lede": "Attackers set fire to churches in the occupied West Bank just as the Christmas season begins, drawing a sharp rebuke from the U.S. ambassador.",
+     "why_it_matters": "The attacks have drawn a sharp rebuke from the U.S. ambassador. The Christian Science Monitor links them to a wider rise in settler violence against Christians in the West Bank.",
+     "what_next": "Israel has vowed arrests, according to Fox News.",
+     "framing": "BBC News leads with the envoy's condemnation and the graffiti, Fox News emphasizes Israel's vow of arrests, and the Christian Science Monitor frames the attacks as part of a broader settler-violence trend.",
+     "image_subject": "West Bank",
+     "body": [
+      "Overnight, attackers **set fire** to churches in the occupied West Bank, and the Christian Science Monitor reports three attacks on Christian places of worship that appear to be coordinated. BBC News says two churches were damaged, one heavily, while local officials told the New York Times the buildings were vandalized and set alight. Fox News adds that an ancient monastery was also hit.",
+      "Attackers left graffiti reading \"**holy war**,\" according to BBC News. U.S. Ambassador Mike Huckabee called the acts \"disgusting\" and labeled the suspects terrorists, urging Israel to make arrests. Fox News reports Israel has vowed arrests.",
+      "The Christian Science Monitor places the attacks within a **broader surge of Israeli settler violence** against Christians."
+     ],
+     "key_numbers": [
+      "**Three**: overnight attacks on Christian places of worship, per the Christian Science Monitor",
+      "**Two**: churches damaged, one heavily, per BBC News"
+     ],
+     "sources": [
+      "BBC News",
+      "Fox News",
+      "New York Times",
+      "Christian Science Monitor"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/NativityChristmasLights2.jpg/960px-NativityChristmasLights2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 686,
+      "file_page": "https://commons.wikimedia.org/wiki/File:NativityChristmasLights2.jpg",
+      "author": "File:NativityChristmasLights.jpg: derivative work: Crumpled Fire",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Christmas",
+      "file": "NativityChristmasLights2.jpg",
+      "article": "https://en.wikipedia.org/wiki/Christmas"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Financial Times",
+      "Fox News",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Netanyahu on the brink: 5 things to know",
+       "url": "https://thehill.com/homenews/analysis/6252446-trump-calls-eisenkot-as-netanyahu-falls/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+       "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Eisenkot moves closer to forming government after coalition deals",
+       "url": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Netanyahu a 'step away' from striking Iran before failing to get US support, report says",
+       "url": "https://www.foxnews.com/world/netanyahu-step-away-striking-iran-failing-get-us-support-report-says",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+       "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Battle for Israel’s leadership takes new turn as Netanyahu rival strikes deals, talks with Trump",
+       "url": "https://www.foxnews.com/world/battle-israels-leadership-takes-new-turn-netanyahu-rival-strikes-deals-talks-trump",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Israel",
+     "headline": "Netanyahu nears ouster as Eisenkot assembles a coalition",
+     "lede": "Israeli Prime Minister Benjamin Netanyahu is on the brink of losing power as a rival bloc led by former military chief Gadi Eisenkot moves toward forming a government.",
+     "why_it_matters": "If Eisenkot succeeds, it would end a period of political uncertainty following the election and could change Israel's leadership. The reported dispute over a possible strike on Iran also makes the outcome relevant beyond domestic politics.",
+     "what_next": "A vote and transition of power could come within days, according to the New York Times.",
+     "framing": "The New York Times and Fox News both highlight the possible Iran strike, but Fox News focuses on Netanyahu being stopped by a lack of U.S. support, while the New York Times frames it as his active push for an attack; the Financial Times stays focused on the coalition process.",
+     "image_subject": "Benjamin Netanyahu",
+     "body": [
+      "Eisenkot, a former Israeli military chief of staff who now leads the Yashar party, says he has struck **coalition agreements** with parties opposed to Netanyahu, according to the New York Times. His bloc holds 48 of the 120 Knesset seats and is courting Arab parties and United Torah Judaism to reach a majority, Fox News reports. Financial Times says Eisenkot aims to move quickly to present a government to the Knesset for approval.",
+      "The shake-up follows a recent election that has led to weeks of political horse-trading. Fox News reports that Netanyahu shelved plans to strike Iran after failing to secure U.S. backing, while the New York Times describes him as trying to push for a new attack. Outlets differ on how close Israel came to war, so those accounts should be read as competing reports."
+     ],
+     "key_numbers": [
+      "**48 of 120**: Knesset seats held by Eisenkot's bloc"
+     ],
+     "sources": [
+      "The Hill",
+      "New York Times",
+      "Financial Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1314,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023_(cropped)(b).jpg",
+      "author": "Avi Ohayon",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Benjamin Netanyahu",
+      "file": "Benjamin_Netanyahu,_February_2023_(cropped)(b).jpg",
+      "article": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Financial Times",
+      "Fox News",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Investigation underway into suspicious package at UK air base, latest incident in series",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4819172/investigation-suspicious-package-raf-molesworth-united-kingdom-allies-operations/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Authorities Probe Suspicious Package at U.K. Air Base After Positive Test",
+       "url": "https://www.wsj.com/world/europe/authorities-probe-suspicious-package-at-u-k-air-base-after-positive-test-267542e1?mod=rss_worldnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Investigators probe ‘unknown substance’ found at UK-US military base",
+       "url": "https://www.ft.com/content/d7efe0f5-1c48-4be9-a1b0-90378bf705b5",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Authorities Probe Suspicious Package at U.K. Air Base After Positive Test",
+       "url": "https://www.wsj.com/world/europe/authorities-probe-suspicious-package-at-u-k-air-base-after-positive-test-267542e1",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "US, NATO intel base in UK on alert as suspicious package tests positive for chemicals",
+       "url": "https://www.foxnews.com/world/us-nato-intel-base-uk-alert-suspicious-package-tests-positive-chemicals",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "UK security",
+     "headline": "Suspicious package at UK air base tests positive for chemicals",
+     "lede": "Officials are investigating a suspicious package delivered to RAF Molesworth, a British air base used by U.S. forces, after it tested positive for a chemical substance.",
+     "why_it_matters": "The episodes add to growing security concerns around British facilities shared with American and NATO forces. Coverage from outlets across the political spectrum agrees on the core facts, though details about the substance are still being investigated.",
+     "what_next": "Investigators are continuing to examine the substance found in the package.",
+     "framing": null,
+     "image_subject": "RAF Molesworth",
+     "body": [
+      "The package arrived at RAF Molesworth on Tuesday, and UK authorities opened an investigation. Fox News reported that the package tested positive for a chemical substance, and that the U.S. and NATO intelligence hub on the base remains on alert. The Financial Times described the find as an **\"unknown substance\"** being probed by investigators.",
+      "The incident is the latest in a string of suspicious events at British air force bases used by U.S. forces in recent months. The Wall Street Journal noted that the Molesworth case follows threats made against multiple British bases used by the U.S. The Washington Examiner reported that authorities are aware of an ongoing incident at the base."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Washington Examiner",
+      "Wall Street Journal",
+      "Financial Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/RAF-Molesworth-25Jan1989.jpg/960px-RAF-Molesworth-25Jan1989.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 639,
+      "file_page": "https://commons.wikimedia.org/wiki/File:RAF-Molesworth-25Jan1989.jpg",
+      "author": "MSGT Patrick Nugent Date: 25 Jan 1989",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "RAF Molesworth",
+      "file": "RAF-Molesworth-25Jan1989.jpg",
+      "article": "https://en.wikipedia.org/wiki/RAF_Molesworth"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "Anthropic says its research found a theoretical quantum-computing shortcut affecting two U.S. post-quantum encryption standards, but it poses no immediate threat.",
+    "Wealth managers are chasing a wave of AI-made fortunes, and San Francisco's millionaire population has reportedly risen by more than 98% over the past decade.",
+    "OpenAI has struggled to close a funding round even after cutting its target valuation and fundraising goal, amid investor doubts.",
+    "A nationwide U.S. air traffic ground stop on November 13 is being linked to a failed router installation on a fiber optic line, per the FAA chief."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+       "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+       "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "The Growing Corporate Push for Smaller, Specialized AI",
+       "url": "https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64?mod=rss_Technology",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "The Growing Corporate Push for Smaller, Specialized AI",
+       "url": "https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+       "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+       "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Encryption",
+     "headline": "Anthropic reports theoretical weakness in encryption standards, with no immediate threat",
+     "lede": "AI company Anthropic says its research found a theoretical shortcut that could weaken parts of today's quantum-resistant encryption, though it poses no immediate danger.",
+     "why_it_matters": "Post-quantum encryption is meant to keep online banking, messaging and government data safe in a future with quantum computers. Questions about its robustness matter for how long those protections can be trusted.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Anthropic",
+     "body": [
+      "Anthropic says its AI-driven research uncovered a **theoretical quantum-computing shortcut** that affects the mathematics behind two U.S. post-quantum cryptography standards. These are the kinds of standards designed to protect data once quantum computers become powerful enough to break today's encryption.",
+      "According to the Financial Times, the announcement has prompted security concerns from cryptographers around the world. CNBC reports that Anthropic says the findings do not have consequences for today's security systems. The company's claims are still theoretical, and the articles do not indicate how the wider research community has evaluated them."
+     ],
+     "key_numbers": [
+      "**Two**: U.S. post-quantum cryptography standards affected by the theoretical shortcut"
+     ],
+     "sources": [
+      "BBC News",
+      "Financial Times",
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/960px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 989,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "author": "HaeB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Anthropic",
+      "file": "Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "article": "https://en.wikipedia.org/wiki/Anthropic"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Financial Times",
+      "New York Post",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes",
+       "url": "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413?mod=rss_Technology",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes",
+       "url": "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Wealth distribution trends are annoyingly messy",
+       "url": "https://www.ft.com/content/9d29ebc7-a545-4b7a-8720-fd628847d4bd",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Demand for San Francisco private chefs at boiling point as AI boom mints new millionaires",
+       "url": "https://nypost.com/2026/12/01/business/demand-for-san-francisco-private-chefs-at-boiling-point-as-ai-boom-mints-new-millionaires/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "AI wealth",
+     "headline": "Wealth managers chase AI fortunes as San Francisco's millionaire ranks surge",
+     "lede": "Wealth managers are **racing to cash in** on a new wave of AI-made fortunes, and San Francisco is one of the places where the money is showing up.",
+     "why_it_matters": "The AI boom is creating large amounts of new personal wealth, and that is reshaping who financial advisers target and which local services see surging demand.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "San Francisco",
+     "body": [
+      "The Wall Street Journal reports that wealth managers are racing to cash in on the explosion in AI fortunes. It describes the AI rich as skewing younger, which makes them more likely to be single and without the traditional markers of adulthood.",
+      "The New York Post, citing the San Francisco Chronicle, says the city's millionaire population has risen by **more than 98%** over the past decade. It reports that demand for private chefs has reached boiling point, and that the AI boom, especially Anthropic's recent IPO payout, has kept that growth going."
+     ],
+     "key_numbers": [
+      "**98%+**: rise in San Francisco's millionaire population over the past decade, according to the San Francisco Chronicle as cited by the New York Post"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Zeppelin-ride-020100925-195_%285029394846%29.jpg/960px-Zeppelin-ride-020100925-195_%285029394846%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Zeppelin-ride-020100925-195_(5029394846).jpg",
+      "author": "Craig Howell from San Carlos, CA, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "San Francisco",
+      "file": "Zeppelin-ride-020100925-195_(5029394846).jpg",
+      "article": "https://en.wikipedia.org/wiki/San_Francisco"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Financial Times",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "OpenAI investor doubts grow over valuation and cash needs",
+       "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+       "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "OpenAI’s high-stakes fundraising",
+       "url": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "OpenAI struggles to close $20B funding round as investors fear AI trade: report",
+       "url": "https://nypost.com/2026/12/01/business/openai-struggles-to-close-20b-funding-round-as-investors-fear-ai-trade-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "OpenAI",
+     "headline": "OpenAI Struggles to Close Funding Round as Investor Doubts Grow",
+     "lede": "ChatGPT maker OpenAI has had trouble completing a new funding round, even after cutting its target valuation and fundraising goal.",
+     "why_it_matters": "OpenAI is one of the most closely watched companies in the AI boom, so investor hesitation over its valuation could signal how much appetite remains for big AI bets. The nonprofit's growing wealth also highlights how tied its charitable assets are to the company's fortunes.",
+     "what_next": null,
+     "framing": "The Financial Times focuses on investor concerns about valuation and cash needs, the New York Post emphasizes fears about the AI trade, and the New York Times centers on the foundation's tax-filing value.",
+     "image_subject": "OpenAI",
+     "body": [
+      "Investors are increasingly worried about **OpenAI's valuation and its need for cash**, according to the Financial Times. The company has reportedly had to scale back both the price tag on the business and the amount it is trying to raise, yet the round still hasn't come together.",
+      "The New York Post, which reported that OpenAI is struggling to close a $20 billion round, linked the difficulty to investors fearing an **AI trade** slowdown. Separately, a New York Times report on a tax filing showed that the **OpenAI Foundation**, the nonprofit that holds the company's stake, is now the largest U.S. charity, with assets valued at $167 billion."
+     ],
+     "key_numbers": [
+      "**$20B**: target size of the funding round, as reported by the New York Post",
+      "**$167B**: value of the OpenAI Foundation's assets, per a tax filing reported by the New York Times"
+     ],
+     "sources": [
+      "Financial Times",
+      "New York Post",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "OpenAI",
+      "file": "1515_Third_Street.jpg",
+      "article": "https://en.wikipedia.org/wiki/OpenAI"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Contractor and Configuration Errors Led to Nationwide Ground Stop, F.A.A. Chief Says",
+       "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
+       "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "FAA zeroes in on tech failures that caused nationwide ground stop",
+       "url": "https://thehill.com/policy/transportation/6252014-l3harris-technician-failed-install/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Air travel",
+     "headline": "Faulty router work cited in November's nationwide U.S. flight halt",
+     "lede": "Officials are pinning a nationwide U.S. air traffic ground stop from November 13 on problems with the network's communications equipment.",
+     "why_it_matters": "Air traffic control depends on a shared communications network, so a fault during an equipment upgrade can halt flights across the entire country. The reports show how a single installation or compatibility issue can have nationwide effects.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Federal Aviation Administration",
+     "body": [
+      "On Nov. 13, a nationwide ground stop halted U.S. air traffic. L3Harris Technologies, which maintains the U.S. air traffic control network, is in the middle of upgrading its **copper-based communication system** to fiber optic. L3Harris said Monday that an \"incompatibility\" between network routers caused the shutdown, according to CNBC.",
+      "The head of the Federal Aviation Administration told The Hill on Tuesday that a preliminary investigation found a failed installation of a new router on a fiber optic line was **one of the leading causes**. The New York Times, citing the FAA chief, reported that contractor and configuration errors led to the ground stop."
+     ],
+     "key_numbers": [
+      "**Nov. 13**: date of the nationwide U.S. air traffic ground stop"
+     ],
+     "sources": [
+      "New York Times",
+      "CNBC",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "Los Angeles is bracing for a powerful winter storm that could bring flash floods and mudslides, with some areas possibly getting a month's worth of rain in 24 hours, per the US National Weather Service.",
+    "A powerful storm across southern California has caused flash flooding and rescues, and at least one person, a 72-year-old man swept from his home, is presumed dead.",
+    "Nearly 200 people were rescued from a flooded retail park in Kilmarnock, Scotland, on Monday, with water levels reaching about 6ft, according to BBC News.",
+    "Brent has raised its fly-tipping and littering fines to £5k, following other London councils that have made similar changes, BBC News reports."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+       "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+       "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+       "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+       "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Dramatic photos show widespread flooding, mudslides as massive winter storm pounds LA",
+       "url": "https://nypost.com/2026/12/01/us-news/dramatic-photos-show-winter-storm-flooding-across-los-angeles/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Los Angeles",
+     "headline": "Los Angeles braces for life-threatening storm and flash floods",
+     "lede": "Los Angeles is bracing for a powerful winter storm that could bring flash floods and mudslides just days after California was hit by a powerful earthquake and record-high tidal waves.",
+     "why_it_matters": "Extreme rain in a short window can trigger flash floods and mudslides, which are the main dangers reported here. The storm also follows a quick run of disruptive events in California.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Los Angeles",
+     "body": [
+      "The **US National Weather Service** says some areas could get a month's worth of rain in just 24 hours. BBC News describes the storm as \"life-threatening,\" while the New York Post reports widespread flooding and mudslides, with mandatory evacuations across multiple Southern California counties.",
+      "The storm arrives just days after California was rocked by a powerful earthquake and record-high tidal waves, according to BBC News. The New York Post's photos show flooding already spreading across the region as the storm pounds Los Angeles."
+     ],
+     "key_numbers": [
+      "**One month's worth**: of rain some areas could receive in just 24 hours, per the US National Weather Service",
+      "**24 hours**: the window in which that rainfall could fall"
+     ],
+     "sources": [
+      "BBC News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/960px-Hollywood_sign_%288485145044%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg",
+      "author": "Gnaphron",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Los Angeles",
+      "file": "Hollywood_sign_(8485145044).jpg",
+      "article": "https://en.wikipedia.org/wiki/Los_Angeles"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
+       "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
+       "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "I was rescued by boat but heavy rain ruined my car",
+       "url": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "I was rescued by boat but heavy rain ruined my car",
+       "url": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Shoppers and staff rescued from flooded retail park",
+       "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Shoppers and staff rescued from flooded retail park",
+       "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Scotland",
+     "headline": "Nearly 200 rescued as flooding hits Kilmarnock retail park",
+     "lede": "Nearly 200 people had to be rescued from a flooded retail park in Kilmarnock on Monday as heavy rain disrupted parts of Scotland.",
+     "why_it_matters": "The rescues show how quickly heavy rain can overwhelm a busy public space, and the transport disruption shows the wider reach of the weather across Scotland.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Kilmarnock",
+     "body": [
+      "Water levels at **Queen's Drive Retail Park** in Kilmarnock rose to about 6ft (1.8m) on Monday afternoon, according to BBC News, forcing shoppers and staff to be rescued, some by boat. Among them was Ryan Nimmo, who told the BBC he was rescued by boat but said the heavy rain ruined his car.",
+      "The severe flooding came after a day of torrential rain across Scotland. BBC News reports that roads and rail services remain disrupted in parts of the country as the rain continues."
+     ],
+     "key_numbers": [
+      "**Nearly 200**: people rescued from the flooded retail park",
+      "**About 6ft (1.8m)**: water level at the park on Monday afternoon"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/View_of_Kilmarnock%2C_September_2023_%28cropped%29.jpg/960px-View_of_Kilmarnock%2C_September_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 479,
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_of_Kilmarnock,_September_2023_(cropped).jpg",
+      "author": "Goodreg3",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Kilmarnock",
+      "file": "View_of_Kilmarnock,_September_2023_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Kilmarnock"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "London council raises fly-tipping fines to £5k",
+       "url": "https://www.bbc.co.uk/news/articles/cmqlq9zpv64zo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "London council raises fly-tipping fines to £5k",
+       "url": "https://www.bbc.co.uk/news/articles/cmqlq9zpv64zo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "England's waste mountains are growing. Why are they so hard to stop?",
+       "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "England's waste mountains are growing. Why are they so hard to stop?",
+       "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Fly-tipping",
+     "headline": "Brent raises fly-tipping fines to £5k as England's waste problem grows",
+     "lede": "Brent has become the latest London council to toughen penalties for littering and fly-tipping, with fines raised to £5k.",
+     "why_it_matters": "Councils are tightening penalties while the government has pledged action, but BBC News is asking whether those measures will make a real difference to a problem it describes as growing.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "London Borough of Brent",
+     "body": [
+      "Brent is the latest London council to increase fines for **littering and fly-tipping**, which is the illegal dumping of waste. BBC News reports that the borough's fly-tipping fines now reach £5k, following other councils in the capital that have made similar changes.",
+      "The problem extends well beyond London. BBC News's separate analysis describes England's **waste mountains** as growing and asks why fly-tipping is so widespread. It also examines whether the government's pledges to tackle it will make any difference."
+     ],
+     "key_numbers": [
+      "**£5k**: fly-tipping fine level now set by Brent council"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/London_Wembley.jpg/960px-London_Wembley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 719,
+      "file_page": "https://commons.wikimedia.org/wiki/File:London_Wembley.jpg",
+      "author": "Arne Müseler",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "subject": "London Borough of Brent",
+      "file": "London_Wembley.jpg",
+      "article": "https://en.wikipedia.org/wiki/London_Borough_of_Brent"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+       "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+       "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Weather",
+     "headline": "Gnarly storm brings flash flooding and rescues across southern California",
+     "lede": "A powerful storm has caused flash flooding and rescues across southern California, and at least one person is presumed dead.",
+     "why_it_matters": "A single storm has already been linked to a presumed death and multiple rescues, underlining the danger flash flooding poses to people in their homes.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Southern California",
+     "body": [
+      "The storm, which BBC News described as **'gnarly'**, has caused flash flooding and rescues across southern California.",
+      "The most serious reported case involved a 72-year-old man who was **swept from his home** in a flash flood. He is presumed dead."
+     ],
+     "key_numbers": [
+      "**72**: age of the man swept from his home in a flash flood, presumed dead",
+      "**At least 1**: person presumed dead in the storm"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hermosa_Beach_Pier_I_%28262176665%29_%28cropped%29.jpeg/960px-Hermosa_Beach_Pier_I_%28262176665%29_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Hermosa_Beach_Pier_I_(262176665)_(cropped).jpeg",
+      "author": "Eric Johnson",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Southern California",
+      "file": "Hermosa_Beach_Pier_I_(262176665)_(cropped).jpeg",
+      "article": "https://en.wikipedia.org/wiki/Southern_California"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "The White House is reportedly preparing new school lunch rules that would add more protein and cut sugar, according to the Wall Street Journal and New York Post, with details expected this week.",
+    "The Financial Times reports Trump's Medicaid reforms are starting to take effect, and Democrats say reversing them will be a top priority after the midterms.",
+    "The Washington Examiner reports the administration is planning an effort to help businesses reimburse employees who buy individual health insurance instead of a group plan.",
+    "BBC News reports thousands of one-year-olds across England are being invited to have the nasal flu vaccine this winter as part of a test of whether it could later be given to toddlers across the UK.",
+    "According to a whistleblower cited by BBC News, Belfast's new Children's Hospital is £130m over budget and its opening is set to slip again."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "New York Post",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "More Protein, Less Sugar: American School Lunches Are Getting an Overhaul",
+       "url": "https://www.wsj.com/us-news/more-protein-less-sugar-american-school-lunches-are-getting-an-overhaul-d9761043?mod=rss_usnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "More Protein, Less Sugar: American School Lunches Are Getting an Overhaul",
+       "url": "https://www.wsj.com/us-news/more-protein-less-sugar-american-school-lunches-are-getting-an-overhaul-d9761043",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "New MAHA school lunch mandate to require sugar limits, more protein",
+       "url": "https://nypost.com/2026/12/01/health/new-maha-school-lunch-requirements-to-limit-sugar-add-protein/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "School lunches",
+     "headline": "White House plans school lunch overhaul: more protein, less sugar",
+     "lede": "The White House is preparing new rules that would give American school lunches a healthier makeover, with more protein and less sugar on the tray.",
+     "why_it_matters": "School meals reach millions of children every day, so changes to cafeteria menus would affect what students eat during the school day. The plan also extends the Make America Healthy Again agenda into the nation's lunchrooms.",
+     "what_next": "The proposed school lunch requirements are expected to be released this week.",
+     "framing": null,
+     "image_subject": "Make America Healthy Again",
+     "body": [
+      "The White House is working on new rules that would overhaul what American kids eat at school, according to the **Wall Street Journal**. The changes would give cafeterias a **MAHA-style makeover**, a nod to the \"Make America Healthy Again\" health agenda. The **New York Post** reports that the proposed mandate would require sugar limits and more protein in school lunches.",
+      "Both outlets describe the same core shift: less sugar and more protein on the lunch tray. The **proposed requirements** are expected to be released this week, so the specifics are still to come as the plan takes shape."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Robert_F._Kennedy_Jr.%2C_official_portrait_%282025%29_%28cropped_3-4%29_%28b%29.jpg/960px-Robert_F._Kennedy_Jr.%2C_official_portrait_%282025%29_%28cropped_3-4%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1182,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Jr.,_official_portrait_(2025)_(cropped_3-4)_(b).jpg",
+      "author": "U.S. Department of Health and Human Services",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Make America Healthy Again",
+      "file": "Robert_F._Kennedy_Jr.,_official_portrait_(2025)_(cropped_3-4)_(b).jpg",
+      "article": "https://en.wikipedia.org/wiki/Make_America_Healthy_Again"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Financial Times",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump’s big healthcare cuts begin to bite",
+       "url": "https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump administration eyes helping businesses let employees buy their own health insurance",
+       "url": "https://www.washingtonexaminer.com/policy/healthcare/4818812/trump-administration-business-employees-individual-health-insurance/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Healthcare",
+     "headline": "Trump's healthcare cuts bite as Democrats eye reversal",
+     "lede": "Trump's healthcare cuts are starting to be felt, and the administration is eyeing a new way to help workers buy their own insurance.",
+     "why_it_matters": "The shifts touch how Americans get health coverage, and Democrats have made reversing Medicaid reforms a priority after the midterms.",
+     "what_next": "The administration signaled it would issue a new rule in 2027 to incentivize businesses to reimburse employees for individual plans.",
+     "framing": null,
+     "image_subject": "Medicaid",
+     "body": [
+      "The **Financial Times** reports that the Trump administration's Medicaid reforms are starting to take effect, and Democrats say reversing them will be a top priority after their rout in the midterm elections.",
+      "Separately, the **Washington Examiner** reports that Trump administration health officials are planning an effort to help businesses reimburse employees who buy individual health insurance instead of offering a group plan. The approach is a key plank in the Republican healthcare affordability agenda, and several Cabinet members on Tuesday signaled the administration would act on it."
+     ],
+     "key_numbers": [
+      "**2027**: year the administration signaled a new rule to incentivize the approach would be issued"
+     ],
+     "sources": [
+      "Financial Times",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Thousands of one-year-olds invited for flu vaccine across England",
+       "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Thousands of one-year-olds invited for flu vaccine across England",
+       "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Flu vaccine",
+     "headline": "Thousands of English one-year-olds invited for nasal flu jab",
+     "lede": "Thousands of one-year-olds across England are being invited to have the nasal flu vaccine this winter.",
+     "why_it_matters": "The winter invitations are a trial of whether a nasal flu vaccine could reach all young toddlers across the UK. That would be a broader step than the current offer.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Influenza vaccine",
+     "body": [
+      "Some one-year-olds are being offered the **nasal flu vaccine** this winter, according to BBC News. The invitations are part of a wider look at whether the vaccine could one day be given to young toddlers across the UK.",
+      "The reporting frames this as a test of that idea rather than a change to the existing programme. The articles don't say what the results will show or when a decision might be made."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Defense.gov_News_Photo_041028-N-9864S-021.jpg/960px-Defense.gov_News_Photo_041028-N-9864S-021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 626,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_041028-N-9864S-021.jpg",
+      "author": "Airman Joseph R Schmitt, U.S. Navy",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Influenza vaccine",
+      "file": "Defense.gov_News_Photo_041028-N-9864S-021.jpg",
+      "article": "https://en.wikipedia.org/wiki/Influenza_vaccine"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "New children's hospital now £130m over budget, says whistleblower",
+       "url": "https://www.bbc.co.uk/news/articles/cw62pl773346o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "New children's hospital now £130m over budget, says whistleblower",
+       "url": "https://www.bbc.co.uk/news/articles/cw62pl773346o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Health",
+     "headline": "Belfast children's hospital now £130m over budget, whistleblower says",
+     "lede": "A whistleblower says Belfast's new Children's Hospital is now £130m over budget, and its opening is set to slip again.",
+     "why_it_matters": "The claims point to pressure on both the cost and the timing of a major new hospital. Whether the figures hold up will matter to anyone following the project.",
+     "what_next": "The opening date is set to be delayed further.",
+     "framing": null,
+     "image_subject": "Belfast",
+     "body": [
+      "The **new Children's Hospital in Belfast** is the project at the centre of these claims, as reported by BBC News. The report focuses on both the building's cost and its timetable.",
+      "The **opening date** is set to be delayed further, according to the same report. Taken together, the cost and schedule claims describe a project that is running behind on two fronts.",
+      "The figures come from a whistleblower and are presented as that person's claims, not as confirmed findings. BBC News is the only outlet cited for this story."
+     ],
+     "key_numbers": [
+      "**£130m**: how far the hospital is now over budget, according to a whistleblower"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Belfast_Skyline_City_Quays.png/960px-Belfast_Skyline_City_Quays.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 639,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Belfast_Skyline_City_Quays.png",
+      "author": "Davidw1406",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Belfast",
+      "file": "Belfast_Skyline_City_Quays.png",
+      "article": "https://en.wikipedia.org/wiki/Belfast"
+     }
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-01",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-01",
+      "close": 7404.2,
+      "change": 59.47,
+      "change_pct": 0.81
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-01",
+      "close": 24800.051,
+      "change": 320.84,
+      "change_pct": 1.31
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-01",
+      "close": 50935.328,
+      "change": 111.598,
+      "change_pct": 0.22
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-01",
+      "close": 5.054,
+      "change": 0.131,
+      "change_pct": 2.66,
+      "kind": "yield",
+      "change_bp": 13
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-01",
+      "close": 5.415,
+      "change": 0.114,
+      "change_pct": 2.15,
+      "kind": "yield",
+      "change_bp": 11
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-01",
+      "close": 5284.58,
+      "change": 63.41,
+      "change_pct": 1.21
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-01",
+      "close": 60355.852,
+      "change": 285.102,
+      "change_pct": 0.47
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-01",
+      "close": 3653.222,
+      "change": -21.27,
+      "change_pct": -0.58
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-01",
+      "close": 22800.891,
+      "change": -101.539,
+      "change_pct": -0.44
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-01",
+      "close": 6137.36,
+      "change": 45.27,
+      "change_pct": 0.74
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-01",
+      "close": 364.42,
+      "change": 3.34,
+      "change_pct": 0.93
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-01",
+      "close": 679.33,
+      "change": 6.49,
+      "change_pct": 0.96
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-01",
+      "close": 80.76,
+      "change": 0.68,
+      "change_pct": 0.85
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-01",
+      "close": 152.25,
+      "change": 1.33,
+      "change_pct": 0.88
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-01",
+      "close": 70.67,
+      "change": -0.7,
+      "change_pct": -0.98
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-01",
+      "close": 3627.7,
+      "change": -38.1,
+      "change_pct": -1.04,
+      "prefix": "$",
+      "unit": "/oz"
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-01",
+      "close": 94.79,
+      "change": -0.87,
+      "change_pct": -0.91,
+      "prefix": "$",
+      "unit": "/bbl"
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-01",
+      "close": 86.41,
+      "change": 4.01,
+      "change_pct": 4.87,
+      "prefix": "$",
+      "unit": "/bbl"
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-01",
+      "close": 3.485,
+      "change": 0.102,
+      "change_pct": 3.02,
+      "prefix": "$",
+      "unit": "/MMBtu"
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-01",
+      "close": 5.504,
+      "change": 0.042,
+      "change_pct": 0.77,
+      "prefix": "$",
+      "unit": "/lb"
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-02",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 49,
+    "lo": 32,
+    "rain": 1,
+    "wind": 6,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-03",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 53,
+    "lo": 36,
+    "rain": 1,
+    "wind": 9,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
