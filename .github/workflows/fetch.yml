@@ -37,9 +37,6 @@ jobs:
 
       - name: Fetch
         run: python src/fetch.py
-        env:
-          GUARDIAN_API_KEY: ${{ secrets.GUARDIAN_API_KEY }}
-          NYT_API_KEY: ${{ secrets.NYT_API_KEY }}
 
       - name: Save raw items
         uses: actions/cache/save@v4

@@ -9,17 +9,15 @@ from __future__ import annotations
 import calendar
 import html
 import json
-import os
 import re
 import sys
-import time
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import feedparser
 import httpx
 
-from common import NY, RAW, UA, load_env, load_yaml, ny_date, raw_path, read_jsonl
+from common import RAW, UA, load_env, load_yaml, ny_date, raw_path, read_jsonl
 
 RAW_KEEP_DAYS = 3      # today, D, and one spare
 MAX_AGE = timedelta(days=2)
@@ -39,7 +37,7 @@ def clean(text: str | None, limit: int = BLURB_CHARS) -> str:
 def norm_url(url: str) -> str:
     """Drop fragments and tracking params so the same article dedupes."""
     p = urlsplit(url.strip())
-    q = [(k, v) for k, v in parse_qsl(p.query) if not k.lower().startswith(("utm_", "cmpid", "taid"))]
+    q = [(k, v) for k, v in parse_qsl(p.query) if not k.lower().startswith(("utm_", "cmpid", "taid", "syn-"))]
     return urlunsplit((p.scheme, p.netloc.lower(), p.path, urlencode(q), ""))
 
 
@@ -82,60 +80,6 @@ def fetch_rss(client: httpx.Client, source: dict) -> list[dict]:
     return out
 
 
-def fetch_guardian(client: httpx.Client, source: dict) -> list[dict]:
-    key = os.environ.get("GUARDIAN_API_KEY")
-    if not key:
-        print("  - Guardian: no GUARDIAN_API_KEY, skipping")
-        return []
-    smap = source["section_map"]
-    since = (datetime.now(NY) - timedelta(days=1)).date().isoformat()
-    out, page, pages = [], 1, 1
-    while page <= min(pages, 5):
-        r = client.get("https://content.guardianapis.com/search", params={
-            "api-key": key, "section": "|".join(smap), "from-date": since,
-            "page-size": 200, "page": page, "order-by": "newest",
-            "show-fields": "trailText", "type": "article",
-        })
-        r.raise_for_status()
-        resp = r.json()["response"]
-        pages = resp.get("pages", 1)
-        for a in resp["results"]:
-            out.append(item(
-                source, a["webUrl"], a["webTitle"],
-                datetime.fromisoformat(a["webPublicationDate"].replace("Z", "+00:00")),
-                a.get("fields", {}).get("trailText", ""),
-                smap.get(a.get("sectionId")), guardian_id=a["id"],
-            ))
-        page += 1
-        time.sleep(1.1)  # free tier: 1 request/second
-    return out
-
-
-def fetch_nyt(client: httpx.Client, source: dict) -> list[dict]:
-    key = os.environ.get("NYT_API_KEY")
-    if not key:
-        print("  - NYT: no NYT_API_KEY, skipping")
-        return []
-    smap = source["section_map"]
-    r = client.get("https://api.nytimes.com/svc/news/v3/content/nyt/all.json",
-                   params={"api-key": key, "limit": 500})
-    r.raise_for_status()
-    out = []
-    for a in r.json().get("results", []):
-        if a.get("item_type") != "Article" or not a.get("url"):
-            continue
-        sub, sec = a.get("subsection") or "", a.get("section") or ""
-        section = smap.get(sub, smap.get(sec))
-        if sub not in smap and sec not in smap:
-            continue  # arts, style, opinion, etc.
-        out.append(item(
-            source, a["url"], a.get("title", ""),
-            datetime.fromisoformat(a["published_date"]),
-            a.get("abstract", ""), section,
-        ))
-    return out
-
-
 def main() -> int:
     load_env()
     sources = load_yaml("sources.yaml")["sources"]
@@ -151,10 +95,7 @@ def main() -> int:
     with httpx.Client(headers={"User-Agent": UA}, timeout=30, follow_redirects=True) as client:
         for src in sources:
             try:
-                api = src.get("api")
-                got = (fetch_guardian(client, src) if api == "guardian"
-                       else fetch_nyt(client, src) if api == "nyt"
-                       else fetch_rss(client, src))
+                got = fetch_rss(client, src)
             except (httpx.HTTPError, KeyError, ValueError) as e:
                 print(f"  ! {src['name']}: {type(e).__name__}: {e}", file=sys.stderr)
                 continue

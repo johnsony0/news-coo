@@ -250,8 +250,6 @@ def articles_block(ev: dict) -> str:
     parts = []
     for m in all_items(ev)[:12]:
         parts.append(f"[{m['source']} | {m['bias']}] {m['title']}\n{m['blurb']}")
-    for ft in ev.get("fulltext", []):
-        parts.append(f"[{ft['source']} | full text]\n{ft['text']}")
     return "\n\n".join(parts)
 
 

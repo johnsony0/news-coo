@@ -49,9 +49,6 @@ jobs:
       - name: Final fetch (catches the last hours of day D)
         run: python src/fetch.py
         continue-on-error: true  # cached items from earlier fetches are still usable
-        env:
-          GUARDIAN_API_KEY: ${{ secrets.GUARDIAN_API_KEY }}
-          NYT_API_KEY: ${{ secrets.NYT_API_KEY }}
 
       - name: Save raw items
         uses: actions/cache/save@v4
@@ -65,10 +62,8 @@ jobs:
           path: .cache/fastembed
           key: fastembed-all-MiniLM-L6-v2
 
-      - name: Group, rank and enrich
+      - name: Group and rank
         run: python src/cluster.py
-        env:
-          GUARDIAN_API_KEY: ${{ secrets.GUARDIAN_API_KEY }}
 
       - name: Install Claude Code
         run: npm install -g @anthropic-ai/claude-code

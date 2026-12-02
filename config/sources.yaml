@@ -1,39 +1,44 @@
-# News sources. Each source has an AllSides bias rating and either RSS feeds
-# or an API. `section` is one of the ids in sections.yaml, or null for
-# general news. `top: true` marks an outlet's top-stories feed (ranking bonus).
+# News sources. Each source has an AllSides bias rating and a list of public
+# RSS feeds (no API keys: we avoid APIs where possible). `section` is one of
+# the ids in sections.yaml, or null for general news. `top: true` marks an
+# outlet's top-stories feed (ranking bonus).
 #
 # AllSides ratings change: review a few times a year at
-# https://www.allsides.com/media-bias. Ratings marked "verify" were added
-# when Reuters, AP and WSJ feeds turned out to be dead (Dec 2026).
+# https://www.allsides.com/media-bias. Ratings marked "verify" haven't been
+# checked against AllSides yet.
 #
 # Dropped (checked Dec 1, 2026):
 #   Reuters  - no public RSS (feeds.reuters.com gone, reutersagency 404)
 #   AP       - apnews.com RSS returns 403
-#   WSJ      - feeds.a.dj.com last updated Jan 2025; politics/economy 403
+#
+# WSJ and FT are paywalled: feeds give headline + one-line standfirst only.
+# WSJ's old feeds.a.dj.com feeds stopped in Jan 2025; feeds.content.dowjones.io
+# is current (checked Dec 2, 2026).
 
 sources:
   - name: The Guardian
     bias: Left
-    api: guardian
-    # Guardian sectionId -> our section
-    section_map:
-      us-news: null
-      world: world
-      business: business
-      technology: tech
+    feeds:
+      - {url: "https://www.theguardian.com/us-news/rss", section: null, top: true}
+      - {url: "https://www.theguardian.com/us-news/us-politics/rss", section: politics}
+      - {url: "https://www.theguardian.com/business/rss", section: business}
+      - {url: "https://www.theguardian.com/business/economics/rss", section: economy}
+      - {url: "https://www.theguardian.com/world/rss", section: world}
+      - {url: "https://www.theguardian.com/technology/rss", section: tech}
+      - {url: "https://www.theguardian.com/science/rss", section: science}
+      - {url: "https://www.theguardian.com/society/health/rss", section: health}
 
   - name: New York Times
     bias: Lean Left
-    api: nyt
-    # Times Newswire section/subsection -> our section (subsection wins)
-    section_map:
-      Politics: politics
-      Economy: economy
-      World: world
-      Business: business
-      Business Day: business
-      Technology: tech
-      U.S.: null
+    feeds:
+      - {url: "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml", section: null, top: true}
+      - {url: "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml", section: politics}
+      - {url: "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml", section: business}
+      - {url: "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml", section: economy}
+      - {url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", section: world}
+      - {url: "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", section: tech}
+      - {url: "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml", section: science}
+      - {url: "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml", section: health}
 
   - name: NPR
     bias: Lean Left
@@ -81,6 +86,25 @@ sources:
       - {url: "https://www.cnbc.com/id/10001147/device/rss/rss.html", section: business}
       - {url: "https://www.cnbc.com/id/20910258/device/rss/rss.html", section: economy}
       - {url: "https://www.cnbc.com/id/10000108/device/rss/rss.html", section: health}
+
+  - name: Wall Street Journal
+    bias: Center  # verify
+    feeds:
+      - {url: "https://feeds.content.dowjones.io/public/rss/RSSUSnews", section: null, top: true}
+      - {url: "https://feeds.content.dowjones.io/public/rss/socialpoliticsfeed", section: politics}
+      - {url: "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness", section: business}
+      - {url: "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed", section: economy}
+      - {url: "https://feeds.content.dowjones.io/public/rss/RSSWorldNews", section: world}
+      - {url: "https://feeds.content.dowjones.io/public/rss/RSSWSJD", section: tech}
+
+  - name: Financial Times
+    bias: Center  # verify
+    feeds:
+      - {url: "https://www.ft.com/world/us?format=rss", section: null, top: true}
+      - {url: "https://www.ft.com/companies?format=rss", section: business}
+      - {url: "https://www.ft.com/global-economy?format=rss", section: economy}
+      - {url: "https://www.ft.com/world?format=rss", section: world}
+      - {url: "https://www.ft.com/technology?format=rss", section: tech}
 
   - name: Fox News
     bias: Right

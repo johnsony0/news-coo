@@ -1,6 +1,6 @@
 # News Coo
 
-A morning news briefing: yesterday's news grouped by section, with friendly, Morning Brew-style write-ups by Claude. Rebuilt nightly by GitHub Actions and served from GitHub Pages at `https://johnsony0.github.io/news-coo/`.
+A morning news briefing: yesterday's news grouped by section, with friendly, conversational write-ups by Claude. Rebuilt nightly by GitHub Actions and served from GitHub Pages at `https://johnsony0.github.io/news-coo/`.
 
 ## How it works
 
@@ -17,15 +17,6 @@ A morning news briefing: yesterday's news grouped by section, with friendly, Mor
 - **Committed:** only `data/editions/YYYY-MM-DD.json`, the archive.
 - **Not committed:** `data/raw/` (scratch items, kept between runs in the Actions cache and pruned after 3 days), `data/work/` and `site/` (rebuilt every night).
 - **Failure fallback:** if Claude is unavailable or rate-limited, the edition is still published with outlet headlines and blurbs.
-
-## Notes
-
-- The top stories page ends with a short multiple-choice quiz on the day's stories, written in one Claude call. Answers and the daily streak are saved in the browser. Blurb-only editions have no quiz.
-
-- Repo is `news-coo`, not `morning-news`.
-- Embeddings use `fastembed` (ONNX) instead of `sentence-transformers`: same MiniLM model, no PyTorch install.
-- Raw items are kept in the Actions cache, not committed.
-- Reuters, AP and WSJ have no working RSS feeds (checked Dec 1, 2026). They're replaced by BBC News and Christian Science Monitor (center), CNBC (business/economy), and New York Post and Washington Times (lean right). Ratings marked `# verify` in `config/sources.yaml` need checking on AllSides.
 
 ## Run locally
 
@@ -135,14 +126,14 @@ Useful environment variables for `summarize.py`:
 ## Reading features
 
 - **How it's playing:** when outlets on both sides covered a story, one sentence on how their emphasis differs. It names the outlets but not their bias ratings, since the colour-coded source list already shows those.
-- **Coverage bar:** under each headline, how many left / center / right outlets covered the story (AllSides ratings).
+- **Coverage bar:** under each headline, how many left / center / right outlets covered the story (ratings from `config/sources.yaml`).
 - **Read tracking:** a story counts as read once you've scrolled to its end. Read stories get a tick in the rundown and "Read ✓" by their label, and section counts in the sidebar and "Keep reading" switch to "N left" (then ✓) once you've started a section. Saved per edition in the browser (`localStorage` key `newscoo:read:<date>`), like the quiz streak.
 
 ## Home page extras
 
 The top stories page opens with a short note on today's **weather** and yesterday's **markets** (built from the data below with plain Python: no AI, and no recap of the news, since the page is already the summary), then the weather and markets boxes. It ends with the quiz and **Ahead today**.
 
-**Weather:** today's and tomorrow's forecast ("today" is the morning you read it) from [Open-Meteo](https://open-meteo.com): free, no key, one request per build. The location isn't in the code: set `WEATHER_PLACE` (label), `WEATHER_LAT`, `WEATHER_LON` and optionally `WEATHER_UNITS=celsius` in `.env` and as repository **variables**. It defaults to New York in °F.
+**Weather:** today's and tomorrow's forecast ("today" is the morning you read it) from Open-Meteo: free, no key, one request per build. The location isn't in the code: set `WEATHER_PLACE` (label), `WEATHER_LAT`, `WEATHER_LON` and optionally `WEATHER_UNITS=celsius` in `.env` and as repository **variables**. It defaults to New York in °F.
 
 **Markets:** each symbol's close and daily change on the edition day, in four groups of five:
 
@@ -164,13 +155,13 @@ Edit them in [config/markets.yaml](config/markets.yaml) (Yahoo Finance tickers; 
 
 ## AI usage per night
 
-About 50 Claude calls: one per story (5 top + 6 each for Politics, Business, Economy, World, Tech + 4 each for Science and Health), one per section for the quiz (top stories) or "at a glance" bullets, and one for Ahead today. At about 8–9K tokens per call that's roughly **400–430K tokens a night** (about $0.10–0.13 at API list prices). On the subscription it counts against your plan's usage limits rather than being billed. Weather, markets and photos use no AI. Each edition's `usage` field records the real numbers.
+About 43 Claude calls: one per story (6 top + 4 each for Politics, Business, Economy, World, Tech, Science and Health), one per section for the quiz (top stories) or "at a glance" bullets, and one for Ahead today. At about 3K tokens per call (measured on the Nov 30, 2026 edition) that's roughly **110–130K tokens a night** (about $0.04–0.05 at API list prices). On the subscription it counts against your plan's usage limits rather than being billed. Weather, markets and photos use no AI. Each edition's `usage` field records the real numbers.
 
 ## Photos
 
 Story photos come from Wikimedia Commons, matched to the story's main person, organisation or place (the AI suggests a Wikipedia article and Python also extracts names from the text). Only freely licensed photos are used (CC BY, CC BY-SA, CC0, public domain); SVG flags/logos, small images and "fair use" files are skipped, and a story with no good match shows no photo. Each photo shows as a small square beside the story's headline, with a credit line underneath (subject as a file photo, author, license, link to its Commons page), as the licenses require. Images load from Wikimedia's servers; nothing is copied into the repo.
 
-No API key, but Wikimedia's [User-Agent policy](https://w.wiki/4wJS) requires scripts to include a contact (a URL or email), or the API answers 403. Set `WIKI_CONTACT` in `.env` for local runs and as a repository **variable** (Settings → Secrets and variables → Actions → Variables) for the workflow. Without it, the photo step is skipped.
+No API key, but Wikimedia's User-Agent policy requires scripts to include a contact (a URL or email), or the API answers 403. Set `WIKI_CONTACT` in `.env` for local runs and as a repository **variable** (Settings → Secrets and variables → Actions → Variables) for the workflow. Without it, the photo step is skipped.
 
 ```sh
 .venv/Scripts/python src/images.py                          # yesterday's edition

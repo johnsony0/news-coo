@@ -1,4 +1,4 @@
-"""Steps 2-5: filter to day D, embed, group into events, rank, enrich.
+"""Steps 2-5: filter to day D, embed, group into events, rank.
 
 Writes data/work/YYYY-MM-DD.json: the selected events per section, ready for
 summarize.py. No AI here; embeddings run locally via fastembed (ONNX).
@@ -7,15 +7,13 @@ from __future__ import annotations
 
 import os
 import sys
-import time
 from collections import Counter
 from datetime import datetime
 
-import httpx
 import numpy as np
 from sklearn.cluster import AgglomerativeClustering
 
-from common import (LEFT, RIGHT, ROOT, UA, WORK, edition_date, load_env,
+from common import (LEFT, RIGHT, ROOT, WORK, edition_date, load_env,
                     load_yaml, ny_date, raw_path, read_jsonl, write_json)
 
 MODEL = "sentence-transformers/all-MiniLM-L6-v2"
@@ -91,38 +89,6 @@ def select(events: list[dict], cfg: dict) -> dict[str, list[dict]]:
     return picked
 
 
-def enrich(picked: dict[str, list[dict]], cfg: dict) -> None:
-    """Attach Guardian full text (capped) to selected events that have it."""
-    key = os.environ.get("GUARDIAN_API_KEY")
-    if not key:
-        return
-    limit = cfg["enrich_words"]
-    with httpx.Client(headers={"User-Agent": UA}, timeout=30) as client:
-        for events in picked.values():
-            for ev in events:
-                ids = [m["guardian_id"] for s in ev["stories"] for m in s if m.get("guardian_id")]
-                texts, words = [], 0
-                for gid in ids[:2]:
-                    try:
-                        r = client.get(f"https://content.guardianapis.com/{gid}",
-                                       params={"api-key": key, "show-fields": "bodyText"})
-                        r.raise_for_status()
-                        body = r.json()["response"]["content"]["fields"]["bodyText"]
-                    except (httpx.HTTPError, KeyError, ValueError) as e:
-                        print(f"  ! enrich {gid}: {e}", file=sys.stderr)
-                        continue
-                    finally:
-                        time.sleep(1.1)
-                    take = body.split()[: max(0, limit - words)]
-                    if take:
-                        texts.append({"source": "The Guardian", "text": " ".join(take)})
-                        words += len(take)
-                    if words >= limit:
-                        break
-                if texts:
-                    ev["fulltext"] = texts
-
-
 def main() -> int:
     load_env()
     cfg = load_yaml("sections.yaml")
@@ -138,7 +104,6 @@ def main() -> int:
     vecs = embed([f"{it['title']}. {it['blurb']}" for it in items])
     events = build_events(items, vecs, cfg)
     picked = select(events, cfg)
-    enrich(picked, cfg)
 
     for sec, evs in picked.items():
         print(f"  {sec}: {len(evs)} events")
