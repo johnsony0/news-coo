@@ -21,7 +21,7 @@ NY = ZoneInfo("America/New_York")
 LEFT = {"Left", "Lean Left"}
 RIGHT = {"Right", "Lean Right"}
 
-UA = "Mozilla/5.0 (compatible; morgans-news-reader/1.0)"
+UA = "Mozilla/5.0 (compatible; newscoo-reader/1.0)"
 
 
 IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
@@ -32,7 +32,7 @@ WHERE_TO_SET = ("GitHub > Settings > Secrets and variables > Actions > Repositor
                 "github-pages are NOT visible to the build job.")
 
 
-def warn(message: str, title: str = "Morgans") -> None:
+def warn(message: str, title: str = "News Coo") -> None:
     """A warning that shows as a yellow annotation on the GitHub Actions run page,
     or as a plain WARNING line locally. Never pass secret values in `message`."""
     import sys

@@ -26,7 +26,7 @@ from common import (EDITIONS, IN_ACTIONS, WHERE_TO_SET, edition_date, env_status
                     load_env, read_json, warn, write_json)
 
 API = "https://api.open-meteo.com/v1/forecast"
-UA = f"MorgansNewsBriefing/1.0 python-httpx/{httpx.__version__}"
+UA = f"NewsCooBriefing/1.0 python-httpx/{httpx.__version__}"
 
 # WMO weather codes -> (short description, icon)
 WMO = {

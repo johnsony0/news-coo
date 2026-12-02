@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: morgans-pipeline
+  group: newscoo-pipeline
   cancel-in-progress: false
 
 jobs:

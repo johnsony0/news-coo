@@ -1,6 +1,6 @@
-# morgans
+# News Coo
 
-A morning news briefing: yesterday's news grouped by section, with friendly, Morning Brew-style write-ups by Claude. Rebuilt nightly by GitHub Actions and served from GitHub Pages at `https://johnsony0.github.io/morgans/`.
+A morning news briefing: yesterday's news grouped by section, with friendly, Morning Brew-style write-ups by Claude. Rebuilt nightly by GitHub Actions and served from GitHub Pages at `https://johnsony0.github.io/news-coo/`.
 
 ## How it works
 
@@ -22,7 +22,7 @@ A morning news briefing: yesterday's news grouped by section, with friendly, Mor
 
 - The top stories page ends with a short multiple-choice quiz on the day's stories, written in one Claude call. Answers and the daily streak are saved in the browser. Blurb-only editions have no quiz.
 
-- Repo is `morgans`, not `morning-news`.
+- Repo is `news-coo`, not `morning-news`.
 - Embeddings use `fastembed` (ONNX) instead of `sentence-transformers`: same MiniLM model, no PyTorch install.
 - Raw items are kept in the Actions cache, not committed.
 - Reuters, AP and WSJ have no working RSS feeds (checked Dec 1, 2026). They're replaced by BBC News and Christian Science Monitor (center), CNBC (business/economy), and New York Post and Washington Times (lean right). Ratings marked `# verify` in `config/sources.yaml` need checking on AllSides.
@@ -119,8 +119,8 @@ Tokens: 8 in + 13,493 out (of which ... thinking), 22,181 cache write, 0 cache r
 
 Quiz answers and the streak live in the browser's `localStorage` (not cookies), so nothing is sent anywhere:
 
-- `morgans:quiz:YYYY-MM-DD`: your answers for that edition, so a reload keeps your progress.
-- `morgans:quiz-days`: the edition dates whose quiz you finished (last 400 kept).
+- `newscoo:quiz:YYYY-MM-DD`: your answers for that edition, so a reload keeps your progress.
+- `newscoo:quiz-days`: the edition dates whose quiz you finished (last 400 kept).
 
 The streak is the number of consecutive edition dates you finished, counting back from the edition you're on. It's per browser and per device (phone and laptop keep separate streaks). Clearing site data or using private browsing resets it. A missed nightly build leaves a gap that breaks it, though you can fill the gap by finishing that day's quiz from the archive.
 
@@ -136,7 +136,7 @@ Useful environment variables for `summarize.py`:
 
 - **How it's playing:** when outlets on both sides covered a story, one sentence on how their emphasis differs. It names the outlets but not their bias ratings, since the colour-coded source list already shows those.
 - **Coverage bar:** under each headline, how many left / center / right outlets covered the story (AllSides ratings).
-- **Read tracking:** a story counts as read once you've scrolled to its end. Read stories get a tick in the rundown and "Read ✓" by their label, and section counts in the sidebar and "Keep reading" switch to "N left" (then ✓) once you've started a section. Saved per edition in the browser (`localStorage` key `morgans:read:<date>`), like the quiz streak.
+- **Read tracking:** a story counts as read once you've scrolled to its end. Read stories get a tick in the rundown and "Read ✓" by their label, and section counts in the sidebar and "Keep reading" switch to "N left" (then ✓) once you've started a section. Saved per edition in the browser (`localStorage` key `newscoo:read:<date>`), like the quiz streak.
 
 ## Home page extras
 

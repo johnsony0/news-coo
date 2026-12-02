@@ -222,7 +222,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# morgans
+# news-coo
 data/raw/
 data/work/
 site/

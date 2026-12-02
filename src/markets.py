@@ -22,7 +22,7 @@ from common import EDITIONS, edition_date, load_yaml, read_json, warn, write_jso
 
 CHART = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
 # A plain client name; no contact details are sent.
-UA = f"MorgansNewsBriefing/1.0 python-httpx/{httpx.__version__}"
+UA = f"NewsCooBriefing/1.0 python-httpx/{httpx.__version__}"
 
 
 def daily_closes(client: httpx.Client, symbol: str, day: date) -> list[tuple[date, float]]:

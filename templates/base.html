@@ -14,7 +14,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c1524" media="(prefers-color-scheme: dark)">
-<title>{% block title %}Morgans{% endblock %}</title>
+<title>{% block title %}News Coo{% endblock %}</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231c5f8c'/%3E%3Cpath fill='%23fff' d='M32 33C26.5 29.4 17.5 27 4 28.4c11.4 1.2 20 3.6 25.1 8.6 1.2.9 4.6.9 5.8 0C40 32 48.6 29.6 60 28.4 46.5 27 37.5 29.4 32 33Z'/%3E%3C/svg%3E">
 <script>
   // Set the theme before first paint: saved choice, else the system setting.
@@ -27,7 +27,7 @@
     if (matchMedia("(prefers-reduced-motion: no-preference)").matches && "IntersectionObserver" in window) {
       document.documentElement.classList.add("motion");
       // Safety net: if the page script never runs, show everything without motion.
-      setTimeout(function () { if (!window.morgansReady) document.documentElement.classList.remove("motion"); }, 2000);
+      setTimeout(function () { if (!window.newsCooReady) document.documentElement.classList.remove("motion"); }, 2000);
     }
   })();
 
@@ -345,7 +345,7 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
   <button class="icon-btn menu-btn" type="button" aria-label="Sections" aria-controls="sidebar" aria-expanded="false" data-menu>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
   </button>
-  <a class="brand" href="index.html">{{ m.bird("bird") }}<b>Morgans</b></a>
+  <a class="brand" href="index.html">{{ m.bird("bird") }}<b>News Coo</b></a>
   <button class="icon-btn theme-btn" type="button" aria-label="Switch light or dark mode" data-theme-toggle>
     <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
@@ -358,7 +358,7 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 {% block body %}{% endblock %}
     <footer class="colophon">
       {{ m.bird("bird") }}
-      <div>Morgans gathers the day's reporting from outlets across the spectrum. Bias labels are AllSides ratings. Summaries are written by AI from outlet excerpts and can be wrong, so follow the links for the full story.</div>
+      <div>News Coo gathers the day's reporting from outlets across the spectrum. Bias labels are AllSides ratings. Summaries are written by AI from outlet excerpts and can be wrong, so follow the links for the full story.</div>
     </footer>
   </main>
 </div>
@@ -390,7 +390,7 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
     }
     // Read tracking: a story is read once its end has been on screen. Per edition, in localStorage.
     (function () {
-      var day = body.dataset.edition, key = "morgans:read:" + day, read = {};
+      var day = body.dataset.edition, key = "newscoo:read:" + day, read = {};
       if (!day) return;
       try { read = JSON.parse(localStorage.getItem(key)) || {}; } catch (e) {}
       function paint() {
@@ -423,7 +423,7 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
       }
       paint();
     })();
-    window.morgansReady = true;
+    window.newsCooReady = true;
     var btn = document.querySelector("[data-menu]");
     function setNav(open) {
       body.classList.toggle("nav-open", open);
@@ -440,7 +440,7 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
     var quiz = document.querySelector("[data-quiz]");
     if (!quiz) return;
     quiz.hidden = false;
-    var day = quiz.dataset.quiz, key = "morgans:quiz:" + day, picks = {};
+    var day = quiz.dataset.quiz, key = "newscoo:quiz:" + day, picks = {};
     function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
     function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
     picks = load(key, {});
@@ -458,8 +458,8 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
       li.querySelector(".q-why").hidden = false;
     }
     function streak() {
-      var done = load("morgans:quiz-days", []);
-      if (done.indexOf(day) < 0) { done.push(day); done.sort(); save("morgans:quiz-days", done.slice(-400)); }
+      var done = load("newscoo:quiz-days", []);
+      if (done.indexOf(day) < 0) { done.push(day); done.sort(); save("newscoo:quiz-days", done.slice(-400)); }
       var n = 0, t = new Date(day + "T12:00:00Z");
       while (done.indexOf(t.toISOString().slice(0, 10)) >= 0) { n++; t.setUTCDate(t.getUTCDate() - 1); }
       return n;

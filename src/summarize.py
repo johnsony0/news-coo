@@ -40,7 +40,7 @@ TIMEOUT = 180
 WORKERS = 3
 MAX_CONSECUTIVE_FAILURES = 3
 
-SYSTEM = """You write Morgans, a friendly morning news briefing in the style of
+SYSTEM = """You write News Coo, a friendly morning news briefing in the style of
 Morning Brew: conversational, plain English, like a well-informed friend
 explaining the news over coffee. Light wit is welcome in the phrasing, but never
 at the expense of accuracy, and never mocking people or taking sides.

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% set is_top = sec.id == "top" %}
-{% block title %}{{ "Morgans" if is_top else sec.label ~ " · Morgans" }} · {{ ed.date | short_date }}{% endblock %}
+{% block title %}{{ "News Coo" if is_top else sec.label ~ " · News Coo" }} · {{ ed.date | short_date }}{% endblock %}
 {% block edition %}{{ ed.date }}{% endblock %}
 {% block sidebar %}{{ m.sidebar(ed, day, sec.id, prev) }}{% endblock %}
 {% block body %}

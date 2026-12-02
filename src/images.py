@@ -42,7 +42,7 @@ API = "https://en.wikipedia.org/w/api.php"
 # themselves and give a contact (a URL or email); without one the API answers 403.
 # Set WIKI_CONTACT locally in .env and as a repo variable for the workflow.
 CONTACT = os.environ.get("WIKI_CONTACT", "").strip()
-UA = f"MorgansNewsBriefing/1.0 ({CONTACT}) python-httpx/{httpx.__version__}"
+UA = f"NewsCooBriefing/1.0 ({CONTACT}) python-httpx/{httpx.__version__}"
 THUMB_WIDTH = 960
 MIN_WIDTH = 500
 PHOTO_EXT = (".jpg", ".jpeg", ".png", ".webp")
@@ -261,7 +261,7 @@ def main() -> int:
     load_env()
     global CONTACT, UA
     CONTACT = os.environ.get("WIKI_CONTACT", "").strip()
-    UA = f"MorgansNewsBriefing/1.0 ({CONTACT}) python-httpx/{httpx.__version__}"
+    UA = f"NewsCooBriefing/1.0 ({CONTACT}) python-httpx/{httpx.__version__}"
     path = args.file or EDITIONS / f"{edition_date().isoformat()}.json"
     print(f"WIKI_CONTACT: {env_status('WIKI_CONTACT')}")
     if not path.exists():

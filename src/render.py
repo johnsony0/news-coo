@@ -9,7 +9,7 @@ site/YYYY-MM-DD.html         that day's top stories
 site/YYYY-MM-DD-<section>.html
 site/archive.html            list of all editions
 
-All links are relative so the site works at johnsony0.github.io/morgans/.
+All links are relative so the site works at johnsony0.github.io/news-coo/.
 
 Render other editions somewhere else (src/dev.py uses this):
   python src/render.py --editions path/to/editions --out path/to/preview
