@@ -1,10 +1,10 @@
 name: fetch
 
-# Every 4 hours: pull new items into data/raw/. Raw items live only in the
+# Every 4 hours (at :07, off the busy top of the hour): pull new items into data/raw/. Raw items live only in the
 # Actions cache (never committed); the nightly build reads them from there.
 on:
   schedule:
-    - cron: "0 */4 * * *"
+    - cron: "7 */4 * * *"
   workflow_dispatch:
 
 permissions:
