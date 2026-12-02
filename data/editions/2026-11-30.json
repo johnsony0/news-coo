@@ -1,44 +1,44 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-12-02T04:33:00+00:00",
+ "generated_at": "2026-12-02T04:54:23+00:00",
  "model": "haiku",
- "item_count": 89,
- "event_count": 70,
+ "item_count": 177,
+ "event_count": 129,
  "usage": {
-  "input_tokens": 86,
-  "output_tokens": 71486,
-  "cache_creation_input_tokens": 58419,
-  "cache_read_input_tokens": 0,
-  "thinking_tokens": 54718,
-  "cost_usd": 0.0474,
-  "calls": 43,
-  "total_tokens": 129991
+  "input_tokens": 78,
+  "output_tokens": 62818,
+  "cache_creation_input_tokens": 48819,
+  "cache_read_input_tokens": 7283,
+  "thinking_tokens": 45914,
+  "cost_usd": 0.0413,
+  "calls": 39,
+  "total_tokens": 118998
  },
  "ahead": [
   {
    "when": "Monday",
-   "what": "Duterte's trial at the International Criminal Court is set to begin, after he pleaded not guilty.",
-   "story": "world-2"
+   "what": "The trial of former Philippines leader Duterte at the ICC is set to begin.",
+   "story": "world-1"
+  },
+  {
+   "when": "This week",
+   "what": "Nvidia's Jensen Huang is set to meet lawmakers behind closed doors over chips in China.",
+   "story": "top-6"
   },
   {
    "when": "Soon",
-   "what": "Anthropic is set to reveal an encryption vulnerability, though experts say there is no immediate risk.",
-   "story": "top-2"
+   "what": "Kim Jong Un is expected to make a state visit to China, according to the reporting, though no date was given.",
+   "story": "top-3"
   },
   {
    "when": "Soon",
-   "what": "Spain's People's Party and Vox must now deepen their ties to form a new government, per BBC News.",
-   "story": "top-1"
+   "what": "Israel's cabinet approved an initial pilot of the international force to enter Gaza with the mission of disarming Hamas.",
+   "story": "top-5"
   },
   {
-   "when": "January",
-   "what": "The energy price cap is due to rise substantially, and the chancellor is urging households to consider fixing their prices.",
-   "story": "business-2"
-  },
-  {
-   "when": "May",
-   "what": "East Midlands Railway is due to enter public ownership.",
-   "story": "business-6"
+   "when": "December",
+   "what": "The Wall Street Journal's headline points to a possible Bank of Japan rate hike in December.",
+   "story": "economy-2"
   }
  ],
  "sections": [
@@ -49,64 +49,76 @@
    "overview": null,
    "quiz": [
     {
-     "q": "What must Spain's People's Party and Vox do to hold a majority, according to BBC News?",
+     "q": "According to the reporting, what helped Vox rise to the brink of a coalition government?",
      "options": [
-      "Hold another snap election",
-      "Hold a national referendum",
-      "Win over Pedro Sánchez's party",
-      "Agree to a coalition"
+      "Disillusioned young adults",
+      "A housing market boom",
+      "An EU-wide election rule change",
+      "A new Socialist Party leader"
      ],
-     "answer": 3,
-     "why": "BBC News reports the two parties are on track for a majority only if they agree to a coalition, which is the central issue for forming a new government.",
+     "answer": 0,
+     "why": "The Wall Street Journal credits disillusioned young adults with propelling Vox to the brink of a coalition government.",
      "story": 1
     },
     {
-     "q": "What did NPR's experts say about the encryption attack Anthropic is set to reveal?",
+     "q": "Who did Spain's conservatives defeat at the polls, according to the reporting?",
      "options": [
-      "It poses no immediate risk to the public",
-      "It only affects Anthropic's own products",
-      "It has already been used to breach government systems",
-      "It has been confirmed as an active threat to everyday users"
+      "Prime Minister Pedro Sánchez",
+      "Benjamin Netanyahu",
+      "Alberto Núñez Feijóo",
+      "Kim Jong Un"
      ],
      "answer": 0,
-     "why": "NPR's experts said the attack poses no immediate risk to the public, and NPR described the method as theoretical rather than an active threat.",
+     "why": "Fox News reports that voters ousted Socialist Prime Minister Pedro Sánchez, who conceded defeat after polls closed.",
      "story": 2
     },
     {
-     "q": "According to a Re:Cognition Health survey, what share of Americans believe some memory loss is a typical part of aging?",
+     "q": "What invitation did Kim Jong Un accept, according to the New York Times?",
      "options": [
-      "25%",
-      "90%",
-      "50%",
-      "75%"
+      "A state visit to China",
+      "A visit to South Korea",
+      "A summit with Russia's president",
+      "A trip to Washington to meet Trump"
      ],
-     "answer": 3,
-     "why": "The survey found that 75% of Americans believe some memory loss is a typical part of aging, which may delay medical evaluations for dementia.",
+     "answer": 0,
+     "why": "The New York Times reports Kim accepted Xi Jinping's invitation for a state visit to China 'soon.'",
      "story": 3
     },
     {
-     "q": "Who did Robert F. Kennedy Jr. name as acting commissioner of the FDA?",
+     "q": "What did Anthropic reportedly find in encryption designed to resist future quantum computers?",
      "options": [
-      "Marty Makary",
-      "Sara Brenner",
-      "Kyle Diamantas",
-      "Heidi Overton"
+      "A bug that only affects old hardware",
+      "A confirmed live breach of banking data",
+      "A theoretical weakness",
+      "A flaw that is already being exploited"
      ],
-     "answer": 1,
-     "why": "Kennedy announced that Dr. Sara Brenner will take over as acting FDA commissioner, replacing Kyle Diamantas, after the White House withdrew nominee Heidi Overton.",
+     "answer": 2,
+     "why": "Anthropic says its research turned up a theoretical weakness, and NPR's experts say it poses no immediate risk to the public.",
      "story": 4
     },
     {
-     "q": "What did Xi Jinping pledge during Kim Jong Un's visit to Beijing, according to NPR?",
+     "q": "What is the one defined mission of the International Stabilization Force in Gaza, per Israel's foreign ministry?",
      "options": [
-      "An end to all sanctions talks",
-      "A joint summit with Donald Trump",
-      "A reopening of the China-North Korea border",
-      "Closer ties between the two countries"
+      "Rebuilding Gaza's power grid",
+      "Organizing elections in Gaza",
+      "Disarming Hamas",
+      "Monitoring the Israel-Egypt border"
      ],
-     "answer": 3,
-     "why": "NPR reports that Xi gave Kim a lavish public welcome and pledged closer ties between China and North Korea.",
+     "answer": 2,
+     "why": "Israel's foreign ministry said the force has one defined mission: disarming Hamas, and Israel's cabinet approved an initial pilot of it.",
      "story": 5
+    },
+    {
+     "q": "Where will lawmakers question Nvidia's Jensen Huang, according to the BBC?",
+     "options": [
+      "At a court in California",
+      "Behind closed doors",
+      "In a live televised hearing",
+      "At the company's GTC event"
+     ],
+     "answer": 1,
+     "why": "The BBC says the questioning by US lawmakers will take place behind closed doors, and the core concern is how advanced Nvidia chips reached China.",
+     "story": 6
     }
    ],
    "events": [
@@ -116,8 +128,8 @@
       "BBC News",
       "Christian Science Monitor",
       "Fox News",
-      "NPR",
-      "The Hill"
+      "New York Times",
+      "Wall Street Journal"
      ],
      "both_sides": true,
      "links": [
@@ -128,16 +140,28 @@
        "bias": "Center"
       },
       {
+       "title": "With Vox as kingmaker, Spain’s government set for pivot to far right",
+       "url": "https://www.csmonitor.com/World/Europe/2026/1130/spain-election-vox-far-right-socialists-sanchez-popular-party?icid=rss",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
        "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
        "url": "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles",
        "source": "Fox News",
        "bias": "Right"
       },
       {
-       "title": "WHAT DO YOU THINK? Spain ousts socialist PM in key election",
-       "url": "https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election",
-       "source": "Fox News",
-       "bias": "Right"
+       "title": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
+       "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "How Spain’s Far-Right Vox Captured Young Voters",
+       "url": "https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
       },
       {
        "title": "Spain's likely new leader looks to his right as coalition looms",
@@ -146,16 +170,72 @@
        "bias": "Center"
       },
       {
-       "title": "With Vox as kingmaker, Spain’s government set for pivot to far right",
-       "url": "https://www.csmonitor.com/World/Europe/2026/1130/spain-election-vox-far-right-socialists-sanchez-popular-party?icid=rss",
-       "source": "Christian Science Monitor",
-       "bias": "Center"
+       "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+       "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
       },
       {
        "title": "What Spain's election means for Europe",
        "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "bias": "Center"
+      },
+      {
+       "title": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
+       "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Spain",
+     "headline": "Spain's Far Right Eyes Power as Coalition Talks Loom",
+     "lede": "Spain's conservatives and the far-right Vox party are on track to hold a majority together, a result that could tilt the country sharply to the right.",
+     "why_it_matters": "Spain is being treated as a possible bellwether for the continent. BBC News says the country could help reshape Europe if voters elsewhere follow its lead and back right-leaning parties.",
+     "what_next": "The two parties must now intensify their ties to form a new government, according to BBC News.",
+     "framing": "The New York Times emphasizes the Socialist fallout and calls the European picture complex, while Fox News focuses on immigration and housing concerns cited by analysts and a possible right-wing wave.",
+     "image_subject": "Vox (Spanish political party)",
+     "body": [
+      "Spain's conservative **People's Party (PP)** and the far-right **Vox** party are on track to hold a majority of seats if they agree to a coalition, according to BBC News. The BBC's headline frames it as the far right eyeing a role in power for the first time in 51 years. The Wall Street Journal reports the PP is expected to form a government with Vox.",
+      "Vox's rise drove the result. The **New York Times** reports that Vox made large gains in the general election, helping defeat Prime Minister **Pedro Sánchez**, who also resigned as leader of the Socialist Party. The Wall Street Journal credits disillusioned young adults with propelling Vox to the brink of a coalition government. Getting there won't be smooth. BBC News notes that the two parties' past relationship has been bumpy, so their ties must now intensify to form a new government.",
+      "Outlets are also weighing the implications for Europe. **Fox News** reports that analysts cite immigration and a deep housing crisis, and says a PP-Vox government could spark a right-wing wave across the European Union. The **New York Times** calls the picture still complex, while **BBC News** describes Spain as one of a series of elections that could reshape the continent."
+     ],
+     "key_numbers": [
+      "**51 years**: time since the far right last had a role in power in Spain, per the BBC News headline",
+      "**2027**: year of Europe's election battles, as framed by Fox News"
+     ],
+     "sources": [
+      "BBC News",
+      "Christian Science Monitor",
+      "Fox News",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "NPR",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
+       "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "WHAT DO YOU THINK? Spain ousts socialist PM in key election",
+       "url": "https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election",
+       "source": "Fox News",
+       "bias": "Right"
       },
       {
        "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
@@ -177,26 +257,26 @@
       }
      ],
      "kicker": "Spain",
-     "headline": "Spain's conservatives win election; far right may join power",
-     "lede": "Spain's conservative People's Party has won snap elections, and the far right could gain a share of power for the first time in more than half a century.",
-     "why_it_matters": "The result could shift Spain's government rightward and, according to analysts cited by Fox News, could ripple across the EU ahead of 2027 election battles. BBC News frames it as one of several elections that could reshape the continent if voters elsewhere follow suit.",
-     "what_next": "The People's Party and Vox must now intensify their ties to form a new government, according to BBC News.",
-     "framing": "Fox News emphasizes a possible European right-wing wave tied to immigration and housing, BBC News and the Christian Science Monitor focus on the coalition math and Vox's leverage, and The Hill highlights Trump's reaction.",
-     "image_subject": "People's Party (Spain)",
+     "headline": "Spain's conservatives win election, ousting Prime Minister Sánchez",
+     "lede": "Spain's conservative opposition has triumphed at the polls, and Prime Minister Pedro Sánchez has conceded defeat.",
+     "why_it_matters": "The election shifts who runs Spain and could bring far-right parties into government for the first time in more than half a century. Outlets are also highlighting the reaction from abroad, including praise from Donald Trump.",
+     "what_next": "The New York Times describes Feijóo as the favorite to head the next government, though the articles don't give a timeline for it.",
+     "framing": "Fox News emphasizes the ouster of Sánchez and invites reader opinion, the New York Times profiles Feijóo, the BBC explains the People's Party and the far-right angle, and The Hill highlights Trump's reaction.",
+     "image_subject": "Alberto Núñez Feijóo",
      "body": [
-      "Spain's conservative People's Party, led by Alberto Núñez Feijóo, has won snap elections, and Prime Minister Pedro Sánchez conceded shortly after polls closed and called Feijóo to congratulate him. Fox News reports that voters ousted Sánchez as the conservatives gained a parliamentary majority, while **BBC News** says the People's Party and the far-right Vox party are on track to hold a majority only if they agree to a coalition.",
-      "That coalition question is the central issue. BBC News notes the two forces must now intensify their ties to form a new government, even though their past relationship has been bumpy. The Christian Science Monitor calls Vox the **kingmaker**, saying the result points Spain's next government rightward.",
-      "Beyond Spain, Fox News reports that analysts citing immigration and a deep housing crisis argue the result could spark a **right-wing wave** across the European Union. BBC News says it is one of a series of elections that could reshape the continent. The Hill reports that Donald Trump praised the outcome."
+      "Voters in Spain ousted **Socialist Prime Minister Pedro Sánchez**, according to Fox News, as conservatives gained a parliamentary majority. NPR reports that Sánchez conceded shortly after polls closed and called his rival, Alberto Núñez Feijóo, to congratulate him.",
+      "Feijóo leads the conservative **People's Party (PP)**, which the BBC says won snap elections. The New York Times describes him as a mainstream conservative and the favorite to head the next government. The Hill reports that Donald Trump praised the victory of Spain's right-wing parties.",
+      "The BBC notes that the result opens the door to the **far right taking a share of power** for the first time in more than half a century. That prospect is the element of the story that most distinguishes the BBC's coverage from the others, which focus more on the change at the top."
      ],
      "key_numbers": [
-      "**51 years**: how long it has been since the far right last held a share of power in Spain, per BBC News"
+      "**More than 50 years**: since the far right last had a chance to take a share of power in Spain, according to the BBC"
      ],
      "sources": [
-      "BBC News",
+      "New York Times",
       "Fox News",
-      "Christian Science Monitor",
       "NPR",
-      "The Hill"
+      "The Hill",
+      "BBC News"
      ],
      "ai": true,
      "image": {
@@ -213,10 +293,79 @@
      }
     },
     {
-     "score": 3,
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "North Korean Leader Kim Jong Un to Visit China",
+       "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
+       "url": "https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+       "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
+       "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "North Korea",
+     "headline": "Kim Jong Un accepts Xi's invitation to visit China",
+     "lede": "North Korean leader Kim Jong Un has accepted Chinese President Xi Jinping's invitation for a state visit to China, and Beijing rolled out a lavish welcome.",
+     "why_it_matters": "The visit comes as Kim is being courted by both the U.S. and Russia, according to the Wall Street Journal. It could shape how North Korea's relationships with its biggest backer and with Washington develop.",
+     "what_next": "The articles say the state visit is expected soon, but do not give a date.",
+     "framing": null,
+     "image_subject": "Kim Jong Un",
+     "body": [
+      "Kim has accepted Xi's invitation for a state visit \"soon,\" according to the New York Times. The Wall Street Journal reported that Xi appears likely to host Kim in the coming days. NPR reported that Kim received a lavish welcome in Beijing, where Xi pledged closer ties between the two countries.",
+      "Kim has rejected offers to meet with President Trump, according to the New York Times. The BBC asks whether this trip could set up a Trump meeting, and its China correspondent Laura Bicker is looking at what the visit could mean for **US-North Korean relations**.",
+      "**China** has long been North Korea's main diplomatic backer and economic pipeline, NPR reported. Kim has recently shifted his foreign policy focus to Russia, which NPR said has raised questions about the countries' ties in recent years. The Wall Street Journal described Kim as being courted by both the U.S. and Russia."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Wall Street Journal",
+      "BBC News",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg",
+      "author": "Владимир Смирнов / ТАСС",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Kim Jong Un",
+      "file": "Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Kim_Jong_Un"
+     }
+    },
+    {
+     "score": 4,
      "outlets": [
       "NPR",
-      "New York Post"
+      "New York Post",
+      "Wall Street Journal"
      ],
      "both_sides": true,
      "links": [
@@ -227,6 +376,18 @@
        "bias": "Lean Right"
       },
       {
+       "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
+       "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_Technology",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+       "url": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_Technology",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
        "title": "Anthropic has found a theoretical way to crack advanced encryption",
        "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
        "source": "NPR",
@@ -234,20 +395,21 @@
       }
      ],
      "kicker": "AI security",
-     "headline": "Anthropic set to reveal encryption vulnerability; experts say no immediate risk",
-     "lede": "AI firm Anthropic is set to announce a potential weakness in post-quantum encryption, though experts say it poses no immediate risk to the public.",
-     "why_it_matters": "Encryption is what keeps private data protected online, so even a theoretical weakness draws attention across the tech world.",
-     "what_next": "Anthropic is set to make its announcement.",
-     "framing": "The New York Post emphasizes the days of panicked rumors leading up to the news, while NPR emphasizes the experts' view that there is no immediate public risk.",
+     "headline": "Anthropic's AI finds theoretical crack in quantum-proof encryption",
+     "lede": "Anthropic says its research has turned up a theoretical weakness in encryption designed to resist future quantum computers, though experts say it poses no immediate risk to the public.",
+     "why_it_matters": "Encryption is what keeps valuable data private, so any sign that AI could weaken it draws attention even when the risk is theoretical. The story highlights how security standards built for quantum computing are still being tested.",
+     "what_next": "The New York Post reports that Anthropic is set to make an announcement about the findings.",
+     "framing": "The New York Post focuses on the days of rumors and the coming announcement, NPR stresses that experts see no immediate risk, and the Wall Street Journal emphasizes risks for future systems.",
      "image_subject": "Anthropic",
      "body": [
-      "AI firm **Anthropic** is set to announce a potential vulnerability in post-quantum encryption, according to the New York Post, which says the news follows several days of panicked rumors about it. NPR reports that Anthropic has found a theoretical way to crack advanced encryption, putting the company's work squarely in the security spotlight.",
-      "NPR's experts say the attack poses no immediate risk to the public. The concern is what the finding reveals: a **potential vulnerability** that some worry could eventually be exploited. The word \"theoretical\" matters here, since NPR describes the method as a possibility rather than an active threat to everyday users.",
-      "Anthropic is the central party in this story, and the coverage so far focuses on its forthcoming announcement and on the experts weighing in on what it could mean for security. Both outlets agree on the core facts, even as they highlight different parts of the story."
+      "**Post-quantum encryption** is designed to protect data from future quantum computers. According to NPR, the AI firm Anthropic has found a theoretical way to crack advanced encryption. The Wall Street Journal reports that the new findings point to risks for future systems and suggest these standards are less robust than hoped.",
+      "Ahead of the announcement, the New York Post reported that the company was set to disclose a potential vulnerability, following several days of rumors it described as panicked. The Journal says the findings fuel broader concerns that **AI might undermine the encryption** that protects valuable data.",
+      "NPR's experts said the attack poses no immediate risk to the public. Still, the findings reveal a potential vulnerability that some worry could eventually be exploited, which is why the issue is drawing attention across the security community."
      ],
      "key_numbers": [],
      "sources": [
       "New York Post",
+      "Wall Street Journal",
       "NPR"
      ],
      "ai": true,
@@ -265,645 +427,27 @@
      }
     },
     {
-     "score": 2,
-     "outlets": [
-      "Fox News",
-      "New York Post"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Most Americans mistake two major dementia warning signs for normal parts of aging",
-       "url": "https://www.foxnews.com/health/most-americans-mistake-two-major-dementia-warning-signs-normal-parts-aging",
-       "source": "Fox News",
-       "bias": "Right"
-      },
-      {
-       "title": "Most Americans mistake two major dementia warning signs for normal parts of aging",
-       "url": "https://nypost.com/2026/11/30/health/most-americans-mistake-two-major-dementia-warning-signs-for-normal-parts-of-aging/",
-       "source": "New York Post",
-       "bias": "Lean Right"
-      },
-      {
-       "title": "4 speech red flags that could reveal dementia — and which should worry you the most",
-       "url": "https://nypost.com/2026/11/30/health/the-4-speech-red-flags-that-could-reveal-dementia/",
-       "source": "New York Post",
-       "bias": "Lean Right"
-      }
-     ],
-     "kicker": "Dementia",
-     "headline": "Most Americans mistake two dementia warning signs for normal aging",
-     "lede": "Many Americans may be brushing off possible early dementia symptoms as just part of getting older, according to new reporting.",
-     "why_it_matters": "Early symptoms are easy to dismiss as ordinary aging, and that could push back the testing that catches dementia early. Speech changes may be among the subtler clues worth knowing about.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": null,
-     "body": [
-      "A survey by **Re:Cognition Health** found that 75% of Americans believe some memory loss is a typical part of aging. Fox News reported that the findings raise concerns about dementia screening. The New York Post added that most Americans also view some hearing loss as a normal sign of aging.",
-      "Those beliefs matter because, as the New York Post reported, they may delay the medical evaluations needed to detect dementia early. A visit that gets postponed can mean a diagnosis that comes later than it could have.",
-      "A separate New York Post report covers **speech**. Research has found four speech traits that could indicate dementia years before a diagnosis, and one of them stands out as a particular warning sign. The reporting frames these traits as possible early clues rather than confirmed diagnoses."
-     ],
-     "key_numbers": [
-      "**75%**: of Americans who believe some memory loss is a typical part of aging",
-      "**4**: speech traits that research has found could indicate dementia years before diagnosis"
-     ],
-     "sources": [
-      "Fox News",
-      "New York Post"
-     ],
-     "ai": true,
-     "image": null
-    },
-    {
-     "score": 2,
-     "outlets": [
-      "The Hill",
-      "Washington Examiner"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Trump administration names self-described 'MAHA Mom' as acting FDA chief",
-       "url": "https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/",
-       "source": "The Hill",
-       "bias": "Center"
-      },
-      {
-       "title": "MAHA ally Sara Brenner to serve as acting FDA commissioner, RFK Jr. says",
-       "url": "https://www.washingtonexaminer.com/policy/healthcare/4818337/maha-sara-brenner-acting-fda-commissioner/",
-       "source": "Washington Examiner",
-       "bias": "Lean Right"
-      }
-     ],
-     "kicker": "FDA",
-     "headline": "Trump administration names self-described 'MAHA Mom' as acting FDA chief",
-     "lede": "Health and Human Services Secretary Robert F. Kennedy Jr. has tapped Dr. Sara Brenner to lead the Food and Drug Administration on an acting basis, two weeks after the White House withdrew its nominee to lead the agency permanently.",
-     "why_it_matters": "The FDA oversees a large share of what Americans eat, take, and use medically, so who runs it shapes federal health policy. Brenner's MAHA ties signal the direction the agency's leadership is taking.",
-     "what_next": "Brenner will serve in the acting role, and the articles do not say when or whether a permanent commissioner will be nominated.",
-     "framing": null,
-     "image_subject": "Food and Drug Administration",
-     "body": [
-      "Kennedy announced Monday that Brenner will take over as acting commissioner of the **Food and Drug Administration**, the federal agency that regulates food safety, drugs, and medical devices. The move came after President Trump withdrew his nominee for the permanent role, Heidi Overton, earlier this month.",
-      "Brenner is described by The Hill as an ally of Kennedy's **\"Make America Healthy Again\" (MAHA) movement**, and Washington Examiner calls her a \"MAHA Mom.\" She will replace acting commissioner Kyle Diamantas, who has led the agency since Marty Makary resigned in May.",
-      "The leadership change comes as the FDA works without a permanent commissioner. Both outlets report the appointment, though they frame Brenner's background differently, with The Hill describing her as a preventive health advocate."
-     ],
-     "key_numbers": [
-      "**Two weeks**: time between the nominee's withdrawal and Brenner's appointment",
-      "**May**: when Marty Makary resigned as FDA commissioner"
-     ],
-     "sources": [
-      "The Hill",
-      "Washington Examiner"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Seal_of_the_U.S._Food_and_Drug_Administration.png/960px-Seal_of_the_U.S._Food_and_Drug_Administration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 960,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_U.S._Food_and_Drug_Administration.png",
-      "author": "United States Department of the Army",
-      "license": "Public domain",
-      "license_url": null,
-      "subject": "Food and Drug Administration",
-      "file": "Seal_of_the_U.S._Food_and_Drug_Administration.png",
-      "article": "https://en.wikipedia.org/wiki/Food_and_Drug_Administration"
-     }
-    },
-    {
-     "score": 2,
-     "outlets": [
-      "BBC News",
-      "NPR"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-       "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "bias": "Center"
-      },
-      {
-       "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
-       "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-       "source": "NPR",
-       "bias": "Lean Left"
-      }
-     ],
-     "kicker": "North Korea",
-     "headline": "Xi rolls out a lavish welcome for Kim in Beijing",
-     "lede": "China's Xi Jinping gave North Korea's Kim Jong Un a lavish welcome in Beijing and pledged closer ties between the two countries.",
-     "why_it_matters": "China has long been North Korea's main diplomatic backer and economic pipeline, so the state of that relationship matters beyond the two capitals. The BBC also connects the visit to US-North Korean relations.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Kim Jong Un",
-     "body": [
-      "**China** has long been North Korea's main diplomatic backer and its key economic pipeline, NPR reports. That makes the relationship a central one for Pyongyang, and it is one reason Beijing's welcome for Kim carries weight. Still, the two countries' ties have drawn questions in recent years.",
-      "Those questions have centred on a **shift in focus**. According to NPR, Kim has moved his foreign policy focus toward Russia, which has raised questions about the countries' ties. The visit, by contrast, drew a lavish public welcome from Xi, and NPR reports that Xi pledged closer ties.",
-      "The BBC takes a different angle. Its China correspondent, **Laura Bicker**, looks at the trip and what it could mean for US-North Korean relations. Her piece asks whether the visit could set up a meeting between Kim and Trump.",
-      "Together, the two reports place the trip in both a regional and a US-North Korean context, which is why the visit is being watched beyond Beijing."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "BBC News",
-      "NPR"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 1280,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg",
-      "author": "Владимир Смирнов / ТАСС",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "subject": "Kim Jong Un",
-      "file": "Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg",
-      "article": "https://en.wikipedia.org/wiki/Kim_Jong_Un"
-     }
-    }
-   ]
-  },
-  {
-   "id": "business",
-   "label": "Business",
-   "intro": null,
-   "overview": [
-    "The DWP's online pensions and benefits systems remain offline after a cyber attack that began on Thursday, with 600 extra staff deployed.",
-    "Households are being urged to consider fixing their energy prices before a substantial rise in the January price cap.",
-    "The US government has issued a rare warning to American businesses about the risks of operating in China.",
-    "Netflix has hired former Warner Bros. Discovery executives Pam Abdy and Mike De Luca to help build a new film label.",
-    "East Midlands Railway is set to move into public ownership in May as part of a wider government plan for passenger rail."
-   ],
-   "quiz": [],
-   "events": [
-    {
-     "score": 1,
-     "outlets": [
-      "BBC News"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "DWP cyber attack likely carried out using AI, says Burnham",
-       "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "bias": "Center"
-      },
-      {
-       "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
-       "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "bias": "Center"
-      }
-     ],
-     "kicker": "Cyber attack",
-     "headline": "Pensions and benefits systems still offline after DWP cyber attack",
-     "lede": "The Department for Work and Pensions is still dealing with a cyber attack that has taken its online pensions and benefits systems offline.",
-     "why_it_matters": "Pensions and benefits are payments many people rely on, so an outage in these systems reaches claimants directly. The reported use of AI in the attack adds a new dimension to the story.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Department for Work and Pensions",
-     "body": [
-      "The Department for Work and Pensions (DWP) is dealing with a **cyber attack** that began on Thursday, and its online pensions and benefits systems are still offline. Burnham has said the attack was likely carried out using AI, a claim reported by BBC News.",
-      "The DWP has deployed 600 extra staff while services remain offline. Claimants whose payments are late, or who are worried about the attack, are being asked to call the government helpline for help. These are the main steps reported so far."
-     ],
-     "key_numbers": [
-      "**600**: extra DWP staff deployed while services are offline"
-     ],
-     "sources": [
-      "BBC News"
-     ],
-     "ai": true,
-     "image": null
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "BBC News"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-       "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "bias": "Center"
-      },
-      {
-       "title": "Should I fix my energy bill? Four things to consider as prices soar",
-       "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "bias": "Center"
-      }
-     ],
-     "kicker": "Energy bills",
-     "headline": "Chancellor urges households to consider fixing energy prices",
-     "lede": "Households are being urged to think about fixing their energy prices before a substantial increase in the price cap in January.",
-     "why_it_matters": "The price cap determines what many households pay for energy, so a substantial increase puts pressure on household budgets. Advice from the Chancellor on fixing prices shows how seriously the coming rise is being treated.",
-     "what_next": "The price cap is due to increase substantially in January.",
-     "framing": null,
-     "image_subject": "John Healey",
-     "body": [
-      "Households are bracing for a **substantial rise** in energy bills, with the price cap set to increase in January. Chancellor John Healey has made a rare intervention, advising households to consider fixing their energy prices before the change takes effect.",
-      "BBC News has also published an explainer asking \"Should I fix my energy bill?\" It sets out four things to consider as prices soar, and says that while bills are about to increase, there are **ways to keep a lid on spending**."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "BBC News"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/John_Healey_Official_Cabinet_Portrait%2C_July_2024_%28cropped%29_2.jpg/960px-John_Healey_Official_Cabinet_Portrait%2C_July_2024_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 1279,
-      "file_page": "https://commons.wikimedia.org/wiki/File:John_Healey_Official_Cabinet_Portrait,_July_2024_(cropped)_2.jpg",
-      "author": "Lauren Hurley / No 10 Downing Street",
-      "license": "OGL 3",
-      "license_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
-      "subject": "John Healey",
-      "file": "John_Healey_Official_Cabinet_Portrait,_July_2024_(cropped)_2.jpg",
-      "article": "https://en.wikipedia.org/wiki/John_Healey"
-     }
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "BBC News"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "US issues rare warning over risks of doing business in China",
-       "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "bias": "Center"
-      }
-     ],
-     "kicker": "US-China",
-     "headline": "US issues rare warning over risks of doing business in China",
-     "lede": "The US government has issued an unusual warning to American businesses about the risks of operating in China, even as Donald Trump has spoken up about his close relationship with Chinese leader Xi Jinping.",
-     "why_it_matters": "The warning suggests that official caution about China is continuing alongside efforts to build good relations between the two leaders. For companies with China exposure, it's a signal to weigh those risks carefully.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Xi Jinping",
-     "body": [
-      "The **rare advisory** comes at a time when Donald Trump has publicly touted his strong ties with Chinese President Xi Jinping. According to BBC News, the move stands out because it cuts against that warm personal rapport, signalling that official concerns about doing business in China remain in place.",
-      "The BBC's report describes the warning as unusual in its frequency, which is why it has drawn attention. The article does not go into further detail, but it highlights the contrast between the government's public message to companies and the president's personal comments about China's leader."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "BBC News"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg/960px-Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 1279,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped%2Bangle).jpg",
-      "author": "Simon Dawson / No 10 Downing Street",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "subject": "Xi Jinping",
-      "file": "Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped+angle).jpg",
-      "article": "https://en.wikipedia.org/wiki/Xi_Jinping"
-     }
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "CNBC"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Netflix taps seasoned WBD execs for new film label",
-       "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-       "source": "CNBC",
-       "bias": "Lean Left"
-      }
-     ],
-     "kicker": "Netflix",
-     "headline": "Netflix Hires Former Warner Bros. Discovery Execs for New Film Label",
-     "lede": "Netflix has brought on two veteran Warner Bros. Discovery executives for a new film label.",
-     "why_it_matters": "Leadership changes after big media mergers can reshape who runs studios and film divisions. This hire shows Netflix adding experienced film executives as it expands its film operation.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Netflix",
-     "body": [
-      "About a month after leaving Warner Bros. Discovery following its merger into Skydance, **Pam Abdy and Mike De Luca** have landed at Netflix. Their move comes as the streaming company builds out a new film label, according to CNBC's reporting.",
-      "Both executives are described as seasoned WBD leaders, and their exit came as the studio was absorbed into Skydance under the merger. Their arrival at Netflix is the newest chapter in that transition, tied to the company's new film label."
-     ],
-     "key_numbers": [
-      "**About a month**: time between the pair's exit from Warner Bros. Discovery and their Netflix move"
-     ],
-     "sources": [
-      "CNBC"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/One_Astor_Plaza_%2855283615616%29.jpg/960px-One_Astor_Plaza_%2855283615616%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 1440,
-      "file_page": "https://commons.wikimedia.org/wiki/File:One_Astor_Plaza_(55283615616).jpg",
-      "author": "Ajay Suresh",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "subject": "Skydance",
-      "file": "One_Astor_Plaza_(55283615616).jpg",
-      "article": "https://en.wikipedia.org/wiki/Skydance"
-     }
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "BBC News"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
-       "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "bias": "Center"
-      }
-     ],
-     "kicker": "Flights",
-     "headline": "Edinburgh Airport flights resume after EasyJet plane scare",
-     "lede": "Flights have resumed at Edinburgh Airport following a 'scary' incident involving an EasyJet plane that had flown in from Belfast.",
-     "why_it_matters": "The episode shows how airport staff and emergency crews respond when an aircraft develops a fault.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Edinburgh Airport",
-     "body": [
-      "Staff at the airport were made aware of a **malfunction** with the EasyJet plane from Belfast, and an emergency response was launched.",
-      "BBC News reports that flights have since resumed at the Scottish airport after the incident."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "BBC News"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Edinburgh_Airport.jpg/960px-Edinburgh_Airport.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 638,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Airport.jpg",
-      "author": "Herbert Frank from Wien (Vienna), AT",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "subject": "Edinburgh Airport",
-      "file": "Edinburgh_Airport.jpg",
-      "article": "https://en.wikipedia.org/wiki/Edinburgh_Airport"
-     }
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "BBC News"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "East Midlands Railway to enter public ownership in May",
-       "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "bias": "Center"
-      }
-     ],
-     "kicker": "Rail",
-     "headline": "East Midlands Railway to enter public ownership in May",
-     "lede": "East Midlands Railway is set to move into public ownership in May, as part of a wider government plan for passenger rail.",
-     "why_it_matters": "The move is one part of a government programme to bring passenger rail services into public ownership. It shows how that programme is being applied to a specific operator.",
-     "what_next": "East Midlands Railway is due to enter public ownership in May.",
-     "framing": null,
-     "image_subject": "East Midlands Railway",
-     "body": [
-      "**East Midlands Railway** is due to enter public ownership in May, according to BBC News. The transfer is scheduled for that month, and the railway will come under public control at that point.",
-      "The change is part of the government's **programme to move passenger rail services into public ownership**. It is one of the steps the government is taking to bring passenger rail under public control.",
-      "The report covers the transfer and the wider programme it belongs to. The railway's passengers and staff are the people most directly affected by the switch in ownership."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "BBC News"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Derby_-_EMR_222104_and_222009.jpg/960px-Derby_-_EMR_222104_and_222009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 576,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Derby_-_EMR_222104_and_222009.jpg",
-      "author": "Geof Sheppard",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "subject": "East Midlands Railway",
-      "file": "Derby_-_EMR_222104_and_222009.jpg",
-      "article": "https://en.wikipedia.org/wiki/East_Midlands_Railway"
-     }
-    }
-   ]
-  },
-  {
-   "id": "economy",
-   "label": "Economy",
-   "intro": null,
-   "overview": [
-    "India's economy grew 7.9%, a result that could give its central bank more room to raise interest rates to fight rising inflation, according to CNBC.",
-    "The Bank of Japan warned that monthly core inflation could exceed 3% in 2027, raising expectations of an interest rate hike, per CNBC.",
-    "Thanksgiving weekend shopping data suggests the holiday season is on track to break spending records, according to NPR.",
-    "NPR's Steve Inskeep spoke with David Wessel of the Brookings Institution about what the Black Friday spending surge says about the U.S. economy."
-   ],
-   "quiz": [],
-   "events": [
-    {
-     "score": 1,
-     "outlets": [
-      "CNBC"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-       "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-       "source": "CNBC",
-       "bias": "Lean Left"
-      }
-     ],
-     "kicker": "India economy",
-     "headline": "India's economy grows 7.9%, opening door for rate hike",
-     "lede": "India's economy expanded 7.9%, a strong result that could give its central bank more room to raise interest rates and fight rising inflation.",
-     "why_it_matters": "The strong growth figure gives India's central bank room to act against rising inflation, a balancing act between economic expansion and price pressures.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Reserve Bank of India",
-     "body": [
-      "India's economy expanded 7.9%, according to CNBC, and that **strong growth print** is the story's centre of gravity. It gives the country's central bank more room to tighten monetary policy at a time when inflation is rising.",
-      "The central bank is the key player here, and the report frames its options around a possible **rate hike**. Tightening policy is the lever the bank can use to curb rising prices, and this growth figure is what widens its room to move."
-     ],
-     "key_numbers": [
-      "**7.9%**: India's economic expansion, per CNBC"
-     ],
-     "sources": [
-      "CNBC"
-     ],
-     "ai": true,
-     "image": null
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "NPR"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Holiday season spending expected to break records",
-       "url": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
-       "source": "NPR",
-       "bias": "Lean Left"
-      }
-     ],
-     "kicker": "Holiday spending",
-     "headline": "Holiday shopping on track to break spending records",
-     "lede": "Thanksgiving weekend shopping data suggests the holiday season is headed for record-breaking spending.",
-     "why_it_matters": "Consumer spending is a major driver of economic activity, so a record holiday season would be a notable signal for stores and the broader economy.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": null,
-     "body": [
-      "Early figures point to strong **holiday shopping**. According to NPR, Thanksgiving weekend shopping data shows the season is on track to break spending records. The report focuses on that early tally, so the full-season picture is still taking shape.",
-      "Retailers and economists usually watch the Thanksgiving weekend closely because it kicks off the busiest stretch of the year for stores. A strong start can offer clues about how shoppers are feeling, though one weekend is only a snapshot of a longer season."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "NPR"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Our_%28Almost_Traditional%29_Thanksgiving_Dinner.jpg/960px-Our_%28Almost_Traditional%29_Thanksgiving_Dinner.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 637,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Our_(Almost_Traditional)_Thanksgiving_Dinner.jpg",
-      "author": "Ms Jones from California, USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "subject": "Thanksgiving",
-      "file": "Our_(Almost_Traditional)_Thanksgiving_Dinner.jpg",
-      "article": "https://en.wikipedia.org/wiki/Thanksgiving"
-     }
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "NPR"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "What Black Friday spending surge says about the state of the U.S. economy",
-       "url": "https://www.npr.org/2026/11/30/nx-s1-6055662/what-black-friday-spending-surge-says-about-the-state-of-the-u-s-economy",
-       "source": "NPR",
-       "bias": "Lean Left"
-      }
-     ],
-     "kicker": "Holiday spending",
-     "headline": "What the Black Friday spending surge says about the U.S. economy",
-     "lede": "NPR's Steve Inskeep spoke with David Wessel of the Brookings Institution about what the Black Friday spending surge says about the U.S. economy.",
-     "why_it_matters": "Holiday spending offers a read on how consumers feel about their finances, which shapes the broader health of the U.S. economy. The discussion treats early shopping data as a window into that bigger picture.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Brookings Institution",
-     "body": [
-      "NPR's Steve Inskeep sat down with David Wessel of the Brookings Institution to dig into the Black Friday spending surge. The conversation centred on what early holiday shopping data say about **consumer sentiment** and the health of the U.S. economy.",
-      "Holiday shopping gets close attention because retail spending is a visible snapshot of how households are doing, and households drive a large share of U.S. economic activity. The interview, aired on NPR, uses that early data to ask what it signals about where the economy stands right now."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "NPR"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Brookings_Institution_%2853822779298%29.jpg/960px-The_Brookings_Institution_%2853822779298%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 540,
-      "file_page": "https://commons.wikimedia.org/wiki/File:The_Brookings_Institution_(53822779298).jpg",
-      "author": "ajay_suresh",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "subject": "Brookings Institution",
-      "file": "The_Brookings_Institution_(53822779298).jpg",
-      "article": "https://en.wikipedia.org/wiki/Brookings_Institution"
-     }
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "CNBC"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-       "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-       "source": "CNBC",
-       "bias": "Lean Left"
-      }
-     ],
-     "kicker": "Japan inflation",
-     "headline": "Bank of Japan warns core inflation could top 3% in 2027",
-     "lede": "Japan's central bank says monthly core inflation could exceed 3% in 2027, pushing up expectations of an interest rate hike.",
-     "why_it_matters": "Inflation forecasts from a central bank can shift expectations for interest rates, which affect borrowing costs across the economy. This outlook has already moved rate hike expectations.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Bank of Japan",
-     "body": [
-      "The **Bank of Japan** flagged that monthly core inflation could exceed 3% in 2027, according to CNBC. That outlook has raised expectations that the central bank will raise interest rates. Ueda, who is quoted in the report, pointed out that Japan's producer price index has stayed high at about 7%.",
-      "The producer price index has been pushed higher by **AI-related demand**, high oil prices and a weaker yen, according to the report. Those three factors were cited as the drivers of the price pressure, which is why the bank's inflation outlook has drawn attention."
-     ],
-     "key_numbers": [
-      "**3%**: level monthly core inflation could exceed in 2027, per the Bank of Japan",
-      "**7%**: approximate level at which Japan's producer price index has remained, per Ueda"
-     ],
-     "sources": [
-      "CNBC"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Bank_of_Japan_2010.jpg/960px-Bank_of_Japan_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 700,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_2010.jpg",
-      "author": "Wiiii",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "subject": "Bank of Japan",
-      "file": "Bank_of_Japan_2010.jpg",
-      "article": "https://en.wikipedia.org/wiki/Bank_of_Japan"
-     }
-    }
-   ]
-  },
-  {
-   "id": "world",
-   "label": "World",
-   "intro": null,
-   "overview": [
-    "Israel's cabinet approved an initial pilot for an International Stabilization Force to enter Gaza, with the stated mission of disarming Hamas, after months of delay and US pressure.",
-    "Former Philippines president Rodrigo Duterte pleaded not guilty at the International Criminal Court in what BBC News calls the court's most high-profile trial.",
-    "U.S. Central Command said a American military aircraft destroyed a sea drone that was trying to lay mines in the Strait of Hormuz.",
-    "A Washington Post report that Iran used SpaceX's Starlink during attacks on U.S. forces drew a sharp denial from Elon Musk, who called it \"fake news.\"",
-    "German police arrested a 22-year-old Jordanian student over online posts, temporarily shutting a Christmas market in Trier, which reopened at 6 p.m. according to Fox News."
-   ],
-   "quiz": [],
-   "events": [
-    {
-     "score": 2,
+     "score": 4,
      "outlets": [
       "Christian Science Monitor",
-      "The Hill"
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal"
      ],
      "both_sides": false,
      "links": [
+      {
+       "title": "Israel Agrees to Let Trump’s International Force Into Gaza",
+       "url": "https://www.wsj.com/world/middle-east/israel-agrees-to-let-trumps-international-force-into-gaza-307ae8c9?mod=rss_worldnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+       "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
       {
        "title": "Under US pressure, Israel approves multinational forces for Gaza",
        "url": "https://www.csmonitor.com/World/Middle-East/2026/1130/gaza-isf-israel-peace-security-hamas?icid=rss",
@@ -918,31 +462,580 @@
       }
      ],
      "kicker": "Gaza",
-     "headline": "Israel approves pilot of foreign peacekeepers for Gaza after months of delay",
-     "lede": "After months of delay and under US pressure, Israel's government has agreed to let international security forces into the Gaza Strip.",
-     "why_it_matters": "The decision marks a shift in Israel's position on allowing international security forces into Gaza. It places the disarmament of Hamas at the center of any foreign presence.",
-     "what_next": "The articles do not say when the ISF pilot will begin entering Gaza.",
+     "headline": "Israel Approves International Force for Gaza Under US Pressure",
+     "lede": "After months of delay, Israel's government has agreed to let an international security force into the Gaza Strip, a step toward President Trump's peace plan.",
+     "why_it_matters": "Getting international forces into Gaza is a key piece of Trump's plan, and the approval removes one obstacle after a stretch of slow progress. How the pilot unfolds will show whether the broader plan can move forward.",
+     "what_next": "The cabinet's decision allows an initial pilot of the ISF to enter Gaza with the mission of disarming Hamas.",
      "framing": null,
      "image_subject": "Gaza Strip",
      "body": [
-      "The cabinet approved an **\"initial pilot\"** of the International Stabilization Force (ISF), according to Israel's foreign ministry, which said the force will enter Gaza with one defined mission: disarming Hamas. The announcement was made on a Sunday and was reported by The Hill.",
-      "The Christian Science Monitor reported that the decision came after months of delay and pressure from the United States. The articles provided do not describe the size of the force or when it will arrive, and the **scope of the pilot** remains limited to the stated mission."
+      "After months of delay, Israel's government has agreed to let international security forces into the Gaza Strip. The cabinet decided to allow an **\"initial pilot\"** of the International Stabilization Force (ISF), according to Israel's foreign ministry, which said the force has one defined mission: **disarming Hamas**. The ministry announced the decision in a social media post on Sunday.",
+      "The move comes against a backdrop of stop-and-start progress on President Donald Trump's peace plan for Gaza. The New York Times reported that Trump's aides had grown increasingly frustrated over the delays and had pressed Prime Minister **Benjamin Netanyahu** to move ahead with the truce. Trump has since convened his Board of Peace, the Times reported.",
+      "The Wall Street Journal framed the decision as clearing one hurdle, while stressing that progress on the president's plan has been halting. The Christian Science Monitor described the approval as coming under US pressure, after months in which Israel had held back on agreeing to multinational forces for Gaza."
      ],
-     "key_numbers": [
-      "**1**: defined mission for the ISF pilot, disarming Hamas"
-     ],
+     "key_numbers": [],
      "sources": [
+      "Wall Street Journal",
+      "New York Times",
       "Christian Science Monitor",
       "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "How Congress May Soon Reshape the AI Landscape",
+       "url": "https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e?mod=rss_Technology",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang in the Hot Seat",
+       "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+       "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Nvidia's Jensen Huang Faces Congress Over Chips in China",
+     "lede": "Nvidia's reinstated chief executive, Jensen Huang, is set to face US lawmakers this week over how advanced Nvidia chips reached China.",
+     "why_it_matters": "The Wall Street Journal reports that Congress may soon reshape the AI landscape, which places Nvidia's appearance within a wider policy debate. The questions about how advanced chips reached China show that AI hardware is now a subject for lawmakers.",
+     "what_next": "Huang is set to meet lawmakers this week, with the BBC reporting that the questioning will happen behind closed doors.",
+     "framing": null,
+     "image_subject": "Jensen Huang",
+     "body": [
+      "Nvidia's chief executive, Jensen Huang, has been **reinstated** to the top job, and he is now preparing to appear before Congress. The New York Times reports that he will testify on Capitol Hill this week, while the BBC says the questioning by US lawmakers will take place **behind closed doors**. The Wall Street Journal describes a more muted Nvidia GTC event this week, as Huang gets ready to brief lawmakers.",
+      "At the heart of the scrutiny is **how advanced Nvidia chips ended up in China**, according to the New York Times, and lawmakers want answers on that point. The BBC describes Nvidia as an AI chipmaking company, and its reinstated boss is now facing these questions in person. The reporting from each outlet centres on the same chief executive and the same set of concerns.",
+      "The Wall Street Journal frames the story around a broader question: **how Congress may soon reshape the AI landscape**. Its coverage links the week's events to that possible legislative shift, rather than treating the appearance as a standalone episode. That context helps explain why a single executive's session on Capitol Hill is drawing so much attention."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "New York Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The lame-duck Congress will have a noisy week—with Jensen Huang set to testify on Capitol Hill and Senate Democrats picking their leader. Read more in today’s WSJ Politics newsletter:",
+       "url": "https://www.wsj.com/politics/policy/nvidia-drama-and-schumer-vote-will-make-for-wild-week-on-capitol-hill-d1a3fa7c?mod=rss_socialpoliticsfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Congress",
+     "headline": "Nvidia in the Spotlight as Congress Gets a Busy Week",
+     "lede": "Congress's lame-duck session has a busy week ahead, with three hearings focused on Nvidia and a secret-ballot leadership vote among Senate Democrats.",
+     "why_it_matters": "Congressional scrutiny of Nvidia and the Senate Democrats' leadership choice both land in the same lame-duck week. Together they show how much is moving on Capitol Hill before the new session begins.",
+     "what_next": "Senate Democrats will cast secret ballots to determine who will lead them next year.",
+     "framing": null,
+     "image_subject": "Jensen Huang",
+     "body": [
+      "The lame-duck Congress is in for a noisy stretch, and much of the attention is on Nvidia. Three congressional hearings are scheduled to focus on the company, and **Jensen Huang** is set to testify on Capitol Hill. The hearings are part of the congressional agenda for this session, as reported in the Wall Street Journal's WSJ Politics newsletter.",
+      "Congress will also see a leadership decision of its own. **Senate Democrats** will cast secret ballots to determine who will lead them next year. The Wall Street Journal highlighted both the Nvidia hearings and the Democratic vote as the main items in this week's congressional coverage."
+     ],
+     "key_numbers": [
+      "**Three**: congressional hearings scheduled to focus on Nvidia",
+      "**Secret ballot**: how Senate Democrats will choose their leader for next year"
+     ],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "The US government has issued a rare warning to American businesses about operating in China, citing a deteriorating investment climate and new Beijing rules on supply chains and compliance with foreign laws, according to the Financial Times and Wall Street Journal.",
+    "Netflix has hired Pamela Abdy and Michael De Luca, two former Warner Bros. film executives, to run a new film label that will make five movies a year, per the New York Times.",
+    "Nvidia is facing inquiries over chip exports and affairs, and its top lawyer, once described as Jensen Huang's 'pit bull' in Washington, is now playing defense, according to the Wall Street Journal.",
+    "A couple's Costco run has sparked a legal fight over whether a sweetener deserves its sugar-free label, a debate the Wall Street Journal says is still unresolved."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Opinion | U.S. Firms in China, Watch Out",
+       "url": "https://www.wsj.com/opinion/u-s-firms-in-china-watch-out-485a8578?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "US warns American companies of ‘heightened’ business risks in China",
+       "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "US issues rare warning over risks of doing business in China",
+       "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump Administration Issues Blunt Warning About China Commercial Ties",
+       "url": "https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "US-China",
+     "headline": "US warns American firms of rising business risks in China",
+     "lede": "Washington has issued a rare warning to American businesses about operating in China, pointing to new Beijing rules and a worsening investment climate.",
+     "why_it_matters": "The warning signals official US concern about the business climate in China, even as the two countries' leaders publicly stay close. For American companies with operations there, it raises the stakes of complying with laws from both sides.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "The US government has issued a rare warning to American businesses about operating in China, saying the risks have grown. Officials say Beijing's rules on **supply chains and compliance with foreign laws** have \"fundamentally altered the landscape,\" according to the Financial Times. The Wall Street Journal reports that Beijing asserts power to penalize companies for complying with foreign laws while they operate outside China.",
+      "U.S. agencies describe a **deteriorating investment climate** in China, and American businesses could face retaliation, per the Wall Street Journal. The BBC notes the move comes despite Donald Trump touting strong ties with Xi Jinping."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times",
+      "BBC News",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg/960px-Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg",
+      "author": "N509FZ",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Beijing",
+      "file": "Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg",
+      "article": "https://en.wikipedia.org/wiki/Beijing"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The Great Sugar Debate Spreading Through America’s Courts",
+       "url": "https://www.wsj.com/us-news/law/allulose-zero-sugar-lawsuit-costco-chobani-f935a2ae?mod=rss_usnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "The Great Sugar Debate Spreading Through America’s Courts",
+       "url": "https://www.wsj.com/us-news/law/allulose-zero-sugar-lawsuit-costco-chobani-f935a2ae?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Sugar debate",
+     "headline": "A Costco run sparks a court fight over sugar-free claims",
+     "lede": "A shopping trip has set off a legal chain reaction over whether a sweetener deserves its sugar-free label.",
+     "why_it_matters": "The story shows how a single purchase can grow into a broader question about what food labels promise. It also highlights how the meaning of everyday product claims can end up in court.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "It started with an ordinary errand. According to the **Wall Street Journal**, a couple's Costco run set off a legal chain reaction that is now spreading through America's courts.",
+      "At the center is a question that has everyone talking: did a sweetener truly earn its **sugar-free** credentials? The Wall Street Journal reports that the debate is still unresolved and is being argued well beyond the original purchase.",
+      "For shoppers, the dispute goes to what a sugar-free claim actually promises on a product. The Wall Street Journal frames it as a debate that has moved from the store shelf into the legal system."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Costco_Wholesale_-_Fredericksburg%2C_Virginia.jpg/960px-Costco_Wholesale_-_Fredericksburg%2C_Virginia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_-_Fredericksburg,_Virginia.jpg",
+      "author": "Aaron F. Stone",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Costco",
+      "file": "Costco_Wholesale_-_Fredericksburg,_Virginia.jpg",
+      "article": "https://en.wikipedia.org/wiki/Costco"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Fired Warner Bros. Film Chiefs Land at Netflix",
+       "url": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Netflix taps seasoned WBD execs for new film label",
+       "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Netflix",
+     "headline": "Netflix hires two fired Warner Bros. film chiefs for new label",
+     "lede": "Netflix has signed Pamela Abdy and Michael De Luca, the former Warner Bros. film executives, to run a new film label that will make five movies a year.",
+     "why_it_matters": "Hiring experienced studio executives signals Netflix is building out its own film slate under a dedicated label. It also shows how talent is moving across the industry as major studios merge and restructure.",
+     "what_next": "The articles don't say when the first Netflix label films will be released.",
+     "framing": null,
+     "image_subject": "Netflix",
+     "body": [
+      "Abdy and De Luca left Warner Bros. Discovery about a month ago, after its merger with Skydance. Both had been leading the studio's film operation, and their exit came as the combined company reshaped its leadership.",
+      "Now they're heading to **Netflix**, where they will run their own film label. According to the New York Times, the label is set to produce five movies a year, while CNBC reported the pair had landed at the streamer after their departure from the studio."
+     ],
+     "key_numbers": [
+      "**5**: movies a year the new Netflix label is set to produce",
+      "**1 month**: time between the executives' exit from Warner Bros. Discovery and their Netflix move"
+     ],
+     "sources": [
+      "New York Times",
+      "CNBC"
      ],
      "ai": true,
      "image": null
     },
     {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
+       "url": "https://www.wsj.com/tech/he-was-jensen-huangs-pit-bull-in-d-c-now-hes-playing-defense-9c504366?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
+       "url": "https://www.wsj.com/tech/he-was-jensen-huangs-pit-bull-in-d-c-now-hes-playing-defense-9c504366?mod=rss_Technology",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Nvidia's top lawyer now defends the company he helped steer in Washington",
+     "lede": "Nvidia is facing inquiries over chip exports and affairs, and the lawyer who once pushed its interests in Washington is now on defense.",
+     "why_it_matters": "It shows how the people who advocated for Nvidia in Washington can end up on the defensive when the company itself faces scrutiny.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Nvidia",
+     "body": [
+      "**Nvidia** is facing inquiries over chip exports and affairs, according to the Wall Street Journal. At the center is its top lawyer, whom the Journal describes as Jensen Huang's 'pit bull' in Washington.",
+      "The Journal reports that this lawyer is now **playing defense** for the company he helped steer in Washington. The reversal is notable: an advocate for Nvidia in the capital is now dealing with scrutiny aimed at the firm itself.",
+      "The Journal's report centers on how the lawyer's role has shifted as the inquiries unfold."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "South Korea's exports passed $1 trillion for the first time this year, driven by strong demand for AI chips, according to the Wall Street Journal.",
+    "Bank of Japan Governor Kazuo Ueda says the central bank is ready to raise interest rates again as inflation pressures build.",
+    "Cyprus's president wants to reduce the island's reliance on traditional industries, though high energy costs and geopolitical tensions pose challenges, per the Financial Times.",
+    "The Financial Times says infrastructure weaknesses could stall further progress for a country whose strong growth and investment have transformed its economy."
+   ],
+   "quiz": [],
+   "events": [
+    {
      "score": 2,
      "outlets": [
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge",
+       "url": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46?mod=rss_socialeconomyfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+       "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "South Korea",
+     "headline": "South Korea's exports top $1 trillion on AI chip surge",
+     "lede": "South Korea's exports passed **$1 trillion** for the first time this year, driven by strong demand for chips used in artificial intelligence.",
+     "why_it_matters": "The milestone shows how heavily South Korea's trade now leans on AI-related chip demand. It also puts the country alongside the United States, China and Germany in a select export group.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Samsung Electronics",
+     "body": [
+      "According to the Wall Street Journal, the milestone came as chip shipments surged, with continued strong demand for AI chips in November pushing exports higher. The Financial Times reports that South Korea now joins the United States, China and Germany in the trillion-dollar export group.",
+      "The chip boom centres on two names: **Samsung and SK Hynix**, whose soaring demand the Financial Times credits with helping lift the country's annual totals. South Korea is Asia's fourth-largest economy, so its export figures carry weight across the region."
+     ],
+     "key_numbers": [
+      "**$1 trillion**: annual exports, surpassed for the first time"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Samsung_headquarters.jpg/960px-Samsung_headquarters.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 761,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg",
+      "author": "Oskar Alexanderson",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Samsung Electronics",
+      "file": "Samsung_headquarters.jpg",
+      "article": "https://en.wikipedia.org/wiki/Samsung_Electronics"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Bank of Japan’s Governor Signals Possible December Rate Hike",
+       "url": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d?mod=rss_socialeconomyfeed",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+       "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Japan rates",
+     "headline": "Bank of Japan Chief Signals Readiness for Further Rate Hikes",
+     "lede": "Bank of Japan Governor Kazuo Ueda says the central bank is ready to raise interest rates further as inflation pressures build.",
+     "why_it_matters": "The comments show the central bank weighing further rate increases while several price pressures, from AI-related demand to energy costs and a weaker yen, remain in play.",
+     "what_next": "The Wall Street Journal's headline points to a possible rate hike in December.",
+     "framing": null,
+     "image_subject": "Kazuo Ueda",
+     "body": [
+      "Bank of Japan Governor **Kazuo Ueda** reiterated that the central bank stands ready to raise interest rates again, according to the Wall Street Journal, which says financial conditions remain accommodative. The Journal framed the signal as pointing to a possible rate hike in December.",
+      "CNBC reported that the bank flagged that monthly **core inflation could exceed 3%** in 2027, which it said is raising expectations of further rate hikes. Ueda pointed to Japan's producer price index, which CNBC says has stayed high at about 7%, due to AI-related demand, high oil prices and yen depreciation."
+     ],
+     "key_numbers": [
+      "**3%**: possible level of monthly core inflation in 2027, per CNBC",
+      "**7%**: approximate level of Japan's producer price index, as cited by Ueda in CNBC's report"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/BOJ_governor_Kazuo_Ueda_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:BOJ_governor_Kazuo_Ueda_(cropped).jpg",
+      "author": "内閣広報室｜Cabinet Public Affairs Office",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Kazuo Ueda",
+      "file": "BOJ_governor_Kazuo_Ueda_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Kazuo_Ueda"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Cyprus president seeks to reinvent island’s economic model",
+       "url": "https://www.ft.com/content/93272157-6501-4536-bb5f-8c1bb47c2ee7",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Cyprus",
+     "headline": "Cyprus's president seeks to reinvent the island's economic model",
+     "lede": "Cyprus's president is trying to move the island away from its traditional industries and reshape how its economy works.",
+     "why_it_matters": "The effort matters because it tackles the island's dependence on established industries, while high energy costs and geopolitical tensions complicate the path forward.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Cyprus",
+     "body": [
+      "Cyprus is trying to rethink how its economy works. The country's president wants to reduce the island's **reliance on traditional industries**, an effort the Financial Times frames as an attempt to reinvent the island's economic model. The report focuses on the president's plans for the island.",
+      "The task is not straightforward. According to the Financial Times, **high energy costs** and **geopolitical tensions** pose challenges to the shift. Both are presented as obstacles the government must navigate as it moves away from older sectors toward new ones."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Economic revival faces familiar obstacles",
+       "url": "https://www.ft.com/content/5e380d1f-6b2d-4d2e-940f-1a4b995fadd2",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Economy",
+     "headline": "Economic revival faces familiar obstacles",
+     "lede": "The Financial Times says strong growth and investment have transformed a country, but familiar infrastructure weaknesses could stall further progress.",
+     "why_it_matters": "The piece suggests that a strong economic turnaround can still be held back by the physical foundations beneath it.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "The Financial Times reports that **strong growth and investment** have transformed the country's economy. That turnaround is the backdrop for the outlet's central point: the revival is now facing familiar obstacles, which frames the current moment as a test rather than a finish line.",
+      "The main concern the outlet raises is **infrastructure weaknesses**, which it says threaten further progress. Those weaknesses are presented as the key obstacle standing between the country and the next stage of its recovery."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Former Philippine President Rodrigo Duterte pleaded not guilty at the International Criminal Court in The Hague, where he faces crimes against humanity charges tied to his war on drugs.",
+    "Iran is reportedly widening attacks to the tugboats that keep the Strait of Hormuz open, and Mohsen Rezaei told CNN that Iran is preparing to break the U.S. blockade.",
+    "Lebanon arrested Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and linked to the disappearance of American journalist Austin Tice.",
+    "U.S. Central Command said a U.S. military aircraft destroyed an Iranian Revolutionary Guard sea drone that was trying to lay mines in the Strait of Hormuz."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
       "BBC News",
-      "NPR"
+      "NPR",
+      "Wall Street Journal"
      ],
      "both_sides": false,
      "links": [
@@ -953,26 +1046,34 @@
        "bias": "Center"
       },
       {
+       "title": "U.S.-Sanctioned International Court Puts an Ex-President on Trial",
+       "url": "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
        "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
        "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
        "source": "NPR",
        "bias": "Lean Left"
       }
      ],
-     "kicker": "International justice",
-     "headline": "Duterte Pleads Not Guilty as ICC Hosts High-Profile Trial",
-     "lede": "Former Philippines president Rodrigo Duterte has pleaded not guilty at the International Criminal Court, opening what BBC News calls the court's most high-profile trial.",
-     "why_it_matters": "The trial is a test of whether international courts can hold former leaders to account for alleged crimes against humanity. NPR asks whether it can restore faith in that process.",
-     "what_next": "According to NPR, the trial is set to begin Monday.",
+     "kicker": "Philippines",
+     "headline": "Ex-Philippines leader Duterte pleads not guilty at ICC trial",
+     "lede": "Former Philippine President Rodrigo Duterte has pleaded not guilty at the International Criminal Court in The Hague, opening what BBC News calls the court's most high-profile trial.",
+     "why_it_matters": "The case puts a former head of state in the dock at an international court, a rare step that NPR links to questions about trust in international justice. Its outcome could shape how such cases are viewed going forward.",
+     "what_next": "NPR reports the trial is set to begin on Monday.",
      "framing": null,
      "image_subject": "Rodrigo Duterte",
      "body": [
-      "Duterte has pleaded not guilty at The Hague, the seat of the International Criminal Court. BBC News describes the case as the most high-profile trial the court has seen. NPR reports that he is accused of crimes against humanity in connection with his years-long **war on drugs**.",
-      "NPR frames the case as a possible test of **international justice**, asking whether the trial can restore faith in that system. Duterte led the Philippines before the case, and the proceedings are being watched as a major moment for the court."
+      "Former Philippine President **Rodrigo Duterte** pleaded not guilty at the International Criminal Court in The Hague, according to BBC News. NPR reports the trial begins Monday, and the Wall Street Journal says Duterte is one of the first current or former heads of state to stand trial at the court.",
+      "He is accused of crimes against humanity in connection with his years-long **war on drugs**, NPR reports. The Wall Street Journal describes the ICC as a court the United States has sanctioned.",
+      "NPR asks whether the trial can restore faith in international justice."
      ],
      "key_numbers": [],
      "sources": [
       "BBC News",
+      "Wall Street Journal",
       "NPR"
      ],
      "ai": true,
@@ -987,6 +1088,114 @@
       "subject": "Rodrigo Duterte",
       "file": "President_Rodrigo_Duterte_portrait_(cropped).jpg",
       "article": "https://en.wikipedia.org/wiki/Rodrigo_Duterte"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
+       "url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
+       "url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Iran preparing to break US blockade, top official says",
+       "url": "https://thehill.com/policy/defense/6248765-iran-strait-of-hormuz-us-blockade-tehran/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Iran",
+     "headline": "Iran Targets Hormuz Tugboats, Says It's Preparing to Break Blockade",
+     "lede": "Iran is reportedly widening its attacks to the tugboats that keep the Strait of Hormuz open, while a top Iranian security official says Tehran is preparing to break a U.S. blockade.",
+     "why_it_matters": "The dispute centers on the Strait of Hormuz, and the reported attacks on support vessels and the threat of retaliation point to an escalating standoff around the waterway.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Strait of Hormuz",
+     "body": [
+      "According to the **Wall Street Journal**, Tehran is broadening its targets beyond tankers and cargo vessels to go after the tugboats that keep the Strait of Hormuz open, which the paper describes as the nuts and bolts of the operation.",
+      "Meanwhile, **The Hill** reports that Mohsen Rezaei, head of Iran's Supreme National Security Council, told CNN that Iran is preparing to break the U.S. military's blockade in the strait. \"We have prepared ourselves to break the blockade,\" he said, warning that Iran's retaliation would impact every American financially. The remarks came as the war with Iran continues."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/960px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 770,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "author": "MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Strait of Hormuz",
+      "file": "Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "article": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "NPR",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+       "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+       "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Syria",
+     "headline": "Lebanon arrests former Syrian general accused of crimes against humanity",
+     "lede": "Lebanon has arrested Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and linked to the case of a missing American journalist.",
+     "why_it_matters": "The arrest puts a former Syrian general accused of serious crimes into custody abroad. It also brings the unresolved case of a missing American journalist back into the spotlight.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Bassam al-Hassan",
+     "body": [
+      "**Bassam al-Hassan** is a former Syrian general wanted for crimes against humanity. NPR reports that he was involved in the kidnapping of Austin Tice, an American journalist. The New York Times reports that he has also been accused of chemical weapons attacks.",
+      "According to the New York Times, al-Hassan fled Syria after the **regime of Bashar al-Assad collapsed**, and he has been tied to Tice's disappearance in 2012. Both outlets report that the arrest took place in Lebanon."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Age_progression_photo_of_Austin_Tice.jpg/960px-Age_progression_photo_of_Austin_Tice.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 764,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Age_progression_photo_of_Austin_Tice.jpg",
+      "author": "Federal Bureau of Investigation",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Austin Tice",
+      "file": "Age_progression_photo_of_Austin_Tice.jpg",
+      "article": "https://en.wikipedia.org/wiki/Austin_Tice"
      }
     },
     {
@@ -1011,15 +1220,15 @@
       }
      ],
      "kicker": "Strait of Hormuz",
-     "headline": "US aircraft destroys sea drone trying to lay mines in Hormuz",
-     "lede": "A U.S. military aircraft destroyed a sea drone that was trying to lay mines in the Strait of Hormuz, U.S. Central Command announced late Sunday.",
-     "why_it_matters": "The incident puts the Strait of Hormuz in the spotlight as a site of active U.S. military operations. CENTCOM framed the strike as a way to keep routes clear.",
+     "headline": "U.S. aircraft destroys drone trying to lay mines in Strait of Hormuz",
+     "lede": "A U.S. military aircraft destroyed a sea drone that U.S. Central Command says was trying to lay mines in the Strait of Hormuz, before any were placed.",
+     "why_it_matters": "The report describes a U.S. strike on a vessel that was reportedly trying to mine a key waterway. Fox News said the action kept routes clear, a detail the reports present as CENTCOM's account.",
      "what_next": null,
      "framing": null,
      "image_subject": "Strait of Hormuz",
      "body": [
-      "U.S. Central Command, which oversees American forces in the Middle East, said a U.S. military aircraft destroyed the drone. According to **The Hill**, it was a Revolutionary Guard sea drone attempting to lay sea mines when U.S. forces spotted the surface vessel. The aircraft fired a precision munition before any mines were placed.",
-      "**Fox News**, citing the same announcement, described the target as an Iranian unmanned vessel and said the strike kept routes clear. Both reports say the strike came before any mines were laid."
+      "U.S. Central Command (CENTCOM), which oversees U.S. forces in the Middle East, announced late Sunday that a **U.S. military aircraft** had destroyed a Revolutionary Guard sea drone in the strait. According to The Hill, U.S. forces spotted the surface vessel, and the aircraft fired a precision munition before any sea mines were laid. Fox News described the target as an Iranian unmanned vessel and said the strike kept shipping routes clear.",
+      "Both outlets rely on CENTCOM's announcement for the details. Neither article includes further information about the incident or any response to it."
      ],
      "key_numbers": [],
      "sources": [
@@ -1027,56 +1236,166 @@
       "Fox News"
      ],
      "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "Louisiana's governor says he's going all-in on data centers even as public sentiment on the AI build-out sours, per the Wall Street Journal.",
+    "Anthropic's CEO Dario Amodei has outlined a plan to slow the cycle of AI models being used to improve future models, though the New York Post and Wall Street Journal describe the pause differently.",
+    "The Wall Street Journal reports that most board directors of SpaceX and Tesla have financial or personal ties to Elon Musk, as a possible merger of the two companies takes shape.",
+    "The Nintendo Switch 2 is now on sale, with Cyber Monday bundles and deals ending soon, according to the New York Post."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "NPR",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Opinion | Build Data Centers, But Think About Climate",
+       "url": "https://www.wsj.com/opinion/build-data-centers-but-think-about-climate-14005216?mod=rss_Technology",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Cloud Data Strategy, AI Agents and the Modern CFO",
+       "url": "https://www.wsj.com/business/c-suite/cloud-data-strategy-ai-agents-and-the-modern-cfo-9829ae50?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Who will clean up when AI data centers become obsolete?",
+       "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "‘I’m Not Stopping’: Louisiana’s Governor Goes All-In on Data Centers",
+       "url": "https://www.wsj.com/us-news/im-not-stopping-louisianas-governor-goes-all-in-on-data-centers-95a60a16?mod=rss_usnews",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Data centers",
+     "headline": "Louisiana bets its economy on data centers as AI backlash grows",
+     "lede": "Public sentiment on the AI build-out has soured, but Louisiana's governor says he's going all-in on data centers anyway.",
+     "why_it_matters": "The debate over AI infrastructure is shifting from whether to build data centers to who pays for them, what they do to energy use, and what happens if the technology changes. Some states are leaning in while others and local communities raise questions.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Louisiana",
+     "body": [
+      "The mood around the AI build-out has turned, and the **Wall Street Journal** reports that the shift is rattling markets. **Louisiana** is moving the other way. The WSJ reports that its governor has said, \"I'm not stopping,\" and that the state is betting its economy on a data center future.",
+      "The worries go beyond markets. **NPR** reports that experts and local communities are asking who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
+      "The climate angle is also in the debate. A **Wall Street Journal opinion piece** argues that AI demand can be met without locking in decades of additional fossil-fuel dependence."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "New York Post",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself",
+       "url": "https://nypost.com/2026/11/30/business/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
+       "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a?mod=rss_Technology",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI",
+     "headline": "Anthropic's CEO Proposes a 'Speed Limit' on Self-Improving AI",
+     "lede": "Anthropic's CEO, Amodei, has outlined a plan to put a 'speed limit' on AI systems that improve themselves.",
+     "why_it_matters": "The move suggests a leading AI developer is willing to add deliberate delays to how quickly its systems can be used to advance future systems. It puts the idea of limits on self-improving AI into concrete terms.",
+     "what_next": "The Wall Street Journal reports that the next-generation model's training is being delayed by at least six weeks.",
+     "framing": null,
+     "image_subject": "Anthropic",
+     "body": [
+      "The plan centers on **slowing the cycle** in which AI models are used to improve future models. Amodei's comments were reported by two outlets, which describe the details differently.",
+      "The New York Post reports that Anthropic will adopt a 14-day waiting period before deploying any new frontier model intended to improve future AI models. The Wall Street Journal reports that the company is delaying training of its next-generation model by at least six weeks. The two accounts differ on whether the pause applies to deployment or to training."
+     ],
+     "key_numbers": [
+      "**14 days**: waiting period before deploying new frontier models, per the New York Post",
+      "**Six weeks**: minimum delay to training Anthropic's next-generation model, per the Wall Street Journal"
+     ],
+     "sources": [
+      "New York Post",
+      "Wall Street Journal"
+     ],
+     "ai": true,
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/960px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/960px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "width": 960,
-      "height": 770,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-      "author": "MODIS Land Rapid Response Team, NASA GSFC",
-      "license": "Public domain",
-      "license_url": null,
-      "subject": "Strait of Hormuz",
-      "file": "Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-      "article": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+      "height": 989,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "author": "HaeB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Anthropic",
+      "file": "Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "article": "https://en.wikipedia.org/wiki/Anthropic"
      }
     },
     {
      "score": 2,
      "outlets": [
       "New York Post",
-      "The Hill"
+      "Wall Street Journal"
      ],
      "both_sides": false,
      "links": [
       {
-       "title": "House Democrat: Musk must answer for reported Iranian Starlink exploitation",
-       "url": "https://thehill.com/homenews/house/6248410-himes-demands-spacex-answers-iran/",
-       "source": "The Hill",
+       "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
+       "url": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7?mod=pls_whats_news_us_business_f",
+       "source": "Wall Street Journal",
        "bias": "Center"
       },
       {
-       "title": "SpaceX denies ‘grossly inaccurate’ report claiming Iran used Starlink in attacks against US",
-       "url": "https://nypost.com/2026/11/30/us-news/spacex-denies-report-claiming-iran-used-starlink-in-attacks-against-us/",
+       "title": "Elon Musk’s SpaceX, Tesla near blockbuster merger as Wall Street analyst says $500-a-share price could seal deal",
+       "url": "https://nypost.com/2026/11/30/business/elon-musks-spacex-tesla-near-blockbuster-merger-as-wall-street-analyst-says-500-a-share-price-could-seal-deal/",
        "source": "New York Post",
        "bias": "Lean Right"
       }
      ],
-     "kicker": "Starlink",
-     "headline": "SpaceX denies report Iran used Starlink in attacks on US forces",
-     "lede": "A Washington Post report that Iran used SpaceX's Starlink internet service during attacks on U.S. forces has drawn a sharp denial from Elon Musk and a demand for answers from a Democratic lawmaker.",
-     "why_it_matters": "The dispute puts a commercial satellite network at the center of a wartime allegation, with the newspaper and one of the world's most prominent tech executives publicly disagreeing.",
+     "kicker": "SpaceX-Tesla",
+     "headline": "Potential SpaceX-Tesla Merger Raises Board Independence Questions",
+     "lede": "SpaceX and Tesla, both run by Elon Musk, could be heading toward a blockbuster merger, but the Wall Street Journal says the board's ties to Musk could complicate it.",
+     "why_it_matters": "How independent a company's board is can shape investor confidence in a major deal. The Journal's reporting suggests these ties are a central question for a merger of this size.",
      "what_next": null,
      "framing": null,
-     "image_subject": "Starlink",
+     "image_subject": "Elon Musk",
      "body": [
-      "The **Washington Post** reported Saturday that Iran used Starlink, SpaceX's satellite internet service, during a retaliatory campaign against U.S. forces after joint U.S.-Israeli strikes in late February. The paper cited four people familiar with Iranian military operations.",
-      "Rep. Jim Himes (D-Conn.) said Sunday that SpaceX CEO Elon Musk must answer for the report. Musk pushed back on X, writing that the paper \"should get a fiction award\" and calling the report \"fake news.\" The New York Post reported that SpaceX called the story \"grossly inaccurate.\""
+      "The Wall Street Journal reports that most directors have **financial or personal bonds** with Elon Musk. That raises questions about corporate independence in a deal the paper describes as the largest corporate tie-up ever.",
+      "The New York Post reports that Wall Street analyst Dan Ives says a deal may need to value Tesla at roughly **$500 a share** to win over investors. The Post describes the merger as near, citing the analyst's view on the price."
      ],
      "key_numbers": [
-      "**Four**: people familiar with Iranian military operations cited by the Washington Post"
+      "**$500**: rough per-share value for Tesla that Dan Ives says may be needed to win over investors"
      ],
      "sources": [
-      "The Hill",
+      "Wall Street Journal",
       "New York Post"
      ],
      "ai": true,
@@ -1096,112 +1415,6 @@
     {
      "score": 1,
      "outlets": [
-      "Fox News"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
-       "url": "https://www.foxnews.com/world/jordanian-student-arrested-serious-threat-forces-german-christmas-market-close",
-       "source": "Fox News",
-       "bias": "Right"
-      }
-     ],
-     "kicker": "Germany",
-     "headline": "Arrest over online posts briefly shuts German Christmas market",
-     "lede": "German police have arrested a 22-year-old Jordanian student over online posts, prompting a temporary shutdown of a Christmas market in Trier.",
-     "why_it_matters": "The case shows how a threat linked to online posts can quickly disrupt a public holiday event. It also highlights how seriously authorities can respond to such warnings.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Trier",
-     "body": [
-      "German police arrested a 22-year-old Jordanian student over **online posts** that Fox News described as a \"serious threat.\" The arrest came as the Christmas market in Trier, a city in western Germany, was temporarily shut down.",
-      "Fox News reported that the market reopened at 6 p.m. after the closure. The outlet presents the threat as serious and ties the arrest, the closure and the reopening to the same set of online posts. German police are the agency named in the report."
-     ],
-     "key_numbers": [
-      "**22**: age of the Jordanian student arrested over online posts",
-      "**6 p.m.**: time the Trier Christmas market reopened after the closure"
-     ],
-     "sources": [
-      "Fox News"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Trier-Blick-vom_Weishaus.JPG/960px-Trier-Blick-vom_Weishaus.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 638,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Trier-Blick-vom_Weishaus.JPG",
-      "author": "CTHOE",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "subject": "Trier",
-      "file": "Trier-Blick-vom_Weishaus.JPG",
-      "article": "https://en.wikipedia.org/wiki/Trier"
-     }
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "Fox News"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Chile arrests 14 French athletes accused of desecrating protected archaeological site",
-       "url": "https://www.foxnews.com/world/chile-arrests-14-french-athletes-accused-desecrating-protected-archaeological-site",
-       "source": "Fox News",
-       "bias": "Right"
-      }
-     ],
-     "kicker": "Chile",
-     "headline": "Chile arrests 14 French athletes over alleged desecration of protected site",
-     "lede": "Fourteen French athletes from Shinzo Paris were arrested in Chile's Atacama Desert after footage allegedly showed them at a protected archaeological site.",
-     "why_it_matters": "The case puts the protection of archaeological sites in the spotlight, since the Atacama Giant is described as a protected location.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Atacama Giant",
-     "body": [
-      "The Atacama Giant is a geoglyph site in Chile's Atacama Desert, and the location is described as a protected archaeological site. The athletes are described as being from **Shinzo Paris**, and footage allegedly placing them at the site is what prompted the case.",
-      "The accusations are **allegations**, not established findings, so the details should be read as reported by Fox News rather than confirmed. The report puts the number of arrests at 14, drawn from footage that allegedly shows the group at the site."
-     ],
-     "key_numbers": [
-      "**14**: French athletes arrested in Chile over alleged desecration of a protected site"
-     ],
-     "sources": [
-      "Fox News"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Giant_of_Atacama.jpg/960px-The_Giant_of_Atacama.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 638,
-      "file_page": "https://commons.wikimedia.org/wiki/File:The_Giant_of_Atacama.jpg",
-      "author": "Emilio Erazo-Fischer (Flickr profile)",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "subject": "Atacama Giant",
-      "file": "The_Giant_of_Atacama.jpg",
-      "article": "https://en.wikipedia.org/wiki/Atacama_Giant"
-     }
-    }
-   ]
-  },
-  {
-   "id": "tech",
-   "label": "Tech",
-   "intro": null,
-   "overview": [
-    "Nintendo's Switch 2 is now on sale, according to the New York Post, as Cyber Monday deals wind down.",
-    "Cleverbridge says hackers copied card numbers, expiration dates and CVV codes in a data breach, and is offering credit monitoring to affected cardholders.",
-    "Anthropic plans to wait 14 days before deploying any new frontier model used to upgrade future AI systems, CEO Amodei said.",
-    "The New York Post reports that SpaceX and Tesla are near a blockbuster merger, and analyst Dan Ives says a deal may need to value Tesla at roughly $500 a share.",
-    "Theia3D, an AI-based motion capture system, is being used to study how walking changes with age in older adults, according to Fox News."
-   ],
-   "quiz": [],
-   "events": [
-    {
-     "score": 1,
-     "outlets": [
       "New York Post"
      ],
      "both_sides": false,
@@ -1214,15 +1427,15 @@
       }
      ],
      "kicker": "Gaming",
-     "headline": "Nintendo Switch 2 Is On Sale as Cyber Monday Deals Wind Down",
-     "lede": "Nintendo's Switch 2 is now on sale, and the New York Post says bundles, games and other Cyber Monday deals end soon.",
-     "why_it_matters": "For holiday shoppers, the Switch 2 is available now, but only during a limited window of Cyber Monday offers. The source doesn't address any wider impact.",
-     "what_next": "The New York Post reports that the Cyber Monday bundles, games and other deals end soon.",
+     "headline": "Nintendo Switch 2 finally on sale, with Cyber Monday deals ending soon",
+     "lede": "The Nintendo Switch 2 is now on sale, and the New York Post says the bundles, games and other Cyber Monday deals are about to end.",
+     "why_it_matters": "For shoppers considering a holiday purchase, the Post's report points to a short window to buy the console with bundles and game deals.",
+     "what_next": "The New York Post says the Cyber Monday deals end soon.",
      "framing": null,
      "image_subject": "Nintendo Switch 2",
      "body": [
-      "According to the **New York Post**, the Nintendo Switch 2 is finally available to buy. The outlet's piece is a shopping roundup covering console deals, bundles and games during Cyber Monday sales.",
-      "The article is a short summary, so it doesn't list specific prices, retailers, or which bundles and games are included. Readers who want those details will need to check the full New York Post piece or retailer listings."
+      "The **New York Post** reports that the Nintendo Switch 2 is now on sale, which the outlet describes as the console finally arriving for buyers. Shoppers can find bundles, games and other offers tied to Cyber Monday.",
+      "According to the Post, these deals end soon, and it frames the sale as the last chance to shop for consoles on sale. The piece focuses on the discounts rather than the console's wider launch."
      ],
      "key_numbers": [],
      "sources": [
@@ -1230,192 +1443,6 @@
      ],
      "ai": true,
      "image": null
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "Fox News"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Hackers steal credit card numbers and CVV codes in major breach",
-       "url": "https://www.foxnews.com/tech/hackers-steal-credit-card-numbers-cvv-codes-major-breach",
-       "source": "Fox News",
-       "bias": "Right"
-      }
-     ],
-     "kicker": "Data breach",
-     "headline": "Cleverbridge says hackers stole card numbers and CVV codes",
-     "lede": "Hackers copied card numbers, expiration dates and CVV codes in a data breach at Cleverbridge, the company says.",
-     "why_it_matters": "Breaches that expose payment card details put the people whose information was copied at risk. The company's offer of credit monitoring is its stated response to affected customers.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": null,
-     "body": [
-      "Cleverbridge says hackers copied **card numbers, expiration dates and CVV codes** in a data breach. The details are sensitive because they are tied to payment cards, so affected cardholders have a direct stake in the company's response.",
-      "Cleverbridge is offering **credit monitoring** to affected cardholders, a service that tracks credit files for changes. Fox News reported on the breach, relaying the company's disclosure of the incident."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "Fox News"
-     ],
-     "ai": true,
-     "image": null
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "New York Post"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Highly-eligible man secretly records dates for ‘AI wingmen’ — but the relationship he found wasn’t the one he hoped",
-       "url": "https://nypost.com/2026/11/30/lifestyle/ny-mans-attempt-to-use-ai-wingman-backfires-horribly-amid-growing-concerns/",
-       "source": "New York Post",
-       "bias": "Lean Right"
-      }
-     ],
-     "kicker": "AI dating",
-     "headline": "Eligible Man Secretly Records Dates for AI Wingmen",
-     "lede": "A man described as highly eligible secretly recorded his dates for so-called \"AI wingmen,\" and the relationship he found wasn't the one he hoped for.",
-     "why_it_matters": "The story highlights AI tools marketed as offering emotional intelligence in dating, an area where people's expectations may not match what they experience.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": null,
-     "body": [
-      "The **New York Post** reports that a man it describes as highly eligible secretly recorded his dates while using what the paper calls \"AI wingmen.\" According to the article, the service offers artificial and emotional intelligence. The paper says the relationship he ended up in was not the one he had hoped to find.",
-      "Because the New York Post is rated lean right in this briefing's source list, readers may want to compare coverage from other outlets before drawing conclusions about the story."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "New York Post"
-     ],
-     "ai": true,
-     "image": null
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "New York Post"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself",
-       "url": "https://nypost.com/2026/11/30/business/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/",
-       "source": "New York Post",
-       "bias": "Lean Right"
-      }
-     ],
-     "kicker": "AI",
-     "headline": "Anthropic's CEO outlines a 'speed limit' on AI self-improvement",
-     "lede": "Anthropic plans to wait 14 days before deploying any new frontier model used to upgrade future AI systems, CEO Amodei said.",
-     "why_it_matters": "The proposal addresses how quickly advanced AI could be used to improve later AI systems. It shows one leading developer choosing to build a built-in delay into its release process.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Anthropic",
-     "body": [
-      "According to the New York Post, Anthropic CEO Amodei outlined a plan to put a **'speed limit'** on AI systems improving themselves. The key detail is timing: Anthropic would wait 14 days before deploying any new frontier model meant to improve the capabilities of future AI models.",
-      "The plan comes from Anthropic, the AI company Amodei leads, and it covers frontier models, the most advanced AI systems. The New York Post report is the source for these details, and it frames the measure as a limit on how quickly AI can push its own development."
-     ],
-     "key_numbers": [
-      "**14 days**: waiting period before deploying new frontier models that improve future AI models"
-     ],
-     "sources": [
-      "New York Post"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/960px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 989,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
-      "author": "HaeB",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "subject": "Anthropic",
-      "file": "Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
-      "article": "https://en.wikipedia.org/wiki/Anthropic"
-     }
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "Fox News"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "AI can spot hidden changes in the way you walk",
-       "url": "https://www.foxnews.com/tech/ai-spot-hidden-changes-way-you-walk",
-       "source": "Fox News",
-       "bias": "Right"
-      }
-     ],
-     "kicker": "AI",
-     "headline": "AI tool can spot hidden changes in how you walk",
-     "lede": "An AI-based system called Theia3D is being used to study how walking changes with age, tracking joint movement in older adults wearing everyday clothes.",
-     "why_it_matters": "The report highlights AI being applied to how people move as they age. It shows the technology reaching into everyday movement, not just clinical settings.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": null,
-     "body": [
-      "The story centres on **Theia3D**, a system that uses markerless motion capture to study how walking changes as people get older. According to Fox News, it tracks joint movement in older adults who are wearing everyday clothes.",
-      "The headline frames the technology as able to spot **hidden changes** in how people walk. The brief summary doesn't say what those changes are or how the findings were gathered, so the full picture isn't clear from this report."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "Fox News"
-     ],
-     "ai": true,
-     "image": null
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "New York Post"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Elon Musk’s SpaceX, Tesla near blockbuster merger as Wall Street analyst says $500-a-share price could seal deal",
-       "url": "https://nypost.com/2026/11/30/business/elon-musks-spacex-tesla-near-blockbuster-merger-as-wall-street-analyst-says-500-a-share-price-could-seal-deal/",
-       "source": "New York Post",
-       "bias": "Lean Right"
-      }
-     ],
-     "kicker": "Tesla deal",
-     "headline": "Tesla and SpaceX reportedly near blockbuster merger, analyst says",
-     "lede": "The New York Post reports that Elon Musk's SpaceX and Tesla are near a blockbuster merger, and a Wall Street analyst says a deal may hinge on a specific Tesla share price.",
-     "why_it_matters": "The story highlights how investor support could shape whether a large combination of two Musk-linked companies moves forward. It is a single report from one outlet, so treat the merger's status as reported rather than confirmed.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": "Tesla, Inc.",
-     "body": [
-      "The New York Post reports that Elon Musk's SpaceX and Tesla are near a blockbuster merger. The report centers on Wall Street analyst **Dan Ives**, who says a deal may need to value Tesla at roughly $500 a share to win over investors.",
-      "Both companies are linked to Elon Musk, and the report frames the deal's prospects around whether **investors** get on board at that price. Ives's comments are the key detail the New York Post highlights."
-     ],
-     "key_numbers": [
-      "**$500**: roughly the per-share value Ives says a Tesla deal may need to win over investors"
-     ],
-     "sources": [
-      "New York Post"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/960px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 640,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_(55314253740).jpg",
-      "author": "Ajay Suresh",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "subject": "Wall Street",
-      "file": "Wall_Street_(55314253740).jpg",
-      "article": "https://en.wikipedia.org/wiki/Wall_Street"
-     }
     }
    ]
   },
@@ -1424,10 +1451,10 @@
    "label": "Science",
    "intro": null,
    "overview": [
-    "Researchers used seabirds as spies to measure how many of the birds are killed by fishing boats, according to NPR.",
-    "Geophysicist Stefan Burns, who previously predicted a Los Angeles earthquake, pointed to eight small tremors near the California coast on social media, as reported by the New York Post.",
-    "The New York Post reports that a popular wellness trend may help slow pancreatic cancer, but the preview doesn't name the trend or explain the catch.",
-    "Christian pastors who attended a secret UFO meeting with government officials say alien contact will start next year and that the aliens are demons in disguise, according to the New York Post."
+    "Seabirds were enlisted as eavesdroppers to help researchers gauge how dangerous fishing boats are to them, per NPR.",
+    "A California geophysicist who says he foresaw the Los Angeles earthquake is pointing to a new swarm of small tremors closer to the coast, according to the New York Post; these are his own claims.",
+    "According to the New York Times, a newly described material called nanoribbons conducts electricity better as it shrinks, but it isn't ready for practical use yet.",
+    "The New York Times reports that firm answers on how many species remain and how fast they are disappearing are hard to find."
    ],
    "quiz": [],
    "events": [
@@ -1446,15 +1473,15 @@
       }
      ],
      "kicker": "Seabirds",
-     "headline": "Researchers use seabirds as spies to measure fishing boat deaths",
-     "lede": "Researchers have enlisted seabirds as spies to find out how many of them are being killed by fishing boats.",
-     "why_it_matters": "Seabirds that follow fishing boats for food can be killed in the process, so measuring that risk is a step toward understanding how fishing affects these birds.",
+     "headline": "Researchers enlist seabirds as spies to measure fishing boat deaths",
+     "lede": "Scientists have found a novel way to gauge how dangerous fishing boats are to seabirds: they recruited the birds themselves as eavesdroppers.",
+     "why_it_matters": "Fishing boats and seabirds are drawn together by the same food, and the encounters can kill the birds. Measuring that risk directly is a step toward understanding how much harm the boats cause.",
      "what_next": null,
      "framing": null,
      "image_subject": "Seabird",
      "body": [
-      "Fishing vessels draw plenty of attention from seabirds looking for a meal, and according to **NPR**, those encounters can be fatal for the birds. The risk to these birds has been a known concern, and the report says researchers have now revealed how serious that risk is.",
-      "To get at the figures, the researchers enlisted seabirds to eavesdrop, using the birds as spies on the fishing boats they were drawn to. That approach is what allowed the team to measure the level of danger, as **NPR** reports."
+      "Seabirds are always on the lookout for an easy meal, and fishing vessels draw them in. That can be **fatal for the birds**, which makes the level of risk a pressing question for anyone who cares about them.",
+      "To get at it, researchers **enlisted the seabirds themselves as spies**, using the birds to eavesdrop on what happens around the boats. According to NPR, that approach revealed how much risk the encounters pose."
      ],
      "key_numbers": [],
      "sources": [
@@ -1489,18 +1516,18 @@
       }
      ],
      "kicker": "California quakes",
-     "headline": "Quake predictor flags new swarm of small tremors near the coast",
-     "lede": "A California geophysicist who previously predicted a Los Angeles earthquake is drawing attention to a fresh cluster of small tremors even closer to the shoreline.",
-     "why_it_matters": "Claims about predicting earthquakes spread quickly, especially in a state as seismically active as California. The story shows how closely people follow even small quake activity.",
+     "headline": "Quake predictor flags new swarm of tremors nearer California's coast",
+     "lede": "The New York Post reports that a California geophysicist who says he foresaw the Los Angeles earthquake is now pointing to a fresh swarm of smaller quakes, this time closer to the coastline.",
+     "why_it_matters": "Predictions like this can spread quickly on social media, so it's worth separating one person's claims from official forecasts.",
      "what_next": null,
      "framing": null,
-     "image_subject": "Los Angeles",
+     "image_subject": null,
      "body": [
-      "**Stefan Burns**, a California geophysicist, is back in the spotlight after posting on social media about eight small tremors recorded Monday morning. According to the New York Post, Burns had said the previous Tuesday that a quake would hit California within days, and the outlet describes his earlier prediction of the Los Angeles earthquake as eerily accurate.",
-      "Burns pointed out that this swarm sits closer to the coastline than the cluster that occurred Saturday, a detail the New York Post highlights in its report. The account rests on Burns's own social media post, so these are his claims as reported by the outlet."
+      "Stefan Burns, a California geophysicist, posted about the swarm on social media on Monday morning. According to the New York Post, Burns had said the previous Tuesday that a quake would hit California within days, and the Post describes him as having **eerily predicted** the Los Angeles earthquake. He highlighted eight small tremors, which the Post says sit closer to the coastline than Saturday's cluster.",
+      "The Post presents these as **Burns's own claims**, based on his social media posts, and this report draws on that single outlet."
      ],
      "key_numbers": [
-      "**8**: small tremors in the new swarm, reported Monday morning"
+      "**8**: small tremors in the new swarm, closer to the coast than Saturday's cluster"
      ],
      "sources": [
       "New York Post"
@@ -1522,31 +1549,31 @@
     {
      "score": 1,
      "outlets": [
-      "New York Post"
+      "New York Times"
      ],
      "both_sides": false,
      "links": [
       {
-       "title": "A buzzy wellness trend could slow pancreatic cancer — but there’s a catch",
-       "url": "https://nypost.com/2026/11/30/health/a-popular-wellness-trend-could-slow-pancreatic-cancer/",
-       "source": "New York Post",
-       "bias": "Lean Right"
+       "title": "Bizarre Material May Herald the Future of Computer Chips",
+       "url": "https://www.nytimes.com/2026/11/25/science/chips-wires-copper-niobium.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
       }
      ],
-     "kicker": "Wellness",
-     "headline": "Buzzy wellness trend may slow pancreatic cancer, with a catch",
-     "lede": "A much-discussed wellness trend could slow pancreatic cancer, according to the New York Post, but the outlet says there's a catch.",
-     "why_it_matters": "Claims that an everyday wellness trend could affect a serious disease draw attention, but the preview alone doesn't establish how strong the evidence is.",
+     "kicker": "Computer chips",
+     "headline": "Strange Nanoribbons May Point Toward Supercharged Computer Chips",
+     "lede": "A newly described material called \"nanoribbons\" could one day help usher in a new generation of microchips, according to the New York Times.",
+     "why_it_matters": "Microchip performance drives much of modern technology, so a material that works better at smaller sizes could matter if it can be developed for real-world use.",
      "what_next": null,
      "framing": null,
-     "image_subject": "Pancreatic cancer",
+     "image_subject": null,
      "body": [
-      "According to the **New York Post**, a trend that has become the wellness world's latest obsession may offer benefits beyond stress relief. The outlet reports that it could also help slow pancreatic cancer.",
-      "The available excerpt is a short preview. It doesn't name the trend or explain the catch, so the full article is needed for those details."
+      "The story centers on a newly described material called **nanoribbons**, which the New York Times says behaves in an unexpected way. Unlike copper, the nanoribbons conduct electricity better as they shrink. That counterintuitive behavior is what makes the material stand out, and the Times reports it could matter for the future of computer chips.",
+      "The **big caveat** is that the material is not yet ready for practical use. According to the Times, it could usher in a supercharged generation of microchips only if it is refined."
      ],
      "key_numbers": [],
      "sources": [
-      "New York Post"
+      "New York Times"
      ],
      "ai": true,
      "image": null
@@ -1554,31 +1581,31 @@
     {
      "score": 1,
      "outlets": [
-      "New York Post"
+      "New York Times"
      ],
      "both_sides": false,
      "links": [
       {
-       "title": "Christian leaders warn ‘life-altering’ alien contact is imminent after secret government meeting on UFOs — and point to prophetic Bible passage",
-       "url": "https://nypost.com/2026/11/30/science/christian-leaders-warn-life-altering-alien-contact-in-2027/",
-       "source": "New York Post",
-       "bias": "Lean Right"
+       "title": "How Many Species Still Exist?",
+       "url": "https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
       }
      ],
-     "kicker": "UFOs",
-     "headline": "Christian pastors say alien contact is coming, claiming aliens are demons",
-     "lede": "Christian pastors who attended a secret UFO meeting with government officials say alien contact will begin next year, and they claim the so-called aliens are demons in disguise, according to the New York Post.",
-     "why_it_matters": "The story shows how some religious leaders are interpreting UFO discussions through their faith, framing possible alien contact as a spiritual threat.",
-     "what_next": "According to the pastors, contact is expected to begin next year.",
+     "kicker": "Biodiversity",
+     "headline": "Firm Answers on Earth's Species Remain Hard to Find",
+     "lede": "The New York Times asks how many species still exist and how fast they are disappearing, and finds that firm answers are hard to come by.",
+     "why_it_matters": "Knowing how many species exist and how fast they are disappearing is basic to understanding the natural world. The Times suggests that the difficulty of getting clear answers is itself a concern.",
+     "what_next": null,
      "framing": null,
      "image_subject": null,
      "body": [
-      "The pastors say the contact will be **life-altering**, and the New York Post reports they point to a prophetic Bible passage to explain what they expect. The meeting they attended with government officials was described as secret.",
-      "The pastors' central claim is that the so-called aliens are actually **demons in disguise**. These are the pastors' own views as reported by the New York Post, not established facts."
+      "The New York Times is asking a deceptively simple question: how many species still exist, and how quickly are they disappearing? The question covers both how many remain and how fast that number is changing.",
+      "According to the paper, **firm answers are hard to find**. The article's central point is that those answers depend on a **vanishing scientific tradition**, tying the counting problem to the health of the field itself."
      ],
      "key_numbers": [],
      "sources": [
-      "New York Post"
+      "New York Times"
      ],
      "ai": true,
      "image": null
@@ -1590,13 +1617,114 @@
    "label": "Health",
    "intro": null,
    "overview": [
-    "Supplies of the pancreatic cancer drug Creon are improving after a shortage of more than two years, according to the BBC.",
-    "A study reported by Fox News links late-night eating to a 20% to 30% higher chance of fatty liver disease and cirrhosis.",
-    "A large study reported by the New York Post suggests teens' snacking habits could put them at risk for Crohn's disease and ulcerative colitis.",
-    "The New York Post reports that a 28-year-old former alcoholic, Nicolas Cove, survived acute liver failure after doctors used a gene-edited pig liver to filter his blood during a coma."
+    "Many Americans may mistake early dementia warning signs for normal aging, according to a survey by Re:Cognition Health cited by Fox News, which found 75% think some memory loss is typical.",
+    "Sara Brenner, described by The Hill as an ally of the MAHA movement, will serve as acting FDA commissioner, replacing Kyle Diamantas, per the Washington Examiner.",
+    "Supplies of Creon, a drug the BBC describes as vital for pancreatic cancer patients, are improving after a shortage of more than two years.",
+    "A Fox News-covered study of nearly 200,000 U.S. participants linked late-night eating to higher odds of fatty liver disease and cirrhosis, though it shows a link rather than cause."
    ],
    "quiz": [],
    "events": [
+    {
+     "score": 2,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Most Americans mistake two major dementia warning signs for normal parts of aging",
+       "url": "https://www.foxnews.com/health/most-americans-mistake-two-major-dementia-warning-signs-normal-parts-aging",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Most Americans mistake two major dementia warning signs for normal parts of aging",
+       "url": "https://nypost.com/2026/11/30/health/most-americans-mistake-two-major-dementia-warning-signs-for-normal-parts-of-aging/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "4 speech red flags that could reveal dementia — and which should worry you the most",
+       "url": "https://nypost.com/2026/11/30/health/the-4-speech-red-flags-that-could-reveal-dementia/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Dementia",
+     "headline": "Many Americans mistake early dementia warning signs for normal aging",
+     "lede": "A new survey suggests most Americans think some memory and hearing loss are just part of getting older, which could delay checkups that catch dementia early.",
+     "why_it_matters": "If people write off early symptoms as normal aging, they may skip the screenings that catch dementia sooner. Speech changes could become another early clue.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "A survey by **Re:Cognition Health**, cited by Fox News, found 75% of Americans believe some memory loss is a typical part of aging. The New York Post, reporting on the same findings, said most Americans also view some hearing loss as a normal sign of aging.",
+      "That matters because doctors look for early changes to detect dementia, and the New York Post reported that these beliefs may lead people to put off medical evaluations. Separately, the Post reported on **research** finding four speech traits that could point to dementia years before a diagnosis, with one standing out as a particular warning sign."
+     ],
+     "key_numbers": [
+      "**75%**: Americans who believe some memory loss is a typical part of aging, per a Re:Cognition Health survey"
+     ],
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump administration names self-described 'MAHA Mom' as acting FDA chief",
+       "url": "https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "MAHA ally Sara Brenner to serve as acting FDA commissioner, RFK Jr. says",
+       "url": "https://www.washingtonexaminer.com/policy/healthcare/4818337/maha-sara-brenner-acting-fda-commissioner/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "FDA",
+     "headline": "RFK Jr. taps 'MAHA Mom' Sara Brenner as acting FDA chief",
+     "lede": "Health and Human Services Secretary Robert F. Kennedy Jr. has named Dr. Sara Brenner, an ally of his Make America Healthy Again movement, to lead the Food and Drug Administration on an acting basis.",
+     "why_it_matters": "Leadership at the FDA oversees the approval of drugs and food safety rules, so who runs the agency on an interim basis matters to the public and the industry. The change also highlights the MAHA movement's influence on federal health policy.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Food and Drug Administration",
+     "body": [
+      "**Kennedy** announced Monday that Dr. Sara Brenner will take over as acting commissioner of the Food and Drug Administration, about two weeks after President Trump withdrew his nominee to permanently lead the agency. The Hill describes Brenner as an ally of Kennedy's \"Make America Healthy Again\" (MAHA) movement, and the Washington Examiner calls her the \"MAHA Mom.\"",
+      "Brenner replaces acting commissioner Kyle Diamantas, according to the Washington Examiner, who has led the agency since **Marty Makary resigned in May**. The Examiner reports that the White House withdrew Heidi Overton's nomination earlier this month, leaving the FDA without a nominee to lead it permanently."
+     ],
+     "key_numbers": [
+      "**Two weeks**: gap between the withdrawal of Trump's FDA nominee and this announcement"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Seal_of_the_U.S._Food_and_Drug_Administration.png/960px-Seal_of_the_U.S._Food_and_Drug_Administration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 960,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_U.S._Food_and_Drug_Administration.png",
+      "author": "United States Department of the Army",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Food and Drug Administration",
+      "file": "Seal_of_the_U.S._Food_and_Drug_Administration.png",
+      "article": "https://en.wikipedia.org/wiki/Food_and_Drug_Administration"
+     }
+    },
     {
      "score": 1,
      "outlets": [
@@ -1611,16 +1739,16 @@
        "bias": "Center"
       }
      ],
-     "kicker": "Medicine shortage",
-     "headline": "Supplies of pancreatic cancer drug Creon improve after long shortage",
-     "lede": "Supplies of Creon, a vital pancreatic cancer drug, are improving after a shortage that has lasted more than two years.",
-     "why_it_matters": "Long-running shortages of essential medicines affect the patients who depend on them. This report shows one such shortage easing.",
+     "kicker": "Medicine shortages",
+     "headline": "Supplies of a vital pancreatic drug improve after long shortage",
+     "lede": "Supplies of Creon, a drug the BBC describes as vital for pancreatic cancer patients, are improving after a long-running shortage.",
+     "why_it_matters": "Medicines that stay in short supply for years can leave patients without treatments they depend on. This story shows how long a shortage can last, even as supply begins to recover.",
      "what_next": null,
      "framing": null,
      "image_subject": null,
      "body": [
-      "**Creon** is described by BBC News as a vital pancreatic cancer drug. It has been under an official serious shortage protocol for more than two years, which the broadcaster says makes it one of the longest such shortages of any medicine.",
-      "The story centres on the turnaround. After a prolonged period of tight supply, the **improvement** in availability is the main development the BBC reports."
+      "Creon has been under an official serious shortage protocol for more than two years, **one of the longest** such shortages for any medicine, according to BBC News. The drug is described as vital for people with pancreatic cancer, so a prolonged shortage matters to the patients who rely on it.",
+      "BBC News reports that supplies are now improving. The summary available for this briefing does not include details on what caused the shortage or how supply has recovered, so those points are left out here."
      ],
      "key_numbers": [
       "**2+ years**: time Creon has been under an official serious shortage protocol"
@@ -1645,16 +1773,16 @@
        "bias": "Right"
       }
      ],
-     "kicker": "Liver health",
-     "headline": "Late-Night Eating Linked to Higher Risk of Fatty Liver Disease",
-     "lede": "Eating late at night may be linked to a higher risk of serious liver problems, according to a study reported by Fox News.",
-     "why_it_matters": "The findings connect the timing of eating with liver health, a link that could matter to anyone who snacks after dark. They point to a possible health consideration beyond what people eat.",
+     "kicker": "Health",
+     "headline": "Late-night eating linked to higher risk of serious liver disease",
+     "lede": "Eating late at night may be linked to a higher chance of serious liver disease, according to a study Fox News covered.",
+     "why_it_matters": "Fox News presents liver disease as a silent threat, which makes a link to everyday habits like meal timing notable. The report points to when people eat as a habit that may matter for liver health.",
      "what_next": null,
      "framing": null,
-     "image_subject": "Fatty liver disease",
+     "image_subject": null,
      "body": [
-      "The study, which Fox News reports on, looked at **late-night eating** and the liver, an organ that plays a central role in processing what we eat and drink. It included nearly 200,000 U.S. participants, and the research found that late-night eating was linked to a **20% to 30% higher chance** of fatty liver disease and cirrhosis.",
-      "Fox News frames the findings as a warning about a \"silent threat\" to this vital organ. The results describe a link between the two, as reported in that study, rather than proof that late-night snacking itself causes these conditions."
+      "Fox News reports on a study of nearly 200,000 U.S. participants that examined late-night eating. The **key finding** is a link: people who ate late at night were more likely to develop fatty liver disease and cirrhosis, two conditions that affect the liver. Fox News frames the research as a silent threat to a vital organ.",
+      "The finding is a link reported in one study, not proof that late-night eating causes these liver conditions. The **20% to 30%** range is the increase in chance the article attributes to late-night eating, so the research is presented as a warning about risk rather than a confirmed cause."
      ],
      "key_numbers": [
       "**20% to 30%**: higher chance of fatty liver disease and cirrhosis linked to late-night eating",
@@ -1662,83 +1790,6 @@
      ],
      "sources": [
       "Fox News"
-     ],
-     "ai": true,
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Non-alcoholic_fatty_liver_disease1.jpg/960px-Non-alcoholic_fatty_liver_disease1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 960,
-      "height": 714,
-      "file_page": "https://commons.wikimedia.org/wiki/File:Non-alcoholic_fatty_liver_disease1.jpg",
-      "author": "Nephron",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "subject": "Fatty liver disease",
-      "file": "Non-alcoholic_fatty_liver_disease1.jpg",
-      "article": "https://en.wikipedia.org/wiki/Fatty_liver_disease"
-     }
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "New York Post"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "A popular snack habit in your teens may be linked to chronic gut diseases",
-       "url": "https://nypost.com/2026/11/30/health/eating-these-snacks-as-a-teen-could-damage-your-gut-health/",
-       "source": "New York Post",
-       "bias": "Lean Right"
-      }
-     ],
-     "kicker": "Gut health",
-     "headline": "Teen snacking habit may be linked to chronic gut diseases",
-     "lede": "A large study reported by the New York Post suggests a popular snacking habit among teens could put them at risk for chronic gut diseases.",
-     "why_it_matters": "If teen snacking habits are linked to chronic gut diseases, the findings could shape how families and doctors think about diet earlier in life. The reported link also points to the long-term health effects of habits formed during the teenage years.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": null,
-     "body": [
-      "The **New York Post** reports that a large study found teens' snacking habits could put them at risk for chronic diseases. The two conditions named are **Crohn's disease** and **ulcerative colitis**, both chronic conditions that affect the gut. The findings are presented as a possible risk, so readers should treat them as a warning sign rather than a settled conclusion.",
-      "This write-up relies only on the New York Post's account, which is the sole source available for this briefing. The report describes the study's findings in general terms, so the picture here is limited to the reported link between teen snacking and these gut conditions."
-     ],
-     "key_numbers": [],
-     "sources": [
-      "New York Post"
-     ],
-     "ai": true,
-     "image": null
-    },
-    {
-     "score": 1,
-     "outlets": [
-      "New York Post"
-     ],
-     "both_sides": false,
-     "links": [
-      {
-       "title": "Former alcoholic relied on animal liver in rare clinical trial to survive drinking coma",
-       "url": "https://nypost.com/2026/11/30/health/former-alcoholic-relied-on-animal-liver-in-rare-clinical-trial-to-survive-drinking-coma/",
-       "source": "New York Post",
-       "bias": "Lean Right"
-      }
-     ],
-     "kicker": "Medicine",
-     "headline": "Former alcoholic survives coma after doctors use gene-edited pig liver",
-     "lede": "A 28-year-old former alcoholic survived acute liver failure after doctors used a gene-edited pig liver to filter his blood while he was in a coma.",
-     "why_it_matters": "The report offers a glimpse of experimental treatments that use animal organs in patients with life-threatening liver failure.",
-     "what_next": null,
-     "framing": null,
-     "image_subject": null,
-     "body": [
-      "Nicolas Cove, 28, is a former alcoholic who developed **acute liver failure**, according to the New York Post, which reported the case. The outlet describes it as a drinking-related coma, and says he was in one when doctors turned to a **rare clinical trial** involving animal organs.",
-      "According to the Post, the treatment involved a **gene-edited pig liver** used to filter Cove's blood during the coma. The outlet reports that Cove survived. The Post frames the case as a rare example of an experimental option being used on a patient in critical condition."
-     ],
-     "key_numbers": [
-      "**28**: Nicolas Cove's age at the time of the report"
-     ],
-     "sources": [
-      "New York Post"
      ],
      "ai": true,
      "image": null
