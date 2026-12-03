@@ -1,0 +1,2739 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-03T06:26:53+00:00",
+ "model": "haiku",
+ "item_count": 449,
+ "event_count": 285,
+ "usage": {
+  "input_tokens": 86,
+  "output_tokens": 61298,
+  "cache_creation_input_tokens": 67385,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 41264,
+  "cost_usd": 0.0441,
+  "calls": 43,
+  "total_tokens": 128769
+ },
+ "ahead": [
+  {
+   "when": "Thursday",
+   "what": "Nvidia CEO Jensen Huang is expected to face a public hearing over lawmakers' concerns about chip smuggling.",
+   "story": "top-1"
+  },
+  {
+   "when": "Friday",
+   "what": "The Bureau of Labor Statistics releases its nonfarm payrolls count.",
+   "story": "economy-1"
+  },
+  {
+   "when": "Saturday",
+   "what": "The firing-squad execution of the Fort Hood shooter is set to take place, after an appeals court cleared the way.",
+   "story": "politics-2"
+  },
+  {
+   "when": "Next week",
+   "what": "The Swiss National Bank holds its meeting.",
+   "story": "economy-3"
+  },
+  {
+   "when": "Dec. 17",
+   "what": "Commerce Secretary Lutnick is scheduled to appear before the Senate Banking Committee at a public hearing on Nvidia chip exports.",
+   "story": "top-5"
+  }
+ ],
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "What did Rep. Michael McCaul call Nvidia's handling of potential chip smuggling?",
+     "options": [
+      "\"A routine compliance lapse\"",
+      "\"An unfair trade practice\"",
+      "\"Borderline treason and espionage\"",
+      "\"A matter for the courts only\""
+     ],
+     "answer": 2,
+     "why": "The Hill attributed to McCaul the characterization of Nvidia's handling of potential chip smuggling as \"borderline treason and espionage.\"",
+     "story": 1
+    },
+    {
+     "q": "What pledge did Warren Buffett make about his wealth, according to the BBC?",
+     "options": [
+      "To leave it all to his children",
+      "To donate half of it to Nebraska schools",
+      "To donate more than 99% of it to philanthropy",
+      "To invest it entirely in Berkshire Hathaway"
+     ],
+     "answer": 2,
+     "why": "The BBC reported that Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+     "story": 2
+    },
+    {
+     "q": "What laws is the Supreme Court weighing in the AR-15 case?",
+     "options": [
+      "Bans on AR-15-style rifles in Connecticut and the Chicago area",
+      "Background check rules in California and New York",
+      "Age limits for buying rifles in Texas",
+      "Bans on high-capacity magazines in Oregon"
+     ],
+     "answer": 0,
+     "why": "The case centers on laws in Connecticut and the Chicago area that ban semi-automatic rifles, including the AR-15.",
+     "story": 3
+    },
+    {
+     "q": "What does the proposed federal definition of ultraprocessed foods sort foods based on?",
+     "options": [
+      "The number of calories per serving",
+      "Where the food was manufactured",
+      "Whether the food is organic",
+      "Additives such as artificial colorings and preservatives"
+     ],
+     "answer": 3,
+     "why": "According to The Hill, the definition sorts foods based on additives such as artificial colorings and preservatives.",
+     "story": 4
+    },
+    {
+     "q": "When is Commerce Secretary Howard Lutnick scheduled to appear before the Senate Banking Committee?",
+     "options": [
+      "Dec. 17",
+      "Jan. 17",
+      "Dec. 31",
+      "Dec. 3"
+     ],
+     "answer": 0,
+     "why": "The committee confirmed that Lutnick will appear publicly before the Senate Banking Committee on Dec. 17.",
+     "story": 5
+    },
+    {
+     "q": "What did Rubio use the word \"metastasizing\" to describe?",
+     "options": [
+      "NATO's growing defense budgets",
+      "Poland's border fence construction",
+      "Russia's oil export revenue",
+      "The risk of the Ukraine war spreading"
+     ],
+     "answer": 3,
+     "why": "Rubio used \"metastasizing\" to describe the risk of the war spreading, a phrase Fox News and CNBC both highlighted.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 13,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Christian Science Monitor",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+       "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Lawmakers more skeptical of Huang after hearing from Nvidia counsel",
+       "url": "https://thehill.com/policy/technology/6255763-lawmakers-skeptical-huang-nvidia-counsel/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia General Counsel Tim Teter provided a deeper picture of the company’s national security vulnerabilities during testimony on Capitol Hill that at times contradicted what CEO Jensen Huang told lawmakers Tuesday",
+       "url": "https://www.wsj.com/politics/national-security/takeaways-from-day-two-of-clashing-nvidia-testimonies-on-capitol-hill-36724e1f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "McCaul on Nvidia chips smuggled to China: 'Borderline treason and espionage'",
+       "url": "https://thehill.com/homenews/house/6253458-mccaul-nvidia-ai-chips-china/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "After Nvidia’s Huang testifies, lawmakers question company VP over chip smuggling",
+       "url": "https://www.csmonitor.com/USA/Politics/2026/1202/jensen-huang-nvidia-chips-china",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "Jeffries vows to bring Huang back for more testimony next year",
+       "url": "https://thehill.com/homenews/house/6254069-house-democrats-target-huang/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Vance's role in Huang reinstatement detailed by Dems as Nvidia's $25M ballroom 'gift' draws scrutiny",
+       "url": "https://www.foxnews.com/politics/vance-role-huang-reinstatement-detailed-dems-nvidia-25m-ballroom-gift-draws-scrutiny",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "'Keep national security in mind'- Huang makes surprise appearance at Nvidia conference",
+       "url": "https://www.bbc.co.uk/news/videos/c30rk9yy0kwgo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
+       "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang jokes about his ouster in surprise appearance at Nvidia conference",
+       "url": "https://thehill.com/business/6254763-jensen-huang-nvidia-scandal/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+       "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "GOP Intelligence chair requests Huang's appearance for classified briefing",
+       "url": "https://thehill.com/homenews/house/6255500-crawford-requests-huang-intelligence-briefing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "House Intelligence chairman requests classified hearing with Nvidia CEO Jensen Huang",
+       "url": "https://www.washingtonexaminer.com/news/house/4821080/intelligence-chairman-requests-classified-hearing-jensen-huang/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Huang denies chip diversion to China ahead of Senate Banking hearing",
+       "url": "https://thehill.com/homenews/senate/6255804-nvidia-ceo-denies-china-intel/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "READ IN FULL: Jensen Huang’s statement to Senate banking committee",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4821221/jensen-huang-statement-senate-banking-committee/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Alice Huang asked Jensen Huang for job at Nvidia, says counsel",
+       "url": "https://thehill.com/policy/technology/6255672-nvidia-attorney-testifies-china-spy/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Alleged Chinese spy asked Jensen Huang for Nvidia job, Meeks says",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4821202/alleged-chinese-spy-jensen-huang-nvidia-job/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Moolenaar blasts Nvidia lawyer’s ‘conflicting’ testimony to House committees",
+       "url": "https://www.washingtonexaminer.com/news/house/4821246/moolenaar-nvidia-lawyer-conflicting-testimony/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "‘Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns",
+       "url": "https://www.foxnews.com/politics/blackmail-threat-lawmakers-urge-us-preparedness-huang-like-scandals-amid-mounting-security-concerns",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
+       "url": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
+       "url": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Huang grilled behind closed doors by skeptical lawmakers: Four takeaways",
+       "url": "https://thehill.com/policy/technology/6255293-nvida-ceo-house-testimony/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Why Jensen Huang is back on the Hill after 12-hour grilling as Dems seek expanding probe to Trump's circle",
+       "url": "https://www.foxnews.com/politics/jensen-huang-back-hill-after-12-hour-grilling-dems-seek-expanding-probe-trumps-circle",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Jensen Huang said the U.S. should accelerate AI development during a surprise appearance at Nvidia’s conference",
+       "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang’s alleged Nvidia VP lover goes on leave: reports",
+       "url": "https://nypost.com/2026/12/02/business/nvidia-vp-who-reportedly-had-affair-with-jensen-huang-takes-leave-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "GOP intel chair rips Himes over meeting with Nvidia's Huang",
+       "url": "https://thehill.com/homenews/house/6254375-himes-nvidia-huang-meeting-criticism/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Chip smuggling ‘too complex,’ Megaspeed probe: Inside Jensen Huang’s two opening statements",
+       "url": "https://www.washingtonexaminer.com/news/senate/4821233/jensen-huang-opening-statements-differences/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
+       "url": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Huang heads to the Senate",
+       "url": "https://thehill.com/newsletters/technology/6255647-huang-heads-to-the-senate/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Lawmakers describe closed-door testimony by Nvidia's Jensen Huang",
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
+       "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang declined to answer many detailed questions from lawmakers about alleged chip smuggling and highlighted his relationship with Trump in a closed-door transcribed interview with House lawmakers",
+       "url": "https://www.wsj.com/politics/policy/five-takeaways-from-jensen-huangs-marathon-interview-with-lawmakers-b315b4b4",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang admits Nvidia chips were smuggled into China",
+       "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Lawmakers Question Nvidia's Huang and General Counsel Over Chip Smuggling Concerns",
+     "lede": "Nvidia CEO Jensen Huang and the company's general counsel spent hours before House committees this week, and lawmakers came away with questions about how Nvidia handled AI chips reportedly ending up in China.",
+     "why_it_matters": "The story sits at the intersection of AI, export controls and national security, and it shows how congressional probes can scrutinize a company's leadership and its handling of sensitive technology.",
+     "what_next": "Huang is expected to face a public hearing Thursday, and Crawford has requested a classified briefing next week.",
+     "framing": "The New York Times and The Wall Street Journal emphasize contradictions between Nvidia's witnesses, while Fox News focuses on alleged political intervention and the ballroom gift, and the BBC and Financial Times highlight Huang's reassurances about national security.",
+     "image_subject": "Nvidia",
+     "body": [
+      "The scrutiny centers on whether Nvidia did enough to stop its **AI chips from being illegally sent to China**. Congressional committees questioned Huang, and general counsel Tim Teter, in closed-door sessions. According to The New York Times, the two gave contradicting information, a claim The Wall Street Journal echoed, saying Teter provided a deeper picture of the company's national security vulnerabilities that at times contradicted Huang's earlier testimony.",
+      "Huang's connection to an alleged Chinese spy has also drawn attention. The Christian Science Monitor reported that the company is under congressional scrutiny over that link. Rep. Michael McCaul (R-Texas) called Nvidia's handling of potential chip smuggling \"borderline treason and espionage,\" a characterization made by The Hill and attributed to McCaul.",
+      "Huang's response has been public. He made a surprise appearance at Nvidia's GPU Technology Conference, where he joked about his brief absence from the company. Fox News reported that Democrats claim Vice President JD Vance intervened to reinstate Huang, a claim the outlet attributes to Democrats. House Democratic Leader Hakeem Jeffries said Huang \"should expect to reappear\" before the House next year, and House Intelligence Committee Chair Rick Crawford has asked Huang to attend a classified briefing next week."
+     ],
+     "key_numbers": [
+      "**8+ hours**: length of questioning Huang's general counsel faced alongside him in one House session",
+      "**$25M**: value of the ballroom 'gift' Fox News says has drawn scrutiny"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Christian Science Monitor",
+      "Fox News",
+      "BBC News",
+      "Financial Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    },
+    {
+     "score": 10,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
+       "url": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Warren Buffett’s unrepeatable success",
+       "url": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett versus the world’s mightiest hedge funds",
+       "url": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "The Oracle of Omaha’s final hand: What investors can take away from Warren Buffett’s legacy",
+       "url": "https://nypost.com/2026/12/02/business/the-oracle-of-omahas-final-hand-what-investors-can-take-away-from-warren-buffetts-legacy/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Ilhan Omar pushes back on calling Warren Buffett an American icon a day after his death",
+       "url": "https://www.foxnews.com/politics/ilhan-omar-pushes-back-calling-warren-buffett-american-icon-day-after-death",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Ilhan Omar slammed for questioning if Warren Buffett was an American icon after his death",
+       "url": "https://nypost.com/2026/12/02/media/ilhan-omar-questions-if-warren-buffett-was-an-american-icon-after-his-death/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Treasury Secretary Bessent says Warren Buffett ‘brought capitalism to the masses’",
+       "url": "https://nypost.com/2026/12/02/business/treasury-secretary-bessent-says-warren-buffett-brought-capitalism-to-the-masses/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’",
+       "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Where will Warren Buffett's billions go?",
+       "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+       "url": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-best-lessons-advice-wisdom.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "While honoring Warren Buffett, let’s not forget his wacky lefty politics",
+       "url": "https://nypost.com/2026/12/02/business/while-honoring-warren-buffett-lets-not-forget-his-wacky-lefty-politics/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "At a Lunch With Warren Buffett, Lessons About Index Funds",
+       "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Omaha Remembers Warren Buffett’s Humble Life and Legacy",
+       "url": "https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Warren Buffett’s Unconventional Approach to Marriage, Before Open Relationships Hit the Mainstream",
+       "url": "https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+       "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "What Warren Buffett Meant for Business, Markets and More",
+       "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+       "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.",
+       "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Warren Buffett Didn’t Need His Name on a Building",
+       "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The Lessons Jamie Dimon and Other Business Titans Took From Warren Buffett",
+       "url": "https://www.wsj.com/finance/the-lessons-jamie-dimon-and-other-business-titans-took-from-warren-buffett-a80a673a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffet dies at 96",
+       "url": "https://www.ft.com/content/f46c6435-365c-41e3-866e-84f205931184",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Warren Buffett",
+     "headline": "Warren Buffett's death sparks tributes, debate, and lessons from his legacy",
+     "lede": "Warren Buffett, the investor known as the Oracle of Omaha, died on Tuesday at age 96, and tributes have poured in from investors, officials and commentators.",
+     "why_it_matters": "Buffett's death closes a long chapter in American investing, and coverage is focusing on whether his approach and his philanthropy can outlast him. The debate over how he should be remembered shows how public figures' legacies get weighed.",
+     "what_next": "The BBC's coverage raises the question of where Buffett's billions will go, though the articles do not say how the money will be distributed.",
+     "framing": "The Financial Times and CNBC focus on investing lessons and his unmatched record, the New York Times on the community around his annual meeting, and the New York Post and Fox News on the political reaction to his legacy.",
+     "image_subject": "Warren Buffett",
+     "body": [
+      "Buffett built his reputation as one of the world's most successful investors, leading Berkshire Hathaway and becoming famous for his stock-picking skills. The **Financial Times** described his success as unrepeatable, while **CNBC** argued that individual investors can still build wealth by taking a diversified approach, drawing lessons from his career.",
+      "Each year, investors from around the globe flocked to Nebraska for Berkshire Hathaway's annual meeting, which the **New York Times** called a \"Woodstock for Capitalists.\" Buffett also pledged to donate more than 99% of his wealth to philanthropy, according to the **BBC**, a commitment that has prompted questions about where his billions will go.",
+      "Reaction has been mixed. Treasury Secretary Scott Bessent, as reported by the **New York Post**, said Buffett \"brought capitalism to the masses,\" while Rep. Ilhan Omar's questioning of whether Buffett was an American icon drew sharp criticism, according to the same outlet and **Fox News**."
+     ],
+     "key_numbers": [
+      "**96**: Buffett's age at his death on Tuesday",
+      "**99%+**: share of his wealth Buffett pledged to donate to philanthropy",
+      "**$75 billion**: philanthropy total cited in tributes, as reported by Fox News"
+     ],
+     "sources": [
+      "CNBC",
+      "Financial Times",
+      "New York Post",
+      "Fox News",
+      "New York Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+      "author": "USA International Trade Administration",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Warren Buffett",
+      "file": "Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Warren_Buffett"
+     }
+    },
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "Christian Science Monitor",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+       "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Too popular to be banned? Supreme Court takes up landmark gun case.",
+       "url": "https://www.csmonitor.com/USA/Justice/2026/1202/supreme-court-assault-weapons-ban",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "US Supreme Court appears split on striking down assault weapon bans",
+       "url": "https://www.ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Supreme Court seemingly divided on striking down state and local bans on AR-15s",
+       "url": "https://www.foxnews.com/politics/supreme-court-seemingly-divided-striking-down-state-local-bans-ar-15s",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "If the Supreme Court Rejects Bans on AR-15s, What’s Next for Gun Control?",
+       "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-gun-control.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Here’s what the justices have said about bans on AR-15s.",
+       "url": "https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15/heres-what-the-justices-have-said-about-bans-on-ar-15s",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Clarence Thomas grills lawyer over key constitutional test for gun bans: ‘That’s not a firearm’",
+       "url": "https://www.foxnews.com/politics/clarence-thomas-grills-lawyer-over-key-constitutional-test-gun-bans-thats-not-firearm",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Senator threatens Supreme Court amid AR-15 case: ‘You better watch what you do’",
+       "url": "https://www.foxnews.com/politics/senator-threatens-supreme-court-amid-ar-15-case-you-better-watch-what-you-do",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Mass Shootings Hang Over Supreme Court Case About Right to Own AR-15s",
+       "url": "https://www.wsj.com/us-news/law/mass-shootings-hang-over-supreme-court-case-about-right-to-own-ar-15s-0843f557",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Lutnick’s Nvidia briefing angers lawmakers, and the Supreme Court signals hesitation over extending gun-rights protections to AR-15s. Read more in today’s What’s News newsletter:",
+       "url": "https://www.wsj.com/politics/policy/lutnicks-nvidia-briefing-plan-draws-fire-f40caa11",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Old Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court AR-15 Case",
+       "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Here’s What Happened to the Semiautomatic Weapons Ban",
+       "url": "https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+       "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "A gun ban stemming from the Sandy Hook massacre faces a crucial test.",
+       "url": "https://www.nytimes.com/2026/12/02/us/politics/a-gun-ban-stemming-from-the-sandy-hook-massacre-faces-a-crucial-test.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Is the AR-15 too common to ban? This gun company says yes.",
+       "url": "https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15/is-the-ar-15-too-common-to-ban-this-gun-company-says-yes",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Majority of Americans Favor Banning AR-15-Style Weapons",
+       "url": "https://www.nytimes.com/2026/12/02/us/politics/ar-15-popularity-polls.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Supreme Court",
+     "headline": "Supreme Court appears split over bans on AR-15-style rifles",
+     "lede": "The Supreme Court appeared divided Wednesday as justices weighed whether states can ban AR-15-style rifles.",
+     "why_it_matters": "The case asks how far states and localities can regulate popular firearms under the Second Amendment. Its outcome could carry broad consequences for gun laws across the country.",
+     "what_next": null,
+     "framing": "Fox News focused on the sharp exchanges and Sen. Blumenthal's warning, the Wall Street Journal emphasized states' latitude to regulate the weapon, and the New York Times centered on historical precedent and what a ruling would mean for gun control.",
+     "image_subject": "Supreme Court of the United States",
+     "body": [
+      "The case centers on **laws in Connecticut and the Chicago area** that ban semi-automatic rifles, including the AR-15. The nine justices are weighing whether the Second Amendment protects these weapons nationwide, a question that also touches on how much power states have to set their own rules.",
+      "AR-15s are popular with gun owners, but they have also been used in some of the deadliest U.S. mass shootings, the Wall Street Journal and BBC News reported. The New York Times noted that the justices have upheld some firearm restrictions in recent years, and it asked what a ruling rejecting these bans would mean for gun control.",
+      "Several exchanges drew attention. **Justice Clarence Thomas** pressed a lawyer defending the bans to name one 18th or 19th century example of a state banning firearms in the home, according to Fox News. Sen. Richard Blumenthal warned the court that striking down the Connecticut and Illinois bans could fuel efforts to pack the court. The Wall Street Journal reported that key conservative justices suggested states should have some latitude to regulate the weapon.",
+      "The New York Times reported that the justices may also look to old bans on especially dangerous weapons, such as launcegays, dirks and Bowie knives, when assessing the AR-15 laws."
+     ],
+     "key_numbers": [
+      "**9**: justices hearing the challenge to the bans"
+     ],
+     "sources": [
+      "NPR",
+      "BBC News",
+      "Christian Science Monitor",
+      "Financial Times",
+      "Fox News",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Stag2wi_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 588,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Stag2wi_.jpg",
+      "author": "TheAlphaWolf",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "AR-15–style rifle",
+      "file": "Stag2wi_.jpg",
+      "article": "https://en.wikipedia.org/wiki/AR-15–style_rifle"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "CNBC",
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "How the Trump Administration’s Plans Could Shake Up School Meals",
+       "url": "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump Administration Proposes First Definition for Ultraprocessed Foods",
+       "url": "https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+       "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "USDA, HHS unveil ultraprocessed foods definition",
+       "url": "https://thehill.com/newsletters/healthcare/6255629-usda-hhs-unveil-ultraprocessed-foods-definition/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "USDA, HHS announce proposed federal definition of ultraprocessed foods, new school meal requirements",
+       "url": "https://thehill.com/policy/healthcare/6255189-trump-unveils-upf-definition/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "RFK Jr. agenda advances with school lunch overhaul and ‘ultraprocessed’ definition",
+       "url": "https://www.washingtonexaminer.com/policy/healthcare/4820781/rfk-jr-advances-school-lunch-overhaul-ultraprocessed-foods-definition/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Ultraprocessed food",
+     "headline": "Trump administration proposes first federal definition of ultraprocessed foods",
+     "lede": "The Trump administration unveiled a proposed federal definition of ultraprocessed foods on Wednesday, alongside new school lunch rules.",
+     "why_it_matters": "The definition could be used to regulate ultraprocessed foods, a category that has not had a uniform federal definition until now. The school meal changes would shape what food is served to students under the proposal.",
+     "what_next": "Both the definition and the school lunch rules are proposals that would take effect only if approved, according to the New York Times.",
+     "framing": "The New York Times, NPR and CNBC focus on the definition and the school lunch changes themselves, while The Hill and the Washington Examiner frame the news around Kennedy's healthy food agenda.",
+     "image_subject": "United States Department of Health and Human Services",
+     "body": [
+      "The **Department of Health and Human Services** and the USDA released the proposal more than a year after first announcing plans for a federal definition of ultraprocessed foods (UPFs). According to The Hill, the definition sorts foods based on additives such as artificial colorings and preservatives.",
+      "The proposed definition would cover food containing dozens of common ingredients, including artificial colors, chemical preservatives, modifiers that affect sweetness, flavor or texture, and zero-calorie sweeteners. CNBC describes it as the first **uniform federal research definition** for this kind of food.",
+      "The announcement also included a **school lunch overhaul**. As the New York Times reports, the proposed rules would direct schools to serve more protein and whole grains, and fewer added sugars and fried foods. Health and Human Services Secretary Robert F. Kennedy Jr. and the Make America Healthy Again movement have championed the effort, which The Hill calls a significant win for them."
+     ],
+     "key_numbers": [
+      "**Dozens**: common ingredients that the proposed definition would include",
+      "**More than a year**: time between the announced plans and this proposal"
+     ],
+     "sources": [
+      "New York Times",
+      "NPR",
+      "CNBC",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "CNBC",
+      "Fox News",
+      "New York Post",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Thune says Lutnick should testify before Senate Banking panel",
+       "url": "https://thehill.com/homenews/senate/6254226-thune-calls-lutnick-testimony/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Commerce Secretary Howard Lutnick said Wednesday he is willing to publicly testify before Congress about the Jensen Huang saga, after lawmakers from both parties panned plans for a private session",
+       "url": "https://www.wsj.com/politics/policy/plan-for-lutnick-to-give-closed-door-nvidia-briefing-angers-some-lawmakers-ecd3b971",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Commerce Secretary Howard Lutnick will appear before Senate after trying to back out, committee confirms",
+       "url": "https://nypost.com/2026/12/02/business/commerce-secretary-howard-lutnick-will-appear-before-senate-after-trying-to-back-out-committee-says/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Lutnick says he ‘has nothing to hide', agrees to public hearing",
+       "url": "https://thehill.com/policy/technology/6255549-lutnick-scheduled-nvidia-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+       "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Howard Lutnick calls for public Senate Nvidia hearing after GOP subpoena threats: 'I have nothing to hide'",
+       "url": "https://www.foxnews.com/politics/howard-lutnick-calls-public-senate-nvidia-hearing-gop-subpoena-threats-nothing-hide",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "AI chips",
+     "headline": "Lutnick agrees to public Senate hearing on Nvidia chip exports",
+     "lede": "Commerce Secretary Howard Lutnick has agreed to testify publicly before a Senate committee about the export of advanced AI chips to China, reversing an earlier plan for a closed-door session.",
+     "why_it_matters": "The hearing puts the Commerce Department's handling of advanced AI chip export restrictions under direct congressional scrutiny. It also highlights the tension between lawmakers and the administration over how such oversight should be conducted.",
+     "what_next": "Lutnick is scheduled to appear before the Senate Banking Committee on Dec. 17.",
+     "framing": "The New York Post and Fox News emphasized Lutnick's reluctance and GOP subpoena threats, while CNBC and The Hill focused on the scheduled date and his stated willingness to testify publicly.",
+     "image_subject": "Howard Lutnick",
+     "body": [
+      "**Commerce Secretary Howard Lutnick** will now appear before the Senate Banking Committee on Dec. 17. Senators want to know what the Commerce Department did, or failed to do, to restrict the export of advanced AI chips to China, including Nvidia chips and their potential diversion to China.",
+      "The original plan was a sworn, transcribed interview behind closed doors. Lawmakers from both parties pushed back, saying they wanted an open hearing. The New York Post reported that Lutnick had reportedly tried to back out of testifying, and Fox News noted GOP subpoena threats. Senate Majority Leader John Thune (R-S.D.) said Lutnick should testify, arguing it would be to everybody's benefit.",
+      "Lutnick said Wednesday that he \"has nothing to hide.\" The Wall Street Journal called the episode the **\"Jensen Huang saga,\"** and the committee confirmed the December date."
+     ],
+     "key_numbers": [
+      "**Dec. 17**: date of Lutnick's scheduled Senate Banking Committee appearance"
+     ],
+     "sources": [
+      "The Hill",
+      "Wall Street Journal",
+      "New York Post",
+      "CNBC",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Fox News",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+       "url": "https://thehill.com/policy/international/marco-rubio-ukraine-russia-war-europe-nato/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Rubio warns Ukraine war risks spreading into other countries",
+       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+       "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Russian ‘death squad’ claims put NATO allies on alert as Rubio sounds alarm over Ukraine war",
+       "url": "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+       "url": "https://www.wsj.com/world/europe/nato-split-on-countering-russian-hybrid-attacks-as-war-creeps-toward-its-borders-bbc1f1dc",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Rubio warns Democratic effort to defund Iran operations puts US troops in danger",
+       "url": "https://www.foxnews.com/politics/rubio-warns-democratic-effort-defund-iran-operations-puts-us-troops-danger",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "NATO",
+     "headline": "Rubio warns Ukraine war could spread as Poland pushes for missile shootdowns",
+     "lede": "The U.S. secretary of state warned NATO allies in Brussels that Russia's war on Ukraine risks spilling into neighboring countries, as Poland urged the alliance to consider shooting down threatening missiles and drones.",
+     "why_it_matters": "The debate goes beyond Ukraine: it asks how far NATO members are willing to go to defend their airspace and borders from spillover, including whether allies should shoot down threats before they land.",
+     "what_next": null,
+     "framing": "CNBC and Fox News put the most emphasis on Rubio's \"metastasizing\" language and border measures, while the Associated Press and BBC News stuck closer to the summit itself and Poland's request for equipment.",
+     "image_subject": "NATO",
+     "body": [
+      "The warning came from **Secretary of State Marco Rubio** at a NATO summit in Brussels, where concern is growing among allies that hostile actions are spreading onto alliance territory. According to the Associated Press, Poland used the meeting to seek aircraft and military equipment from NATO partners and asked them to consider intercepting missiles and drones headed toward NATO land. The Wall Street Journal reported that Rubio endorsed the Polish proposal to intercept Russian missiles or drones over Ukraine before they reach alliance territory.",
+      "Tensions along the eastern flank have been building. Poland accuses Russia of sending \"death squads\" and saboteurs, according to Fox News. CNBC reported that Estonia has closed its crossings with Russia and Latvia has tightened border controls, moves it framed as part of the wider spillover concern. Rubio used the word \"metastasizing\" to describe the risk of the war spreading, a phrase Fox News and CNBC both highlighted.",
+      "The discussions show **how divided the alliance is** on how to respond to what officials describe as hybrid attacks, meaning pressure short of conventional warfare. The Wall Street Journal's headline described NATO as split on countering these attacks as the war creeps toward its borders."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "BBC News",
+      "CNBC",
+      "Fox News",
+      "Wall Street Journal",
+      "AP"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "Congress has sent the Epstein Files Transparency Act II to President Trump, which would let survivors, lawmakers and states sue the Justice Department over Epstein files.",
+    "A federal appeals court cleared the way for the military to carry out the firing-squad execution of Nidal Hasan, the Fort Hood shooter, now reportedly set for Saturday according to the Wall Street Journal and Washington Examiner.",
+    "Orange County, California, voted to remove John Wayne's name from its airport, a decision President Trump criticized as unfair.",
+    "The Justice Department backed legal challenges to New York City's pied-a-terre tax, arguing it is unconstitutional, a position the articles present as the department's view rather than a ruling."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Fox News",
+      "NPR",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Epstein Files Bill Heads to Trump After Clearing Congress",
+       "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Congress passes Epstein files bill that could put federal officials at risk of criminal prosecution",
+       "url": "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+       "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US Senate passes bill to compel release of more Epstein documents",
+       "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Epstein files",
+     "headline": "Congress sends second Epstein transparency bill to Trump's desk",
+     "lede": "A bill to enforce last year's Epstein transparency law has cleared both chambers of Congress and now heads to President Trump.",
+     "why_it_matters": "The bill shows Congress pushing for more disclosure about Epstein records even after an earlier law met resistance from the administration. Its path through both chambers signals bipartisan pressure on the Justice Department.",
+     "what_next": "The bill now goes to President Trump, who still needs to sign it for it to take effect.",
+     "framing": "Fox News emphasizes possible criminal prosecution of federal officials, while CNBC and NPR focus on the withheld documents and the bill's uncertain future.",
+     "image_subject": "Jeffrey Epstein",
+     "body": [
+      "The legislation, the **Epstein Files Transparency Act II**, follows a transparency law enacted last year after resistance from the Trump administration. Republicans defied their leaders to force the bill to the floor, and it passed the House on Tuesday before the Senate approved it by unanimous vote.",
+      "The bill would let **survivors, lawmakers and states sue the Justice Department** in federal court over Jeffrey Epstein files. CNBC reports the DOJ has withheld about 3 million pages of documents related to Epstein, citing various reasons. Fox News reports the measure could put federal officials at risk of criminal prosecution, while NPR notes its future is uncertain now that it heads to the president's desk."
+     ],
+     "key_numbers": [
+      "**3 million**: pages of Epstein-related documents the Justice Department has withheld, according to CNBC"
+     ],
+     "sources": [
+      "New York Times",
+      "NPR",
+      "Fox News",
+      "CNBC",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Europa_Congres_Ridderzaal_Den_Haag._Overzicht%2C_Bestanddeelnr_902-7379.jpg/960px-Europa_Congres_Ridderzaal_Den_Haag._Overzicht%2C_Bestanddeelnr_902-7379.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 807,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Europa_Congres_Ridderzaal_Den_Haag._Overzicht,_Bestanddeelnr_902-7379.jpg",
+      "author": "Snikkers / Anefo",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Congress",
+      "file": "Europa_Congres_Ridderzaal_Den_Haag._Overzicht,_Bestanddeelnr_902-7379.jpg",
+      "article": "https://en.wikipedia.org/wiki/Congress"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Appeals court lifts block on Fort Hood shooter's execution",
+       "url": "https://thehill.com/regulation/court-battles/6255561-appeals-court-allows-hasan-execution/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Appeals Court Allows Firing-Squad Execution of Fort Hood Shooter",
+       "url": "https://www.wsj.com/us-news/law/appeals-court-allows-firing-squad-execution-of-fort-hood-shooter-def5b14e",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nidal Hasan’s execution moved to Saturday after appeals court rules it can proceed",
+       "url": "https://www.washingtonexaminer.com/news/justice/4821099/appeals-court-nidal-hasan-execution-proceed/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Fort Hood",
+     "headline": "Appeals court clears way for firing-squad execution of Fort Hood shooter",
+     "lede": "A federal appeals court has allowed the U.S. military to proceed with the firing-squad execution of Nidal Hasan, the Fort Hood shooter.",
+     "why_it_matters": "The ruling decides whether a military firing-squad execution tied to the 2009 Fort Hood shooting goes forward. The rescheduling also affects survivors and families who plan to travel for it.",
+     "what_next": "The execution is set for Saturday, with survivors and family members traveling to witness it.",
+     "framing": null,
+     "image_subject": "Nidal Hasan",
+     "body": [
+      "A federal appeals court reversed a lower court decision from earlier this week, letting the U.S. military move ahead with the planned execution, according to **The Hill**. Hasan was convicted of killing 13 people in 2009 at Fort Hood, Texas. The Hill reported the execution was planned for Thursday, while the Wall Street Journal and Washington Examiner say it is now set for Saturday.",
+      "Acting Army Secretary Adam Telle announced the new date hours after the court ruling, according to the Examiner. Telle cited **court proceedings** and the need to let survivors and family members travel to serve as witnesses."
+     ],
+     "key_numbers": [
+      "**13**: people Hasan was convicted of killing at Fort Hood in 2009",
+      "**Saturday**: new date for the firing-squad execution, per the Wall Street Journal and Washington Examiner"
+     ],
+     "sources": [
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/960px-Nidal_Hasan%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Nidal_Hasan,_2007.jpg",
+      "author": "Uniformed Services University of the Health Sciences",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Nidal Hasan",
+      "file": "Nidal_Hasan,_2007.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nidal_Hasan"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump condemns decision to strip John Wayne's name from California airport",
+       "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "California officials vote to strip John Wayne's name from airport",
+       "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "California Dems claim axing John Wayne from airport helps economy as outrage mounts over 'woke' move",
+       "url": "https://www.foxnews.com/politics/california-dems-claim-axing-john-wayne-airport-helps-economy-outrage-mounts-woke-move",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Airport renaming",
+     "headline": "Orange County votes to drop John Wayne's name from airport",
+     "lede": "Officials in Orange County, California, have voted to strip the late star's name from John Wayne Airport, a decision that has drawn sharp reactions, including from President Trump.",
+     "why_it_matters": "The decision shows how a local naming choice can quickly become a national political debate. It also puts the question of how to honour historical figures with controversial pasts in the spotlight.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "John Wayne Airport",
+     "body": [
+      "The vote was taken by county officials, who decided to remove the name of the late star **John Wayne** from the airport. According to BBC News, the move was tied to racist remarks Wayne made in the past.",
+      "President Trump has criticised the decision, saying officials acted \"unfairly,\" according to BBC News. Fox News reports that county supervisors argue restoring the Orange County Airport name boosts business and tourism ahead of the **LA28 Olympics**, while critics have blasted the rename as a \"woke\" move."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/John_Wayne_Airport_2026_by_Don_Ramey_Logan_Alt_2.jpg/960px-John_Wayne_Airport_2026_by_Don_Ramey_Logan_Alt_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 488,
+      "file_page": "https://commons.wikimedia.org/wiki/File:John_Wayne_Airport_2026_by_Don_Ramey_Logan_Alt_2.jpg",
+      "author": "Don Ramey Logan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "John Wayne Airport",
+      "file": "John_Wayne_Airport_2026_by_Don_Ramey_Logan_Alt_2.jpg",
+      "article": "https://en.wikipedia.org/wiki/John_Wayne_Airport"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Justice Department Weighs in on New York City Pied-a-Terre Tax Case",
+       "url": "https://www.wsj.com/us-news/law/justice-department-weighs-in-on-new-york-city-pied-a-terre-tax-case-85d67ac7",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Justice Dept. Argues Second-Home Tax Violates U.S. Constitution",
+       "url": "https://www.nytimes.com/2026/12/02/nyregion/second-home-tax-mamdani-doj.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "New York taxes",
+     "headline": "Justice Department Backs Challenge to NYC Second-Home Tax",
+     "lede": "The U.S. Justice Department has weighed in against New York City's pied-a-terre tax, arguing the surcharge on luxury second homes is unconstitutional.",
+     "why_it_matters": "The federal government's intervention adds weight to legal challenges against a local tax aimed at high-end second homes. How the state court rules could shape how similar levies are designed.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "New York City",
+     "body": [
+      "The Justice Department filed a **\"statement of interest\"** in State Supreme Court to support two legal challenges to the surcharge on luxury second homes, according to the New York Times. The Wall Street Journal reported that the department said in a court filing that the tax discriminates against people who live outside New York City.",
+      "The tax is backed by Mayor Zohran Mamdani and Gov. Kathy Hochul. The New York Times reported that the Justice Department argues the tax violates the U.S. Constitution, a claim the articles present as the department's position rather than a settled ruling."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City",
+      "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "Flock Safety is cutting 28% of its workforce, with filings showing the layoffs are in Georgia, where it is headquartered, amid congressional scrutiny of its privacy policies.",
+    "Ford is recalling more than 700,000 Escape and Bronco Sport SUVs because exhaust fumes can get into the cabin, a problem the Wall Street Journal says has been tied to two deaths.",
+    "Kalshi has agreed to block users under 21 from sports betting in New York, and California Attorney General Rob Bonta has sued the company.",
+    "A new Gallup poll finds more than a third of employers say AI has led to more entry-level hiring."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "Financial Times",
+      "Fox News",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts",
+       "url": "https://www.foxnews.com/politics/flock-safety-slashes-28-percent-workforce-backlash-surveillance-cameras-mounts",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Flock Safety Lays Off 28% of Its Staff",
+       "url": "https://www.wsj.com/tech/flock-safety-lays-off-28-of-its-staff-ac28611e",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Flock to cut 28% of workforce as AI surveillance backlash takes toll",
+       "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Flock lays off more than a quarter of its staff amid camera scrutiny",
+       "url": "https://thehill.com/business/6254992-flock-safety-lays-off-staff/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Surveillance",
+     "headline": "Flock Safety cuts 28% of staff amid backlash over surveillance cameras",
+     "lede": "Flock Safety is cutting 28% of its workforce even as it doubles down on drones and some cities move to cut ties with its camera network.",
+     "why_it_matters": "The layoffs show how mounting scrutiny of AI-powered surveillance is affecting companies in the sector. Flock's shift toward drones shows where it is placing its bets as local and federal pressure grows.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Flock Safety",
+     "body": [
+      "Flock Safety, a maker of **automated license plate readers**, is cutting 28% of its workforce. The Hill reports that new filings show the company plans to lay off more than a quarter of its staff in Georgia, where it is headquartered, amid congressional scrutiny of its privacy policies. The company filed a Worker Adjustment and Retraining Notification (WARN) in Georgia.",
+      "The company is also betting on **drones**, which Fox News describes as its fastest-growing product line. The Financial Times reports that the start-up calls the past year 'challenging' as **US lawmakers** take steps to limit the use of its camera technology. The Wall Street Journal reports that the company said this year was the most challenging it has faced."
+     ],
+     "key_numbers": [
+      "**28%**: share of Flock Safety's workforce being cut"
+     ],
+     "sources": [
+      "Fox News",
+      "Wall Street Journal",
+      "Financial Times",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flock_camera_on_Osceola_Parkway.jpg/960px-Flock_camera_on_Osceola_Parkway.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Flock_camera_on_Osceola_Parkway.jpg",
+      "author": "KneeHallHawk",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Flock Safety",
+      "file": "Flock_camera_on_Osceola_Parkway.jpg",
+      "article": "https://en.wikipedia.org/wiki/Flock_Safety"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
+       "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+       "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
+       "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Ford recalls over 700,000 US vehicles due to potential carbon monoxide leak",
+       "url": "https://nypost.com/2026/12/02/business/ford-recalls-over-704000-us-vehicles-due-to-potential-carbon-monoxide-leak-in-the-cabin/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Ford",
+     "headline": "Ford recalls over 700,000 vehicles over carbon monoxide leak risk",
+     "lede": "Ford is recalling more than 700,000 Escape and Bronco Sport SUVs because exhaust fumes can get into the cabin, a problem linked to two deaths.",
+     "why_it_matters": "Carbon monoxide is odorless and can be deadly, so recalls like this put a spotlight on vehicle safety defects that may not be obvious to drivers. Owners of affected models have a direct reason to pay attention.",
+     "what_next": null,
+     "framing": "The New York Times and Wall Street Journal lead with the safety defect and deaths, while the BBC focuses on Ford's advice that owners can keep driving and watch for warning signs, and the New York Post centers on the NHTSA's vehicle details.",
+     "image_subject": "Ford Escape",
+     "body": [
+      "The recall covers certain 2020 through 2022 Ford Escape and 2021 through 2024 Ford Bronco Sport vehicles with 1.5-liter engines, according to the National Highway Traffic Safety Administration. The **defect** can allow toxic exhaust, including carbon monoxide, to seep into the vehicle, and the Wall Street Journal reports it has been tied to two deaths.",
+      "Ford told owners they can keep driving their vehicles, but urged them to stay alert for warning signs such as the smell of exhaust fumes, as the BBC reported. The Wall Street Journal noted that the recently made Escape and Bronco Sport SUVs are affected by this latest recall."
+     ],
+     "key_numbers": [
+      "**700,000+**: vehicles included in the recall",
+      "**2**: deaths linked to the issue, according to the Wall Street Journal"
+     ],
+     "sources": [
+      "New York Times",
+      "BBC News",
+      "Wall Street Journal",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2021_Ford_Escape_Hybrid_SEL_AWD_in_Oxford_White%2C_front_left.jpg/960px-2021_Ford_Escape_Hybrid_SEL_AWD_in_Oxford_White%2C_front_left.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 615,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2021_Ford_Escape_Hybrid_SEL_AWD_in_Oxford_White,_front_left.jpg",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Ford Escape",
+      "file": "2021_Ford_Escape_Hybrid_SEL_AWD_in_Oxford_White,_front_left.jpg",
+      "article": "https://en.wikipedia.org/wiki/Ford_Escape"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "NPR",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+       "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "34 percent of employers say AI led to more entry-level hiring: Gallup",
+       "url": "https://thehill.com/business/6255502-gallup-poll-ai-hiring/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI jobs",
+     "headline": "AI Reshapes Jobs, but Employers Still Want Critical Thinking",
+     "lede": "A new Gallup poll finds more than a third of employers say AI has led to more entry-level hiring, even as a skills gap looms for workers.",
+     "why_it_matters": "The job market is shifting, and the skills employers prize may be changing with it. Job seekers may find human abilities like critical thinking count for as much as AI know-how.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Gallup, Inc.",
+     "body": [
+      "CNBC reports the global economy is expected to add **89 million net new jobs by 2032**, even as AI reshapes millions of roles. The outlet notes that 64% of workers may need training to keep pace with changing job demands.",
+      "The Hill reports that Gallup surveyed employers about hiring trends, how AI has affected their workforce, and which qualities they prefer in candidates. Its takeaway is that employers are **decidedly less pessimistic** about AI's impact on hiring, with 34 percent saying it led to more entry-level hiring.",
+      "NPR reports that with technology changing so rapidly, employers still value **old-fashioned soft skills**, especially critical thinking, more than AI expertise. Those skills, the outlet suggests, may help new hires keep up."
+     ],
+     "key_numbers": [
+      "**89 million**: net new jobs the global economy is expected to add by 2032",
+      "**64%**: workers who may need training to keep pace with changing job demands",
+      "**34%**: employers who say AI led to more entry-level hiring, per Gallup"
+     ],
+     "sources": [
+      "CNBC",
+      "The Hill",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gallup_DC_Office.jpg/960px-Gallup_DC_Office.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gallup_DC_Office.jpg",
+      "author": "Gallup, Inc.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Gallup, Inc.",
+      "file": "Gallup_DC_Office.jpg",
+      "article": "https://en.wikipedia.org/wiki/Gallup,_Inc."
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "New York Post",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Kalshi Blocks Sports Betting by Users Under 21 in New York",
+       "url": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Kalshi slapped with temporary ban on under-21 sports betting in New York State",
+       "url": "https://nypost.com/2026/12/02/business/kalshi-slapped-with-temporary-ban-on-under-21-sports-betting-in-new-york-state/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "California AG sues Kalshi for operating 'illegal sports gambling platform'",
+       "url": "https://thehill.com/policy/technology/6255067-california-sues-kalshi-gambling/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Prediction markets",
+     "headline": "Kalshi limits under-21 sports betting in New York as California sues",
+     "lede": "Prediction market Kalshi is facing mounting legal pressure over sports betting, with New York limiting users under 21 and California suing the company.",
+     "why_it_matters": "States are pressing prediction markets over sports betting from two directions, through age limits in New York and an illegal gambling claim in California. The moves show how contested the rules for these platforms remain.",
+     "what_next": null,
+     "framing": "The New York Times framed New York's action as a concession Kalshi agreed to, while the New York Post emphasized a court-issued temporary restraining order.",
+     "image_subject": "Kalshi",
+     "body": [
+      "Kalshi, a prediction market, has agreed to block **users under 21** from betting on sports in New York, according to the New York Times. The New York Post, by contrast, reported that a state judge issued a temporary restraining order barring under-21 New Yorkers from betting on sports through the platform. The Times called New York the first state to win such a concession, which limits betting for people aged 18 to 20.",
+      "On Wednesday, California Attorney General Rob Bonta sued Kalshi, accusing the company of **operating an illegal sports gambling platform**, per The Hill. In a post on X, Bonta said Kalshi had \"effectively placed a casino inside consumers' pockets,\" fueling a dangerous cycle of addiction, loneliness and financial insecurity."
+     ],
+     "key_numbers": [
+      "**21**: age threshold for the New York block on sports betting by users",
+      "**18 to 20**: age range covered by the New York concession, as reported by the New York Times"
+     ],
+     "sources": [
+      "New York Times",
+      "New York Post",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City",
+      "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "Private employers added a net 76,000 jobs in November, near the 75,000 economists expected, according to the ADP report, up from a revised 67,000 in October.",
+    "The government's official jobs count from the Bureau of Labor Statistics is due Friday.",
+    "China has pushed back on a US warning about business risk, while Vietnam is working to secure a trade deal with Washington amid fresh US tariff threats, per the Financial Times.",
+    "Swiss inflation dipped in November as oil prices retreated, just before the Swiss National Bank meets next week.",
+    "ECB Chief Economist Philip Lane said higher long-term bond yields could reduce how much the ECB needs to raise rates to tame inflation."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "ADP Says Private-Sector Hiring Climbed Again in November",
+       "url": "https://www.wsj.com/economy/jobs/adp-says-private-sector-hiring-climbed-again-in-november-12b87cbd",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Private companies added 76,000 jobs in November, close to expectations",
+       "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Jobs",
+     "headline": "Private employers added 76,000 jobs in November, near forecasts",
+     "lede": "Private-sector hiring picked up again in November, with companies adding a net 76,000 jobs, almost exactly what economists had expected.",
+     "why_it_matters": "Steady private hiring suggests the job market is holding up going into the year's end. Friday's government report will show whether that trend holds across the broader economy.",
+     "what_next": "The Bureau of Labor Statistics is set to release its nonfarm payrolls count on Friday.",
+     "framing": null,
+     "image_subject": "Bureau of Labor Statistics",
+     "body": [
+      "The figures come from the **ADP report**, a private payroll survey that is closely watched as a preview of the government's official jobs count. November's gain was up from a revised 67,000 jobs added in October, according to the Wall Street Journal, and it landed just above economists' projection of 75,000.\n\nCNBC notes that the ADP data serves as a precursor to the nonfarm payrolls count, which the **Bureau of Labor Statistics** is scheduled to release on Friday. That broader government report will give a fuller picture of the labor market across the economy."
+     ],
+     "key_numbers": [
+      "**76,000**: net private-sector jobs added in November",
+      "**67,000**: revised figure for jobs added in October",
+      "**75,000**: economists' projected job gain for November"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "China hits back at US over business ‘risk’ warning",
+       "url": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Vietnam races to secure US trade deal",
+       "url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "US-China trade",
+     "headline": "China pushes back on US business 'risk' warning",
+     "lede": "China has hit back at a US warning about business risk, while Vietnam races to lock in a trade deal with Washington.",
+     "why_it_matters": "Vietnam sits at the centre of manufacturers' shift away from China, so its tariff talks with Washington are tied to the wider US-China tensions. Both stories show how trade rules are shaping where companies make things.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "Tensions between the superpowers have been building over access to **rare earths** and export controls. The Financial Times reports that China's response is the latest flare-up in that dispute, which has been escalating for some time.",
+      "Vietnam is also in the spotlight. The south-east Asian country faces fresh US tariff threats, according to the Financial Times, and is pushing to secure a trade deal. It is a **vital production hub** for manufacturers moving their operations away from China."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Swiss Inflation Inches Lower Ahead of SNB Meeting",
+       "url": "https://www.wsj.com/economy/central-banking/swiss-inflation-inches-lower-ahead-of-snb-meeting-8f9c32c1",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "ECB’s Lane Says Financial Tightening May Ease Need For Rate Rises",
+       "url": "https://www.wsj.com/economy/global/ecbs-lane-says-financial-tightening-may-ease-need-for-rate-rises-7772bf4b",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Central banks",
+     "headline": "Swiss Inflation Eases as ECB Says Bond Yields May Curb Rate Hikes",
+     "lede": "Swiss inflation edged lower in November, while the European Central Bank's chief economist said rising long-term bond yields could reduce how much the ECB needs to raise rates.",
+     "why_it_matters": "Both stories show central banks weighing inflation against the cost of borrowing. How quickly prices cool will shape how much further rates need to move.",
+     "what_next": "The Swiss National Bank holds its meeting next week.",
+     "framing": null,
+     "image_subject": "European Central Bank",
+     "body": [
+      "Swiss inflation dipped in November as global **oil prices** retreated, according to the Wall Street Journal. The slowdown arrives just before the **Swiss National Bank** meets next week, when policymakers will decide on interest rates.",
+      "Across the border in the eurozone, ECB Chief Economist Philip Lane said that higher long-term bond yields are a headwind for businesses and households. He argued that this **financial tightening** may reduce how big an increase in the **European Central Bank's** key rate is needed to tame inflation.",
+      "Lane's comments show the ECB weighing how far to push rates higher, even as borrowing costs in markets are already climbing on their own."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Schweizerische_Nationalbank_Swiss_National_Bank_in_Bern_by_Robbie_Conceptuel.png/960px-Schweizerische_Nationalbank_Swiss_National_Bank_in_Bern_by_Robbie_Conceptuel.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 836,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Schweizerische_Nationalbank_Swiss_National_Bank_in_Bern_by_Robbie_Conceptuel.png",
+      "author": "Conceptuel",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Swiss National Bank",
+      "file": "Schweizerische_Nationalbank_Swiss_National_Bank_in_Bern_by_Robbie_Conceptuel.png",
+      "article": "https://en.wikipedia.org/wiki/Swiss_National_Bank"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Burnham plans 150 cost-of-living ‘micro policies’",
+       "url": "https://www.ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "UK economy",
+     "headline": "UK PM Burnham plans 150 cost-of-living 'micro policies'",
+     "lede": "UK prime minister Burnham plans 150 small, targeted measures aimed at easing cost-of-living pressures on households.",
+     "why_it_matters": "Household cost pressures affect many families directly, so the scale of this plan shows how seriously the prime minister is treating them. It is a reminder that day-to-day budgets remain a political priority.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Andy Burnham",
+     "body": [
+      "The Financial Times reports that UK prime minister Burnham plans 150 cost-of-living **'micro policies'**, a large batch of targeted measures aimed at household budgets. The plan centres on what he calls **'everyday fixes'**, which the paper says are designed to ease the economic pressures families face at home.",
+      "Burnham has stressed his commitment to these everyday fixes, according to the Financial Times. The report describes the approach as a collection of small, individual measures rather than one large programme, and says the fixes are meant to alleviate household economic pressures."
+     ],
+     "key_numbers": [
+      "**150**: cost-of-living 'micro policies' Burnham plans"
+     ],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg/960px-Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1278,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_portrait_(cropped).jpg",
+      "author": "Prime Minister's Office",
+      "license": "OGL 3",
+      "license_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+      "subject": "Andy Burnham",
+      "file": "Prime_Minister_Andy_Burnham_portrait_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Andy_Burnham"
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Kim Jong Un's first state visit to China produced public pledges from both sides to deepen cooperation between Beijing and Pyongyang.",
+    "Russian drone strikes hit central Kyiv, killing at least ten people and damaging the German Embassy, according to Ukrainian officials.",
+    "A draft US Arctic strategy reportedly would push allies including Canada and the UK to spend more on security, though its final form and timing are not yet clear.",
+    "Hundreds are feared dead after an incident off Mauritania, though the articles don't give a confirmed toll.",
+    "Three people died when a fishing boat sank off Iceland, which NYT says is the country's deadliest maritime incident in nearly 15 years."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Christian Science Monitor",
+      "Financial Times",
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+       "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Recognition for the ‘hermit kingdom’: What Kim got from his China visit",
+       "url": "https://www.csmonitor.com/World/Asia-Pacific/2026/1202/kim-china-trip-north-korea-hermit-kingdom",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "Why China rolled out the red carpet for North Korea’s Kim",
+       "url": "https://www.ft.com/content/8cb3bb86-7c5c-4053-924d-5bdacad05031",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "North Korea and China pledged closer ties in Kim's first state visit",
+       "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "North Korea",
+     "headline": "China and North Korea deepen ties as Kim makes first state visit",
+     "lede": "North Korean leader Kim Jong Un's first state visit to China produced public pledges from both sides to deepen cooperation between Beijing and Pyongyang.",
+     "why_it_matters": "The visit shows Beijing working to bring North Korea closer while Pyongyang also builds ties with Moscow. That balancing act shapes the diplomatic landscape around the Korean Peninsula.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Kim Jong Un",
+     "body": [
+      "Kim Jong Un's **first state visit to China** ran into its second day with Chinese and North Korean leaders praising closer cooperation, according to NPR. CNBC reported that the two sides called for stronger collaboration and closer ties as Beijing seeks to draw the reclusive country into its orbit.",
+      "The Christian Science Monitor argues the visit helped Kim move out of his **pariah status**, while also enhancing Xi Jinping's own diplomatic image. The Financial Times notes the trip comes as Pyongyang has strengthened its ties with Moscow.",
+      "The BBC reports that Donald Trump is keen on a meeting with Kim, who has so far rebuffed the US president's overtures."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR",
+      "CNBC",
+      "Christian Science Monitor",
+      "Financial Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg",
+      "author": "Владимир Смирнов / ТАСС",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Kim Jong Un",
+      "file": "Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Kim_Jong_Un"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+       "url": "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "The Aftermath of a Strike in Central Kyiv",
+       "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+       "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Ukraine",
+     "headline": "Strikes hit central Kyiv, damaging German Embassy and killing at least 10",
+     "lede": "Russian drone attacks struck the heart of Kyiv, killing at least ten people and damaging the German Embassy, according to Ukrainian officials.",
+     "why_it_matters": "The strikes come amid intensifying Russian attacks on Kyiv in recent months, and they reached a part of the capital that had been considered comparatively safe. Damage to a foreign embassy adds a diplomatic dimension to the violence.",
+     "what_next": null,
+     "framing": "BBC News focused on the national toll and Zelensky's condemnation, Fox News emphasized the fires and the drone swarms, and the New York Times centered its reporting on the scene at the opera house.",
+     "image_subject": "Kyiv",
+     "body": [
+      "Two strikes hit central Kyiv, an area that was **long considered relatively safe**, damaging busy streets lined with restaurants and landmark buildings. The New York Times reported that firefighters were nearly done tackling flames at the opera house when another nearby building was gutted.",
+      "The attacks on Kyiv and its suburbs killed at least ten people and injured dozens, according to Ukrainian officials. Fox News reported that more than 50 people were injured. Ukraine's President Volodymyr Zelensky called the drone strikes **\"absolutely deliberate, brazen and vile Russian terror\"**, according to BBC News, which also reported 25 killed across Ukraine."
+     ],
+     "key_numbers": [
+      "**10+**: people killed in Kyiv, per Ukrainian officials and Fox News",
+      "**25**: people killed across Ukraine, per BBC News",
+      "**50+**: people reportedly injured in Kyiv, per Fox News"
+     ],
+     "sources": [
+      "BBC News",
+      "Fox News",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8,_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+      "author": "Larmarphoto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Kyiv",
+      "file": "Будинок_з_химерами,_серпень_2019.jpg",
+      "article": "https://en.wikipedia.org/wiki/Kyiv"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Pentagon eyes Arctic defense overhaul, Greenland military buildup amid Russia, China threat",
+       "url": "https://www.foxnews.com/world/pentagon-eyes-arctic-defense-overhaul-greenland-military-buildup-russia-china-threat",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+       "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Arctic defense",
+     "headline": "Pentagon draft Arctic plan puts pressure on Canada and UK",
+     "lede": "The US is reportedly weighing a new Arctic strategy that would push allies, including Canada and the UK, to spend more on security.",
+     "why_it_matters": "The draft signals that Washington may expect its Arctic allies to carry more of the cost of regional security. It also puts Canada's commitments to North American defense under a public spotlight.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "North American Aerospace Defense Command",
+     "body": [
+      "The plan is a **draft** obtained by BBC News, which reports that the US is considering an Arctic strategy that would pressure Canada, the UK and others to raise security spending in the region. Fox News reports that the same draft accuses Canada of failing NORAD, the North American Aerospace Defense Command, and urges Ottawa to rebuild its military.",
+      "Fox News frames the proposal around a **Greenland military buildup** and concerns about threats from Russia and China. The articles describe the strategy as a draft, so its final form and timing are not yet clear."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+       "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
+       "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Maritime safety",
+     "headline": "Hundreds feared dead off Mauritania; Iceland reels from sea disaster",
+     "lede": "Two boat disasters are in the news: hundreds are feared dead after an incident off Mauritania, and three people died when a fishing boat sank off Iceland.",
+     "why_it_matters": "Both incidents show how dangerous sea travel and fishing can be. Early reports on the Mauritania incident remain unclear, so the scale of that tragedy is still uncertain.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "**BBC News** reports confusion surrounding an incident off Mauritania, where hundreds are feared dead. According to reports, the boat left the small fishing town of Bargny in Senegal carrying around 300 people, but the articles don't give a confirmed toll.",
+      "Across the Atlantic, the incident off Iceland involved a fishing boat that sank in **churning North Atlantic waves** last week. **The New York Times** reports on how rescuers raced to save the sailors aboard, and says the disaster is the country's deadliest maritime incident in nearly 15 years."
+     ],
+     "key_numbers": [
+      "**Around 300**: people reportedly aboard the boat that left Bargny, Senegal",
+      "**3**: people who died when a fishing boat sank off Iceland",
+      "**Nearly 15 years**: since Iceland last saw a deadlier maritime disaster"
+     ],
+     "sources": [
+      "BBC News",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "The NSA is urging government and industry to speed up encryption upgrades, citing security risks it links to advanced AI.",
+    "Jensen Huang told CNBC he did not believe Megaspeed was diverting chips to China, pushing back on lawmakers' claims ahead of a public hearing.",
+    "Huang returned to lead Nvidia on 23 November after being forced to resign last month, and some tech leaders told BBC News the move sends a troubling message to women.",
+    "CNBC argues that frontier AI may not break India's IT industry, and that the clash between AI labs and services firms could work in the sector's favor."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "NSA calls for encryption update after AI security risk discoveries",
+       "url": "https://thehill.com/policy/technology/6255787-nsa-urges-pqc-transition/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+       "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NSA Urges Immediate Cryptographic Upgrade, Citing AI and Quantum Advances",
+       "url": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Anthropic gives the encryption industry a scare. What investors need to know",
+       "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Cybersecurity",
+     "headline": "NSA urges faster encryption upgrades as AI raises security risks",
+     "lede": "The National Security Agency is pushing government and industry to speed up their encryption upgrades, citing security risks tied to advanced AI.",
+     "why_it_matters": "Encryption protects sensitive government and business data, so the warning suggests that AI developments are prompting the security community to reassess how long current protections will hold.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "National Security Agency",
+     "body": [
+      "The NSA is asking operators of **National Security Systems (NSS)** and other organizations to update their encryption software to keep pace with AI-fueled security risks the agency has identified. In a press release, it warned that \"delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems.\"",
+      "The Wall Street Journal reported that the warning follows private disclosures from AI companies and is aimed at both government agencies and businesses. CNBC framed the call as a push for **post-quantum cryptography** upgrades, since frontier AI research is raising new questions about long-term encryption security.",
+      "CNBC also reported that a leak from Anthropic is posing theoretical threats to next-generation cryptographic standards."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+       "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Chips",
+     "headline": "Jensen Huang Says He Didn't Believe Megaspeed Was Diverting Chips to China",
+     "lede": "Ahead of a public hearing, Jensen Huang said he did not believe Megaspeed was diverting chips to China, pushing back on claims from lawmakers.",
+     "why_it_matters": "The dispute puts a prominent chip executive and lawmakers in open disagreement over where chips may have ended up. The public hearing will bring the questions into a more formal spotlight.",
+     "what_next": "A public hearing is coming up, though the articles don't say when it takes place or what it will cover.",
+     "framing": null,
+     "image_subject": "Jensen Huang",
+     "body": [
+      "Huang disputed lawmakers' claims that **Megaspeed** had diverted chips to China, according to CNBC. He said plainly that he did not believe the company was doing so, and his comments came ahead of a public hearing where the issue is set to be aired.",
+      "Huang also denied sharing sensitive information with Alice Huang, CNBC reports. Because this account comes from a single outlet, the lawmakers' position is only described here through CNBC's account of their claims."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
+       "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI and India",
+     "headline": "CNBC says frontier AI may not break India's IT industry",
+     "lede": "CNBC argues that frontier AI won't break India's IT industry, and that a clash between AI labs and services firms could work in the sector's favor.",
+     "why_it_matters": "The argument suggests that the cost pressures shaping AI adoption could affect how much value India's IT services firms capture. It's a reminder that the AI boom has winners and losers beyond the labs building the models.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Information technology in India",
+     "body": [
+      "CNBC's Inside India newsletter takes up a question about **frontier AI** and India's large IT sector: will the technology break the industry? The newsletter points to a tug-of-war between AI labs, which want to maximize their token bills, and services companies, which are trying to bring costs down. Those two pressures are at the heart of the story.",
+      "According to **CNBC**, that clash could work in favor of Indian IT companies rather than against them. The claim is CNBC's own reading of the situation, not a settled outcome."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+       "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+     "lede": "Jensen Huang is back leading Nvidia, and some tech leaders say his return sends a troubling message to women.",
+     "why_it_matters": "A chief executive returning after a forced resignation puts leadership and its public perception in the spotlight. Tech leaders say the message this sends to women is the real concern.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Nvidia",
+     "body": [
+      "Huang returned to lead **Nvidia** again on 23 November, after being forced to resign last month. His comeback is the centre of the story, and it has drawn reaction from tech leaders.",
+      "BBC News attributes the concern about women to the leaders it quotes, presenting it as their view. The **troubling message to women** is the main point of the coverage, placing the return in a wider conversation about how women are treated in technology."
+     ],
+     "key_numbers": [
+      "**23 November**: date Huang returned to lead Nvidia again"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "A wildlife crossing backed by Leonardo DiCaprio opened over Highway 101 near Los Angeles, stretching 1,250 feet across 10 lanes, per the New York Post.",
+    "A slow-moving winter storm dumped several inches of rain on Southern California, causing flooding and mudslides, according to BBC News and NPR.",
+    "Real flood footage from California is circulating online alongside misleading and AI-generated videos, so check a clip's source before sharing.",
+    "Gaia's new map of the Milky Way reveals billions of stars and hundreds of thousands of asteroids in our solar system, per the New York Post."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "California’s $114M animal crossing backed by Leonardo DiCaprio opens over major highway",
+       "url": "https://nypost.com/2026/12/02/us-news/worlds-largest-wildlife-bridge-backed-by-leonardo-dicaprio-opens/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The World’s Largest Wildlife Crossing Opens Near Los Angeles",
+       "url": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Wildlife",
+     "headline": "Massive Wildlife Crossing Opens Over Highway 101 Near Los Angeles",
+     "lede": "A wildlife crossing backed by Leonardo DiCaprio has opened over Highway 101 near Los Angeles, giving animals a route over the freeway.",
+     "why_it_matters": "The opening adds a large wildlife crossing over a major highway, an example of infrastructure built for animals as well as drivers. It shows one way to help wildlife move past roads.",
+     "what_next": null,
+     "framing": "The New York Post emphasized the $114 million cost and DiCaprio's backing, while the New York Times focused on the animal species the crossing is meant to help.",
+     "image_subject": "Wallis Annenberg Wildlife Crossing",
+     "body": [
+      "The crossing spans Highway 101, stretching **1,250 feet** across 10 lanes of freeway traffic. The project is meant to give mountain lions, coyotes, badgers, deer, lizards, butterflies and other creatures a way over the highway.",
+      "The project cost **$114 million**, according to the New York Post, which also highlighted its backing from actor Leonardo DiCaprio. The New York Times, by contrast, focused on the wildlife the crossing is meant to serve, listing everything from mountain lions to butterflies."
+     ],
+     "key_numbers": [
+      "**$114M**: reported cost of the crossing (New York Post)",
+      "**1,250 feet**: length of the crossing",
+      "**10 lanes**: of freeway the crossing passes over"
+     ],
+     "sources": [
+      "New York Post",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/LeoPTABFI191125-28_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1334,
+      "file_page": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg",
+      "author": "Raph_PH",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Leonardo DiCaprio",
+      "file": "LeoPTABFI191125-28_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Surfers, sinkholes and rescue missions - California battered by storms",
+       "url": "https://www.bbc.co.uk/news/videos/c61wr92rdpnjo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
+       "url": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "California storms",
+     "headline": "Slow-moving winter storm floods parts of Southern California",
+     "lede": "A slow-moving winter storm dumped several inches of rain on Southern California on Tuesday, triggering flooding and mudslides.",
+     "why_it_matters": "Heavy rain that triggers flooding and mudslides can disrupt daily life and put people at risk across a wide area. The reports show how quickly a single winter storm can change conditions on the ground.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Southern California",
+     "body": [
+      "BBC News reports that the slow-moving winter storm brought **life-threatening flash flooding** to parts of southern California. Its coverage also highlights sinkholes, rescue missions and surfers, showing how the storm played out across the region.",
+      "NPR's photo coverage shows the deluge of rain swamping the area, with **mudslides** adding to the damage. Both outlets cover the same system, but NPR's report focuses on the rainfall and its aftermath."
+     ],
+     "key_numbers": [
+      "**Several inches**: of rain that fell on Southern California on Tuesday"
+     ],
+     "sources": [
+      "BBC News",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hermosa_Beach_Pier_I_%28262176665%29_%28cropped%29.jpeg/960px-Hermosa_Beach_Pier_I_%28262176665%29_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Hermosa_Beach_Pier_I_(262176665)_(cropped).jpeg",
+      "author": "Eric Johnson",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Southern California",
+      "file": "Hermosa_Beach_Pier_I_(262176665)_(cropped).jpeg",
+      "article": "https://en.wikipedia.org/wiki/Southern_California"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "What video is real and what's fake from California storm?",
+       "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "What footage is real and what's fake from the California floods?",
+       "url": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "California floods",
+     "headline": "Flood footage from California mixes real video with AI fakes",
+     "lede": "As heavy rain and flooding hit parts of California, real footage of the storm is spreading online alongside misleading and AI-generated videos.",
+     "why_it_matters": "In fast-moving disasters, fake clips can spread as quickly as real ones and make it harder for people to get accurate information.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "Footage of the flooding in southern California has been spreading widely online, according to BBC News, but so have **misleading videos**. Reporting from BBC News also flagged AI-generated footage circulating as parts of the state experience heavy rain and flooding.",
+      "BBC News has published guides to help readers sort real footage from fake. Viewers are being urged to check where a video came from before sharing it, since clips from past events or elsewhere can be passed off as current."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Gaia space telescope reveals billions of new stars in latest map of the Milky Way",
+       "url": "https://nypost.com/2026/12/02/science/gaia-space-telescope-reveals-billions-of-new-stars-in-latest-map-of-the-milky-way/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "‘Unprecedented’: 2.8B stars, black holes and thousands of planets mapped in most detailed image of the cosmos yet",
+       "url": "https://nypost.com/2026/12/02/science/gaia-telescope-captures-most-detailed-image-of-the-cosmos-yet/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Space",
+     "headline": "Gaia's new Milky Way map reveals billions of stars and asteroids",
+     "lede": "The New York Post reports that a new map from the Gaia space telescope has uncovered billions of stars across the Milky Way and hundreds of thousands of asteroids in our own solar system.",
+     "why_it_matters": "According to the Post, the map covers both distant stars and objects close to Earth, offering a wide view of what the telescope has observed.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Gaia (spacecraft)",
+     "body": [
+      "The Post says the **Gaia space telescope** produced the new map of the Milky Way, which it describes as including billions of stars that had not previously appeared. The same mapping effort also turned up hundreds of thousands of asteroids closer to home, inside our solar system.",
+      "The paper calls the release the **most detailed image of the cosmos yet**, and says it includes 2.8 billion stars, along with black holes and thousands of planets. It describes the result as \"unprecedented\" and calls the map a road map to the universe."
+     ],
+     "key_numbers": [
+      "**2.8B**: stars included in the map, according to the New York Post",
+      "**Hundreds of thousands**: asteroids spotted in our own solar system"
+     ],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Gaia_spacecraft.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 818,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gaia_spacecraft.jpeg",
+      "author": "European Space Agency",
+      "license": "CC BY-SA 3.0 igo",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "subject": "Gaia (spacecraft)",
+      "file": "Gaia_spacecraft.jpeg",
+      "article": "https://en.wikipedia.org/wiki/Gaia_(spacecraft)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "A Wisconsin newborn died of congenital measles, the state's first such death and the fourth measles fatality this year, according to state officials.",
+    "The NHS is changing its heart transplant queue so children move ahead of adults when a donor heart from someone 16 or older becomes available, after its policy drew criticism, per BBC News.",
+    "Fox News reports that taking Ozempic after breast cancer surgery is tied to a lower risk of recurrence.",
+    "BBC News has a guide explaining why winter makes skin itchy and how to ease the symptoms."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Wisconsin reports first congenital measles death this year",
+       "url": "https://thehill.com/policy/healthcare/6255654-wisconsin-infant-measles-death/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Wisconsin newborn dies from congenital measles contracted in the womb, health officials say",
+       "url": "https://www.foxnews.com/health/wisconsin-newborn-dies-congenital-measles-contracted-womb-health-officials-say",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Wisconsin confirms first US ‘congenital measles’ infant death",
+       "url": "https://www.washingtonexaminer.com/policy/healthcare/4819990/wisconsin-confirms-first-us-congenital-measles-infant-death/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Measles",
+     "headline": "Wisconsin infant dies of measles contracted in the womb",
+     "lede": "A Wisconsin newborn has died of congenital measles, the state's first such death and the fourth measles fatality this year, state officials said.",
+     "why_it_matters": "The case shows how measles can reach unborn babies before they are born, which is why health officials are pushing vaccination before pregnancy.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Grant County, Wisconsin",
+     "body": [
+      "The infant was a resident of **Grant County**, state officials said Tuesday, though they declined to release further details. The baby contracted measles from its mother during pregnancy, which is how congenital measles occurs when infants are born with an infection passed on from their mothers.",
+      "The Wisconsin Department of Health Services confirmed the death Tuesday evening. The Washington Examiner reported it as the first confirmed death in the United States linked to congenital measles. Fox News reported that health officials are urging people to get the **MMR vaccine** before pregnancy."
+     ],
+     "key_numbers": [
+      "**4th**: measles fatality this year, according to state officials"
+     ],
+     "sources": [
+      "The Hill",
+      "Fox News",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Grant_County%2C_Wisconsin_Courthouse.jpg/960px-Grant_County%2C_Wisconsin_Courthouse.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 571,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Grant_County,_Wisconsin_Courthouse.jpg",
+      "author": "Downspec",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Grant County, Wisconsin",
+      "file": "Grant_County,_Wisconsin_Courthouse.jpg",
+      "article": "https://en.wikipedia.org/wiki/Grant_County,_Wisconsin"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Children prioritised for new hearts after NHS transplant policy criticised",
+       "url": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Children prioritised for new hearts after NHS criticised",
+       "url": "https://www.bbc.co.uk/news/videos/cqwy4v034z79o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "NHS",
+     "headline": "NHS changes heart transplant queue so children move ahead of adults",
+     "lede": "The NHS is changing who gets first call on a donor heart, putting children ahead of adults after its transplant policy drew criticism.",
+     "why_it_matters": "The change alters who is first in line for hearts from donors aged 16 or older, reshaping a transplant queue that had drawn criticism.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "National Health Service",
+     "body": [
+      "Under the NHS transplant system, until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue. That order of priority is what **drew criticism** of the NHS transplant policy, as reported by BBC News.",
+      "Under the change, children are now **prioritised** for those hearts, moving ahead of adults waiting for a transplant in that queue. The NHS transplant policy sits at the centre of the story."
+     ],
+     "key_numbers": [
+      "**16 or older**: donor age at which the children-first priority applies"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Got the winter itch? Here's why - and how to treat it",
+       "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Winter skin",
+     "headline": "Why winter makes skin itchy, and how to ease it",
+     "lede": "Experts say itchy, dry skin is common in winter, and BBC News has a guide to why it happens and how to treat it.",
+     "why_it_matters": "Dry, itchy skin is a common seasonal complaint, according to the experts featured in the BBC piece. Knowing the causes and simple steps to ease it can help people get through the colder months more comfortably.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "BBC News has a piece on one of winter's most familiar annoyances: **itchy, dry skin**. According to the outlet, experts say it's common for skin to feel this way in winter, and the feature sets out why.",
+      "The piece also looks at what people can do to **ease the symptoms**. The excerpt available here is a short summary, so the specific explanations and remedies are best read in the full article on BBC News. Anyone dealing with the problem can find the experts' advice there."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Taking Ozempic after common cancer surgery tied to lower recurrence risk",
+       "url": "https://www.foxnews.com/health/taking-ozempic-after-common-cancer-surgery-tied-lower-recurrence-risk",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Cancer research",
+     "headline": "Ozempic after breast cancer surgery linked to lower recurrence risk",
+     "lede": "A Fox News report says breast cancer survivors who take GLP-1 drugs after surgery may face a lower chance of the cancer returning.",
+     "why_it_matters": "For cancer survivors weighing their options, the reported pairing of a lower recurrence risk with no rise in fractures or serious heart problems is the key takeaway.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "GLP-1 receptor agonist",
+     "body": [
+      "Fox News reports that taking Ozempic after common cancer surgery is tied to a lower risk of recurrence. The story focuses on **GLP-1 drugs** such as Wegovy, which breast cancer survivors were taking. Researchers checked safety and found no rise in fractures or serious heart problems among survivors taking these medicines.",
+      "The lower recurrence risk is the main finding Fox News attributes to this research, and the coverage comes from that single outlet. Wegovy and Ozempic both belong to the GLP-1 class, the group of medicines the article uses as its common label."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-02",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-02",
+      "close": 7401.26,
+      "change": -2.94,
+      "change_pct": -0.04
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-02",
+      "close": 24689.01,
+      "change": -111.041,
+      "change_pct": -0.45
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-02",
+      "close": 51257.32,
+      "change": 321.992,
+      "change_pct": 0.63
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-02",
+      "close": 5.076,
+      "change": 0.022,
+      "change_pct": 0.44,
+      "kind": "yield",
+      "change_bp": 2
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-02",
+      "close": 5.425,
+      "change": 0.01,
+      "change_pct": 0.18,
+      "kind": "yield",
+      "change_bp": 1
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-02",
+      "close": 5348.86,
+      "change": 64.28,
+      "change_pct": 1.22
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-02",
+      "close": 60632.73,
+      "change": 276.879,
+      "change_pct": 0.46
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-02",
+      "close": 3667.755,
+      "change": 14.533,
+      "change_pct": 0.4
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-02",
+      "close": 22663.35,
+      "change": -137.541,
+      "change_pct": -0.6
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-02",
+      "close": 6210.59,
+      "change": 73.23,
+      "change_pct": 1.19
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-02",
+      "close": 364.51,
+      "change": 0.09,
+      "change_pct": 0.02
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-02",
+      "close": 679.17,
+      "change": -0.16,
+      "change_pct": -0.02
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-02",
+      "close": 81.06,
+      "change": 0.3,
+      "change_pct": 0.37
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-02",
+      "close": 152.45,
+      "change": 0.2,
+      "change_pct": 0.13
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-02",
+      "close": 70.64,
+      "change": -0.03,
+      "change_pct": -0.04
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-02",
+      "close": 3679.5,
+      "change": 51.8,
+      "change_pct": 1.43,
+      "prefix": "$",
+      "unit": "/oz"
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-02",
+      "close": 95.33,
+      "change": 0.54,
+      "change_pct": 0.57,
+      "prefix": "$",
+      "unit": "/bbl"
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-02",
+      "close": 86.99,
+      "change": 0.58,
+      "change_pct": 0.67,
+      "prefix": "$",
+      "unit": "/bbl"
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-02",
+      "close": 3.552,
+      "change": 0.067,
+      "change_pct": 1.92,
+      "prefix": "$",
+      "unit": "/MMBtu"
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-02",
+      "close": 5.589,
+      "change": 0.085,
+      "change_pct": 1.54,
+      "prefix": "$",
+      "unit": "/lb"
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-03",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 52,
+    "lo": 36,
+    "rain": 0,
+    "wind": 10,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-04",
+    "code": 51,
+    "summary": "Light drizzle",
+    "icon": "🌦️",
+    "hi": 56,
+    "lo": 42,
+    "rain": 60,
+    "wind": 10,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
