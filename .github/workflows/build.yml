@@ -1,11 +1,11 @@
 name: build
 
 # Nightly: final fetch -> cluster -> summarize -> render -> commit edition -> deploy.
-# 05:15 UTC = 12:15 AM EST / 1:15 AM EDT. The scripts compute "yesterday" in
-# America/New_York, so the edition is always for the right day.
+# Triggered at 12:15 AM America/New_York by an external cron job (cron-job.org)
+# calling the workflow_dispatch API; GitHub's own schedule wasn't firing.
+# The scripts compute "yesterday" in America/New_York, so the edition is always
+# for the right day.
 on:
-  schedule:
-    - cron: "15 5 * * *"
   workflow_dispatch:
     inputs:
       date:
