@@ -144,13 +144,15 @@
 {% if sec.quiz %}
 <div class="divider">{{ m.bird("bird") }}</div>
 {# Shown by the script in base.html; answers are kept in localStorage per edition. #}
-<section class="quiz" id="quiz" data-quiz="{{ ed.date }}" hidden>
+{# data-quiz-sec: the top stories quiz keeps its original storage keys; other
+   sections (New York) get their own answers and streak. #}
+<section class="quiz" id="quiz" data-quiz="{{ ed.date }}"{% if not is_top %} data-quiz-sec="{{ sec.id }}"{% endif %} hidden>
   <div class="quiz-head">
     {{ m.bird("bird quiz-bird") }}
     <div>
-      <div class="label">Morning quiz</div>
+      <div class="label">{{ "Morning quiz" if is_top else sec.label ~ " quiz" }}</div>
       <h2>Did it stick?</h2>
-      <p>{{ sec.quiz | length }} quick questions on today's top stories.</p>
+      <p>{{ sec.quiz | length }} quick questions on today's {{ "top" if is_top else sec.label }} stories.</p>
     </div>
   </div>
   <ol class="qs">
@@ -161,7 +163,7 @@
         {% for o in q.options %}<button type="button" class="opt" data-i="{{ loop.index0 }}">{{ o }}</button>{% endfor %}
       </div>
       <p class="q-why" hidden aria-live="polite"><strong class="verdict"></strong> {{ q.why or "" }}
-        {% if q.story %}<a href="#top-{{ q.story }}">Back to the story ↑</a>{% endif %}</p>
+        {% if q.story %}<a href="#{{ sec.id }}-{{ q.story }}">Back to the story ↑</a>{% endif %}</p>
       <button type="button" class="q-next" hidden>Next question →</button>
     </li>
     {% endfor %}
@@ -181,23 +183,6 @@
     <p class="score-streak"></p>
     <button type="button" class="retry">Try again</button>
   </div>
-</section>
-{% endif %}
-
-{% if is_top and ed.ahead %}
-<div class="divider">{{ m.bird("bird") }}</div>
-<section class="ahead" id="ahead" aria-label="Ahead today">
-  <div class="label">Ahead today</div>
-  <h2>What's coming up</h2>
-  <ol>
-    {% for a in ed.ahead %}
-    <li>
-      <span class="ahead-when">{{ a.when }}</span>
-      <span class="ahead-what">{{ a.what | bold }}{% if a.story %}{% set sid = a.story.rsplit("-", 1)[0] %}
-        <a href="{{ "" if sid == "top" else href(sid, day) }}#{{ a.story }}">Story →</a>{% endif %}</span>
-    </li>
-    {% endfor %}
-  </ol>
 </section>
 {% endif %}
 

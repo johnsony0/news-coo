@@ -183,7 +183,6 @@ def opening(ed: dict) -> str | None:
 def normalize(ed: dict) -> dict:
     """Fill fields that older editions (or blurb-only ones) don't have."""
     ed.setdefault("weather", None)
-    ed.setdefault("ahead", [])
     mk = ed.setdefault("markets", None)
     if mk:
         # Weekend/holiday edition: every quote is from an earlier session.

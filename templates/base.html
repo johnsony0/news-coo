@@ -303,15 +303,6 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .wx-sub { font-size: 12.5px; color: var(--muted); line-height: 1.35; }
 .weather + .markets { margin-top: 12px; }
 
-/* ---- ahead today (end of top stories page) ---- */
-.ahead .label { color: var(--accent); }
-.ahead h2 { font: 700 1.6rem/1.2 var(--serif); margin: 4px 0 14px; }
-.ahead ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
-.ahead li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
-.ahead li:last-child { border-bottom: 1px solid var(--line); }
-.ahead-when { font: 700 12.5px/1.4 var(--sans); color: var(--accent); text-transform: uppercase; letter-spacing: .04em; padding-top: 2px; }
-.ahead-what { line-height: 1.5; }
-.ahead-what a { font-size: 13.5px; color: var(--accent); white-space: nowrap; margin-left: 4px; }
 
 /* ---- markets box (top stories page) ---- */
 .markets { margin: 18px 0 0; padding: 14px 16px 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); font-family: var(--sans); }
@@ -464,7 +455,10 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
     var quiz = document.querySelector("[data-quiz]");
     if (!quiz) return;
     quiz.hidden = false;
-    var day = quiz.dataset.quiz, key = "newscoo:quiz:" + day, picks = {};
+    // Top stories: newscoo:quiz:<day> and newscoo:quiz-days (unchanged, so existing
+    // streaks carry on). Another section: newscoo:quiz:<day>:<sec>, newscoo:quiz-days:<sec>.
+    var day = quiz.dataset.quiz, sec = quiz.dataset.quizSec, suffix = sec ? ":" + sec : "";
+    var key = "newscoo:quiz:" + day + suffix, daysKey = "newscoo:quiz-days" + suffix, picks = {};
     function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
     function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
     picks = load(key, {});
@@ -508,8 +502,8 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
       li.querySelector(".q-why").hidden = false;
     }
     function streak() {
-      var done = load("newscoo:quiz-days", []);
-      if (done.indexOf(day) < 0) { done.push(day); done.sort(); save("newscoo:quiz-days", done.slice(-400)); }
+      var done = load(daysKey, []);
+      if (done.indexOf(day) < 0) { done.push(day); done.sort(); save(daysKey, done.slice(-400)); }
       var n = 0, t = new Date(day + "T12:00:00Z");
       while (done.indexOf(t.toISOString().slice(0, 10)) >= 0) { n++; t.setUTCDate(t.getUTCDate() - 1); }
       return n;

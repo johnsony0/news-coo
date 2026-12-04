@@ -33,18 +33,13 @@ P = "[Sample] "
 def make_sample(ed: dict) -> dict:
     """Fill an edition with placeholder text shaped like real AI output."""
     ed = copy.deepcopy(ed)
-    ed["ahead"] = ed.get("ahead") or [
-        {"when": "Tuesday", "what": P + "A scheduled vote or hearing, in one plain sentence.", "story": "top-1"},
-        {"when": "This week", "what": P + "A data release or decision readers should watch for.", "story": "top-2"},
-        {"when": "Dec 10", "what": P + "A deadline mentioned in a section story.", "story": None},
-    ]
     ed["model"] = ed.get("model") or "haiku"
     para = (P + "A conversational paragraph explaining what happened, with "
             "**one key phrase bolded**, who is involved and enough background "
             "to follow along without clicking through.")
     for s in ed["sections"]:
         top = s["id"] == "top"
-        if top:
+        if top or s["id"] == "local":
             s["quiz"] = s.get("quiz") or [
                 {"q": f"{P}Question about story {i}: {e['headline'][:60]}?",
                  "options": ["The right answer", "A plausible wrong answer",
@@ -54,7 +49,7 @@ def make_sample(ed: dict) -> dict:
                  "answer": (3 - i % 3) % 3,
                  "why": P + "One sentence explaining the right answer.", "story": i}
                 for i, e in enumerate(s["events"], 1)]
-        elif not s.get("overview"):
+        if not top and not s.get("overview"):
             s["overview"] = [P + f"First {s['label'].lower()} bullet in one plain sentence.",
                              P + "Second bullet with a **bolded phrase**.",
                              P + "Third bullet, a little shorter."]

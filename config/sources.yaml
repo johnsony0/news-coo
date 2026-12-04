@@ -39,6 +39,7 @@ sources:
       - {url: "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", section: tech}
       - {url: "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml", section: science}
       - {url: "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml", section: health}
+      - {url: "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml", section: local}
 
   - name: NPR
     bias: Lean Left
@@ -127,6 +128,7 @@ sources:
     bias: Lean Right  # verify
     feeds:
       - {url: "https://nypost.com/news/feed/", section: null}
+      - {url: "https://nypost.com/metro/feed/", section: local}
       - {url: "https://nypost.com/business/feed/", section: business}
       - {url: "https://nypost.com/tech/feed/", section: tech}
       - {url: "https://nypost.com/science/feed/", section: science}
@@ -138,3 +140,27 @@ sources:
       - {url: "https://www.washingtontimes.com/rss/headlines/news/politics/", section: politics}
       - {url: "https://www.washingtontimes.com/rss/headlines/news/world/", section: world}
       - {url: "https://www.washingtontimes.com/rss/headlines/culture/health/", section: health}
+
+  # ---- New York City (section: local) ----
+  # Checked Dec 3, 2026. NY Daily News feeds return 403; NY1 has no working RSS.
+  # NYT (N.Y./Region) and NY Post (Metro) local feeds are listed under those outlets above.
+
+  - name: Gothamist
+    bias: Lean Left  # verify
+    feeds:
+      - {url: "https://gothamist.com/feed", section: local}
+
+  - name: THE CITY
+    bias: Center  # verify
+    feeds:
+      - {url: "https://www.thecity.nyc/feed/", section: local}
+
+  - name: amNY
+    bias: Center  # verify
+    feeds:
+      - {url: "https://www.amny.com/news/feed/", section: local}
+
+  - name: City & State NY
+    bias: Center  # verify
+    feeds:
+      - {url: "https://www.cityandstateny.com/rss/all/", section: local}

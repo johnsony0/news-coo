@@ -1,7 +1,15 @@
 # Section order and labels on the site. "top" is filled with the day's
 # highest-ranked events from any section; the rest are filled by section.
+# Per-section options:
+#   max: N         events in this section (default: per_section)
+#   quiz: true     end the page with a multiple-choice quiz on its stories
+#   in_top: false  never put this section's events in "Top stories"
+#   guess: false   don't move general-feed events into this section by similarity
 sections:
-  - {id: top, label: Top stories}
+  - {id: top, label: Top stories, quiz: true}
+  # New York City: filled only from the NYC outlets' local feeds (sources.yaml),
+  # kept out of Top stories so the tab always has its own top 4.
+  - {id: local, label: New York, max: 4, quiz: true, in_top: false, guess: false}
   - {id: politics, label: Politics}
   - {id: business, label: Business}
   - {id: economy, label: Economy}

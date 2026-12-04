@@ -83,12 +83,13 @@ def build_events(items: list[dict], vecs: np.ndarray, cfg: dict) -> list[dict]:
 
 
 def assign_sections(events: list[dict], items: list[dict], vecs: np.ndarray,
-                    min_sim: float) -> None:
+                    min_sim: float, no_guess: set[str]) -> None:
     """Give events built only from general/top-stories feeds (no section) the
-    section whose articles they most resemble, so they aren't dropped."""
+    section whose articles they most resemble, so they aren't dropped.
+    Sections in `no_guess` (e.g. local news) never receive guessed events."""
     labelled: dict[str, list[int]] = {}
     for i, it in enumerate(items):
-        if it["section"]:
+        if it["section"] and it["section"] not in no_guess:
             labelled.setdefault(it["section"], []).append(i)
     if not labelled:
         return
@@ -116,11 +117,12 @@ def select(events: list[dict], cfg: dict) -> dict[str, list[dict]]:
         # right eyes power") that clustering kept apart: keep only the first.
         return any(float(c @ ev["_vec"]) >= dup for c in chosen)
 
+    not_top = {s["id"] for s in cfg["sections"] if s.get("in_top") is False}
     used = set()
     for i, ev in enumerate(events):
         if len(picked["top"]) >= cfg["top_stories"]:
             break
-        if ev["score"] < 2:  # top stories need more than one outlet
+        if ev["score"] < 2 or ev["section"] in not_top:  # top stories need more than one outlet
             continue
         used.add(i)
         if not is_dup(ev):
@@ -152,7 +154,8 @@ def main() -> int:
 
     vecs = embed([f"{it['title']}. {it['blurb']}" for it in items])
     events = build_events(items, vecs, cfg)
-    assign_sections(events, items, vecs, cfg["thresholds"]["section_guess"])
+    no_guess = {s["id"] for s in cfg["sections"] if s.get("guess") is False}
+    assign_sections(events, items, vecs, cfg["thresholds"]["section_guess"], no_guess)
     picked = select(events, cfg)
     for evs in picked.values():
         for ev in evs:

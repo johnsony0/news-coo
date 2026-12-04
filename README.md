@@ -112,6 +112,7 @@ Quiz answers and the streak live in the browser's `localStorage` (not cookies), 
 
 - `newscoo:quiz:YYYY-MM-DD`: your answers for that edition, so a reload keeps your progress.
 - `newscoo:quiz-days`: the edition dates whose quiz you finished (last 400 kept).
+- The New York tab's quiz uses the same keys with `:local` added (`newscoo:quiz:YYYY-MM-DD:local`, `newscoo:quiz-days:local`), so it has its own streak.
 
 The streak is the number of consecutive edition dates you finished, counting back from the edition you're on. It's per browser and per device (phone and laptop keep separate streaks). Clearing site data or using private browsing resets it. A missed nightly build leaves a gap that breaks it, though you can fill the gap by finishing that day's quiz from the archive.
 
@@ -123,6 +124,10 @@ Useful environment variables for `summarize.py`:
 - `CLAUDE_MODEL`: model alias, `haiku` by default.
 - `CLAUDE_EFFORT`: `low` by default; higher levels spend more thinking tokens.
 
+## New York tab
+
+The top 4 New York City stories, with their own quiz. It goes through the same pipeline as the other sections: its feeds are tagged `section: local` in `config/sources.yaml` (NYT N.Y./Region, NY Post Metro, Gothamist, THE CITY, amNY, City & State NY), and `config/sections.yaml` gives it `quiz: true`, `in_top: false` (its stories never go into Top stories, so the tab always has its own 4) and `guess: false` (stories from national feeds aren't moved into it by similarity). NYC stories are often covered by only one or two local outlets, so the coverage bar says less here, and the local outlets' bias ratings are unverified. It adds about 6 Claude calls a night (4 stories, the "At a glance" bullets and the quiz).
+
 ## Reading features
 
 - **How it's playing:** when outlets on both sides covered a story, one sentence on how their emphasis differs. It names the outlets but not their bias ratings, since the colour-coded source list already shows those.
@@ -131,7 +136,7 @@ Useful environment variables for `summarize.py`:
 
 ## Home page extras
 
-The top stories page opens with a short note on today's **weather** and yesterday's **markets** (built from the data below with plain Python: no AI, and no recap of the news, since the page is already the summary), then the weather and markets boxes. It ends with the quiz and **Ahead today**.
+The top stories page opens with a short note on today's **weather** and yesterday's **markets** (built from the data below with plain Python: no AI, and no recap of the news, since the page is already the summary), then the weather and markets boxes. It ends with the quiz.
 
 **Weather:** today's and tomorrow's forecast ("today" is the morning you read it) from Open-Meteo: free, no key, one request per build. The location isn't in the code: set `WEATHER_PLACE` (label), `WEATHER_LAT`, `WEATHER_LON` and optionally `WEATHER_UNITS=celsius` in `.env` and as repository **variables**. It defaults to New York in °F.
 
@@ -146,8 +151,6 @@ The top stories page opens with a short note on today's **weather** and yesterda
 
 Edit them in [config/markets.yaml](config/markets.yaml) (Yahoo Finance tickers; `kind: yield`, `prefix` and `unit` control formatting). Each market's day is its own local trading day; on weekends and holidays the last close is shown with its date. Data comes from Yahoo Finance's public chart endpoint: free and keyless, about 20 small requests and a few seconds per build. It's unofficial and undocumented, so it could change or be blocked; if it fails, the box is left out.
 
-**Ahead today:** 3–6 upcoming events (votes, hearings, data releases, deadlines) picked by one Claude call from every story's "What's next", each linking to its story. Only timings stated in the reporting are used.
-
 ```sh
 .venv/Scripts/python src/markets.py --file data/editions/2026-11-30.json   # add closes to an edition
 .venv/Scripts/python src/weather.py --file data/editions/2026-11-30.json   # add the forecast
@@ -155,7 +158,7 @@ Edit them in [config/markets.yaml](config/markets.yaml) (Yahoo Finance tickers; 
 
 ## AI usage per night
 
-About 43 Claude calls: one per story (6 top + 4 each for Politics, Business, Economy, World, Tech, Science and Health), one per section for the quiz (top stories) or "at a glance" bullets, and one for Ahead today. At about 3K tokens per call (measured on the Nov 30, 2026 edition) that's roughly **110–130K tokens a night** (about $0.04–0.05 at API list prices). On the subscription it counts against your plan's usage limits rather than being billed. Weather, markets and photos use no AI. Each edition's `usage` field records the real numbers.
+About 48 Claude calls: one per story (6 top + 4 each for New York, Politics, Business, Economy, World, Tech, Science and Health), one per section for its "at a glance" bullets (not top stories), and one for each quiz (top stories and New York). At about 3K tokens per call (measured on the Nov 30, 2026 edition) that's roughly **110–130K tokens a night** (about $0.04–0.05 at API list prices). On the subscription it counts against your plan's usage limits rather than being billed. Weather, markets and photos use no AI. Each edition's `usage` field records the real numbers.
 
 ## Photos
 
