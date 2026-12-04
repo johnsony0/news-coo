@@ -1,0 +1,3346 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-04T05:18:38+00:00",
+ "model": "haiku",
+ "item_count": 848,
+ "event_count": 510,
+ "usage": {
+  "input_tokens": 96,
+  "output_tokens": 64065,
+  "cache_creation_input_tokens": 78381,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 40007,
+  "cost_usd": 0.0477,
+  "calls": 48,
+  "total_tokens": 142542
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "What is the main allegation at the center of the Senate hearing for Nvidia CEO Jensen Huang?",
+     "options": [
+      "A dispute over Nvidia's stock buyback plans",
+      "Unpaid taxes on overseas factory profits",
+      "Delayed shipments of chips to European customers",
+      "An affair with a woman linked to Chinese intelligence"
+     ],
+     "answer": 3,
+     "why": "Senators pressed Huang over an affair with a woman linked to Chinese intelligence, which allegedly created national security risks.",
+     "story": 1
+    },
+    {
+     "q": "What do the big tech companies in the joint statement urge organizations to do?",
+     "options": [
+      "Pay ransom to cybercriminals",
+      "Move to post-quantum cryptography as soon as possible",
+      "Stop using AI chatbots at work",
+      "Shut down all online banking systems"
+     ],
+     "answer": 1,
+     "why": "The joint statement backs federal guidance calling for a move to post-quantum cryptography \"as soon as possible.\"",
+     "story": 2
+    },
+    {
+     "q": "What does the newly signed permitting law, BAAJA, aim to cut through?",
+     "options": [
+      "Permitting delays for energy and infrastructure projects",
+      "Federal student loan backlogs",
+      "Tariffs on imported steel",
+      "Rules on social media advertising"
+     ],
+     "answer": 0,
+     "why": "BAAJA is designed to cut through permitting delays that energy executives say have stalled or killed hundreds of projects.",
+     "story": 3
+    },
+    {
+     "q": "What does delimitation, the core of India's new bills, refer to?",
+     "options": [
+      "Changing the national currency",
+      "Appointing new Supreme Court judges",
+      "Redrawing electoral boundaries",
+      "Setting the national budget for defense"
+     ],
+     "answer": 2,
+     "why": "Delimitation is the process of redrawing electoral boundaries, which is the centerpiece of the package Modi's government pushed through.",
+     "story": 4
+    },
+    {
+     "q": "Who did the U.S. Department of Homeland Security detain in Washington, D.C., prompting Russia's demand for release?",
+     "options": [
+      "A Russian sports team executive",
+      "A cybersecurity researcher from Ukraine",
+      "A U.S. diplomat stationed in Moscow",
+      "Mikhail Akinchenko, a Channel One correspondent"
+     ],
+     "answer": 3,
+     "why": "The Russian Embassy said Mikhail Akinchenko, a correspondent for state-owned Channel One, was detained by DHS in Washington.",
+     "story": 5
+    },
+    {
+     "q": "Where did Jared Kushner file his defamation lawsuit against author Matthew Cole and Simon & Schuster?",
+     "options": [
+      "Washington, D.C.",
+      "West Palm Beach, Florida",
+      "New York City",
+      "Riyadh, Saudi Arabia"
+     ],
+     "answer": 1,
+     "why": "The suit was filed Thursday in West Palm Beach, Florida, targeting the book Princes and Thieves and its publisher.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 14,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Christian Science Monitor",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Jensen Huang Faces Senate Grilling in First Public Testimony",
+       "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Read: Huang testimony to Senate Banking Committee",
+       "url": "https://thehill.com/policy/technology/6256007-nvidia-jensen-huang-opening-statement-senate-banking-committee/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang, after daylong bipartisan grilling, set to face first public Senate hearing",
+       "url": "https://thehill.com/policy/technology/6254889-nvidia-ceo-jensen-huang-senate-testimony/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang will appear on Capitol Hill Thursday. Here are the lawmakers to watch at his Senate hearing. Read more in today’s WSJ Politics newsletter:",
+       "url": "https://www.wsj.com/politics/policy/here-are-the-lawmakers-to-watch-at-jensen-huangs-senate-hearing-18c8b86e",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+       "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Live updates: Jensen Huang under fire at tense Senate Banking hearing, with his affair under scrutiny",
+       "url": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Watch live: Jensen Huang faces Senate grilling amid Nvidia controversy",
+       "url": "https://thehill.com/policy/technology/6256179-watch-live-jensen-huang-senate-banking-committee-hearing-nvidia-scandal-china/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "LIVE CHAT: Nvidia's Jensen Huang testifies in public Senate hearing",
+       "url": "https://www.foxnews.com/politics/live-chat-nvidias-jensen-huang-testifies-public-senate-hearing",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "WATCH LIVE: Jensen Huang to appear in first public hearing since Nvidia scandal",
+       "url": "https://www.washingtonexaminer.com/news/senate/4821446/watch-live-jensen-huang-first-public-hearing-nvidia-scandal/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Five questions about the crisis around Jensen Huang and Nvidia before his public congressional testimony",
+       "url": "https://www.washingtonexaminer.com/news/senate/4820982/five-questions-jensen-huang-nvidia-congress-testimony/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+       "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jensen Huang endures brutal hearing: 5 takeaways",
+       "url": "https://thehill.com/policy/technology/6258367-nvidia-ceo-huang-senate-hearing-takeaways/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Who were the 8 advisers seated behind Huang in Senate hearing?",
+       "url": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang to publicly testify about spy scandal",
+       "url": "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony",
+       "url": "https://www.foxnews.com/politics/jensen-huang-apologize-affair-deny-giving-secrets-alleged-chinese-spy-senate-testimony",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers",
+       "url": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang testifies in public Senate hearing over suspected Chinese spy and more top headlines",
+       "url": "https://www.foxnews.com/us/nvidia-ceo-jensen-huang-testifies-public-senate-hearing-over-suspected-chinese-spy-more-top-headlines",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
+       "url": "https://www.foxnews.com/politics/sex-spies-ai-supremacy-senate-grill-nvidia-jensen-huang-first-public-testimony",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
+       "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+       "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren grills Huang over chips smuggled to China: 'You lied to the public'",
+       "url": "https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+       "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang hammered by Senators over AI chip smuggling and national security",
+       "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "'I should have been more careful': Huang's refrain on his scandal, chip leakage",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/jensen-huang-tells-senate-panel-vows-prevent-leakage-chips/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Elizabeth Warren warns Jensen Huang he may be prosecuted based on hearing answers",
+       "url": "https://www.washingtonexaminer.com/news/senate/4821658/warren-warns-huang-prosecuted-hearing-answers/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Warren will 'start the process' of referring Huang to DOJ: He 'demonstrably lied to Congress'",
+       "url": "https://thehill.com/homenews/senate/6258348-elizabeth-warren-jensen-huang-doj-referral/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Elizabeth Warren eyeing criminal referral for Jensen Huang after Senate hearing",
+       "url": "https://www.washingtonexaminer.com/news/senate/4822680/elizabeth-warren-considering-criminal-referral-jensen-huang/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+       "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+       "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia lawyer says alleged Chinese spy Alice Huang asked for job while Jensen Huang joined Trump in Beijing",
+       "url": "https://nypost.com/2026/12/03/business/nvidia-lawyer-says-alleged-chinese-spy-alice-huang-sought-job-contradicts-jensen-huang-on-key-issues/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Jensen Huang faces bipartisan beating for claiming ignorance on chip exports to China",
+       "url": "https://www.washingtonexaminer.com/news/senate/4822255/jensen-huang-bipartisan-beating-chip-exports-china/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Why Jensen Huang is uniting Democrats and Republicans",
+       "url": "https://thehill.com/policy/technology/6258115-nvidia-ceo-senate-hearing-bipartisan/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia’s Jensen Huang faces bipartisan pushback on chips, affairs and national security",
+       "url": "https://www.csmonitor.com/USA/Politics/2026/1203/jensen-huang-testimony-congress-nvidia",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
+       "url": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump: Republicans should 'feel comfortable' to do what they want in Huang investigation",
+       "url": "https://thehill.com/homenews/administration/6258294-donald-trump-huang-senate-investigation/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump says he’s fine with Republicans investigating Jensen Huang, Nvidia: ‘I want the total truth to come out’",
+       "url": "https://nypost.com/2026/12/03/us-news/trump-says-hes-fine-with-republicans-investigating-jensen-huang-nvidia-i-want-the-total-truth-to-come-out/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang, who months ago was leading one of the world’s most valuable companies, advising Trump and winning at geopolitics, appeared muted and shaken in an hourslong appearance on Capitol Hill",
+       "url": "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+       "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jensen Huang changes his story at Senate hearing — dropping hedge on Chinese lover, conceding chip smuggling",
+       "url": "https://nypost.com/2026/12/03/us-news/jensen-huang-changes-his-story-at-senate-hearing-concedes-nvidia-chip-smuggling/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "What we learned from Jensen Huang's tense Senate hearing",
+       "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+       "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Huang to tell senators he ‘did not see clearly’ Nvidia's role in geopolitics",
+       "url": "https://thehill.com/policy/technology/6256046-jensen-huang-senate-banking-committee-testimony/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+       "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
+       "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Ruben Gallego charges Huang: ‘You sold out your country’",
+       "url": "https://www.washingtonexaminer.com/news/senate/4821917/gallego-huang-sold-out-country/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+       "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+       "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+       "url": "https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
+       "url": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang’s handwritten notes taken during Senate grilling revealed",
+       "url": "https://nypost.com/2026/12/03/us-news/nvidia-ceo-jensen-huangs-handwritten-notes-taken-during-senate-grilling-revealed/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Jensen Huang looked like ‘a deer caught in the headlights’ during Senate grilling, body language expert",
+       "url": "https://nypost.com/2026/12/03/us-news/jensen-huang-looked-like-a-deer-caught-in-the-headlights-during-senate-grilling-body-language-expert/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Why hundreds are waiting to watch Nvidia boss Jensen Huang's Senate hearing",
+       "url": "https://www.bbc.co.uk/news/videos/cm4gn3ejj8xyo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Senators erupt at Jensen Huang after Nvidia CEO says he should’ve been ‘more careful’ during affair with suspected Chinese spy",
+       "url": "https://nypost.com/2026/12/03/us-news/senators-erupt-at-jensen-huang-after-nvidia-ceo-says-he-shouldve-been-more-careful-during-affair-with-suspected-chinese-spy/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "GOP lawmaker says Blanche, DOJ should pursue criminal referral for Huang",
+       "url": "https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "GOP Sen. Jim Banks says ‘good chance’ Jensen Huang lied to Senate",
+       "url": "https://www.washingtonexaminer.com/news/senate/4822828/jim-banks-good-chance-jensen-huang-lied-senate/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Senators put the screws on Huang",
+       "url": "https://thehill.com/newsletters/technology/6258636-nvidia-ceo-jensen-huang-heated-testimony/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump wants the ‘truth’ on Jensen Huang after bruising Senate hearing",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4822514/trump-wants-truth-jensen-huang-senate-banking-hearing/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "FirstFT: Jensen Huang hammered by senators over Nvidia scandal",
+       "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang tells Congress 'I don't remember' as senators question him on alleged Chinese spy ties",
+       "url": "https://www.foxnews.com/politics/jensen-huang-tells-congress-dont-remember-senators-question-alleged-chinese-spy-ties",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump assails Democrats' questioning of Jensen Huang at hearing: 'Anger and vitriol'",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/trump-assails-democrats-questioning-jensen-huang-hearing-anger/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Warren says antitrust laws are the ‘answer’ to regulating Nvidia",
+       "url": "https://www.washingtonexaminer.com/news/senate/4821482/elizabeth-warren-antitrust-law-nvidia-regulation/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nvidia stock holds steady as Huang speaks on Capitol Hill",
+       "url": "https://thehill.com/newsletters/business-economy/6258279-nvidia-stock-holds-steady-as-huang-speaks-on-capitol-hill/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang confirms he spoke to Trump and Vance during brief period he stepped down as Nvidia head",
+       "url": "https://www.washingtonexaminer.com/news/senate/4821738/huang-confirms-spoke-trump-vance/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+       "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang’s New Jackets",
+       "url": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "In prepared remarks, Jensen Huang says he and Nvidia broke no laws.",
+       "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Tim Scott tells Jensen Huang to be part of the ‘cleanup crew’ and not the ‘cover-up crew’",
+       "url": "https://www.washingtonexaminer.com/news/senate/4821583/tim-scott-warns-huang-cleanup-crew-cover-up-profound-national-security-implications/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Republicans split with Trump as Huang returns to hot seat",
+       "url": "https://thehill.com/newsletters/morning-report/6256003-trump-huang-gop-divisions-supreme-court-ar-15s-vance-rubio-mlb/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Jim Banks blames Jensen Huang’s ‘recklessness’ for chips ending up in hands of ‘biggest adversary’ China",
+       "url": "https://www.washingtonexaminer.com/news/senate/4821975/jim-banks-blames-jensen-huang-recklessness-chips-china/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
+       "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
+       "url": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Jensen Huang ditches the leather jacket and channels his inner regional accountant",
+       "url": "https://www.washingtonexaminer.com/news/washington-secrets/4822022/jensen-huang-ditches-leather-jacket-channels-inner-regional-accountant/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Warren: Huang's answers in hearing don’t let him 'off the hook'",
+       "url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Congress puts Rubio, Bessent, and Nvidia board in crosshairs after Huang testimony",
+       "url": "https://www.washingtonexaminer.com/news/senate/4822413/congress-rubio-bessent-nvidia-board-in-crosshairs-after-huang-testimony/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "From Jensen Huang’s sex life to Elvis — the 5 wildest moments from embattled Nvidia CEO’s Senate grilling",
+       "url": "https://nypost.com/2026/12/03/us-news/from-jensen-huangs-sex-life-to-elvis-the-5-wildest-moments-from-embattled-nvidia-ceos-senate-grilling/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Sen Tim Scott accuses Nvidia's Jensen Huang of not telling the ‘whole story’ after fiery hearing",
+       "url": "https://www.foxnews.com/media/sen-tim-scott-accuses-nvidia-jensen-huang-not-telling-whole-story-fiery-hearing",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump fires off lengthy post amid heated Huang hearing",
+       "url": "https://thehill.com/homenews/administration/6257172-trump-defends-nvidia-ceo-huang-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren declines to shake hands with Huang after hearing",
+       "url": "https://thehill.com/homenews/senate/6257871-warren-nvidia-huang-handshake/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
+       "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings",
+       "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-wants-to-shape-nvidia-narrative-with-huang-hearings-0eea136f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "What prediction markets can teach us about Jensen Huang’s future as Nvidia CEO",
+       "url": "https://nypost.com/2026/12/03/business/what-prediction-markets-can-teach-us-about-jensen-huangs-future-as-nvidia-ceo/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The Woman at the Center of the Nvidia Spy Saga",
+       "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "GOP senator reveals tech giant’s behind-the-scenes lobbying effort before Huang hearing: ‘I did not cooperate’",
+       "url": "https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "O'Reilly says Trump shouldn't have played a role in Huang reinstatement",
+       "url": "https://thehill.com/homenews/administration/6256959-bill-oreilly-trump-nvidia/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Nvidia CEO Jensen Huang faces tough questioning at first public Senate hearing",
+     "lede": "Nvidia CEO Jensen Huang got his first public grilling from lawmakers on Thursday, as senators from both parties pressed him over an affair with a woman linked to Chinese intelligence.",
+     "why_it_matters": "The case puts a spotlight on how U.S. chip export rules and China tensions intersect with the conduct of major tech leaders. Lawmakers from both parties are treating the matter as a national security question, not only a personal one.",
+     "what_next": null,
+     "framing": "The New York Times and The Hill focused on the combative tone of the hearing, while Fox News and the Washington Examiner emphasized the live coverage and the export-control angle.",
+     "image_subject": "Jensen Huang",
+     "body": [
+      "The scrutiny follows allegations that Huang's **affair with a Chinese executive** created national security risks for the chipmaker and the broader tech industry. Nvidia's leader had already spent hours behind closed doors with House lawmakers on Wednesday, and by most accounts that session left members with more questions than answers. The Hill reported that bipartisan leaders from the House Foreign Affairs Committee and the House Select Committee on China came out of roughly 12 hours of testimony unconvinced.",
+      "Thursday's hearing before the Senate Banking Committee was the next step. Sens. Tim Scott (R-S.C.), the panel's top Republican, and Elizabeth Warren (D-Mass.), its top Democrat, both delivered sharp opening statements. According to The Hill, Huang was expected to deny the allegations in his opening statement. The New York Times said about two dozen senators planned to question him.",
+      "Coverage also focused on the company's **business dealings with China** and U.S. export restrictions on chips. Washington Examiner reported the hearing would likely center on chip export controls and Huang's relationship with a woman accused of being a Chinese spy. The Wall Street Journal noted that Commerce Secretary Howard Lutnick said he was ready to testify publicly about Nvidia after the backlash."
+     ],
+     "key_numbers": [
+      "**Three hours**: length of Huang's public Senate testimony, per The Hill and the New York Times",
+      "**Two dozen**: senators who planned to question Huang, per the New York Times",
+      "**12 hours**: length of Huang's closed-door House testimony earlier this week, per The Hill"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Fox News",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
+    },
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "OpenAI, Anthropic, Google and Apple warn world to adopt advanced encryption as AI advances: ‘Do not ignore this’",
+       "url": "https://nypost.com/2026/12/03/tech/openai-anthropic-google-and-apple-warn-world-to-adopt-advanced-encryption-as-ai-advances/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Tech giants press for advanced encryption adoption: 'Do not ignore this'",
+       "url": "https://thehill.com/policy/technology/6256090-tech-firms-advanced-encryption-calls/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Top AI companies back US effort to push post-quantum cryptography as cyberattacks surge",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4821368/artificial-intelligence-post-quantum-cryptography-cyberattacks/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+       "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+       "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Bitcoin hits two-year low over AI encryption fears",
+       "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Tech firms and US warn of urgent encryption threat",
+       "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+       "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Tech companies issue urgent call for advanced security over AI threat",
+       "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Why are tech firms worried about our online security?",
+       "url": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+       "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cyber security and quantum warning - how worried should we be?",
+       "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
+       "url": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "AI, quantum computing and encryption security explained",
+       "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Can AI crack encryption?",
+       "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Cloudflare boss sends dire warning about future of cybersecurity as AI gets more powerful: ‘Do not ignore this’",
+       "url": "https://nypost.com/2026/12/03/business/cloudflare-boss-sends-dire-warning-about-future-of-cybersecurity-as-ai-gets-more-powerful-do-not-ignore-this/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+       "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Encryption",
+     "headline": "Big tech urges fast move to post-quantum encryption as AI advances",
+     "lede": "Some of the biggest names in tech, including OpenAI, Anthropic, Google and Apple, are urging organizations to upgrade their encryption now, warning that AI and quantum computing could eventually threaten today's security.",
+     "why_it_matters": "The warning shows that the companies building advanced AI see encryption upgrades as a near-term task, not a distant one. Organizations that protect online information will likely need to plan for the change.",
+     "what_next": null,
+     "framing": "The New York Post and The Hill framed the statement as a warning to adopt encryption now, while the New York Times and BBC News tied it to a Bitcoin price drop, and CNBC focused on the rise in AI-assisted attacks.",
+     "image_subject": "Post-quantum cryptography",
+     "body": [
+      "A joint statement issued Wednesday by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backs recent federal guidance calling for a move to **post-quantum cryptography** \"as soon as possible.\" The companies say the change is needed because the encryption protecting online information could eventually become vulnerable to attacks.",
+      "The background is a concern that **quantum computing** and AI could eventually break current security methods. The Financial Times reported that the National Security Agency described discoveries by AI companies as showing a \"significant\" risk to cryptographic systems, and that those disclosures suggested the threat could arrive sooner than anticipated. The Washington Examiner also linked the push to rising cyberattacks.",
+      "Coverage differs on the market impact. The New York Times reported that the price of Bitcoin fell on fears about vulnerabilities in the security underpinning cryptocurrencies, and BBC News described it as hitting a two-year low. Cybersecurity teams, according to CNBC, are already facing more AI-assisted attacks, and CNBC described Anthropic's research as adding urgency to the migration."
+     ],
+     "key_numbers": [
+      "**Eight**: major tech firms in the joint statement, per BBC News and The Hill (The Hill lists eight by name)"
+     ],
+     "sources": [
+      "New York Post",
+      "The Hill",
+      "Washington Examiner",
+      "New York Times",
+      "BBC News",
+      "Financial Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/960px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 989,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "author": "HaeB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Anthropic",
+      "file": "Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "article": "https://en.wikipedia.org/wiki/Anthropic"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "CNBC",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+       "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump signs historic bill to cut red tape on energy and infrastructure projects",
+       "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4821095/trump-signs-historic-bill-cut-red-tape-energy-infrastructure-projects/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "BAAJA becomes law",
+       "url": "https://thehill.com/newsletters/energy-environment/6258520-baaja-becomes-law/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Here’s how much permitting reform is expected to lower electricity bills",
+       "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4821216/how-much-permitting-reform-expected-lower-electricity-bills/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "How the permitting reform bill is expected to boost the economy and wages",
+       "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4821973/landmark-permitting-bill-expected-grow-economy-wages/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump signs major permitting reform bill into law",
+       "url": "https://thehill.com/policy/energy-environment/6256492-trump-bipartisan-permitting-reform-bill-baaja/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump signs permitting overhaul bill to fast-track energy production",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/trump-signs-permitting-overhaul-bill-fast-track-energy-production/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "What the Bipartisan Permitting Overhaul Means for the Energy Economy",
+       "url": "https://www.wsj.com/business/energy-oil/what-the-bipartisan-permitting-overhaul-means-for-the-energy-economy-721107b0",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar",
+       "url": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Energy",
+     "headline": "Trump signs permitting overhaul aimed at speeding energy and infrastructure projects",
+     "lede": "President Trump has signed the Bipartisan American Affordability and Jobs Act into law, a permitting overhaul meant to get energy, road and power projects built faster.",
+     "why_it_matters": "Permitting is often the slowest step in building energy and infrastructure, so a faster process could shape how quickly new power and transport projects get built. The bill is also a rare bipartisan win in a divided Congress.",
+     "what_next": "The articles do not say what specific projects will move first or when the changes will take effect.",
+     "framing": "Washington Examiner and Washington Times focus on the promised savings, investment and economic boost, while The New York Times centers on whether the president will still pursue renewable energy restrictions.",
+     "image_subject": "Donald Trump",
+     "body": [
+      "The law, known as BAAJA, is designed to cut through **permitting delays** that energy executives say have stalled or killed hundreds of projects. It covers everything from roads and pipelines to power plants and power lines, and it loosens some protections in environmental law to speed things along. The Wall Street Journal reported that energy executives blamed the old process for holding up these builds.",
+      "The bill passed Congress with a mix of support. The House approved it 249-176, and the Republican-controlled Congress got substantial backing from Democratic lawmakers, according to CNBC. Its supporters include most Republicans, some Democrats, and economic interests ranging from labor unions to manufacturing companies, The Hill reported.",
+      "Backers say the changes will pay off for consumers and the economy. The administration says the overhaul could unlock up to **$1.5 trillion** in investment, speed up energy production and lower electricity costs for American families, the Washington Times reported. Washington Examiner also reported that permitting reform is expected to save families and businesses hundreds of dollars on electricity bills.",
+      "The New York Times raised a separate question: the law was written to speed all kinds of big energy projects, but it is unclear whether Trump will still try to block renewable energy such as wind and solar."
+     ],
+     "key_numbers": [
+      "**249-176**: House vote approving the bill",
+      "**$1.5 trillion**: investment the administration says the overhaul could unlock",
+      "**Hundreds of dollars**: estimated annual savings on electricity bills, per Washington Examiner"
+     ],
+     "sources": [
+      "CNBC",
+      "Washington Examiner",
+      "The Hill",
+      "Washington Times",
+      "Wall Street Journal",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "NPR",
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+       "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "India's parliamentary expansion draws scrutiny over gerrymandering and political gains for Modi",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/india-parliamentary-expansion-draws-scrutiny-gerrymandering-political/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+       "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "India’s parliament is getting bigger. Will that make it more democratic?",
+       "url": "https://www.ft.com/content/f92c9a54-ef34-48c0-a7be-270175eb9f02",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+       "url": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+       "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "India",
+     "headline": "Modi's bills to expand India's Parliament clear lawmakers",
+     "lede": "India's lawmakers have approved Prime Minister Narendra Modi's bills to enlarge Parliament and redraw voting boundaries, a move rivals warn is a power grab.",
+     "why_it_matters": "Changing how voting boundaries are drawn determines how voters across India are represented, so the fairness debate goes to the heart of the democratic system. Whether the expansion strengthens or weakens political competition will shape the country's politics for years.",
+     "what_next": "Voting boundaries are to be redrawn ahead of the 2029 general election.",
+     "framing": "The Financial Times and CNBC centre the story on women's representation and rival warnings of a power grab, the New York Times frames it around Modi's standing after youth protests, and NPR focuses on north–south representation.",
+     "image_subject": "Narendra Modi",
+     "body": [
+      "The package centres on **delimitation**, the process of redrawing electoral boundaries. The BBC reports that the delimitation bill is considered one of India's most significant electoral reforms in decades. The Washington Times describes it as one of the country's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament.",
+      "The changes are tied to the **2029 general election**, which the Washington Times says Modi is expected to contest in pursuit of a record fourth term. NPR reports that the expansion could affect representation between northern and southern states. The New York Times notes that the opposition had gained momentum from widespread youth protests before the bills passed.",
+      "Modi says the bills will ensure **a greater say for women** in decision-making, a claim the Financial Times says he hailed as a victory for women. Critics, according to the Financial Times, fear the changes will entrench BJP rule, while CNBC reports that rivals warn of a power grab. NPR notes that the government has given assurances of fairness."
+     ],
+     "key_numbers": [
+      "**2029**: next general election, which Modi is expected to contest for a fourth term, per the Washington Times"
+     ],
+     "sources": [
+      "NPR",
+      "Washington Times",
+      "New York Times",
+      "Financial Times",
+      "CNBC",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "Financial Times",
+      "Fox News",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Russian Embassy demands 'immediate release' of Channel One journalist detained in Washington",
+       "url": "https://www.foxnews.com/media/russian-embassy-demands-immediate-release-channel-one-journalist-detained-washington",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Russia calls for release of detained journalist; DHS notes previous criminal charges",
+       "url": "https://thehill.com/homenews/state-watch/6257906-russia-journalist-detained-dhs/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Russia demands ‘immediate release’ of journalist detained by DHS",
+       "url": "https://www.washingtonexaminer.com/news/world/4822006/russia-demands-immediate-release-journalist-detained-by-dhs/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Moscow demands journalist's release from custody. DHS says he shouldn't have been admitted to U.S.",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/moscow-demands-journalists-release-ice-custody-dhs-says-shouldnt/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
+       "url": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "ICE detains Russian state journalist",
+       "url": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Russia",
+     "headline": "Russia demands release of Channel One journalist detained by U.S. agents",
+     "lede": "Russia is demanding the immediate release of a Channel One journalist whom the U.S. Department of Homeland Security detained in Washington, D.C.",
+     "why_it_matters": "The case puts a journalist in the middle of a dispute over immigration enforcement and sanctions, two issues that already strain U.S.-Russia relations. How both governments handle it could shape how other state media workers are treated.",
+     "what_next": null,
+     "framing": "Russian-side outlets and the Washington Times focus on Moscow's demand for release, while the Fox News, Washington Examiner, and New York Times pieces lead with DHS's characterization of the journalist as a criminal and the Russian warning of payback.",
+     "image_subject": "Channel One Russia",
+     "body": [
+      "The Russian Embassy said Wednesday that **Mikhail Akinchenko**, a correspondent for Russia's state-owned Channel One, was detained by the Department of Homeland Security in Washington. Moscow has called for his release, and the Russian Foreign Ministry later described the arrest as \"unlawful,\" according to the New York Times.",
+      "The U.S. side has taken a very different view. DHS said Akinchenko was a \"criminal illegal alien\" and that he should never have been admitted to the country, since he works for a sanctioned news outlet, the Washington Times reported. The Hill noted that DHS also pointed to previous criminal charges against him.",
+      "The New York Times also reported that Moscow warned of **payback** over the arrest, though the articles do not detail what form any response might take. Russia's demand and the U.S. explanation are the two positions currently on the record."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times",
+      "New York Times",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "Financial Times",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Kushner accuses journalist, book publisher of defamation in new lawsuit",
+       "url": "https://thehill.com/regulation/court-battles/6256597-jared-kushner-defamation-lawsuit-princes-thieves/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Kushner sues author and publisher of book alleging corruption: ‘Entirely false narrative’",
+       "url": "https://www.washingtonexaminer.com/news/justice/4821635/jared-kushner-lawsuit-matthew-cole-book-corruption-allegations/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Jared Kushner files multi-million dollar defamation suit over book claiming he oversaw secret Saudi slush fund",
+       "url": "https://nypost.com/2026/12/03/us-news/jared-kushner-files-multi-million-dollar-defamation-suit-against-author-of-book-claiming-he-oversaw-secret-saudi-slush-fund/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Jared Kushner sues book publisher over alleged billions in Gulf payments",
+       "url": "https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’",
+       "url": "https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jared Kushner files defamation suit over book's claims he profited from Middle East political deals",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/jared-kushner-files-defamation-suit-books-claims-profited-middle-east/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Jared Kushner",
+     "headline": "Kushner sues author and publisher over book's claims about Gulf deals",
+     "lede": "Jared Kushner, President Trump's son-in-law, has filed a multimillion-dollar defamation lawsuit against a journalist and his publisher over a new book alleging secret financial dealings with Middle Eastern leaders.",
+     "why_it_matters": "The case puts a high-profile family member of a sitting president at the center of a legal fight over reporting on foreign business ties. How the courts treat the claims could shape how such allegations are published and challenged.",
+     "what_next": null,
+     "framing": "The New York Times and Financial Times focus on Kushner's denial and the lawsuit's 'fiction' and 'preposterous' framing, while the Washington Examiner, New York Post, and Washington Times lean on the book's specific allegations and the lawsuit's legal claims.",
+     "image_subject": "Jared Kushner",
+     "body": [
+      "The suit was **filed Thursday in West Palm Beach, Florida**, against journalist Matthew Cole and publisher Simon & Schuster. It targets *Princes and Thieves: The Secret Plot to Remake the Middle East*, which alleges that Kushner engaged in secretive financial and political deals with Middle Eastern leaders during Trump's first term.",
+      "The book's central claims involve the Gulf. According to The New York Times, Cole writes that Kushner was given access to bank accounts holding roughly $2 billion while he was heavily involved in Mideast diplomacy. The Washington Examiner reports the book alleges he secretly received foreign payments tied to a scheme involving the United Arab Emirates, while the New York Post describes claims that he oversaw a secret Saudi slush fund.",
+      "Kushner, who serves as President Trump's special envoy, is calling the book a **work of fiction**. The Financial Times reports he describes the bribery claims as \"preposterous,\" and the Washington Examiner quotes him calling the narrative an \"entirely false narrative.\" The complaint argues the book is defamatory and seeks hundreds of millions of dollars in damages, according to The Hill.",
+      "These claims are contested. The book's allegations are the reporting of its author, and Kushner's lawsuit disputes them in court. The articles do not describe any ruling on the merits."
+     ],
+     "key_numbers": [
+      "**$2 billion**: bank accounts Kushner was reportedly given access to, per the book",
+      "**Hundreds of millions**: damages sought in the lawsuit, per The Hill"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "New York Post",
+      "Financial Times",
+      "New York Times",
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "NYC Council voted to ban the fastest e-bikes on the market and tighten rules for delivery mopeds, after 19 deaths this year in e-bike accidents.",
+    "An off-duty NYPD officer, Kerry Virgilio, has been charged with drunken driving after her car struck a pedestrian in Manhattan.",
+    "Mayor Zohran Mamdani unveiled proposed Department of Buildings rules to help owners of illegal basement apartments move toward legal, safer housing.",
+    "A third youth has been charged with attempted murder in a subway attack on a Chinese immigrant, who remains in critical condition."
+   ],
+   "quiz": [
+    {
+     "q": "What is the most significant measure the New York City Council approved for e-bikes?",
+     "options": [
+      "Banning the fastest e-bikes on the market",
+      "Lowering the speed limit for mopeds citywide",
+      "Requiring e-bike owners to register with the city",
+      "Requiring helmets for all e-bike riders"
+     ],
+     "answer": 0,
+     "why": "The City Council voted to ban the fastest e-bikes on the market, which BBC News reported as the most significant of its six approved bills, after 19 deaths this year in e-bike accidents.",
+     "story": 1
+    },
+    {
+     "q": "What charge does off-duty NYPD officer Kerry Virgilio face after the Manhattan pedestrian crash?",
+     "options": [
+      "Drunken driving",
+      "Hit-and-run",
+      "Vehicular assault",
+      "Reckless endangerment"
+     ],
+     "answer": 0,
+     "why": "Virgilio has been charged with drunken driving, and she pleaded not guilty to all charges and was released pending trial, according to court records cited by the New York Post.",
+     "story": 2
+    },
+    {
+     "q": "Which city agency's proposed regulations would make it easier to bring illegal basement apartments into compliance?",
+     "options": [
+      "Rent Guidelines Board",
+      "Department of Buildings",
+      "Department of Sanitation",
+      "Department of Housing Preservation and Development"
+     ],
+     "answer": 1,
+     "why": "Mayor Zohran Mamdani's plan calls for Department of Buildings regulations that would help homeowners in 15 designated community districts legalize these units without fear of later punishment.",
+     "story": 3
+    },
+    {
+     "q": "What charge has the third youth arrested in the New York subway attack faced?",
+     "options": [
+      "Hate crime",
+      "Robbery",
+      "Assault with a deadly weapon",
+      "Attempted murder"
+     ],
+     "answer": 3,
+     "why": "The third youth was charged with attempted murder, and the Chinese immigrant victim remains in critical condition, according to the New York Times.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "City & State NY",
+      "Gothamist",
+      "New York Times",
+      "amNY"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Regulation of High-Speed E-Bikes Is Expected to Pass in City Council",
+       "url": "https://www.nytimes.com/2026/12/03/nyregion/nyc-e-bikes-safety-streets-regulations.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Council acts on a top NYC gripe: e-bikes",
+       "url": "https://www.cityandstateny.com/policy/2026/12/council-acts-top-nyc-gripe-e-bikes/417557/",
+       "source": "City & State NY",
+       "bias": "Center"
+      },
+      {
+       "title": "New York City to ban fast e-bikes after fatal crashes",
+       "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "NYC Council approves ban on fastest e-bikes as street safety fears mount",
+       "url": "https://gothamist.com/news/nyc-council-poised-to-pass-sweeping-e-bike-safety-measures-including-speed-limits-plates",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "City Council approves stricter e-bike and moped regulations over delivery worker protests",
+       "url": "https://www.amny.com/news/city-council-approves-e-bike-moped-regulations/",
+       "source": "amNY",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "NYC e-bikes",
+     "headline": "New York City moves to ban the fastest e-bikes after deadly crashes",
+     "lede": "The New York City Council has voted to ban the fastest e-bikes on the market and tighten rules on mopeds used for delivery work.",
+     "why_it_matters": "The vote shows how quickly e-bikes have become a central street-safety question in New York City. It also puts the burden of enforcing rules partly on the apps that dispatch delivery workers.",
+     "what_next": "Seventeen more e-bike bills may be taken up next year, according to City & State NY.",
+     "framing": null,
+     "image_subject": "New York City Council",
+     "body": [
+      "The City Council approved six bills aimed at making e-bikes safer, according to City & State NY, out of nearly two dozen introduced to target electric bikes and scooters. The most significant measure bans the fastest e-bikes on the market, which BBC News reported after 19 people have died so far this year in accidents involving electric bicycles.",
+      "The council also voted to require that **app companies verify** that delivery riders on mopeds are using registered vehicles. amNY reported the vote came over the loud protests of delivery workers, who largely depend on e-bikes, e-scooters and mopeds to get around. Gothamist linked the rules to a spike in accidents and fires tied to the growing number of e-bikes on city streets. Seventeen more bills may be taken up next year, City & State NY reported."
+     ],
+     "key_numbers": [
+      "**6**: bills the City Council passed on e-bikes",
+      "**19**: people who have died so far this year in e-bike accidents, per BBC News",
+      "**17**: more bills that may be taken up next year"
+     ],
+     "sources": [
+      "New York Times",
+      "City & State NY",
+      "BBC News",
+      "Gothamist",
+      "amNY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City",
+      "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Off-duty NYPD cop drunkenly crashes into NYC pedestrian, leaving them in medically induced coma",
+       "url": "https://nypost.com/2026/12/03/us-news/nypd-cop-leaving-holiday-party-drunkenly-crashed-into-pededstrian-leaving-him-in-coma-da/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Off-duty NYPD officer charged with drunken driving in crash that left pedestrian in coma",
+       "url": "https://gothamist.com/news/o",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Off-duty NYPD cop who allegedly drove drunk from Manhattan party and critically injured pedestrian stunk of alcohol: court docs",
+       "url": "https://www.amny.com/news/off-duty-cop-drove-drunk-manhattan-struck/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "NYPD Officer Charged With Drunken Driving After Striking Man",
+       "url": "https://www.nytimes.com/2026/12/03/nyregion/nypd-officer-driving-under-influence-charge.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "NYPD",
+     "headline": "Off-duty NYPD officer charged with drunken driving after pedestrian crash",
+     "lede": "An off-duty NYPD officer faces drunken driving charges after prosecutors say her car struck a pedestrian in Manhattan while she was driving back from a department holiday party.",
+     "why_it_matters": "The case puts a serving officer's alleged drunk driving before the courts, following a department event. It is a reminder of the danger drunk driving poses to people on city streets.",
+     "what_next": "The case will move toward trial, as Virgilio has pleaded not guilty and was released pending that trial.",
+     "framing": "The New York Post leads with the pedestrian's medically induced coma, while amNY and Gothamist focus more on the alleged intoxication details and the officer's account of her evening.",
+     "image_subject": "New York City Police Department",
+     "body": [
+      "Court documents identify the officer as **Kerry Virgilio**, 32, of the 7th Precinct. According to the criminal complaint reported by amNY, she smelled of alcohol and had bloodshot eyes after a night out at Tara Mor. Prosecutors say she told officers she had just left a holiday party there, and the New York Times reports she was driving a Ford Bronco when it hit a man.",
+      "The New York Post reports the pedestrian was left in a medically induced coma, while amNY describes the injuries as critical. Virgilio has been charged with drunken driving. She pleaded not guilty to all charges and was released pending trial, according to court records cited by the Post."
+     ],
+     "key_numbers": [
+      "**32**: age of the officer, according to court documents"
+     ],
+     "sources": [
+      "New York Post",
+      "Gothamist",
+      "amNY",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "THE CITY",
+      "Washington Examiner",
+      "amNY"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Basement Apartment Rules For Illegal Units Get a Revamp Under Mamdani",
+       "url": "https://www.thecityreporter.nyc/2026/12/03/basement-apartments-illegal-conversion-rules-mamdani/",
+       "source": "THE CITY",
+       "bias": "Center"
+      },
+      {
+       "title": "Mamdani revives stalled plan to legalize NYC basement apartments",
+       "url": "https://www.amny.com/news/mamdani-revives-basement-apartments-plan/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "DOJ challenges Mamdani’s tax on second homes in NYC as unconstitutional",
+       "url": "https://www.washingtonexaminer.com/news/justice/4821545/doj-challenge-mamdani-tax-second-homes-nyc-unconstitutional/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC housing",
+     "headline": "Mamdani unveils plan to bring NYC basement apartments out of the shadows",
+     "lede": "Thousands of New Yorkers living in illegal basement and cellar apartments could get a path to legal, safer housing under rules Mayor Zohran Mamdani announced Thursday.",
+     "why_it_matters": "Illegal basement apartments are a large part of the city's housing stock, and changes to how they can be legalized could affect both homeowners and the people who rent them. The reporting frames the effort as a way to improve safety in those homes.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Zohran Mamdani",
+     "body": [
+      "The proposed **Department of Buildings** regulations would make it easier for homeowners in 15 designated community districts to bring these units into compliance. Officials want owners to come forward without fear of being punished later on, according to The City.",
+      "The plan is a revival of a program that stalled under former mayor Eric Adams. The City describes the earlier pilot as a fraught proposal, and the Mamdani administration is now revising it. amNY reports the goal is safer, legal housing for tenants who currently live in units that are not permitted."
+     ],
+     "key_numbers": [
+      "**15**: designated community districts where the proposed rules would apply"
+     ],
+     "sources": [
+      "The City",
+      "amNY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/960px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1303,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "author": "Dmitryshein",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Zohran Mamdani",
+      "file": "Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Zohran_Mamdani"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Third Youth Charged with Attempted Murder in Subway Attack",
+       "url": "https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NYC judge reassures teen charged with attempted murder in brutal subway beatdown: ‘They are just charges’",
+       "url": "https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC subway",
+     "headline": "Third youth charged in New York subway attack on Chinese immigrant",
+     "lede": "A third youth has been arrested and charged with attempted murder over a subway attack last week that left a Chinese immigrant in critical condition.",
+     "why_it_matters": "Multiple arrests in a single subway attack show the case has grown beyond one suspect. The victim's critical condition means the case carries serious real-world stakes.",
+     "what_next": null,
+     "framing": "The New York Times focuses on the third arrest and the attempted murder charge, while the New York Post centers on Judge Craig Walker's remarks to the teen.",
+     "image_subject": "New York City Subway",
+     "body": [
+      "The latest arrest came Wednesday, bringing the number of young people connected to the attack to three. The third youth has been charged with **attempted murder**, and the victim remains in critical condition, according to the New York Times.",
+      "The New York Post reports that a 17-year-old charged in the beating appeared before Brooklyn Judge Craig Walker. The judge urged him to take the right path before locking him up, and told him, \"They are just charges.\" The Post describes the attack as a brutal subway beating."
+     ],
+     "key_numbers": [
+      "**3**: youths now charged in connection with the attack",
+      "**17**: age of the teen who appeared before Judge Craig Walker"
+     ],
+     "sources": [
+      "New York Times",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/MTA_NYC_Subway_1_train_leaving_125th_St.jpg/960px-MTA_NYC_Subway_1_train_leaving_125th_St.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:MTA_NYC_Subway_1_train_leaving_125th_St.jpg",
+      "author": "Mtattrain",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City Subway",
+      "file": "MTA_NYC_Subway_1_train_leaving_125th_St.jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City_Subway"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "Trump and Jeffries spoke by phone Thursday, their first known conversation since the midterms, with health care and immigration on the agenda, according to Jeffries' office.",
+    "Democrat Jake Johnson won Minnesota's 1st District after a recount, bringing his party to 260 House seats in the next Congress, per the Associated Press.",
+    "Mississippi's Legislature approved a new map for state Supreme Court districts and sent it to Gov. Tate Reeves, over objections from Democrats.",
+    "Two U.S. Army soldiers died Thursday in a noncombat vehicle accident overseas, and the Army is investigating."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 7,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump and Jeffries Talk Health Care and Immigration in Cordial Call",
+       "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jeffries, Trump phone call focused on ‘healthcare and immigration’ ahead of new Congress taking office",
+       "url": "https://www.foxnews.com/politics/jeffries-trump-phone-call-focused-healthcare-immigration-ahead-new-congress-taking-office",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump, Jeffries talk healthcare and immigration in first known call since election",
+       "url": "https://nypost.com/2026/12/03/us-news/trump-jeffries-talk-healthcare-and-immigration-in-first-known-call-since-election/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump and Jeffries have ‘positive’ first phone call after midterm elections",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4822416/trump-hakeem-jeffries-first-phone-call-since-elections/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump, Jeffries converse about healthcare and immigration cooperation",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/donald-trump-hakeem-jeffries-converse-healthcare-immigration/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Congress",
+     "headline": "Trump and Jeffries Hold First Call Since the Midterms",
+     "lede": "President Trump and incoming House Speaker Hakeem Jeffries spoke by phone Thursday, their first known conversation since the midterm elections, with health care and immigration on the agenda.",
+     "why_it_matters": "The call signals open lines between the White House and incoming House Democratic leadership as a new Congress takes shape. It comes just after Trump's separate conversation with Senate Democrats' incoming leader.",
+     "what_next": "Jeffries is on track to become House speaker when the new Congress takes office in January.",
+     "framing": "The New York Times emphasizes the call's cordial tone, the Washington Examiner stresses the scale of the Democratic win, and Fox News relies on Jeffries' office's account.",
+     "image_subject": "Hakeem Jeffries",
+     "body": [
+      "The call comes as Democrats prepare to take charge of Congress. The New York Times reports that Jeffries is on track to become House speaker in January, after the midterms swept his party into power. The Washington Examiner says the results gave Democrats both chambers, and Jeffries was nominated for speaker by the incoming Democratic majority in late November.",
+      "According to **Jeffries' office**, the two discussed health care and immigration. The New York Post reported that the call came a day after Trump spoke with incoming Senate Majority Leader Chuck Schumer, and described the conversation as \"positive and forward-looking.\" The Washington Times framed the call around cooperation on those issues."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Fox News",
+      "New York Post",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg/960px-Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1333,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
+      "author": "Office of Representative Hakeem Jeffries",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Hakeem Jeffries",
+      "file": "Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Hakeem_Jeffries"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
+       "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Democrat flips Finstad's Minnesota House seat",
+       "url": "https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Democrats hit 260 House seats after Minnesota flip",
+       "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4822763/democrats-260-house-seats-minnesota-flip/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Jake Johnson flips Minn. House district after recount — giving Democrats their biggest majority since 1992",
+       "url": "https://nypost.com/2026/12/03/us-news/jake-johnson-flips-minn-house-district-after-recount-giving-democrats-their-biggest-majority-since-1992/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Democrat flips New York state Senate seat, recount confirms",
+       "url": "https://thehill.com/homenews/campaign/6257877-democrat-unseats-republican-ny-senate/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Midterms",
+     "headline": "Democrats reach 260 House seats after Minnesota recount flip",
+     "lede": "Democrat Jake Johnson won Minnesota's 1st District after a recount, giving his party 260 House seats in the next Congress.",
+     "why_it_matters": "The flip gives Democrats their largest House majority since 1992, a shift that could shape how the next Congress operates. Close margins like these also show how much a few hundred votes can decide.",
+     "what_next": null,
+     "framing": "The New York Post framed the result around the size of the Democratic majority, while the Washington Examiner and The Hill focused on the individual race and the recount's role in the outcome.",
+     "image_subject": "Minnesota's 1st congressional district",
+     "body": [
+      "Johnson, a former high school math teacher, **narrowly unseated** two-term Republican incumbent Rep. Brad Finstad in southern Minnesota. According to the Associated Press, which called the race Thursday evening with 99% of the vote counted, Johnson won by 317 votes after a recount. The Hill reported he took 50.05 percent of the vote, in a campaign that centered on President Trump's economic policies.",
+      "The result adds to the Democrats' midterm wave. The New York Post described it as their biggest House majority since 1992. Separately, The Hill reported that a Democrat, Devin Lander, flipped a New York state Senate seat after a recount confirmed he had led Republican state Sen. Jacob Ashby by 334 votes before the recount, expanding Democrats' supermajority in that chamber."
+     ],
+     "key_numbers": [
+      "**260**: Democratic seats in the next Congress",
+      "**317**: votes by which Johnson won after the recount",
+      "**50.05%**: Johnson's share of the vote, per The Hill",
+      "**334**: votes Lander led Ashby by before the recount"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Katsura_Imperial_Villa_in_Spring.jpg/960px-Katsura_Imperial_Villa_in_Spring.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Katsura_Imperial_Villa_in_Spring.jpg",
+      "author": "John Chang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "House",
+      "file": "Katsura_Imperial_Villa_in_Spring.jpg",
+      "article": "https://en.wikipedia.org/wiki/House"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "New York Times",
+      "The Hill",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Mississippi Republicans Approve Redrawn State Supreme Court Map",
+       "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Mississippi lawmakers approve new state Supreme Court voting districts ahead of 2027 elections",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/mississippi-lawmakers-approve-new-state-supreme-court-voting/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "GOP-friendly state Supreme Court map in Mississippi heads to governor's desk for signature",
+       "url": "https://thehill.com/homenews/state-watch/6258292-mississippi-legislature-approves-new-map/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "On the Ballot: 5 states where the 2028 redistricting battle is heating up",
+       "url": "https://thehill.com/homenews/6255456-on-the-ballot-5-states-where-the-2028-redistricting-battle-is-heating-up/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Mississippi",
+     "headline": "Mississippi Legislature approves new state Supreme Court districts",
+     "lede": "Mississippi's Republican-led Legislature has approved a new map for state Supreme Court voting districts, sending it to the governor after a special session.",
+     "why_it_matters": "The fight over district lines is spreading beyond Congress into state courts, where the balance of power can shape rulings for years. Each side is eyeing states where it could gain ground ahead of the next elections.",
+     "what_next": "The map now goes to Gov. Tate Reeves for his signature, and it is set to be used in the 2027 elections.",
+     "framing": "The Washington Times emphasizes the Democratic objections about Black voters' votes being diluted, while The Hill focuses on the plan's partisan impact and the governor's role, and The New York Times frames it as a sign the redistricting wars are not over.",
+     "image_subject": "Tate Reeves",
+     "body": [
+      "The Legislature passed the plan on Thursday over objections from Democrats, who **argued the new map could dilute the votes of Black residents**, according to the Washington Times. The Hill reports the proposal is designed to draw a more Republican-friendly map and now heads to Gov. Tate Reeves (R) for his signature. Reeves called the special session to push the map through.",
+      "Reeves has described the plan as a way to update the state's districts, which the Hill reports have not been redrawn since 1987. The New York Times notes the map was passed months after the U.S. Supreme Court weakened the Voting Rights Act, a ruling that has fueled redistricting fights across the country. **Redistricting battles are continuing** as both parties look toward the 2027 and 2028 elections."
+     ],
+     "key_numbers": [
+      "**1987**: year the state's Supreme Court districts were last redrawn"
+     ],
+     "sources": [
+      "New York Times",
+      "Washington Times",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Gov._Tate_Reeves_Signs_House_Bill_1486_%28cropped%29_%282%29.jpg/960px-Gov._Tate_Reeves_Signs_House_Bill_1486_%28cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1240,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gov._Tate_Reeves_Signs_House_Bill_1486_(cropped)_(2).jpg",
+      "author": "Tech. Sgt. D'Markus Burrell",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Tate Reeves",
+      "file": "Gov._Tate_Reeves_Signs_House_Bill_1486_(cropped)_(2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Tate_Reeves"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Two US soldiers killed in ‘vehicle accident’ in Jordan",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4822195/two-us-soldiers-killed-vehicle-accident-jordan/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Two US Army soldiers killed in deadly noncombat vehicle rollover while deployed in Jordan",
+       "url": "https://www.foxnews.com/world/two-us-army-soldiers-killed-deadly-noncombat-vehicle-rollover-deployed-jordan",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "2 Army soldiers in Kuwait die in vehicle accident",
+       "url": "https://thehill.com/policy/defense/6258070-kuwait-vehicle-rollover-fatality/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "US Army",
+     "headline": "Two US soldiers killed in noncombat vehicle accident abroad",
+     "lede": "Two U.S. Army soldiers died on Thursday in a noncombat vehicle accident overseas, and the Army is investigating what happened.",
+     "why_it_matters": "Deaths of service members in noncombat incidents overseas draw attention to the everyday risks of military operations abroad, even outside combat. The reported differences in location are worth watching as details are confirmed.",
+     "what_next": "The Army is investigating the crash, and the soldiers’ names are expected to be released after next of kin are notified.",
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "The military described the crash as a “non-tactical vehicle accident.” **U.S. Army Central** announced the deaths, and the Army said the incident is under investigation. The Washington Examiner reported that the soldiers’ identities will be withheld for 24 hours so next of kin can be notified.",
+      "The location is reported differently. The Washington Examiner and Fox News place the crash in Jordan, while The Hill reports it happened in Kuwait. The Hill, citing a U.S. official who spoke to its sister network NewsNation, said the vehicle rolled over with the soldiers inside. Fox News described the incident as a **noncombat vehicle rollover**."
+     ],
+     "key_numbers": [
+      "**2**: U.S. Army soldiers killed in the vehicle accident",
+      "**24 hours**: how long the soldiers’ identities will be withheld to notify next of kin, per the Washington Examiner"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "Fox News",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "Crypto donors Coinbase and Blockchain.com lent Trump Media $450 million through affiliates to help it repay debt tied to a bitcoin bet, according to CNBC.",
+    "MAGA Inc. spent nearly all of its $471 million in cash on midterm losses, leaving $3.5 million as of late last month, per New York Times filings coverage.",
+    "MLB's lockout continues as the players' union and owners remain split over a salary cap that owners want to impose, and Commissioner Rob Manfred says he remains hopeful of a deal.",
+    "Berkshire Hathaway's board is preparing for more investor pressure under CEO Greg Abel than it faced under Warren Buffett, the Wall Street Journal reports.",
+    "China is drafting humanoid robot rules that would limit excessive emotional companionship and require consent before intimate physical contact, per the Financial Times and BBC."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "CNBC",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+       "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Coinbase, Blockchain lend Trump Media $450M to help firm repay nearly $900M in debt",
+       "url": "https://nypost.com/2026/12/03/business/coinbase-blockchain-lend-trump-media-450m-to-help-repay-nearly-900m-in-debt/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
+       "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Crypto politics",
+     "headline": "Crypto donors lend Trump Media $450M to help repay debt",
+     "lede": "Crypto firms Coinbase and Blockchain.com have lent Trump Media $450 million through affiliates to help it repay debt tied to a bitcoin bet.",
+     "why_it_matters": "The story ties crypto companies to both a president-linked business and the midterm campaigns, while the group that backed the president's political efforts has nearly run out of cash.",
+     "what_next": null,
+     "framing": "CNBC centers on the loan itself, the New York Post pairs it with the crypto firms' midterm spending, and the New York Times focuses on MAGA Inc.'s spending and remaining cash.",
+     "image_subject": "Trump Media & Technology Group",
+     "body": [
+      "Coinbase and Blockchain.com, both major crypto political donors, lent the money through affiliates, according to CNBC. The loan is meant to help Trump Media repay **debt tied to its bitcoin bet**, which the New York Post describes as nearly $900 million.",
+      "Both companies also poured millions into the midterm races, the Post reports. Separately, the New York Times reports that the president's group, MAGA Inc., spent nearly all of its cash, $471 million, on midterm losses. As of late last month it had just $3.5 million left, new filings showed, as the president enters the **lame-duck phase** of his second term."
+     ],
+     "key_numbers": [
+      "**$450M**: lent to Trump Media by Coinbase and Blockchain.com through affiliates, per CNBC",
+      "**~$900M**: debt the loans help Trump Media repay, per the New York Post",
+      "**$471M**: spent by MAGA Inc. in the midterms, per the New York Times",
+      "**$3.5M**: cash left at MAGA Inc. as of late last month, per the New York Times"
+     ],
+     "sources": [
+      "CNBC",
+      "New York Post",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
+       "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Five lessons for investors from Buffett",
+       "url": "https://www.ft.com/content/f0d515b3-ece7-46f7-b61b-4cf67ed5cac0",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Buffett's best advice for most individual investors",
+       "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Buffett was king of Wall Street. What’s next?",
+       "url": "https://www.ft.com/content/695c0d9c-55bc-4349-86e4-2df21cafbc1b",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Berkshire Hathaway",
+     "headline": "Berkshire's Board Braces for Investor Pressure Under Greg Abel",
+     "lede": "Berkshire Hathaway's board is bracing for new threats from investors as CEO Greg Abel faces shareholders who are less tolerant of the company's traditional approach.",
+     "why_it_matters": "The debate over Berkshire's future shows how much one investor's approach can shape a company and the wider market. Buffett's low-fee, index-fund advice also gives everyday investors a practical takeaway.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Berkshire Hathaway",
+     "body": [
+      "The Wall Street Journal reports that CEO **Greg Abel** faces investors who are less tolerant of what makes Berkshire different, and more willing to voice those views when the stock underperforms. For decades, Warren Buffett kept activists at bay, and the board is now preparing for pressure it didn't face under his leadership.",
+      "The Financial Times offers five lessons from Buffett, noting that most investors won't match his long-term record but can still learn from him. CNBC points to advice it says is often overlooked: stick with **index funds** and avoid high fees.",
+      "The Financial Times also argues that much of today's finance industry stands on Buffett's shoulders, suggesting his influence reaches well beyond Berkshire."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "Financial Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/OmahaKiewitPlaza.jpg/960px-OmahaKiewitPlaza.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1388,
+      "file_page": "https://commons.wikimedia.org/wiki/File:OmahaKiewitPlaza.jpg",
+      "author": "JonClee86",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Berkshire Hathaway",
+      "file": "OmahaKiewitPlaza.jpg",
+      "article": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Financial Times",
+      "Fox News",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Rob Manfred says MLBPA's 'philosophy' against a salary cap is holding up MLB labor negotiations",
+       "url": "https://www.foxnews.com/outkick-sports/rob-manfred-mlbpa-philosophy-against-salary-cap-holding-mlb-labor-negotiations",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "El-Sayed attacks 'anti-worker' MLB owners, calls for end to antitrust exemption",
+       "url": "https://thehill.com/policy/sports-gaming/6257246-el-sayed-slams-mlb-lockout/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Baseball billionaires want players to do as they say, not as they do",
+       "url": "https://www.ft.com/content/77657cf5-882f-4368-aba7-41a4fb463b1d",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "With Major League Baseball owners pushing a salary cap, does the NFL's cap system actually work better?",
+       "url": "https://www.foxnews.com/outkick-sports/major-league-baseball-owners-pushing-salary-cap-nfl-cap-system-work-better",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "MLB lockout",
+     "headline": "MLB lockout drags on as owners and players split over salary cap",
+     "lede": "Major League Baseball's lockout continues, with the players' union and team owners divided over a salary cap that the owners want to impose.",
+     "why_it_matters": "The dispute over a salary cap goes to how player pay is set in the league, and the debate has drawn attention from politicians and commentators alike.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Rob Manfred",
+     "body": [
+      "The lockout has left the MLB Players Association and team owners split over a **salary cap**, which the owners are pushing to impose. Commissioner Rob Manfred told Fox News he remains hopeful of a deal, while saying the union's \"philosophy\" against a cap is holding up talks.",
+      "Sen.-elect Abdul El-Sayed (D-Mich.) has also weighed in, calling the owners' push \"anti-worker\" in a Wednesday evening post. According to The Hill, he asked whether the problem is that billionaire owners \"aren't rich enough,\" and called for an end to the league's **antitrust exemption**.",
+      "The Financial Times argues the case for limiting pay is weakened by the sheer amount of money pouring into the sport, while Fox News reports an anonymous owner admitted the push is about **franchise values**, not competitive balance."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "The Hill",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Rob_Manfred_7-15-2014.jpg/960px-Rob_Manfred_7-15-2014.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1090,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Rob_Manfred_7-15-2014.jpg",
+      "author": "Arturo Pardavila III from Hoboken, NJ, USA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Rob Manfred",
+      "file": "Rob_Manfred_7-15-2014.jpg",
+      "article": "https://en.wikipedia.org/wiki/Rob_Manfred"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "China plans rules to stop people falling for robots",
+       "url": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "China seeks to regulate relationships between humans and robots",
+       "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "China targets humanoid-robot romance with proposed 'one-click' emotional shutoff standard",
+       "url": "https://www.foxnews.com/world/china-targets-humanoid-robot-romance-proposed-one-click-emotional-shutoff-standard",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Robots",
+     "headline": "China proposes rules to curb emotional bonds with humanoid robots",
+     "lede": "China is drafting rules for humanoid robots that would limit emotional attachment and require consent before intimate physical contact.",
+     "why_it_matters": "The proposal shows regulators weighing the emotional side of humanoid robots alongside their physical design. It is a sign that companion-style robots are being treated as a policy question in their own right.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Humanoid robot",
+     "body": [
+      "According to the **Financial Times**, Beijing wants to limit what it calls \"excessive emotional companionship\" between people and robots. The **BBC** reports that the proposed rules are meant to stop people from falling in love with robots. The plan covers humanoid robots specifically, and the rules would require consent before any \"intimate\" physical interaction.",
+      "**Fox News** reports that the proposed humanoid robot standards would mandate a \"one-click\" emotional shutoff, a detail that appears only in that outlet's coverage. Fox says the standards are intended to curb emotional dependence on the machines."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times",
+      "BBC News",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Valkyrie-robot-3.jpg/960px-Valkyrie-robot-3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Valkyrie-robot-3.jpg",
+      "author": "NASA/Bill Stafford, James Blair, Regan Geeseman",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Humanoid robot",
+      "file": "Valkyrie-robot-3.jpg",
+      "article": "https://en.wikipedia.org/wiki/Humanoid_robot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "U.S. employers announced 75,321 job cuts in November, the highest November total since 2022, according to Challenger, Gray & Christmas.",
+    "India's central bank raised interest rates by a sharper-than-expected 50 basis points as retail inflation hit 6.09% in October.",
+    "Options traders are placing multimillion-dollar bets that U.S. stocks will rally into year-end, according to Susquehanna research reported by CNBC.",
+    "Canada's services sector contracted for a sixth straight month in November, while U.S. services activity expanded again."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "U.S. Employer Layoff Plans Surged in November, Challenger Says",
+       "url": "https://www.wsj.com/economy/jobs/u-s-employer-layoff-plans-surged-in-november-challenger-says-700959f9",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "November layoffs highest in years: Report",
+       "url": "https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "The big November jobs report will be released Friday. Here's what to expect",
+       "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Layoffs",
+     "headline": "U.S. Employer Layoff Plans Surge to 75,321 in November",
+     "lede": "U.S. employers announced 75,321 job cuts in November, the highest November total since 2022, according to a new outplacement report.",
+     "why_it_matters": "Layoff announcements offer an early look at how employers are responding to costs and automation. The jobs report due Friday will add a broader picture of hiring.",
+     "what_next": "The government's November jobs report is due to be released on Friday.",
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "The Wall Street Journal reports that U.S.-based employers announced 75,321 job cuts in November, based on figures from **Challenger, Gray & Christmas**, a global outplacement and executive coaching firm. The Hill reports that job cuts rose 71 percent from October to November and were 6 percent higher than in November 2025.",
+      "The Hill frames the spike against companies grappling with **high costs** and a shift toward automation. Those are the pressures it ties to the rise in cuts.",
+      "Looking ahead, CNBC previews the government's November jobs report, due Friday. It expects nonfarm payrolls to have grown by about 86,000 after October's gain of 165,000."
+     ],
+     "key_numbers": [
+      "**75,321**: job cuts announced by U.S.-based employers in November",
+      "**71%**: increase in job cuts from October to November, per The Hill",
+      "**86,000**: expected nonfarm payroll growth in November, per CNBC's preview"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "The Hill",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
+       "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "India’s Central Bank Surprises With Outsized Rate Hike",
+       "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Interest rates",
+     "headline": "India's central bank makes a bigger-than-expected rate hike",
+     "lede": "India's central bank raised interest rates by a sharper-than-expected 50 basis points as inflation remains a concern.",
+     "why_it_matters": "The move shows how seriously India's central bank is treating inflation, which remains high enough that economists expect it to stay elevated for some time.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Reserve Bank of India",
+     "body": [
+      "India's central bank raised interest rates by **50 basis points**, a move CNBC described as sharper than expected. The Wall Street Journal called it a larger-than-usual hike and said it signaled the bank's determination to keep inflation in check.",
+      "The decision comes as **retail inflation** in India hit 6.09% in October. CNBC reports that several economists expect inflation to remain at about this level until mid-2027.",
+      "Taken together, the two reports show the central bank leaning firmly against rising prices, with the move framed as a deliberate step rather than a routine adjustment."
+     ],
+     "key_numbers": [
+      "**50 basis points**: size of the rate hike",
+      "**6.09%**: India's retail inflation rate in October",
+      "**Mid-2027**: when several economists expect inflation to stay elevated"
+     ],
+     "sources": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+       "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Stocks",
+     "headline": "Traders Pile Into Bets on a Year-End Market Melt-Up",
+     "lede": "Options traders are placing multimillion-dollar bets that U.S. stocks will rally into year-end, according to research from Susquehanna.",
+     "why_it_matters": "Heavy options bets on a rally can signal how traders expect the stock market to move into the end of the year. If hedge funds do buy in to catch up, that buying could itself lift prices.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Susquehanna International Group",
+     "body": [
+      "**Options traders** are piling into bullish bets on U.S. equities, positioning for a year-end rally. CNBC reported the trend, citing Susquehanna, and described the wagers as multimillion-dollar bets on a year-end stock market melt-up.",
+      "The thinking, as Susquehanna sees it, is that **underinvested hedge funds** may scramble to catch up with the market, which could push prices higher. Because this comes from one firm's analysis, it is best read as a view on where the market could go rather than a forecast of what will happen."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Susquehanna_International_Group_Main_Office.jpg/960px-Susquehanna_International_Group_Main_Office.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Susquehanna_International_Group_Main_Office.jpg",
+      "author": "OtoPhuploader",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Susquehanna International Group",
+      "file": "Susquehanna_International_Group_Main_Office.jpg",
+      "article": "https://en.wikipedia.org/wiki/Susquehanna_International_Group"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Canada Services PMI Weakens in November, Sixth Month Running in Contraction",
+       "url": "https://www.wsj.com/economy/central-banking/canada-services-pmi-weakens-to-47-7-in-november-a-sixth-month-running-in-contraction-79e1790f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "U.S. Services-Sector Activity Expands Again in November",
+       "url": "https://www.wsj.com/economy/central-banking/u-s-services-sector-activity-expands-again-in-november-3bbdef02",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Services sector",
+     "headline": "Canada's services sector shrinks again while U.S. activity expands",
+     "lede": "Services activity moved in opposite directions across the border in November, with Canada's sector contracting for a sixth straight month and U.S. activity growing again.",
+     "why_it_matters": "The two readings point in opposite directions for services activity in neighboring economies. They show how unevenly the sector is performing across North America.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "Canada's services sector kept struggling in November. The **S&P Global Canada services purchasing managers index** weakened to 47.7 last month from 48.1 in October, marking the steepest rate of decline since August. The Wall Street Journal reported that it was the sixth month running in contraction.",
+      "The United States told a different story. The **Institute for Supply Management's services index** came in at 55.8 in November, up from 54.5 in October, and the Wall Street Journal reported that U.S. services activity expanded again. The two readings were published side by side, highlighting how differently the sector performed in each country."
+     ],
+     "key_numbers": [
+      "**47.7**: Canada services PMI in November, down from 48.1 in October",
+      "**55.8**: U.S. services PMI in November, up from 54.5 in October"
+     ],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Syria's navy chief and three other military personnel died during a training exercise at a Saudi military base, with Syrian officials and the Houthis giving differing accounts of how it happened.",
+    "Russia's Kremlin accused the UK and France of plotting nuclear war with Russia after a purported transcript of a call between their leaders surfaced, which London and Paris both call fake.",
+    "Norway's ruling Labour Party declined to renew Nobel Peace Prize committee chair Jørgen Watne Frydnes's term, just before this year's winner is announced.",
+    "Exiled Venezuelan opposition figure Edmundo González is set to return home Thursday after more than two years abroad."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "New York Times",
+      "Wall Street Journal",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+       "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Syrian Navy Head Dies in Incident at Saudi Military Base",
+       "url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Syrian navy chief and military officers killed in Saudi Arabia",
+       "url": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/syrian-military-personnel-killed-houthi-attack-saudi-arabia-officials/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Syria",
+     "headline": "Syrian navy chief killed during Saudi military exercise, officials say",
+     "lede": "Syria's navy chief and at least three other military personnel died in an incident in Saudi Arabia, with Syrian officials and the Houthis giving differing accounts of how it happened.",
+     "why_it_matters": "The deaths tie Syria more directly to the long-running conflict between Saudi Arabia and the Houthis in Yemen. They also raise questions about how deeply Damascus may become involved in that war.",
+     "what_next": "Syria is reported to be considering whether to send troops to help Saudi Arabia in its war with the Houthis.",
+     "framing": "The Washington Times and BBC News led with the Houthi strike claim and casualty figures, while the Wall Street Journal and New York Times focused on the lack of details and Syria's possible troop deployment.",
+     "image_subject": "Houthis",
+     "body": [
+      "The head of Syria's navy and three others died during a training exercise at a Saudi military base, according to reports from several outlets. Saudi and Syrian state media said a number of Syrian naval officers were killed and wounded but did not provide details. Syrian officials told Reuters, as reported by BBC News, that the officers were killed in a strike by Yemen's **Houthis**, and the Houthis said they attacked two Saudi bases.",
+      "The incident comes weeks after Damascus began **military co-operation with Riyadh**, as Saudi Arabia fights the Houthis in Yemen. Syria is reported to be considering whether to send troops to help Saudi Arabia in that war, according to the New York Times. The Financial Times reported the deaths as part of that newly begun cooperation."
+     ],
+     "key_numbers": [
+      "**4**: Syrian military personnel killed, according to at least one official account reported by the Washington Times"
+     ],
+     "sources": [
+      "New York Times",
+      "Wall Street Journal",
+      "BBC News",
+      "Financial Times",
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+       "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
+       "url": "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+       "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen",
+       "url": "https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Russia",
+     "headline": "Russia accuses UK and France of nuclear plot over disputed call",
+     "lede": "Moscow is threatening the West after a purported transcript of a phone call between the British and French leaders surfaced, a transcript London and Paris both say is fake.",
+     "why_it_matters": "The episode shows how a disputed document can quickly escalate into threats between nuclear-armed powers. Whether the transcript is genuine is the central question, and the outlets agree that London and Paris reject it.",
+     "what_next": null,
+     "framing": "The New York Times leans on analysts' view that the transcript is disinformation, while Fox News and the Wall Street Journal focus more on Moscow's threats and the Kremlin's accusations.",
+     "image_subject": "Andy Burnham",
+     "body": [
+      "The row centers on a **purported transcript** of a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron. The Kremlin claimed Thursday that Britain and France were plotting a nuclear war with Russia, according to Fox News, and it reacted angrily to the document, per BBC News.",
+      "Officials in both countries dismissed the transcript as a fake, and the Wall Street Journal reports that French and British officials say the call never happened. The New York Times describes the document as a widely derided \"transcript\" and says analysts see the hallmarks of a **state-sponsored disinformation campaign**."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Fox News",
+      "BBC News",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg/960px-Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1278,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_portrait_(cropped).jpg",
+      "author": "Prime Minister's Office",
+      "license": "OGL 3",
+      "license_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+      "subject": "Andy Burnham",
+      "file": "Prime_Minister_Andy_Burnham_portrait_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Andy_Burnham"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "CNBC",
+      "New York Post",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Head of Nobel Peace Prize committee won't get second term in rare move with global implications",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/jorgen-watne-frydnes-head-nobel-peace-prize-committee-wont-get-second/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump celebrates Nobel Peace Prize chair’s ouster, claims proof award ‘highly political and politically controlled’",
+       "url": "https://nypost.com/2026/12/03/us-news/president-trump-celebrates-ouster-of-nobel-prize-chair-claims-committee-wanted-to-award-him/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+       "url": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Nobel Prize",
+     "headline": "Norway ousts Nobel Peace Prize committee chair in rare move",
+     "lede": "Norway's ruling party has declined to renew the Nobel Peace Prize committee chair's term, effectively pushing him out just before this year's winner is announced.",
+     "why_it_matters": "The move shows how closely the Nobel Peace Prize's leadership can become tied to national politics, and how quickly that turns into a global story. It also puts the committee's process under outside scrutiny.",
+     "what_next": "The Nobel Peace Prize is set to be awarded to this year's winner about a week after the chair's ouster.",
+     "framing": "The Washington Times and CNBC focus on the rarity and institutional weight of the move, while the New York Post centers on Trump's reaction to it.",
+     "image_subject": "Jørgen Watne Frydnes",
+     "body": [
+      "Norway's ruling **Labour Party** declined to nominate Jørgen Watne Frydnes for a second term as chair of the Nobel Peace Prize committee, effectively ousting him. The Washington Times called it a rare move, while CNBC described it as an unprecedented snub by the Norwegian government. The decision has pulled domestic politics and procedure into an international spotlight.",
+      "The timing has drawn attention because it comes the week before the prize is set to be awarded to this year's winner. The New York Post reports that **Trump** celebrated the ouster and claimed the award is \"highly political and politically controlled.\""
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Washington Times",
+      "New York Post",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jorgen_frydnes.jpg/960px-Jorgen_frydnes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1428,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jorgen_frydnes.jpg",
+      "author": "PaulPatrickBorhaug",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jørgen Watne Frydnes",
+      "file": "Jorgen_frydnes.jpg",
+      "article": "https://en.wikipedia.org/wiki/Jørgen_Watne_Frydnes"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home",
+       "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Venezuelan opposition's Edmundo Gonzalez to return from exile after 2 years",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/edmundo-gonzalez-venezuelan-opposition-return-exile-2-years/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+       "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Venezuela",
+     "headline": "Exiled opposition figure Edmundo González set to return to Venezuela",
+     "lede": "Exiled Venezuelan opposition figure Edmundo González is set to return home on Thursday after more than two years abroad.",
+     "why_it_matters": "The return highlights an unresolved dispute over Venezuela's 2024 presidential election, where the opposition and the government reached different conclusions. It also follows the return of Machado, the country's most popular opposition leader.",
+     "what_next": "González is scheduled to return from exile on Thursday.",
+     "framing": "The New York Times and BBC News focus on his return alongside Machado and the disputed election, while the Washington Times emphasizes his recognition as the election's winner.",
+     "image_subject": "Edmundo González Urrutia",
+     "body": [
+      "**Edmundo González**, a retired ambassador, is set to return from exile on Thursday. He left Venezuela to avoid arrest during a government repression campaign. His return follows that of his ally, **María Corina Machado**, whom the New York Times describes as the country's most popular opposition leader.",
+      "González is widely recognized as the winner of Venezuela's last presidential election, according to the Washington Times. BBC News reports that many see him as the rightful winner of the disputed 2024 vote, which **Nicolás Maduro** claimed."
+     ],
+     "key_numbers": [
+      "**2+ years**: time González spent in exile before his planned return"
+     ],
+     "sources": [
+      "New York Times",
+      "Washington Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Edmundo_Gonz%C3%A1lez_Urrutia.jpg/960px-Edmundo_Gonz%C3%A1lez_Urrutia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1303,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Edmundo_Gonz%C3%A1lez_Urrutia.jpg",
+      "author": "Ministerio de Relaciones Exteriores",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Edmundo González",
+      "file": "Edmundo_González_Urrutia.jpg",
+      "article": "https://en.wikipedia.org/wiki/Edmundo_González"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "Taylor Swift explained to the BBC why she hasn't released photos of her wedding dress, and told Julia Roberts she would do whatever it takes to protect her music from AI, according to The Hill.",
+    "OpenAI ended November with $50 billion in annualized revenue, short of its internal targets, the Wall Street Journal reports.",
+    "The New York Times reports, based on a tax filing, that the OpenAI Foundation's assets are valued at $167 billion, making it the largest U.S. charity.",
+    "CNBC reports that cybersecurity stocks had a big day on new fears about artificial intelligence, focusing on CrowdStrike and Palo Alto Networks.",
+    "According to the Financial Times, some US biotech firms and investors are backing Trump-era curbs on investment in China, setting them apart from Big Pharma."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
+       "url": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Taylor Swift demands AI constraints over fake wedding photos and music",
+       "url": "https://thehill.com/blogs/in-the-know/6254882-taylor-swift-ai-constraints-wedding-photos-music/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Taylor Swift",
+     "headline": "Taylor Swift addresses wedding photos and calls for AI protections",
+     "lede": "Taylor Swift has explained why she hasn't released photos of her wedding dress, and she has also spoken about protecting her music from AI.",
+     "why_it_matters": "Swift's remarks put a high-profile voice behind efforts to keep artists' music from being used by AI. The issue touches anyone who makes, shares or listens to music.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Taylor Swift",
+     "body": [
+      "In a **BBC News** report, Swift addressed why she has not released photos of her wedding dress. She said she has never heard anyone angrily demand that Travis show his tux from the wedding, adding, \"Let's see! Let's see it!\" Her comments treated the request with humour, though the topic clearly matters to her.",
+      "According to **The Hill**, Swift told Julia Roberts she would do whatever it took to \"protect\" her music from being used by AI. The Hill's headline describes her as demanding AI constraints over fake wedding photos as well as her music, linking the two concerns in one story."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/960px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1365,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+      "author": "iHeartRadioCA",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "subject": "Taylor Swift",
+      "file": "Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+      "article": "https://en.wikipedia.org/wiki/Taylor_Swift"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+       "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+       "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "OpenAI",
+     "headline": "OpenAI's Revenue Lags Targets as Its Nonprofit Becomes Largest U.S. Charity",
+     "lede": "OpenAI ended November short of its internal revenue targets, while a tax filing shows its nonprofit parent now holds the largest charity assets in the U.S.",
+     "why_it_matters": "Together, the two reports offer a look at both the revenue pace and the financial scale of one of the most closely watched AI companies.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "OpenAI",
+     "body": [
+      "The **Wall Street Journal** reports that OpenAI ended November with $50 billion in annualized revenue, a measure of yearly run-rate. That figure was roughly where it stood two months earlier, and it trails the company's internal targets as it pushed to grow revenue at year-end.",
+      "The **New York Times** reports, based on a tax filing, that the OpenAI Foundation's assets are now valued at $167 billion, making it the largest U.S. charity. The filing gives the most recent value of those assets, including the foundation's stake in the artificial intelligence lab."
+     ],
+     "key_numbers": [
+      "**$50 billion**: annualized revenue at the end of November",
+      "**$167 billion**: most recent value of the OpenAI Foundation's assets, per a tax filing"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "OpenAI",
+      "file": "1515_Third_Street.jpg",
+      "article": "https://en.wikipedia.org/wiki/OpenAI"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+       "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Cybersecurity",
+     "headline": "Cybersecurity stocks soar on fresh AI fears",
+     "lede": "Cybersecurity stocks surged on new fears about artificial intelligence, and CNBC is zeroing in on CrowdStrike and Palo Alto Networks.",
+     "why_it_matters": "The day's moves show how quickly cybersecurity shares can respond to shifts in AI sentiment. CNBC's analysis is aimed at explaining what those moves mean for the two companies it highlights.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "CrowdStrike",
+     "body": [
+      "Shares of cybersecurity companies had a **big day**, which CNBC attributes to new fears about artificial intelligence. The network's piece focuses on two of the sector's best-known names, CrowdStrike and Palo Alto Networks, and looks at how to read the moves in their stock prices.",
+      "CNBC describes the day as a big, thesis-reaffirming one for cybersecurity stocks. The teaser doesn't spell out that thesis or the size of the share moves, so those details aren't available from this summary alone."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/150_Mathilda_Place.jpg/960px-150_Mathilda_Place.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 659,
+      "file_page": "https://commons.wikimedia.org/wiki/File:150_Mathilda_Place.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "CrowdStrike",
+      "file": "150_Mathilda_Place.jpg",
+      "article": "https://en.wikipedia.org/wiki/CrowdStrike"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "US biotechs break with Big Pharma to back Trump curbs on China investment",
+       "url": "https://www.ft.com/content/4773cec0-58ed-45bf-b656-30a035578ff1",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Biotech and China",
+     "headline": "US biotechs break with Big Pharma to back Trump's China investment curbs",
+     "lede": "A group of US drug developers and investors is backing Trump-era curbs on investment in China, putting them at odds with Big Pharma.",
+     "why_it_matters": "The story shows a rift within the US pharmaceutical sector over how money should flow to Chinese drug companies. It is a reminder that trade and investment policy can divide industries that might otherwise seem aligned.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Donald Trump",
+     "body": [
+      "According to the **Financial Times**, a group of US drug developers and investors is supporting curbs on investment in China, the kind associated with the Trump administration. The stance sets these biotech companies apart from **Big Pharma**, the large established drugmakers.",
+      "The group's stated aim is to stem the flow of capital to Chinese rivals. The Financial Times reports that the biotech firms and their backers are pushing for these limits, while the bigger drugmakers have taken a different path. The split highlights how the industry is divided over the issue."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "November set a record for Earth's average temperature, reaching a level many climate models didn't expect for years, according to NPR.",
+    "The Financial Times reports November recorded a record 2C of warming, which scientists say rings alarm bells over the stability of Earth's systems.",
+    "A former NASA contractor is accused of trying to sell a moon rover wheel on Facebook, per the BBC and the New York Times.",
+    "The Wallis Annenberg Wildlife Crossing near Los Angeles held its grand opening, designed to give animals a safer route over a busy road."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+       "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
+       "url": "https://nypost.com/2026/12/03/science/crazy-november-heat-fueled-by-el-nino-hit-levels-not-expected-until-the-2030s/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "How 2026 became one of the most extraordinary weather years on record",
+       "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Just How Hot Could It Get?",
+       "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Climate",
+     "headline": "Record November heat arrives years ahead of climate model projections",
+     "lede": "Earth's average temperature for November hit a level many climate models didn't expect for years, leaving scientists calling the readings \"crazy.\"",
+     "why_it_matters": "The readings suggest Earth's temperature has reached a level many climate models didn't anticipate for years. The BBC's year-in-review adds context on the wider run of extreme weather in 2026.",
+     "what_next": "The New York Times article previews what to expect from global temperatures over the next year or so.",
+     "framing": "NPR and the New York Post cover the same November readings with similar quotes, the BBC zooms out to 2026's broader weather, and the New York Times focuses on what comes next.",
+     "image_subject": "Global warming",
+     "body": [
+      "The **record** came from Earth's average temperature for November, which NPR says reached a level many climate models didn't expect for seven or eight more years. The New York Times reports that average global temperatures have broken an ominous record over the last two weeks, and the New York Post says the readings were far above normal.",
+      "Zoom out and 2026 has been a remarkable year for weather. In an explainer, the BBC's Simon King describes severe storms, drought, wildfires and extreme summer heatwaves as part of what makes it one of the **extraordinary weather year** on record.",
+      "**Scientists** are central to the coverage. NPR and the New York Post both quote them calling the readings \"horrifying,\" \"insane\" and \"crazy.\""
+     ],
+     "key_numbers": [
+      "**Seven or eight years**: how far ahead of many climate model expectations the November reading arrived, per NPR",
+      "**2030s**: the period when many climate models expected this level of warmth to be reached",
+      "**Two weeks**: the span over which average global temperatures broke an ominous record, per the New York Times"
+     ],
+     "sources": [
+      "NPR",
+      "New York Post",
+      "BBC News",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Meteosat-12-fci-march-equinox-2025-noon.jpg/960px-Meteosat-12-fci-march-equinox-2025-noon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 960,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg",
+      "author": "EUMETSAT",
+      "license": "Attribution",
+      "license_url": null,
+      "subject": "Earth",
+      "file": "Meteosat-12-fci-march-equinox-2025-noon.jpg",
+      "article": "https://en.wikipedia.org/wiki/Earth"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook",
+       "url": "https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+       "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "NASA",
+     "headline": "Ex-NASA contractor allegedly tries to sell moon rover wheel on Facebook",
+     "lede": "A former NASA contractor is accused of trying to sell a moon rover wheel on Facebook, and the part was linked to a lunar mission that could soon launch.",
+     "why_it_matters": "The case shows that even a single rover part can carry real value and a connection to a future lunar mission. It also raises questions about how sensitive space hardware is handled outside official channels.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "NASA",
+     "body": [
+      "The seller was a **former NASA contractor**, according to the BBC and the New York Times. The BBC reports the person tried to sell the wheel online for $2,000. The New York Times estimates the wheel is worth more than $40,000 and says it came from a mission that could soon launch to the lunar surface to look for ice.",
+      "The BBC reports that the former contractor could face ten years in prison. Both outlets tie the wheel to a planned lunar effort, which is why the sale attempt has drawn attention."
+     ],
+     "key_numbers": [
+      "**$2,000**: asking price the BBC reports for the wheel",
+      "**$40,000+**: estimated value of the wheel, per the New York Times",
+      "**10 years**: possible prison term the BBC says the former contractor could face"
+     ],
+     "sources": [
+      "New York Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "California wildlife crossing, considered the largest in the world, officially opens",
+       "url": "https://thehill.com/policy/energy-environment/6256758-california-wildlife-crossing-los-angeles/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Watch: World's largest wildlife crossing opens in California",
+       "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "California",
+     "headline": "World's largest wildlife crossing opens near Los Angeles",
+     "lede": "A massive wildlife crossing near Los Angeles has officially opened, and it is believed to be the largest of its kind in the world.",
+     "why_it_matters": "Wildlife crossings are built to help animals move between habitats without crossing roads. A project of this scale signals how seriously some regions are treating the problem of animals being cut off from one another.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Wallis Annenberg Wildlife Crossing",
+     "body": [
+      "The **Wallis Annenberg Wildlife Crossing** held a ribbon-cutting ceremony to mark its grand opening. The structure is designed to give animals a safe route over a busy road, reducing the danger they face when crossing traffic.",
+      "The project cost **$114 million** and took more than four years to complete, according to BBC News. The Hill also reported on the ceremony, which marked the official start of the crossing's use."
+     ],
+     "key_numbers": [
+      "**$114 million**: cost of the Wallis Annenberg Wildlife Crossing",
+      "**4+ years**: time taken to complete the project"
+     ],
+     "sources": [
+      "The Hill",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/960px-Hollywood_sign_%288485145044%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg",
+      "author": "Gnaphron",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Los Angeles",
+      "file": "Hollywood_sign_(8485145044).jpg",
+      "article": "https://en.wikipedia.org/wiki/Los_Angeles"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Record 2C of warming in November rings alarm on Earth’s stability, say scientists",
+       "url": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Climate",
+     "headline": "November hits record 2C of warming, scientists warn",
+     "lede": "Scientists say November recorded a record 2C of warming, a reading they say rings alarm bells over the stability of Earth's climate.",
+     "why_it_matters": "A record reading for a single month, flagged by scientists as a warning sign for Earth's stability, puts the planet's climate trend back in focus. The Pacific link is one cited explanation for extreme events.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Pacific Ocean",
+     "body": [
+      "The Financial Times reports that November recorded a **record 2C of warming**, a figure that scientists say rings alarm bells over the stability of Earth's systems. The warning comes from the scientists quoted in the paper, who treat the reading as a significant signal rather than a routine one.",
+      "The FT ties the trend to a **Pacific Ocean warming cycle**, which its subheading says fuels extreme events. That link points to one driver behind the heat, with the Pacific cycle presented as a source of the extreme conditions described."
+     ],
+     "key_numbers": [
+      "**2C**: record warming reported for November, according to scientists cited by the Financial Times"
+     ],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "A Washington state judge has temporarily blocked Initiative 638, the voter-approved law that would bar transgender girls from high school girls' sports, pending a constitutional challenge.",
+    "The Justice Department says public schools cannot keep students' gender identity records from parents, and it has laid groundwork to cut federal funding for schools that do, per The Hill and Washington Examiner.",
+    "US measles cases have passed 6,000 this year with 12 deaths, according to the CDC, and Fox News links the rise to declining vaccination rates.",
+    "Rep. Rich McCormick (R-Ga.), an emergency room doctor, told The Hill that the US should keep developing AI because it could improve healthcare outcomes."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "Fox News",
+      "New York Times",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Judge Blocks Washington State’s Transgender Sports Ban for Now",
+       "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Seattle judge blocks Initiative 638, keeping transgender athletes eligible for Washington girls' sports",
+       "url": "https://www.foxnews.com/outkick-sports/seattle-judge-blocks-initiative-638-keeping-transgender-athletes-eligible-washington-girls-sports",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports",
+       "url": "https://www.washingtontimes.com/news/2026/dec/3/judge-considering-halt-washington-voter-approved-ban-transgender/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Judge blocks Washington state’s girls’ sports law amid lawsuit",
+       "url": "https://www.washingtonexaminer.com/policy/education/4822713/judge-blocks-washington-state-girls-sports-law-amid-lawsuit/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Court Ruling Could Lead to Pause on Military Ban on Trans Members",
+       "url": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Transgender sports",
+     "headline": "Judge Temporarily Blocks Washington's Voter-Approved Girls' Sports Law",
+     "lede": "A Washington state judge has temporarily blocked a voter-approved law that would bar transgender girls from high school girls' sports.",
+     "why_it_matters": "The ruling shows that a measure approved directly by voters can be paused while courts weigh a constitutional challenge to it. It puts the law's future in the hands of the courts rather than the ballot box for now.",
+     "what_next": "The measure stays blocked while the constitutional challenge is adjudicated.",
+     "framing": "The New York Times calls the ruling temporary, Fox News and the Washington Examiner emphasize the judge blocking the law, and the Washington Times focuses on the judge weighing whether to halt it.",
+     "image_subject": "King County, Washington",
+     "body": [
+      "Voters last month approved **Initiative 638**, which bars transgender girls from high school sports in Washington state. The Washington Times reports the measure would require everyone competing in girls' sports to show medical proof of their sex, and it was set to take effect Thursday.",
+      "On Thursday, King County Superior Court Judge Maureen McKee granted a motion from a coalition of transgender rights activists and blocked the law **pending a constitutional challenge**. The Washington Examiner notes McKee was appointed by former Democratic Gov. Jay Inslee, while Fox News frames the ruling as keeping transgender athletes eligible for girls' sports. The New York Times describes the block as temporary, so the measure's future depends on how that challenge plays out."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Fox News",
+      "Washington Times",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Seattle_-_King_County_Courthouse_and_King_County_Administration_Building_01.jpg/960px-Seattle_-_King_County_Courthouse_and_King_County_Administration_Building_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 638,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Seattle_-_King_County_Courthouse_and_King_County_Administration_Building_01.jpg",
+      "author": "Joe Mabel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "King County, Washington",
+      "file": "Seattle_-_King_County_Courthouse_and_King_County_Administration_Building_01.jpg",
+      "article": "https://en.wikipedia.org/wiki/King_County,_Washington"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump DOJ lays groundwork to cut funding for schools that conceal students’ gender transitions from parents",
+       "url": "https://www.washingtonexaminer.com/news/justice/4821571/doj-aim-cut-funding-schools-conceal-student-gender-transitions/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "DOJ warns public schools could lose federal funding for hiding student gender transitions from parents",
+       "url": "https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "School gender identity records must be shared with parents: DOJ",
+       "url": "https://thehill.com/homenews/education/6256522-school-gender-identity-records-students-parents-doj/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Schools",
+     "headline": "DOJ says schools must share students' gender identity records with parents",
+     "lede": "The Justice Department says public schools cannot keep a student's gender transition from parents, and it has laid groundwork to cut federal funding for those that do.",
+     "why_it_matters": "The opinion signals how the administration reads federal student privacy law, and it ties that reading to the federal funding that many public schools rely on. How parents and schools handle these records is a live question across the country.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": null,
+     "body": [
+      "The Justice Department released a 20-page opinion on Wednesday, written by Assistant Attorney General T. Elliot Gaiser of the Office of Legal Counsel. It concludes that **two federal education privacy laws**, FERPA and the PPRA, cannot be used to keep parents from learning about their child's gender identity records, according to The Hill.",
+      "The opinion comes from the Trump administration and is part of a broader push on the issue. Washington Examiner reports the administration is laying the legal groundwork to strip federal funding from schools that conceal students' gender transitions from parents. Fox News adds that the DOJ cites constitutional concerns as well. The reporting describes the opinion's conclusions, which the outlets present as the administration's position."
+     ],
+     "key_numbers": [
+      "**20-page**: length of the Justice Department opinion"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "Fox News",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "US measles surge tops 6,000 cases and 12 deaths as ‘cracks’ in immunity fuel outbreaks",
+       "url": "https://www.foxnews.com/health/us-measles-surge-tops-6000-cases-12-deaths-cracks-immunity-fuel-outbreaks",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Disease Experts Propose National Criteria for What Counts as a Measles Death",
+       "url": "https://www.nytimes.com/2026/12/03/health/definition-measles-death.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Measles",
+     "headline": "US measles cases pass 6,000 as deaths and vaccination gaps draw scrutiny",
+     "lede": "Measles cases in the US have climbed past 6,000 this year, with 12 deaths, according to the Centers for Disease Control and Prevention.",
+     "why_it_matters": "Rising case counts alongside falling vaccination rates raise concerns about gaps in community immunity. A consistent national definition of measles deaths would make the official figures easier to compare across states.",
+     "what_next": null,
+     "framing": "Fox News focuses on the CDC case count and the erosion of immunity, while the New York Times centers on the political clash over how Pennsylvania's deaths were classified.",
+     "image_subject": "Robert F. Kennedy Jr.",
+     "body": [
+      "The CDC reports that measles cases have soared past 6,000 this year, with 12 deaths. **Fox News** ties the rise to declining vaccination rates, describing \"cracks\" in immunity that it says are fueling outbreaks.\n\nSeparately, **disease experts** have proposed a national standard for deciding what counts as a measles death. The push follows a public dispute between **Health Secretary Robert F. Kennedy Jr.** and Pennsylvania over deaths the state had attributed to the disease, as reported by the **New York Times**.",
+      "Those two threads meet at the question of how outbreaks are counted and explained. The articles provided do not include further details on the specific criteria proposed or the outcome of the dispute."
+     ],
+     "key_numbers": [
+      "**6,000+**: measles cases reported this year",
+      "**12**: measles deaths reported this year"
+     ],
+     "sources": [
+      "Fox News",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Robert_F._Kennedy_Jr.%2C_official_portrait_%282025%29_%28cropped_3-4%29_%28b%29.jpg/960px-Robert_F._Kennedy_Jr.%2C_official_portrait_%282025%29_%28cropped_3-4%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1182,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Jr.,_official_portrait_(2025)_(cropped_3-4)_(b).jpg",
+      "author": "U.S. Department of Health and Human Services",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Robert F. Kennedy Jr.",
+      "file": "Robert_F._Kennedy_Jr.,_official_portrait_(2025)_(cropped_3-4)_(b).jpg",
+      "article": "https://en.wikipedia.org/wiki/Robert_F._Kennedy_Jr."
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Financial Times",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Could AI fix the public finances?",
+       "url": "https://www.ft.com/content/46c43950-83a6-4866-8383-21bb2536f77d",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Rep. McCormick touts AI use in healthcare but warns government to ‘get out of the way’",
+       "url": "https://thehill.com/policy/healthcare/6257358-rep-rich-mccormick-ai-healthcare/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI",
+     "headline": "Rep. McCormick backs AI in healthcare, tells government to step back",
+     "lede": "A Georgia Republican and emergency room doctor says the U.S. should keep developing AI because it could improve healthcare outcomes.",
+     "why_it_matters": "The exchange shows a live policy debate over whether government should slow down or step back on AI, with healthcare and public budgets both in play. The stakes span patient care and the government's fiscal outlook.",
+     "what_next": null,
+     "framing": null,
+     "image_subject": "Rich McCormick",
+     "body": [
+      "Rep. Rich McCormick (R-Ga.), an **emergency room doctor** and member of the GOP Doctors Caucus, stressed the importance of continuing AI development in the U.S. He called the idea that government would pause advancement \"the worst possible idea you could have,\" according to The Hill.",
+      "McCormick spoke Thursday morning at a policy event covered by The Hill, where he urged government to \"get out of the way.\" Separately, the Financial Times asks whether **AI could fix the public finances**, arguing it would take \"spectacular growth or spectacular restraint.\""
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Rep._Rich_McCormick_official_photo%2C_118th_Congress_%281%29.jpg/960px-Rep._Rich_McCormick_official_photo%2C_118th_Congress_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Rep._Rich_McCormick_official_photo,_118th_Congress_(1).jpg",
+      "author": "United States Congress",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Rich McCormick",
+      "file": "Rep._Rich_McCormick_official_photo,_118th_Congress_(1).jpg",
+      "article": "https://en.wikipedia.org/wiki/Rich_McCormick"
+     }
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-03",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-03",
+      "close": 7405.98,
+      "change": 4.72,
+      "change_pct": 0.06
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-03",
+      "close": 24773.02,
+      "change": 84.01,
+      "change_pct": 0.34
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-03",
+      "close": 51156.871,
+      "change": -100.449,
+      "change_pct": -0.2
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-03",
+      "close": 5.076,
+      "change": -0.0,
+      "change_pct": -0.0,
+      "kind": "yield",
+      "change_bp": 0
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-03",
+      "close": 5.418,
+      "change": -0.007,
+      "change_pct": -0.13,
+      "kind": "yield",
+      "change_bp": -1
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-03",
+      "close": 5518.27,
+      "change": 169.41,
+      "change_pct": 3.17
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-03",
+      "close": 61609.898,
+      "change": 977.168,
+      "change_pct": 1.61
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-03",
+      "close": 3664.021,
+      "change": -3.734,
+      "change_pct": -0.1
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-03",
+      "close": 22536.619,
+      "change": -126.73,
+      "change_pct": -0.56
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-03",
+      "close": 6221.01,
+      "change": 10.42,
+      "change_pct": 0.17
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-03",
+      "close": 364.87,
+      "change": 0.36,
+      "change_pct": 0.1
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-03",
+      "close": 679.48,
+      "change": 0.31,
+      "change_pct": 0.05
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-03",
+      "close": 81.29,
+      "change": 0.23,
+      "change_pct": 0.28
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-03",
+      "close": 152.7,
+      "change": 0.25,
+      "change_pct": 0.16
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-03",
+      "close": 70.64,
+      "change": 0.0,
+      "change_pct": 0.0
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-03",
+      "close": 3770.9,
+      "change": 91.4,
+      "change_pct": 2.48,
+      "prefix": "$",
+      "unit": "/oz"
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-03",
+      "close": 92.94,
+      "change": -2.39,
+      "change_pct": -2.51,
+      "prefix": "$",
+      "unit": "/bbl"
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-03",
+      "close": 84.36,
+      "change": -2.63,
+      "change_pct": -3.02,
+      "prefix": "$",
+      "unit": "/bbl"
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-03",
+      "close": 3.659,
+      "change": 0.107,
+      "change_pct": 3.01,
+      "prefix": "$",
+      "unit": "/MMBtu"
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-03",
+      "close": 5.618,
+      "change": 0.029,
+      "change_pct": 0.52,
+      "prefix": "$",
+      "unit": "/lb"
+     }
+    ]
+   }
+  ]
+ }
+}
