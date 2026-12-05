@@ -130,7 +130,10 @@ The top 4 New York City stories, with their own quiz. It goes through the same p
 
 ## Reading features
 
-- **How it's playing:** when outlets on both sides covered a story, one sentence on how their emphasis differs. It names the outlets but not their bias ratings, since the colour-coded source list already shows those.
+- **Story write-ups:** two short paragraphs summarizing the event itself, drawn from all the articles together, not a tour of what each outlet said. Outlets are named only where they disagree on a fact.
+- **Offline reading:** a small service worker (`templates/sw.js`, copied to `site/sw.js`) saves every section page of the edition you open, so you can switch sections without a connection. Pages are always fetched fresh when online; the saved copy is only a fallback. It lives in the browser's Cache Storage for the site: the undated pages are overwritten by each new edition, dated pages are dropped after 7 days, and clearing the site's data in the browser removes it all. Photos aren't saved.
+- **Lab A/B:** design experiments get a "Lab A/B" button in the bottom-right corner, shown only on the dev server (`src/dev.py`) or with `render.py --lab`, never on the live site. List an experiment in `LAB` in `src/render.py` and put its B styles (scoped to `.lab-<id>-b`) in `templates/_lab.html`; once it wins, make it the default and remove it.
+- **Weather sky:** today's forecast as a slow background animation behind the tiles: sun glow, drifting clouds (also fog and overcast), rain, snow, or rain with a dim flash for storms. CSS only (`render.sky_kind()` picks the kind; styles in `templates/base.html`), and still for readers with reduced motion.
 - **Coverage bar:** under each headline, how many left / center / right outlets covered the story (ratings from `config/sources.yaml`).
 - **Read tracking:** a story counts as read once you've scrolled to its end. Read stories get a tick in the rundown and "Read ✓" by their label, and section counts in the sidebar and "Keep reading" switch to "N left" (then ✓) once you've started a section. Saved per edition in the browser (`localStorage` key `newscoo:read:<date>`), like the quiz streak.
 

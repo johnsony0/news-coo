@@ -50,3 +50,11 @@
 </nav>
 {%- endmacro %}
 
+{% macro sky(kind) -%}
+{# Weather sky background (styles in base.html); positions/timings are fixed
+   pseudo-random values so every build looks the same. #}
+<div class="sky k-{{ kind }}" aria-hidden="true">
+  <span class="sun"></span><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span><span class="flash"></span>
+  {%- for n in range(36) %}<i style="--x: {{ (n * 53 + 7) % 100 }}vw; --d: -{{ (n * 37) % 40 / 10 }}s; --s: {{ 1 + (n * 29) % 10 / 10 }}"></i>{% endfor %}
+</div>
+{%- endmacro %}

@@ -1,0 +1,88 @@
+{# Lab: switches for design experiments. Only rendered with `render.py --lab`
+   (dev.py always passes it), never on the live site, which always shows A.
+   Each variant is a class on <html> (lab-<id>-<variant>) plus its styles below.
+   Once a variant wins, move its styles into base.html as the default and delete
+   the experiment here and in render.LAB. #}
+
+{% macro head(experiments) -%}
+<script>
+  // Apply saved choices before first paint, so B doesn't flash in after A.
+  (function () {
+    var on = {};
+    try { on = JSON.parse(localStorage.getItem("newscoo:lab") || "{}"); } catch (e) {}
+    {{ experiments | map(attribute="id") | list | tojson }}.forEach(function (id) {
+      if (on[id] && on[id] !== "a") document.documentElement.classList.add("lab-" + id + "-" + on[id]);
+    });
+  })();
+</script>
+<style>
+/* ---- experiments: .lab-<id>-<variant> rules go here ---- */
+
+/* ---- the Lab button and panel ---- */
+.lab-btn {
+  position: fixed; right: max(14px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); z-index: 60;
+  font: 700 13px/1 var(--sans); letter-spacing: .04em; padding: 11px 14px; border-radius: 999px; cursor: pointer;
+  background: var(--accent); color: var(--accent-ink); border: 0; box-shadow: var(--shadow);
+}
+.lab-panel {
+  position: fixed; right: max(14px, env(safe-area-inset-right)); bottom: calc(max(14px, env(safe-area-inset-bottom)) + 50px); z-index: 60;
+  width: min(300px, calc(100vw - 28px)); padding: 14px; border-radius: 14px; font-family: var(--sans);
+  background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+.lab-panel .label { color: var(--accent); margin-bottom: 8px; }
+.lab-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.lab-now { flex-basis: 100%; font-size: 12px; color: var(--muted); }
+.lab-ab { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; flex: none; }
+.lab-ab button { font: 700 13px/1 var(--sans); padding: 8px 11px; border: 0; background: none; color: var(--muted); cursor: pointer; }
+.lab-ab button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+</style>
+{%- endmacro %}
+
+{% macro panel(experiments) -%}
+<button type="button" class="lab-btn" aria-expanded="false" aria-controls="lab-panel">Lab A/B</button>
+<div class="lab-panel" id="lab-panel" hidden>
+  <div class="label">Lab · design experiments</div>
+  {% for x in experiments %}
+  <div class="lab-row" data-lab="{{ x.id }}">
+    <span>{{ x.name }}</span>
+    <span class="lab-ab" role="group" aria-label="{{ x.name }}">
+      <button type="button" data-v="a" data-name="Off (as now)" title="Off (as now)">A</button>
+      {%- for v in x.variants %}<button type="button" data-v="{{ v.id }}" data-name="{{ v.name }}" title="{{ v.name }}">{{ v.id | upper }}</button>{% endfor %}
+    </span>
+    <span class="lab-now"></span>
+  </div>
+  {% endfor %}
+</div>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.querySelector(".lab-btn"),
+        panel = document.getElementById("lab-panel"), on = {};
+    try { on = JSON.parse(localStorage.getItem("newscoo:lab") || "{}"); } catch (e) {}
+    function paint() {
+      var changed = 0;
+      panel.querySelectorAll(".lab-row").forEach(function (row) {
+        var id = row.dataset.lab, v = row.querySelector('[data-v="' + on[id] + '"]') ? on[id] : "a";
+        if (v !== "a") changed++;
+        row.querySelectorAll("button").forEach(function (b) {
+          root.classList.toggle("lab-" + id + "-" + b.dataset.v, b.dataset.v === v && v !== "a");
+          b.setAttribute("aria-pressed", String(b.dataset.v === v));
+          if (b.dataset.v === v) row.querySelector(".lab-now").textContent = v.toUpperCase() + ": " + b.dataset.name;
+        });
+      });
+      btn.textContent = changed ? "Lab · " + changed + " on" : "Lab A/B";
+    }
+    btn.addEventListener("click", function () {
+      panel.hidden = !panel.hidden;
+      btn.setAttribute("aria-expanded", String(!panel.hidden));
+    });
+    panel.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-v]");
+      if (!b) return;
+      on[b.closest(".lab-row").dataset.lab] = b.dataset.v;
+      try { localStorage.setItem("newscoo:lab", JSON.stringify(on)); } catch (err) {}
+      paint();
+    });
+    paint();
+  })();
+</script>
+{%- endmacro %}

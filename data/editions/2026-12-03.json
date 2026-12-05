@@ -3342,5 +3342,34 @@
     ]
    }
   ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-04",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 60,
+    "lo": 44,
+    "rain": 64,
+    "wind": 9,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-05",
+    "code": 65,
+    "summary": "Heavy rain",
+    "icon": "🌧️",
+    "hi": 65,
+    "lo": 48,
+    "rain": 93,
+    "wind": 10,
+    "label": "Tomorrow"
+   }
+  ]
  }
 }

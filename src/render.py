@@ -29,6 +29,11 @@ from common import EDITIONS, ROOT, SITE, TEMPLATES, read_json
 
 TOP = "top"
 
+# Design experiments for the Lab panel (templates/_lab.html); shown only with --lab.
+# A is always "as now" (and what the live site gets); each variant adds the class
+# lab-<id>-<variant> to <html>. Remove an entry once its winner is the default.
+LAB: list[dict] = []
+
 
 def long_date(iso: str) -> str:
     d = date.fromisoformat(iso)
@@ -53,23 +58,6 @@ def num(v: float) -> str:
 
 def pct(v: float) -> str:
     return f"{v:+.2f}%"
-
-
-BIAS_LABEL = re.compile(
-    r"\s*\((?i:(?:lean\s+)?(?:left|right|center))\)"      # "Fox News (Right)"
-    # "right-rated Fox News", "lean-left CNBC", "left-leaning NPR": only right before
-    # a name (capital letter), so "right-leaning voters" is left alone. Only the bias
-    # words are case-insensitive; the capital-letter check must stay case-sensitive.
-    r"|\b(?i:(?:lean[- ])?(?:left|right|center)[- ]rated|lean[- ](?:left|right)"
-    r"|(?:left|right|center)[- ]leaning)\s+(?=[A-Z])")
-
-
-def strip_bias(text: str | None) -> str | None:
-    """Drop bias labels from a framing sentence; the sources list shows them."""
-    if not text:
-        return text
-    text = BIAS_LABEL.sub("", text)
-    return text[:1].upper() + text[1:]
 
 
 def href(section: str, day: str | None = None) -> str:
@@ -137,6 +125,10 @@ def _weather_note(wx: dict) -> str | None:
 
 
 def _markets_note(mk: dict, edition_day: str) -> str | None:
+    if mk.get("mode") == "week":
+        return _week_note(mk)
+    if mk.get("mode") == "ytd":
+        return _ytd_note(mk)
     quotes = {q["symbol"]: q for g in mk.get("groups") or [] for q in g["items"]}
     group_of = {q["symbol"]: g["label"] for g in mk.get("groups") or [] for q in g["items"]}
     if not quotes:
@@ -172,12 +164,125 @@ def _markets_note(mk: dict, edition_day: str) -> str | None:
     return note[:1].upper() + note[1:]
 
 
-def opening(ed: dict) -> str | None:
-    """Two or three friendly sentences on today's weather and yesterday's markets."""
-    bits = [b for b in (_weather_note(ed["weather"]) if ed.get("weather") else None,
+def _shown(mk: dict) -> tuple[dict, dict]:
+    """symbol -> quote and symbol -> group label, for the weekend notes."""
+    groups = mk.get("groups") or []
+    return ({q["symbol"]: q for g in groups for q in g["items"]},
+            {q["symbol"]: g["label"] for g in groups for q in g["items"]})
+
+
+def _week_note(mk: dict) -> str | None:
+    """Sunday morning: how the week went, Friday close to Friday close."""
+    quotes, group_of = _shown(mk)
+    say = lambda q: SAY.get(q["symbol"], q["name"])  # noqa: E731
+    us = [quotes[s] for s in ("^GSPC", "^IXIC") if s in quotes and quotes[s]["show"]["of"] == "week"]
+    if not us:
+        return None
+    parts = [f"Markets were closed yesterday. Over the week, "
+             + " and ".join(f"{say(q)} {_move(q['show']['change_pct'])}" for q in us) + "."]
+    others = [q for s, q in quotes.items()
+              if group_of[s] not in ("US", "Vanguard") and q.get("kind") != "yield"
+              and q["show"]["of"] == "week" and abs(q["show"]["change_pct"]) >= 3]
+    others.sort(key=lambda q: abs(q["show"]["change_pct"]), reverse=True)
+    if others:
+        parts.append("Elsewhere, " + " and ".join(
+            f"{say(q)} {_move(q['show']['change_pct'])}" for q in others[:2]) + ".")
+    ten = quotes.get("^TNX")
+    if ten and ten["show"]["of"] == "week" and abs(ten["show"].get("change_bp", 0)) >= 10:
+        bp = ten["show"]["change_bp"]
+        parts.append(f"The 10-year Treasury yield {'rose' if bp > 0 else 'fell'} {abs(bp)} "
+                     f"basis points on the week, to {ten['close']:.2f}%.")
+    return " ".join(parts)
+
+
+def _ytd_note(mk: dict) -> str | None:
+    """Monday morning: where the year stands so far."""
+    quotes, group_of = _shown(mk)
+    say = lambda q: SAY.get(q["symbol"], q["name"])  # noqa: E731
+    updown = lambda p: f"{'up' if p >= 0 else 'down'} {abs(p):.1f}%"  # noqa: E731
+    us = [quotes[s] for s in ("^GSPC", "^IXIC") if s in quotes and quotes[s]["show"]["of"] == "ytd"]
+    if not us:
+        return None
+    a = us[0]
+    s = f"Before the week begins, a look at the year: {say(a)} is {updown(a['show']['change_pct'])}"
+    if len(us) > 1:
+        s += f" and {say(us[1])} {updown(us[1]['show']['change_pct'])}"
+    parts = [s + " so far."]
+    rest = [q for k, q in quotes.items()
+            if group_of[k] not in ("US", "Vanguard") and q.get("kind") != "yield"
+            and q["show"]["of"] == "ytd"]
+    if rest:
+        best = max(rest, key=lambda q: q["show"]["change_pct"])
+        worst = min(rest, key=lambda q: q["show"]["change_pct"])
+        bit = f"The year's standout is {say(best)}, {updown(best['show']['change_pct'])}"
+        if worst is not best and worst["show"]["change_pct"] < 0:
+            bit += f", while {say(worst)} is {updown(worst['show']['change_pct'])}"
+        parts.append(bit + ".")
+    return " ".join(parts)
+
+
+def market_view(mk: dict, edition_day: str) -> None:
+    """Pick what the markets box shows and set each quote's `show` change.
+
+    Saturday's edition (read Sunday): the week. Sunday's (read Monday): the year to
+    date. Any other day: the daily change (the last close on holidays). Quotes
+    without week/ytd data (older editions) fall back to their daily change."""
+    groups = mk.get("groups") or []
+    mk["closed"] = all(q["date"] != mk["date"] for g in groups for q in g["items"])
+    wd = date.fromisoformat(edition_day).weekday()
+    mk["mode"] = {5: "week", 6: "ytd"}.get(wd, "day") if mk["closed"] else "day"
+    for g in groups:
+        for q in g["items"]:
+            src = q.get(mk["mode"]) if mk["mode"] != "day" else None
+            q["show"] = dict(src or q, of=mk["mode"] if src else "day")
+            if not src:
+                q["show"]["spark"] = q.get("spark")
+    first = next((q for g in groups for q in g["items"] if q["show"]["of"] == mk["mode"]), None)
+    mk["since"] = first["show"].get("from") if first and mk["mode"] != "day" else None
+    mk["through"] = first["date"] if first else None
+
+
+def spark(values, neutral: bool = False) -> Markup:
+    """A tiny trend line (inline SVG) for a market's closes. `neutral`: grey, for the
+    daily view, where a 20-day line can disagree with the one-day change beside it."""
+    if not values or len(values) < 2:
+        return Markup("")
+    w, h, pad = 56, 16, 1.5
+    lo, hi = min(values), max(values)
+    span = (hi - lo) or 1
+    step = (w - 2 * pad) / (len(values) - 1)
+    pts = " ".join(f"{pad + i * step:.1f},{h - pad - (v - lo) / span * (h - 2 * pad):.1f}"
+                   for i, v in enumerate(values))
+    x, y = pts.rsplit(" ", 1)[-1].split(",")
+    trend = "flat" if neutral else (
+        "up" if values[-1] > values[0] else ("down" if values[-1] < values[0] else "flat"))
+    return Markup(f'<svg class="mk-spark t-{trend}" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
+                  f'aria-hidden="true"><polyline points="{pts}"/>'
+                  f'<circle cx="{x}" cy="{y}" r="1.8"/></svg>')
+
+
+def sky_kind(wx: dict | None) -> str | None:
+    """Today's weather as a background animation: sun, cloud, rain, snow or storm."""
+    days = (wx or {}).get("days") or []
+    if not days:
+        return None
+    code = days[0]["code"]
+    if code in (0, 1):
+        return "sun"
+    if code >= 95:
+        return "storm"
+    if code in SNOW:
+        return "snow"
+    if code in WET:
+        return "rain"
+    return "cloud"   # partly cloudy, overcast, fog
+
+
+def opening(ed: dict) -> list[str]:
+    """The home page's opening: a short line on the weather, then one on markets."""
+    return [b for b in (_weather_note(ed["weather"]) if ed.get("weather") else None,
                         _markets_note(ed["markets"], ed["date"]) if ed.get("markets") else None)
             if b]
-    return " ".join(bits) or None
 
 
 def normalize(ed: dict) -> dict:
@@ -185,9 +290,9 @@ def normalize(ed: dict) -> dict:
     ed.setdefault("weather", None)
     mk = ed.setdefault("markets", None)
     if mk:
-        # Weekend/holiday edition: every quote is from an earlier session.
-        mk["closed"] = all(q["date"] != mk["date"] for g in mk["groups"] for q in g["items"])
+        market_view(mk, ed["date"])
     ed["opening"] = opening(ed)
+    ed["sky"] = sky_kind(ed.get("weather"))
     for s in ed["sections"]:
         s.setdefault("intro", None)
         s.setdefault("overview", None)
@@ -199,7 +304,6 @@ def normalize(ed: dict) -> dict:
             e.setdefault("lede", None)
             e.setdefault("kicker", None)
             e.setdefault("image", None)
-            e["framing"] = strip_bias(e.get("framing"))
             seen: dict[str, str] = {}
             for link in e["links"]:
                 seen.setdefault(link["source"], link["bias"])
@@ -210,7 +314,7 @@ def normalize(ed: dict) -> dict:
     return ed
 
 
-def render_all(editions_dir: Path, out: Path, dev: bool = False) -> int:
+def render_all(editions_dir: Path, out: Path, dev: bool = False, lab: bool = False) -> int:
     files = sorted(editions_dir.glob("*.json"))
     if not files:
         print(f"No editions in {editions_dir}.", file=sys.stderr)
@@ -221,8 +325,8 @@ def render_all(editions_dir: Path, out: Path, dev: bool = False) -> int:
                       autoescape=select_autoescape(["html"]),
                       trim_blocks=True, lstrip_blocks=True)
     env.filters.update(long_date=long_date, short_date=short_date, bold=bold, num=num, pct=pct,
-                       bias_class=bias_class)
-    env.globals.update(href=href, dev=dev)
+                       bias_class=bias_class, spark=spark)
+    env.globals.update(href=href, dev=dev, lab=LAB if lab else None)
     page_t = env.get_template("section.html")
     archive_t = env.get_template("archive.html")
 
@@ -264,6 +368,9 @@ def render_all(editions_dir: Path, out: Path, dev: bool = False) -> int:
         archive_t.render(editions=list(reversed(editions)), latest=latest),
         encoding="utf-8")
     written.add("archive.html")
+    # Offline cache for the section pages (see templates/sw.js).
+    (out / "sw.js").write_text((TEMPLATES / "sw.js").read_text(encoding="utf-8"),
+                               encoding="utf-8")
     for old in out.glob("*.html"):
         if old.name not in written:
             old.unlink(missing_ok=True)
@@ -276,8 +383,9 @@ def main() -> int:
     ap.add_argument("--editions", type=Path, default=EDITIONS)
     ap.add_argument("--out", type=Path, default=SITE)
     ap.add_argument("--dev", action="store_true", help="add the dev server's live reload")
+    ap.add_argument("--lab", action="store_true", help="add the Lab A/B panel for design experiments")
     args = ap.parse_args()
-    return render_all(args.editions, args.out, args.dev)
+    return render_all(args.editions, args.out, args.dev, args.lab)
 
 
 if __name__ == "__main__":

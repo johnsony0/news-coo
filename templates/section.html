@@ -9,7 +9,7 @@
   <h1>{{ "Good morning." if is_top else sec.label }}</h1>
   {# Top page: weather and markets in plain words (render.opening), not a news summary. #}
   {% if is_top and ed.opening %}
-  <p class="intro">{{ ed.opening | bold }}</p>
+  {% for line in ed.opening %}<p class="intro intro-line">{{ line | bold }}</p>{% endfor %}
   {% elif is_top %}
   <p class="intro">Here are the {{ sec.events | length }} stories that got the most coverage yesterday, from outlets left, right and center.</p>
   {% else %}
@@ -46,7 +46,9 @@
 <section class="markets" aria-label="Markets">
   <div class="mk-head">
     <span class="label">Markets</span>
-    <span class="mk-when">{% if mk.closed %}Closed · last close shown{% else %}Daily change at the close, {{ mk.date | short_date }}{% endif %}</span>
+    <span class="mk-when">{% if mk.mode == "week" %}The week · {{ mk.since | short_date }} to {{ mk.through | short_date }} close
+      {% elif mk.mode == "ytd" %}Year to date · through {{ mk.through | short_date }} close
+      {% elif mk.closed %}Closed · last close shown{% else %}Daily change at the close, {{ mk.date | short_date }}{% endif %}</span>
   </div>
   <div class="mk-groups">
     {% for g in mk.groups %}
@@ -54,12 +56,13 @@
       <div class="mk-label">{{ g.label }}</div>
       <ul>
         {% for q in g["items"] %}
-        {% set dir = "up" if q.change > 0 else ("down" if q.change < 0 else "flat") %}
+        {% set c = q.show %}
+        {% set dir = "up" if c.change > 0 else ("down" if c.change < 0 else "flat") %}
         <li class="{{ dir }}">
           <span class="mk-name">{{ q.name }}</span>
           <span class="mk-chg"><span aria-hidden="true">{{ "▲" if dir == "up" else ("▼" if dir == "down" else "•") }}</span>
-            {% if q.kind == "yield" %}{{ "%+d" | format(q.change_bp) }} bp{% else %}{{ q.change_pct | pct }}{% endif %}</span>
-          <span class="mk-close">{% if q.kind == "yield" %}{{ "%.2f" | format(q.close) }}%{% else %}{{ q.prefix or "" }}{{ q.close | num }}{% if q.unit %}<small>{{ q.unit }}</small>{% endif %}{% endif %}{% if q.date != mk.date %} · {{ q.date | short_date }}{% endif %}</span>
+            {% if q.kind == "yield" %}{{ "%+d" | format(c.change_bp) }} bp{% else %}{{ c.change_pct | pct }}{% endif %}</span>
+          <span class="mk-close">{% if c.spark %}{{ c.spark | spark(c.of == "day") }}{% endif %}{% if q.kind == "yield" %}{{ "%.2f" | format(q.close) }}%{% else %}{{ q.prefix or "" }}{{ q.close | num }}{% if q.unit %}<small>{{ q.unit }}</small>{% endif %}{% endif %}{% if q.date != mk.date and mk.mode == "day" %} · {{ q.date | short_date }}{% elif c.of != mk.mode %} · daily{% endif %}</span>
         </li>
         {% endfor %}
       </ul>
@@ -68,8 +71,6 @@
   </div>
 </section>
 {% endif %}
-
-{{ m.waves() }}
 
 <section class="rundown" aria-label="{{ 'The rundown' if is_top or not sec.overview else 'At a glance' }}">
   {% if sec.overview and not is_top %}
@@ -82,8 +83,11 @@
   {% if sec.quiz %}<p class="quiz-cta"><a href="#quiz">Then test yourself: {{ sec.quiz | length }}-question morning quiz ↓</a></p>{% endif %}
 </section>
 
+{{ m.waves() }}
+
 {% for e in sec.events %}
-<div class="divider">{{ m.bird("bird") }}</div>
+{# The wave line already sits above the first story; birds go between stories. #}
+{% if not loop.first %}<div class="divider">{{ m.bird("bird") }}</div>{% endif %}
 <article class="story" id="{{ e.anchor }}">
   {% set im = e.image %}
   {# Story head: kicker, headline and lede, with a small photo beside them. #}
@@ -103,13 +107,6 @@
       {% if e.lede %}<p class="lede">{{ e.lede | bold }}</p>{% endif %}
     </div>
   </header>
-  {% if im %}
-  <p class="photo-credit">Photo:
-    <a href="{{ im.article }}" rel="noopener noreferrer" target="_blank">{{ im.subject }}</a> (file photo) ·
-    <a href="{{ im.file_page }}" rel="noopener noreferrer" target="_blank">{{ im.author }}</a>,
-    {% if im.license_url %}<a href="{{ im.license_url }}" rel="noopener noreferrer license" target="_blank">{{ im.license }}</a>{% else %}{{ im.license }}{% endif %},
-    via Wikimedia Commons</p>
-  {% endif %}
   {% for p in e.body %}<p>{{ p | bold }}</p>{% endfor %}
   {% if e.key_numbers %}
   <div class="numbers">
@@ -119,12 +116,6 @@
   {% endif %}
   {% if e.why_it_matters %}<p><strong class="lead-in">Zoom out:</strong> {{ e.why_it_matters | bold }}</p>{% endif %}
   {% if e.what_next %}<p><strong class="lead-in">What's next:</strong> {{ e.what_next | bold }}</p>{% endif %}
-  {% if e.framing %}
-  <aside class="framing">
-    <div class="label">How it's playing</div>
-    <p>{{ e.framing | bold }}</p>
-  </aside>
-  {% endif %}
   <details class="sources">
     <summary>
       <span>{{ e.links | length }} article{{ 's' if e.links | length != 1 }}:</span>
@@ -137,6 +128,13 @@
       {% endfor %}
     </ul>
   </details>
+  {% if im %}
+  <p class="photo-credit">Photo:
+    <a href="{{ im.article }}" rel="noopener noreferrer" target="_blank">{{ im.subject }}</a> (file photo) ·
+    <a href="{{ im.file_page }}" rel="noopener noreferrer" target="_blank">{{ im.author }}</a>,
+    {% if im.license_url %}<a href="{{ im.license_url }}" rel="noopener noreferrer license" target="_blank">{{ im.license }}</a>{% else %}{{ im.license }}{% endif %},
+    via Wikimedia Commons</p>
+  {% endif %}
   {% if not e.ai %}<p class="noai">Outlet excerpt, not yet summarized.</p>{% endif %}
 </article>
 {% endfor %}

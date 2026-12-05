@@ -1,4 +1,5 @@
 {% import "_macros.html" as m %}
+{% import "_lab.html" as labkit %}
 {% set dark_vars %}
   --bg: #0c1524; --surface: #131f35; --surface-2: #182844; --ink: #e6ecf5; --muted: #95a3b8;
   --line: #22324f; --accent: #74b9e3; --accent-ink: #0c1524; --warm: #f2a65e;
@@ -85,7 +86,18 @@ a:hover { color: var(--accent); }
 
 /* ---- shell: sidebar + main ---- */
 .shell { max-width: 1140px; margin: 0 auto; }
-main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-inset-right)) 64px max(18px, env(safe-area-inset-left)); }
+main { --card: var(--surface); min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-inset-right)) 64px max(18px, env(safe-area-inset-left)); }
+/* Tablets and up: the column sits on one paper sheet, a shade lighter than the
+   page; tiles on it step down a shade. Phones stay edge to edge. */
+@media (min-width: 700px) {
+  main {
+    --card: var(--surface-2);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+    box-shadow: 0 1px 2px rgba(20, 35, 59, .06), 0 10px 32px rgba(20, 35, 59, .07);
+    margin: 24px auto 40px; padding: 34px 40px 40px;
+  }
+  main :is(.weather, .markets, .rundown, .quiz) { background: var(--surface-2); }
+}
 .sidebar { font-family: var(--sans); }
 .side-head { padding: 0 12px 14px; }
 .side-date { font: 600 15px/1.35 var(--serif); margin-top: 4px; }
@@ -128,6 +140,8 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .page-head .label { color: var(--accent); }
 .page-head h1 { font: 700 clamp(2rem, 6vw, 2.7rem)/1.1 var(--serif); margin: 6px 0 12px; letter-spacing: -.01em; }
 .intro { font: 400 1.14rem/1.6 var(--serif); margin: 0 0 12px; }
+.intro-line { margin-bottom: 8px; }
+.intro-line:last-of-type { margin-bottom: 12px; }
 .meta { font-size: 13.5px; color: var(--muted); }
 .waves {
   display: block; height: 10px; margin: 22px 0; background: var(--line);
@@ -135,7 +149,7 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 10'%3E%3Cpath d='M0 5C5 5 5 2 10 2s5 3 10 3 5 3 10 3 5-3 10-3' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x 0 0 / 40px 10px;
 }
 
-.rundown { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px 10px; margin: 0 0 10px; }
+.rundown { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px 10px; margin: 18px 0 0; }
 .rundown ol, .rundown ul { margin: 8px 0 0; padding-left: 1.3em; }
 .rundown li { margin: 0 0 8px; line-height: 1.45; }
 .rundown li::marker { color: var(--accent); font-weight: 700; }
@@ -143,10 +157,18 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .rundown a:hover { text-decoration: underline; }
 
 /* ---- stories ---- */
-.story { padding: 6px 0 4px; }
+/* Each story on its own tile, with a small bird (no rules) in the gap between tiles. */
+.story {
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+  padding: 16px 16px 10px; margin-top: 16px;
+}
+.divider + .story, .waves + .story { margin-top: 0; }
 .divider { margin: 30px 0 22px; display: flex; align-items: center; gap: 14px; color: var(--line); }
 .divider::before, .divider::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
 .divider .bird { width: 34px; height: 14px; color: var(--muted); opacity: .55; }
+.divider:has(+ .story) { margin: 14px 0; justify-content: center; }
+.divider:has(+ .story)::before, .divider:has(+ .story)::after { display: none; }
+.divider:has(+ .story) .bird { opacity: .7; }
 .kicker { display: flex; align-items: center; gap: 10px; }
 .kicker .tag { font: 700 12px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
 .kicker .rank { font: 700 12px/1 var(--sans); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 4px 8px; }
@@ -160,22 +182,20 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 /* Kicker, headline and coverage bar sit left of the photo; the lede runs full width below. */
 .has-photo .story-head-text { display: contents; }
 .has-photo .kicker, .has-photo h2, .has-photo .spectrum { grid-column: 1; }
-.has-photo .lede { grid-column: 1 / -1; margin-top: 2px; }
+.has-photo .lede { grid-column: 1 / -1; margin-top: 6px; }
 .story-img {
   grid-column: 2; grid-row: 1 / span 3; width: 92px; height: 92px; margin-top: 26px; border-radius: 14px;
   display: block; object-fit: cover; object-position: 50% 18%; background: var(--wash);
 }
 @media (min-width: 700px) { .has-photo { grid-template-columns: minmax(0, 1fr) 128px; } .story-img { width: 128px; height: 128px; } }
-.photo-credit { margin: -6px 0 14px !important; font-size: 11.5px; line-height: 1.45; color: var(--muted); }
+.photo-credit { margin: 10px 0 0 !important; font-size: 11.5px; line-height: 1.45; color: var(--muted); }
 .photo-credit a { color: inherit; }
 .story strong { font-weight: 700; }
 .lead-in { color: var(--accent); }
-.numbers { background: var(--wash); border-radius: 12px; padding: 14px 16px; margin: 4px 0 16px; }
+.numbers { background: color-mix(in srgb, var(--card) 70%, var(--bg)); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 4px 0 16px; }
 .numbers ul { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
 .numbers li { padding-left: 16px; position: relative; line-height: 1.45; }
 .numbers li::before { content: ""; position: absolute; left: 0; top: .55em; width: 7px; height: 7px; border-radius: 2px; background: var(--warm); }
-.framing { border-left: 3px solid var(--warm); background: var(--surface-2); padding: 10px 14px; border-radius: 0 10px 10px 0; margin: 4px 0 16px; }
-.framing p { margin: 4px 0 0; }
 .sources { font-size: 14px; margin-top: 4px; }
 .sources summary { cursor: pointer; color: var(--muted); list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 6px 0; }
 .sources summary::-webkit-details-marker { display: none; }
@@ -273,8 +293,16 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .motion .in { opacity: 1 !important; transform: none !important; }
 .motion .rundown li { opacity: 0; transform: translateX(-8px); transition: opacity .5s ease, transform .5s ease; transition-delay: calc(var(--i, 0) * 70ms + 150ms); }
 .motion .rundown.in li { opacity: 1; transform: none; }
-.motion .divider .bird { opacity: 0; transform: translateX(-36px); transition: opacity .8s ease, transform 1.1s cubic-bezier(.2, .7, .2, 1); }
-.motion .divider.in .bird { opacity: .55; transform: none; }
+/* Divider birds fly in from well off to the left: a slight dip, a small overshoot, then settle. */
+.motion .divider .bird { opacity: 0; }
+.motion .divider.in .bird { opacity: .55; animation: fly-in 1.5s cubic-bezier(.25, .7, .25, 1) both; }
+.motion .divider.in:has(+ .story) .bird { opacity: .7; }
+@keyframes fly-in {
+  0% { opacity: 0; transform: translate(-48vw, 10px) rotate(-7deg); }
+  25% { opacity: 1; }
+  70% { transform: translate(6px, -3px) rotate(2deg); }
+  100% { transform: none; }
+}
 
 .motion .desks a, .motion .side-more a, .motion .icon-btn, .motion .keep-reading a, .motion .opt, .motion .retry {
   transition: background-color .2s ease, border-color .2s ease, color .2s ease, transform .2s ease;
@@ -319,6 +347,9 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .mk-close { grid-column: 1 / -1; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .up .mk-chg { color: var(--up); } .down .mk-chg { color: var(--down); } .flat .mk-chg { color: var(--muted); }
 .mk-close small { font-size: 10.5px; margin-left: 1px; }
+.mk-spark { float: right; margin-top: 1px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; }
+.mk-spark circle { fill: currentColor; stroke: none; }
+.mk-spark.t-up { color: var(--up); } .mk-spark.t-down { color: var(--down); } .mk-spark.t-flat { color: var(--muted); }
 
 /* ---- coverage bar: left / center / right outlets per story ---- */
 .spectrum { display: flex; align-items: center; gap: 10px; margin: -4px 0 12px; font: 600 12px/1 var(--sans); }
@@ -326,9 +357,80 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .spec-bar i { display: block; background: currentColor; }
 .spec-legend .zero { color: var(--muted); opacity: .6; }
 
-/* ---- opening sentence: regular-weight serif, quieter than the headline ---- */
-.story .lede { font: 400 1.13rem/1.58 var(--serif); color: color-mix(in srgb, var(--ink) 88%, var(--muted)); }
+/* ---- opening sentence: a larger serif summary, set off by an accent bar ---- */
+.story .lede {
+  font: 500 1.24rem/1.5 var(--serif); color: var(--ink);
+  border-left: 3px solid var(--accent); padding-left: 12px; margin: 4px 0 4px;
+}
 .story .lede strong { font-weight: 700; color: var(--ink); }
+
+/* ---- weather sky: today's forecast as a slow animation behind the tiles ----
+   CSS only, animating transform and opacity, so the GPU does the work and no script
+   runs per frame. Kind comes from render.sky_kind(). Still with reduced motion. */
+.sky { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.sky > * { display: none; position: absolute; }
+.shell { position: relative; z-index: 1; }
+
+/* sun: a warm glow in the top corner, breathing, with slowly turning rays */
+.sky.k-sun .sun { display: block; }
+.sun {
+  width: 80vmax; height: 80vmax; right: -30vmax; top: -30vmax; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--warm) 38%, transparent) 0%,
+              color-mix(in srgb, var(--warm) 14%, transparent) 32%, transparent 62%);
+  animation: sky-glow 7s ease-in-out infinite alternate;
+}
+.sun::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: repeating-conic-gradient(color-mix(in srgb, var(--warm) 13%, transparent) 0 5deg, transparent 5deg 15deg);
+  -webkit-mask: radial-gradient(circle, #000 18%, transparent 58%); mask: radial-gradient(circle, #000 18%, transparent 58%);
+  animation: sky-turn 140s linear infinite;
+}
+@keyframes sky-glow { from { transform: scale(1); opacity: .7; } to { transform: scale(1.08); opacity: 1; } }
+@keyframes sky-turn { to { transform: rotate(360deg); } }
+
+/* clouds: soft blurred blobs drifting across (also used for fog/overcast) */
+.sky:is(.k-cloud, .k-rain, .k-storm, .k-snow) .cloud { display: block; }
+.cloud {
+  left: 0; width: 70vw; height: max(140px, 24vw); border-radius: 50%;
+  background: color-mix(in srgb, var(--muted) 20%, transparent); filter: blur(34px);
+  animation: sky-drift 80s linear infinite;
+}
+.cloud.c1 { top: 6%; }
+.cloud.c2 { top: 38%; animation-delay: -30s; animation-duration: 95s; }
+.cloud.c3 { top: 70%; animation-delay: -58s; }
+.sky:is(.k-rain, .k-storm) .cloud { background: color-mix(in srgb, var(--muted) 30%, transparent); }
+@keyframes sky-drift { from { transform: translateX(-75vw); } to { transform: translateX(110vw); } }
+
+/* rain: thin slanted streaks */
+.sky:is(.k-rain, .k-storm) i { display: block; }
+.sky i {
+  top: -18vh; left: var(--x); width: 1.5px; height: 18px; border-radius: 1px;
+  background: linear-gradient(transparent, color-mix(in srgb, var(--accent) 60%, transparent));
+  animation: sky-rain calc(var(--s) * .85s) linear var(--d) infinite;
+}
+@keyframes sky-rain { from { transform: translate3d(0, 0, 0) rotate(10deg); } to { transform: translate3d(-14vh, 130vh, 0) rotate(10deg); } }
+
+/* snow: small soft flakes swaying down */
+.sky.k-snow i {
+  display: block; width: 6px; height: 6px; border-radius: 50%;
+  background: color-mix(in srgb, var(--ink) 28%, transparent);
+  animation: sky-snow calc(var(--s) * 9s) linear calc(var(--d) * 3) infinite;
+}
+.sky.k-snow i:nth-child(3n) { width: 4px; height: 4px; }
+@keyframes sky-snow {
+  0% { transform: translate3d(0, 0, 0); } 50% { transform: translate3d(4vw, 62vh, 0); }
+  100% { transform: translate3d(-2vw, 130vh, 0); }
+}
+
+/* storm: rain plus a soft, infrequent flash (kept dim; none with reduced motion) */
+.sky.k-storm .flash { display: block; }
+.flash { inset: 0; background: color-mix(in srgb, #fff 22%, transparent); opacity: 0; animation: sky-flash 11s infinite; }
+@keyframes sky-flash { 0%, 90%, 93.5%, 100% { opacity: 0; } 91% { opacity: .55; } 92% { opacity: .1; } 92.7% { opacity: .35; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .sky * { animation: none !important; }
+  .sky i, .sky .flash { display: none !important; }
+}
 
 /* ---- read tracking ---- */
 .rundown li.is-read a { color: var(--muted); font-weight: 500; }
@@ -353,8 +455,10 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
 .archive a.day { font: 700 1.15rem/1.3 var(--serif); text-decoration: none; }
 .archive .heads { margin: 6px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.5; }
 </style>
+{% if lab %}{{ labkit.head(lab) }}{% endif %}
 </head>
 <body data-edition="{% block edition %}{% endblock %}">
+{% if ed is defined and ed.sky %}{{ m.sky(ed.sky) }}{% endif %}
 <a class="skip" href="#main">Skip to stories</a>
 <header class="topbar">
   <button class="icon-btn menu-btn" type="button" aria-label="Sections" aria-controls="sidebar" aria-expanded="false" data-menu>
@@ -578,6 +682,26 @@ main { min-width: 0; max-width: 44rem; padding: 26px max(18px, env(safe-area-ins
     score();
   })();
 </script>
+{% if lab %}{{ labkit.panel(lab) }}{% endif %}
+{% if not dev %}
+<script>
+  // Offline reading (sw.js): save this edition's section pages and the archive,
+  // so tapping another section works without a connection. Skipped on Save-Data.
+  (function () {
+    if (!("serviceWorker" in navigator) || !window.isSecureContext) return;
+    addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js").then(function () {
+        return navigator.serviceWorker.ready;
+      }).then(function (reg) {
+        if (!reg.active || (navigator.connection && navigator.connection.saveData)) return;
+        var urls = [location.pathname.split("/").pop() || "index.html", "archive.html"];
+        document.querySelectorAll(".desks a").forEach(function (a) { urls.push(a.getAttribute("href")); });
+        reg.active.postMessage({ save: urls });
+      }).catch(function () {});
+    });
+  })();
+</script>
+{% endif %}
 {% if dev %}
 <script>
   // Dev server only: reload when the site is rebuilt.

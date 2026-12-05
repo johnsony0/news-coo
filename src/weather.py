@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import os
 import sys
+import time
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -43,8 +44,29 @@ WMO = {
 }
 
 
+def get(client: httpx.Client, params: dict, tries: int = 4) -> httpx.Response:
+    """GET with retries: Open-Meteo sometimes times out (e.g. a slow TLS handshake on
+    the 2026-12-03 build) or answers 5xx/429 for a moment."""
+    for attempt in range(1, tries + 1):
+        try:
+            r = client.get(API, params=params)
+            if r.status_code < 500 and r.status_code != 429:
+                return r
+            why = f"HTTP {r.status_code}"
+        except httpx.TransportError as e:
+            if attempt == tries:
+                raise
+            why = type(e).__name__
+        if attempt == tries:
+            return r
+        wait = 5 * attempt
+        print(f"  Open-Meteo try {attempt}/{tries} failed ({why}); retrying in {wait}s")
+        time.sleep(wait)
+    raise AssertionError("unreachable")
+
+
 def forecast(client: httpx.Client, lat: float, lon: float, units: str, days: list[date]) -> list[dict]:
-    r = client.get(API, params={
+    r = get(client, {
         "latitude": lat, "longitude": lon, "timezone": "auto",
         "daily": "weather_code,temperature_2m_max,temperature_2m_min,"
                  "precipitation_probability_max,wind_speed_10m_max",
@@ -96,7 +118,7 @@ def main() -> int:
     units = "celsius" if (os.environ.get("WEATHER_UNITS") or "").lower().startswith("c") else "fahrenheit"
     read_day = date.fromisoformat(ed["date"]) + timedelta(days=1)
     try:
-        with httpx.Client(headers={"User-Agent": UA}, timeout=20) as client:
+        with httpx.Client(headers={"User-Agent": UA}, timeout=httpx.Timeout(30, connect=15)) as client:
             days = forecast(client, lat, lon, units, [read_day, read_day + timedelta(days=1)])
     except httpx.HTTPStatusError as e:
         warn(f"Open-Meteo answered HTTP {e.response.status_code}: {e.response.text[:200]!r}. "

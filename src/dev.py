@@ -59,13 +59,11 @@ def make_sample(ed: dict) -> dict:
             e.update(
                 ai=True, kicker=s["label"] if not top else "Topic tag",
                 lede=P + "One hook sentence that says what happened and why to keep reading.",
-                body=[para] * (3 if top else 2),
+                body=[para] * 2,
                 key_numbers=["**3.8%**: a placeholder figure", "**$11.8B**: another one"]
                 if i % 2 == 0 else [],
                 why_it_matters=P + "One or two sentences on the bigger picture.",
-                what_next=P + "One sentence on what happens next." if i % 3 != 2 else None,
-                framing=P + "How left- and right-rated outlets differed in emphasis."
-                if e.get("both_sides") else None)
+                what_next=P + "One sentence on what happens next." if i % 3 != 2 else None)
     return ed
 
 
@@ -79,7 +77,7 @@ def build(editions: Path, sample: bool) -> bool:
             write_json(SAMPLE_DIR / p.name, make_sample(read_json(p)))
         src = SAMPLE_DIR
     proc = subprocess.run([sys.executable, str(ROOT / "src" / "render.py"),
-                           "--editions", str(src), "--out", str(OUT), "--dev"],
+                           "--editions", str(src), "--out", str(OUT), "--dev", "--lab"],
                           capture_output=True, text=True)
     print(time.strftime("%H:%M:%S"), (proc.stdout or proc.stderr).strip().splitlines()[-1:])
     if proc.returncode:
