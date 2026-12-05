@@ -1,0 +1,5121 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-05T05:18:49+00:00",
+ "model": "haiku",
+ "item_count": 766,
+ "event_count": 470,
+ "usage": {
+  "input_tokens": 96,
+  "output_tokens": 75381,
+  "cache_creation_input_tokens": 84370,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 56590,
+  "cost_usd": 0.0546,
+  "calls": 48,
+  "total_tokens": 159847
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "How long is John Bolton's prison sentence?",
+     "options": [
+      "Six months",
+      "One year",
+      "Eighteen months",
+      "Five years"
+     ],
+     "answer": 0,
+     "why": "A federal judge sentenced Bolton to six months in prison, well short of the five years prosecutors had requested.",
+     "story": 1
+    },
+    {
+     "q": "What did Trump say about Jensen Huang's testimony?",
+     "options": [
+      "He said Huang should be jailed",
+      "He saw nothing criminal in it",
+      "He called the transcript a forgery",
+      "He said Huang would return to Nvidia's top job"
+     ],
+     "answer": 1,
+     "why": "Trump said Friday he saw nothing criminal and that Nvidia's fate is now largely up to senators.",
+     "story": 2
+    },
+    {
+     "q": "How many jobs did the US economy unexpectedly lose in November?",
+     "options": [
+      "144,000",
+      "4,000",
+      "90,000",
+      "6,000"
+     ],
+     "answer": 3,
+     "why": "The economy unexpectedly shed 6,000 jobs in November, while economists had expected a gain of roughly 90,000.",
+     "story": 3
+    },
+    {
+     "q": "How is Nidal Malik Hasan scheduled to be executed?",
+     "options": [
+      "By firing squad at Fort Hood",
+      "By lethal injection in Guantánamo Bay",
+      "By electric chair in Texas",
+      "By hanging at a federal prison"
+     ],
+     "answer": 0,
+     "why": "Hasan is scheduled to be executed by firing squad at 1 p.m. Central on Saturday at Fort Hood, where the 2009 shooting happened.",
+     "story": 4
+    },
+    {
+     "q": "How did the US F-16 pilot near the Strait of Hormuz get rescued?",
+     "options": [
+      "He swam to an Iranian coast guard vessel",
+      "A submarine surfaced to retrieve him",
+      "A helicopter lifted him from a carrier deck",
+      "A Saronic Corsair drone boat pulled him from the water"
+     ],
+     "answer": 3,
+     "why": "The pilot was pulled from the water after less than an hour by a Saronic Corsair drone boat.",
+     "story": 5
+    },
+    {
+     "q": "Where did the explosion at Russia's nuclear research center occur, and how many people died?",
+     "options": [
+      "Nizhny Novgorod, fifteen people",
+      "Murmansk, three people",
+      "Sarov, five people",
+      "Moscow, twelve people"
+     ],
+     "answer": 2,
+     "why": "An explosion in the closed city of Sarov killed five people, and officials said no radiation was released.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 13,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Live updates: John Bolton faces sentencing",
+       "url": "https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+       "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "John Bolton sentenced to 6 months in prison in classified documents case",
+       "url": "https://thehill.com/regulation/court-battles/6259064-john-bolton-sentenced-prison-sensitive-documents/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Bolton Sentenced to Six Months in Prison for Mishandling Classified Information",
+       "url": "https://www.wsj.com/us-news/bolton-sentenced-to-six-months-in-prison-for-mishandling-classified-information-a5833ee4",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+       "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+       "url": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "John Bolton sentenced to six months in prison in classified information case",
+       "url": "https://www.washingtonexaminer.com/news/justice/4823041/john-bolton-sentenced-six-months-prison-classified-information-case/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Read John Bolton’s full statement before being sentenced to 6 months in prison",
+       "url": "https://nypost.com/2026/12/04/us-news/read-john-boltons-full-statement-before-being-senteced-to-6-months-in-prison/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "John Bolton sentenced to six months in prison in classified documents case",
+       "url": "https://nypost.com/2026/12/04/us-news/john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Former National Security Adviser John Bolton gets prison time for mishandling classified info",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/john-bolton-former-national-security-adviser-gets-prison-time/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Ex-Trump adviser John Bolton to be sentenced for sending classified material to relatives",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/john-bolton-ex-trump-adviser-sentenced-sending-classified-material/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen'",
+       "url": "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump celebrates prison term for ‘sleazebag’ John Bolton: ‘He did not serve our country well’",
+       "url": "https://nypost.com/2026/12/04/us-news/trump-celebrates-prison-term-for-sleazebag-john-bolton-he-did-not-serve-our-country-well/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Why John Bolton got harsher treatment for mishandling docs than other pols — including Clinton, Trump, Biden",
+       "url": "https://nypost.com/2026/12/04/us-news/why-john-bolton-got-harsher-treatment-for-mishandling-docs-than-other-pols-including-clinton-trump-biden/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Why John Bolton’s fate behind bars could be in Todd Blanche’s hands as lawyers warn of revenge and Iranian death threats",
+       "url": "https://nypost.com/2026/12/04/us-news/john-boltons-fate-behind-bars-could-be-in-todd-blanches-hands-as-lawyers-warn-of-revenge-and-iranian-death-threats/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Classified files",
+     "headline": "John Bolton Sentenced to Six Months for Mishandling Classified Material",
+     "lede": "Former Trump national security adviser John Bolton will go to prison for six months after a federal judge sentenced him for mishandling classified information.",
+     "why_it_matters": "The case shows that mishandling classified material carries real consequences, even for a former top national security official. It also marks a dramatic fall for a longtime foreign policy hawk who once sat at the center of the Trump administration.",
+     "what_next": null,
+     "image_subject": "John Bolton",
+     "body": [
+      "The sentence was handed down in federal court in Greenbelt, Maryland, where Judge Theodore Chuang also ordered Bolton to pay a $2.25 million fine. Prosecutors had pushed for a far longer term, asking for five years behind bars. Before the sentence was imposed, Bolton told the court he had **\"erred seriously.\"**",
+      "Bolton served as national security adviser during Trump's first term, when he clashed with the president, and later became a staunch critic of him. The case centered on sensitive national defense information he kept in diary entries and shared with family members, material tied to his memoir about his time in the White House. He **pleaded guilty in June** to one count of retaining that information after leaving office."
+     ],
+     "key_numbers": [
+      "**$2.25 million**: fine ordered",
+      "**5 years**: prison term prosecutors had requested",
+      "**1 count**: charge Bolton pleaded guilty to, retaining national defense information"
+     ],
+     "sources": [
+      "The Hill",
+      "CNBC",
+      "New York Times",
+      "NPR",
+      "BBC News",
+      "Wall Street Journal",
+      "Financial Times",
+      "Fox News",
+      "Washington Examiner",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/John_R._Bolton_official_photo.jpg/960px-John_R._Bolton_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1386,
+      "file_page": "https://commons.wikimedia.org/wiki/File:John_R._Bolton_official_photo.jpg",
+      "author": "White House",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "John Bolton",
+      "file": "John_R._Bolton_official_photo.jpg",
+      "article": "https://en.wikipedia.org/wiki/John_Bolton"
+     }
+    },
+    {
+     "score": 12,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Read: Huang's over 250-page testimony from his closed-door House hearing",
+       "url": "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
+       "url": "https://www.wsj.com/business/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+       "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "READ IN FULL: Jensen Huang’s full closed-door testimony transcript",
+       "url": "https://www.washingtonexaminer.com/news/house/4824061/jensen-huang-closed-door-testimony-transcript/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+       "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump admits Jensen Huang had a rough time during Senate grilling",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4822984/trump-jensen-huang-rough-senate-grilling-nvidia/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump softens on Nvidia’s Jensen Huang after deer-in-headlights Senate hearing, says fate of tech giant now ‘largely’ up to senators",
+       "url": "https://nypost.com/2026/12/04/us-news/trump-heard-nothing-criminal-in-jensen-huangs-senate-testimony-urges-lawmakers-to-let-nvidia-ceo-get-back-to-work/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+       "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang’s Security Clearance Was Revoked After His Resignation From Nvidia",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump official says Huang lost security clearance, 'no plans' for reinstatement",
+       "url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Chris Wright says Jensen Huang had his security clearance revoked and is ‘unlikely’ to regain it",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4824048/chris-wright-jensen-huang-security-clearance-revoked/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+       "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang led push to sell advanced AI chips to China",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/nvidia-ceo-jensen-huang-led-push-sell-advanced-ai-chips-china/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The Public Interrogation of Jensen Huang",
+       "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The humbling of Jensen Huang",
+       "url": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump defends Huang: 'Toughest questions that I've seen in a long time'",
+       "url": "https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "President Trump defended Nvidia CEO Jensen Huang, saying he should continue to lead the company despite rocky testimony before Congress",
+       "url": "https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang’s hearing signaled that lawmakers from both parties want to put national security back at the center of the U.S.-China relationship",
+       "url": "https://www.wsj.com/politics/policy/nvidia-china-us-relationship-ec968e6b",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+       "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Brennan: Bipartisan Huang criticism a signal to White House 'there's something really wrong here'",
+       "url": "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Silicon Valley splits with Congress on Huang",
+       "url": "https://thehill.com/newsletters/technology/6260691-silicon-valley-splits-with-congress-on-huang/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang’s Senate Reality Check Signals the Tech Reckoning Ahead",
+       "url": "https://www.wsj.com/business/jensen-huang-hearing-tech-reckoning-59ae4571",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
+       "url": "https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Jensen Huang’s Testimony Reveals Blind Spot on China",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+       "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Senate Republican: Huang was 'compromised and naive'",
+       "url": "https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump gets in dig at reporter while defending Jensen Huang",
+       "url": "https://www.foxnews.com/politics/trump-gets-dig-reporter-defending-jensen-huang",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Congress's probe into Huang is just getting started",
+       "url": "https://thehill.com/newsletters/morning-report/6258976-congress-probe-jensen-huang-senate-spending-battle-trump-administration/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang meeting kicks up storm between House Intel leaders",
+       "url": "https://thehill.com/national-security/6258246-himes-crawford-huang-house-intel-clash/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang should fire his lawyers, Mulvaney says",
+       "url": "https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+       "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "The Key Moment of Jensen Huang’s Hearing",
+       "url": "https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+       "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cruz defends Huang, breaking with Senate colleagues",
+       "url": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "US senators eviscerate Jensen Huang over AI chip smuggling",
+       "url": "https://www.ft.com/content/fb9bc002-1ad3-447d-9eea-9693820178b0",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "On the Grill",
+       "url": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Congress Isn’t Done With Jensen Huang",
+       "url": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump, Vance backed a tech titan — now Republicans are handing Dems ammunition before they even take power",
+       "url": "https://www.foxnews.com/politics/trump-vance-backed-tech-titan-now-republicans-handing-dems-ammunition-before-even-take-power",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Jensen Huang's transcript is out, and Trump says he saw nothing criminal",
+     "lede": "Nvidia CEO Jensen Huang has been under fire over his affair with a suspected Chinese spy, and his testimony is now public.",
+     "why_it_matters": "The case puts a spotlight on how the leadership of a major chip company is vetted when it also does government research. It also runs alongside a separate investigation into a customer's possible chip diversion.",
+     "what_next": "Trump wants Congress to wrap up its hearings, though the articles don't say when that will happen.",
+     "image_subject": "Jensen Huang",
+     "body": [
+      "Huang spent nearly **12 hours** answering questions behind closed doors from House committees on Tuesday, and a transcript of more than 250 pages was released Friday. In it, he said \"I do not recall\" 138 times and \"I don't know\" 122 times. He denied any other affairs but said devices were left accessible to the suspected spy, Alice Huang. Lawmakers from both parties grilled him publicly in the Senate on Thursday. Trump said Friday he saw nothing criminal, admitted Huang had a rough time, and said the company's fate is now \"largely\" up to senators.",
+      "Alice Huang was an executive at Megaspeed, an Nvidia customer whose company is under investigation for possible **chip diversion**. Huang stepped away from Nvidia briefly last month, and Energy Secretary Chris Wright said Friday that his security clearance, needed for government lab access, was revoked when he left and is unlikely to be restored. That matters because Nvidia holds government research contracts, including work at Los Alamos National Laboratory."
+     ],
+     "key_numbers": [
+      "**138**: times Huang said \"I do not recall\" in his transcript",
+      "**122**: times Huang said \"I don't know\" in his transcript",
+      "**250+ pages**: length of the released transcript"
+     ],
+     "sources": [
+      "CNBC",
+      "The Hill",
+      "Financial Times",
+      "Washington Examiner",
+      "New York Post",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
+    },
+    {
+     "score": 12,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "US economy lost 6,000 jobs in November, far short of expectations",
+       "url": "https://thehill.com/business/6257618-us-november-jobs-data/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+       "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "The U.S. lost 6,000 jobs in November, the Labor Department said, falling far short of expectations",
+       "url": "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "US economy unexpectedly loses 6,000 jobs in November",
+       "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Economy lost 6,000 jobs in November in negative report",
+       "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "US economy unexpectedly loses 6,000 jobs in November, unemployment at 4%",
+       "url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "U.S. saw a surprising loss of jobs in November",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/us-saw-surprising-loss-jobs-november/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The bright spots in the November jobs report: Charts and details",
+       "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4823119/bright-spots-november-jobs-report-charts-details/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+       "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+       "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Canada Unemployment Rate Drops to 6.4% in November",
+       "url": "https://www.wsj.com/economy/jobs/canada-unemployment-rate-drops-to-6-4-in-november-638e253c",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "U.S. employers cut more jobs in November than they added",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+       "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Jobs report",
+     "headline": "US economy unexpectedly loses 6,000 jobs as unemployment dips",
+     "lede": "The US economy unexpectedly shed 6,000 jobs in November, even as the unemployment rate dipped to 4%.",
+     "why_it_matters": "A weaker job market can influence interest rates, borrowing costs and how confident the Fed feels about the economy. The mix of a steady jobless rate and slowing hiring makes the picture harder to read.",
+     "what_next": "The Federal Reserve meets next week to make its rate decision.",
+     "image_subject": "Bureau of Labor Statistics",
+     "body": [
+      "Economists had expected a gain of roughly **90,000 jobs**, so the drop caught many off guard. Bond markets moved quickly, and Treasury yields fell on Friday. The report also landed just before the Federal Reserve's next meeting, a moment when investors watch every labor number closely.",
+      "Job gains for September and October were revised down, with October now at 144,000 after an earlier, larger surge. Unemployment has stayed below 5% since September 2021, but hiring has slowed while the number of people looking for work has shrunk. Many economists read the data as a market losing momentum rather than deteriorating quickly."
+     ],
+     "key_numbers": [
+      "**90,000**: jobs economists had expected to be added in November",
+      "**144,000**: revised October job gain",
+      "**Below 5%**: unemployment rate every month since September 2021"
+     ],
+     "sources": [
+      "The Hill",
+      "BBC News",
+      "Wall Street Journal",
+      "Financial Times",
+      "New York Post",
+      "NPR",
+      "CNBC",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Supreme Court Lets Execution of Fort Hood Shooter Proceed",
+       "url": "https://www.wsj.com/us-news/law/supreme-court-lets-fort-hood-shooters-execution-proceed-1de4a9a2",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Supreme Court allows firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://nypost.com/2026/12/04/us-news/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "US Supreme Court allows firing squad execution of former soldier",
+       "url": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
+       "url": "https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Supreme Court denies Nidal Hasan's bid to stay execution",
+       "url": "https://www.foxnews.com/us/supreme-court-denies-nidal-hasans-bid-stay-execution",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Nidal Hasan’s Supreme Court Hail Mary fails: Firing squad execution to take place Saturday",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4822414/supreme-court-rules-hasan-execution-army-happen-saturday/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Looming Execution of Fort Hood Shooter Reverberates in U.S.S. Cole Terror Trial",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/uss-cole-bombing-fort-hood-shooter.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Capital punishment",
+     "headline": "Supreme Court Clears Way for Fort Hood Shooter's Firing Squad Execution",
+     "lede": "The Supreme Court on Friday turned down a last-minute bid to halt the execution of Nidal Malik Hasan, the former Army major convicted of killing 13 people at Fort Hood in 2009.",
+     "why_it_matters": "The case has reopened old wounds for survivors and victims' families, and its effects are reaching other military-court proceedings. It also shows how long-running legal appeals can shape the timing of a high-profile execution.",
+     "what_next": "Hasan's execution by firing squad is scheduled for Saturday afternoon at Fort Hood.",
+     "image_subject": "Nidal Hasan",
+     "body": [
+      "Hasan, 56, is scheduled to be executed by **firing squad** at 1 p.m. Central on Saturday, at the Texas base where the shooting happened. His lawyers had filed an emergency request late Wednesday night, asking the justices to pause the execution so he could challenge his conviction and death sentence in federal courts. Some survivors and families of the victims plan to watch, while others just want to move on.",
+      "The execution has been delayed several times. The Hill says it would be the military's first firing squad execution since World War II, while the New York Post says it is the military's first execution since 1961. Meanwhile, the case has echoed into the **U.S.S. Cole terror trial** at Guantánamo Bay, where a Navy officer was excused from a jury after saying a canceled Pentagon plan to livestream the execution hardened his opposition to capital punishment."
+     ],
+     "key_numbers": [
+      "**56**: Hasan's age",
+      "**2 days**: how much later the execution is now set than its original date"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "BBC News",
+      "Wall Street Journal",
+      "New York Post",
+      "Financial Times",
+      "NPR",
+      "Fox News",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/960px-Nidal_Hasan%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Nidal_Hasan,_2007.jpg",
+      "author": "Uniformed Services University of the Health Sciences",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Nidal Hasan",
+      "file": "Nidal_Hasan,_2007.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nidal_Hasan"
+     }
+    },
+    {
+     "score": 10,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+       "url": "https://www.wsj.com/world/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US F-16 fighter jet goes down near Iran; pilot rescued, source says",
+       "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+       "url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+       "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "F-16 pilot survives going down near Strait of Hormuz thanks to drone boat rescue",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4824023/f-16-pilot-survive-down-strait-of-hormuz-drone-boat-rescue/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "F-16 goes down near Strait of Hormuz, pilot rescued by US drone boat: report",
+       "url": "https://nypost.com/2026/12/04/us-news/f-16-goes-down-near-strait-of-hormuz-pilot-rescued-by-us-drone-boat-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+       "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Iran",
+     "headline": "US F-16 goes down near Strait of Hormuz; pilot rescued at sea",
+     "lede": "A U.S. Air Force F-16 crashed near the Strait of Hormuz on Friday, and its pilot was pulled from the water after less than an hour.",
+     "why_it_matters": "The incident is a sharp reminder of how close the Iran conflict has come to direct military losses in one of the world's most important waterways. Whether the jet was hit by enemy fire will shape how the situation is read.",
+     "what_next": null,
+     "image_subject": "Strait of Hormuz",
+     "body": [
+      "The pilot was rescued by a Saronic Corsair drone boat, and President Donald Trump said he is in **\"great shape\"** after being downed. The plane was on a mission tied to the Iran war when it went down near the waterway, and American forces carried out the rescue.\n\nWhat caused the crash remains unclear. Trump confirmed an incident in the area but did not say whether the jet was shot down, and officials have not settled whether an Iranian missile was involved. Trump himself said \"nobody knows exactly what happened to the plane.\" The Strait of Hormuz is a key shipping route, so any clash there draws close attention."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "New York Times",
+      "The Hill",
+      "Financial Times",
+      "Washington Examiner",
+      "New York Post",
+      "Fox News",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/960px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 770,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "author": "MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Strait of Hormuz",
+      "file": "Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "article": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+     }
+    },
+    {
+     "score": 10,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Fox News",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+       "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Blast inside Russia’s main nuclear research center kills 5, with officials saying no radiation leak",
+       "url": "https://thehill.com/policy/international/russia-nuclear-research-center-explosion/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Explosion at Russian Nuclear-Research Facility Kills Five",
+       "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "What we know about deadly accident at Russian nuclear centre",
+       "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Five killed at Russian nuclear weapons research center",
+       "url": "https://www.washingtonexaminer.com/news/world/4822930/five-killed-russian-nuclear-weapons-research-center/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Five people killed during fire at Russia's main nuclear weapons research center",
+       "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Blast inside Russia's main nuclear research center kills 5, with officials saying no radiation leak",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/explosion-inside-russias-main-nuclear-research-center-kills-5/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Five reported dead in serious incident at Russian nuclear centre",
+       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
+       "url": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Russia",
+     "headline": "Blast at Russian nuclear research center kills five, officials say",
+     "lede": "An explosion at Russia's main nuclear research center in the closed city of Sarov killed five people on Friday, but authorities say no radiation was released.",
+     "why_it_matters": "Accidents at Russia's sensitive nuclear sites draw attention because of the materials and expertise housed there. Officials' assurance that no radiation escaped is the key point for the public.",
+     "what_next": "Authorities are investigating the cause of the incident.",
+     "image_subject": "Sarov",
+     "body": [
+      "Officials describe the blast as an accident at an industrial site unrelated to the nuclear fuel cycle, and say the fire has been contained and poses no further danger. The cause is still under investigation, and the emergency was handled by Russia's Emergency Situations Ministry. The facility involved is the Russian Federal Nuclear Center, and radiation levels were reported as normal.",
+      "Sarov, about 300 miles southeast of Moscow in the Nizhny Novgorod region, is a **closed city** that grew up around Soviet-era atomic research and weapons work. Its nuclear center is one of the country's best-known scientific institutions, which is why an incident there draws close attention. Propellant is reported to have detonated, but no fissile materials were affected."
+     ],
+     "key_numbers": [
+      "**5**: people killed in the blast",
+      "**300 miles**: distance of Sarov southeast of Moscow"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "BBC News",
+      "Washington Examiner",
+      "Fox News",
+      "Washington Times",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D1%8F_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8F_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C._%D0%93%D0%BE%D1%80%D0%BE%D0%B4_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%2C_%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1266,
+      "file_page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D1%8F_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8F_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C._%D0%93%D0%BE%D1%80%D0%BE%D0%B4_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2,_%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg",
+      "author": "Воропинова Наталья",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Sarov",
+      "file": "Колокольня_Свято-Успенского_мужского_монастыря_Саровская_Пустынь._Город_Саров,_Нижегородская_область.jpg",
+      "article": "https://en.wikipedia.org/wiki/Sarov"
+     }
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "A Brooklyn chef, Jie Cai \"Jacky\" Liang, died after a subway platform beating by three youths, one of them 12, and all suspects have been charged.",
+    "Westchester Democrat Shelley Mayer was unanimously chosen to succeed the late Andrea Stewart-Cousins as state Senate majority leader.",
+    "Nine New York City buildings, including the Guggenheim Museum, face $10,000 fines after DNA testing linked their cooling towers to two summer Legionnaires' outbreaks that killed 13 people.",
+    "A Queens bagel shop stabbing ended in a subway track death, and police are investigating it as a murder-suicide."
+   ],
+   "quiz": [
+    {
+     "q": "What happened to Brooklyn chef Jie Cai \"Jacky\" Liang?",
+     "options": [
+      "He was charged in connection with a platform fight",
+      "He was attacked during a robbery at his restaurant and survived",
+      "He was beaten on a subway platform and later died of his injuries",
+      "He was struck by a subway train at the Fort Hamilton stop"
+     ],
+     "answer": 2,
+     "why": "Liang was beaten unconscious on a subway platform, remained in a coma, and died from his injuries, with three youths charged in the attack.",
+     "story": 1
+    },
+    {
+     "q": "Who was chosen to lead New York's state Senate Democrats?",
+     "options": [
+      "José M. Serrano",
+      "Jamaal Bailey",
+      "Andrea Stewart-Cousins",
+      "Shelley Mayer"
+     ],
+     "answer": 3,
+     "why": "Westchester Democrat Shelley Mayer was unanimously elected to succeed the late Andrea Stewart-Cousins as Senate majority leader, with Bailey as floor leader.",
+     "story": 2
+    },
+    {
+     "q": "What penalty are nine NYC buildings, including the Guggenheim, facing over the Legionnaires' outbreaks?",
+     "options": [
+      "$10,000 fines",
+      "Forced closure for one year",
+      "A city-wide ban on cooling towers",
+      "$1 million settlements with patients"
+     ],
+     "answer": 0,
+     "why": "DNA testing linked the buildings' cooling towers to two summer outbreaks that killed 13 people, and the health department will seek $10,000 fines from each owner.",
+     "story": 3
+    },
+    {
+     "q": "What did police investigate the Queens bagel shop stabbing as?",
+     "options": [
+      "A robbery that turned violent",
+      "A gang-related attack",
+      "A murder-suicide",
+      "An accidental stabbing"
+     ],
+     "answer": 2,
+     "why": "The stabbing of a woman at a Queens restaurant, followed by a death on the subway tracks, is being investigated as a murder-suicide, with the victim being the man's girlfriend.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 7,
+     "outlets": [
+      "Fox News",
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "MICHAEL RUIZ: Brooklyn chef dies from injuries after Thanksgiving Eve assault left him in coma for over a week",
+       "url": "https://www.foxnews.com/us/michael-ruiz-brooklyn-chef-dies-injuries-thanksgiving-eve-assault-coma-week",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Chef beaten in Brooklyn subway by teens will have his organs donated after he dies from injuries: family",
+       "url": "https://www.amny.com/police-fire/chef-beaten-dead-brooklyn-subway-teens/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Man Dies A Week After Subway Attack, Family Says",
+       "url": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NYC chef dies from vicious subway stomping, teens expected to face murder charges",
+       "url": "https://nypost.com/2026/12/04/us-news/nyc-chef-dies-from-vicious-subway-stomping-teens-expected-to-face-murder-charges/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Immigrant chef brutally beaten by teens on subway platform has died, officials said.",
+       "url": "https://gothamist.com/news/immigrant-chef-brutally-beaten-by-teens-on-subway-platform-has-died-officials-said",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Subway attack",
+     "headline": "Brooklyn chef dies a week after subway beating by teens",
+     "lede": "Brooklyn chef Jie Cai \"Jacky\" Liang has died from injuries he suffered in a brutal beating on a subway platform, his family said.",
+     "why_it_matters": "The death turns a subway beating into a far more serious case and has drawn fresh attention to violence on New York's transit system.",
+     "what_next": "The New York Post reports that two of the suspects are expected to face murder charges, while Fox News says all suspects have been charged with attempted murder and assault.",
+     "image_subject": "Fort Hamilton, Brooklyn",
+     "body": [
+      "Liang's family said he was pronounced dead on the afternoon of December 4 and that his **organs will be donated** to save other lives. Prosecutors say three youths, one of them only 12, attacked him, and he had been in a coma ever since.",
+      "The attack happened at the **Fort Hamilton subway stop**, where Liang was beaten unconscious on the platform and suffered head injuries. New video shows the assault, and all of the suspects have been charged."
+     ],
+     "key_numbers": [
+      "**42**: Liang's age",
+      "**3**: youths accused of the attack, including a 12-year-old",
+      "**Dec. 4**: date Liang was pronounced dead"
+     ],
+     "sources": [
+      "Fox News",
+      "amNY",
+      "New York Times",
+      "New York Post",
+      "Gothamist"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Fort_hamilton_logo.png/960px-Fort_hamilton_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 947,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Fort_hamilton_logo.png",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Fort Hamilton",
+      "file": "Fort_hamilton_logo.png",
+      "article": "https://en.wikipedia.org/wiki/Fort_Hamilton"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "City & State NY",
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Westchester Democrat Shelley Mayer to succeed Stewart-Cousins as NY Senate majority leader",
+       "url": "https://nypost.com/2026/12/04/us-news/shelley-mayer-to-succeed-stewart-cousins-as-senate-majority-leader/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Sources: Mayer has the votes to be state Senate majority leader",
+       "url": "https://www.cityandstateny.com/politics/2026/12/sources-mayer-has-votes-be-state-senate-majority-leader/417571/",
+       "source": "City & State NY",
+       "bias": "Center"
+      },
+      {
+       "title": "Shelley Mayer Is Poised to Be NY’s Next Senate Majority Leader",
+       "url": "https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Shelley Mayer, a Yonkers Democrat, set to be NY's next Senate Majority Leader",
+       "url": "https://gothamist.com/news/shelley-mayer-yonkers-democrat-next-majority-leader",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Westchester’s Shelley Mayer elected to lead State Senate, succeeding late Andrea Stewart-Cousins",
+       "url": "https://www.amny.com/news/shelley-mayer-elected-to-lead-ny-state-senate/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "After unanimous vote to lead state Senate, Mayer unveils leadership team",
+       "url": "https://www.cityandstateny.com/politics/2026/12/after-unanimous-vote-lead-state-senate-mayer-unveils-leadership-team/417577/",
+       "source": "City & State NY",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "New York politics",
+     "headline": "Shelley Mayer set to lead New York's state Senate Democrats",
+     "lede": "Westchester Democrat Shelley Mayer has been chosen to succeed the late Andrea Stewart-Cousins as New York's Senate majority leader.",
+     "why_it_matters": "The leadership change shapes how the Democratic majority in New York's state Senate runs the chamber and sets its priorities. It also positions Mayer as a central figure in state policy alongside the new New York City mayor.",
+     "what_next": "Mayer will take over as majority leader for the 2027-28 legislative session.",
+     "image_subject": "New York State Senate",
+     "body": [
+      "Senate Democrats unanimously elected Mayer, 73, at a Friday meeting, and she will lead the chamber for the 2027-28 legislative session. She chairs the Senate Education Committee. Jamaal Bailey, her top competitor for the post, will serve as floor leader, while José M. Serrano remains deputy.",
+      "**Stewart-Cousins died unexpectedly** a week before the vote, which set off a quick scramble for the job. Mayer will be among the key lawmakers working with Mayor Zohran Mamdani, who will need their support on the city's agenda."
+     ],
+     "key_numbers": [
+      "**73**: Mayer's age"
+     ],
+     "sources": [
+      "New York Post",
+      "City & State NY",
+      "New York Times",
+      "Gothamist",
+      "amNY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/New_York_State_Senator_Shelley_B._Mayer.jpg/960px-New_York_State_Senator_Shelley_B._Mayer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1071,
+      "file_page": "https://commons.wikimedia.org/wiki/File:New_York_State_Senator_Shelley_B._Mayer.jpg",
+      "author": "Office of NY State Senator Shelley Mayer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Shelley Mayer",
+      "file": "New_York_State_Senator_Shelley_B._Mayer.jpg",
+      "article": "https://en.wikipedia.org/wiki/Shelley_Mayer"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Gothamist",
+      "New York Post",
+      "THE CITY",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Health dept. says DNA helped track summer Legionnaires’ outbreaks to Guggenheim, college",
+       "url": "https://gothamist.com/news/h",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "DNA Ties Nine Buildings to Legionnaires’ Patients in Manhattan and The Bronx",
+       "url": "https://www.thecityreporter.nyc/2026/12/04/dna-detective-work-legionella-legionnaires-nyc-upper-east-side-bronx/",
+       "source": "THE CITY",
+       "bias": "Center"
+      },
+      {
+       "title": "9 NYC buildings ID’d as sources of deadly Legionnaires’ outbreak, including the Guggenheim",
+       "url": "https://nypost.com/2026/12/04/us-news/9-nyc-buildings-the-source-of-deadly-legionnaires-outbreak/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Guggenheim Museum among nine NYC buildings facing $10,000 fines over deadly Legionnaires’ outbreaks",
+       "url": "https://www.amny.com/news/guggenheim-nine-buildings-fines-legionnaires/",
+       "source": "amNY",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Public health",
+     "headline": "Nine NYC buildings, including the Guggenheim, face fines over deadly Legionnaires' outbreaks",
+     "lede": "Nine New York City buildings, including the Guggenheim Museum, face $10,000 fines after DNA testing linked their cooling towers to two summer Legionnaires' outbreaks that killed 13 people.",
+     "why_it_matters": "The case shows how genetic testing can pin a disease outbreak on specific buildings in a dense city. It also puts building owners on notice that their cooling towers are under scrutiny.",
+     "what_next": null,
+     "image_subject": "Solomon R. Guggenheim Museum",
+     "body": [
+      "Months of genetic testing gave health officials the link: live Legionella bacteria in each tower matched to patients who contracted the disease. **Boricua College** in the Bronx is among the buildings named. Health Commissioner Dr. Alister Martin said the agency will seek the fines from each building owner.",
+      "The two outbreaks this summer sickened 118 people, and the flagged buildings are spread across Manhattan and the Bronx. Legionnaires' disease is potentially deadly, which is why the findings carry weight for the people living and working near these sites."
+     ],
+     "key_numbers": [
+      "**13**: deaths in the two summer outbreaks",
+      "**118**: people sickened in the two outbreaks",
+      "**9**: buildings with cooling towers linked to patients",
+      "**$10,000**: fine sought from each building owner"
+     ],
+     "sources": [
+      "Gothamist",
+      "THE CITY",
+      "New York Post",
+      "amNY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Solomon_R._Guggenheim_Museum_%2848059131351%29.jpg/960px-Solomon_R._Guggenheim_Museum_%2848059131351%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Solomon_R._Guggenheim_Museum_(48059131351).jpg",
+      "author": "Ajay Suresh from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Solomon R. Guggenheim Museum",
+      "file": "Solomon_R._Guggenheim_Museum_(48059131351).jpg",
+      "article": "https://en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Gothamist",
+      "New York Post",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Mother of Brooklyn teen killed while subway surfing warns children, parents of its dangers in new ad campaign",
+       "url": "https://www.amny.com/news/mother-teen-brooklyn-subway-surfing-warning-ad/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "NYPD: Mom of 2 fatally stabbed in Queens bagel shop in apparent murder-suicide",
+       "url": "https://gothamist.com/news/nypd-mom-of-2-fatally-stabbed-in-queens-bagel-shop-in-apparent-murder-suicide",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Queens murder-suicide: Man stabs girlfriend dead as children watch, then takes fatal leap in front of subway train, cops say",
+       "url": "https://www.amny.com/news/queens-murder-suicide-n-train-12042026/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "NYC maniac kills woman in bagel shop before jumping to death in front of subway train",
+       "url": "https://nypost.com/2026/12/04/us-news/nyc-maniac-kills-woman-in-bagel-shop-before-jumping-in-front-of-subway-train/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC crime",
+     "headline": "Queens Bagel Shop Stabbing Followed by Subway Train Death",
+     "lede": "A Friday morning breakfast at a Queens bagel shop ended in a deadly stabbing and a death on the subway tracks.",
+     "why_it_matters": "A violent death witnessed by children during a routine breakfast is a jarring reminder of how quickly an ordinary morning can turn tragic.",
+     "what_next": null,
+     "image_subject": "New York City Subway",
+     "body": [
+      "Police say the attack happened at about 8:25 a.m. on Dec. 4 at a Queens restaurant, where the woman was having breakfast with her children. Law enforcement sources say the children watched as it unfolded. The victim was the man's **girlfriend**, and police are investigating the case as a **murder-suicide**."
+     ],
+     "key_numbers": [
+      "**8:25 a.m.**: approximate time of the attack at the Queens restaurant"
+     ],
+     "sources": [
+      "amNY",
+      "Gothamist",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/MTA_NYC_Subway_1_train_leaving_125th_St.jpg/960px-MTA_NYC_Subway_1_train_leaving_125th_St.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:MTA_NYC_Subway_1_train_leaving_125th_St.jpg",
+      "author": "Mtattrain",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City Subway",
+      "file": "MTA_NYC_Subway_1_train_leaving_125th_St.jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City_Subway"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "Trump has tapped UN Ambassador Mike Waltz to be the next White House press secretary, starting in the new year.",
+    "A federal judge has lifted the block on the Kennedy Center's main building closing for a planned two-year renovation.",
+    "A second federal judge has temporarily halted construction of Trump's 250-foot triumphal arch near Arlington National Cemetery.",
+    "The Transportation Department says it will keep John Wayne's name on aviation charts after Orange County voted to strip it from its airport."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 8,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump names Waltz as new White House press secretary",
+       "url": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump hints at new administration role for UN Ambassador Mike Waltz",
+       "url": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "President Trump announced Friday night that U.N. Ambassador Mike Waltz will become the new White House press secretary",
+       "url": "https://www.wsj.com/politics/u-n-envoy-mike-waltz-named-new-white-house-press-secretary-d1fd1a6c",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+       "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump reveals Mike Waltz moving to a ‘very good position’",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4824092/trump-mike-waltz-move-very-good-position/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump names UN Ambassador Mike Waltz as White House press secretary after teasing major shakeup",
+       "url": "https://nypost.com/2026/12/04/us-news/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary-after-teasing-major-shakeup/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "White House",
+     "headline": "Trump Taps Mike Waltz as Next White House Press Secretary",
+     "lede": "President Trump has tapped UN Ambassador Mike Waltz to be the next White House press secretary, starting in the new year.",
+     "why_it_matters": "Senior posts keep changing hands in the Trump administration, and this move puts a former national security adviser in one of its most prominent public roles.",
+     "what_next": "Waltz is set to take over the press secretary job at the start of the new year.",
+     "image_subject": "Mike Waltz",
+     "body": [
+      "Trump first teased the change at the Ronald Reagan National Defense Forum on Friday night, saying Waltz \"may be moving to another position, a very good position.\" The announcement followed, with Trump calling the press secretary job **one of the most prestigious positions, anywhere**.",
+      "Waltz previously served as Trump's national security adviser, but he lost that role last year over a Signal chat in which he invited a reporter. The move adds him to a long list of senior officials who have cycled through jobs in the administration."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Fox News",
+      "Washington Examiner",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Michael_G._Waltz.jpg/960px-Michael_G._Waltz.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 925,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Michael_G._Waltz.jpg",
+      "author": "HumDrum931",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Mike Waltz",
+      "file": "Michael_G._Waltz.jpg",
+      "article": "https://en.wikipedia.org/wiki/Mike_Waltz"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Duffy to keep John Wayne Airport's name in FAA's system despite removal vote",
+       "url": "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Duffy directs FAA to ‘lock in’ John Wayne Airport’s name on federal aviation charts",
+       "url": "https://www.washingtonexaminer.com/policy/infrastructure/4823543/duffy-faa-preserve-john-wayne-airport-name-aviation-databases/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Orange County supervisor Janet Nguyen defends John Wayne after airport renaming vote",
+       "url": "https://www.foxnews.com/politics/orange-county-supervisor-janet-nguyen-defends-john-wayne-after-airport-renaming-vote",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Ron Perlman erupts over John Wayne Airport name change, tells officials to ‘grow a f---ing pair’",
+       "url": "https://www.foxnews.com/entertainment/ron-perlman-erupts-john-wayne-airport-name-change-tells-officials-grow-f-pair",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump admin to preserve John Wayne Airport on flight maps after local Dems voted to strip icon’s name: ‘We’re not bowing down’",
+       "url": "https://nypost.com/2026/12/04/us-news/trump-admin-vows-to-keep-john-waynes-name-at-oc-airport/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Politics",
+     "headline": "Trump administration vows to keep John Wayne's name on flight maps",
+     "lede": "Federal officials are pushing back hard after Orange County voted to strip the Hollywood icon's name from its airport.",
+     "why_it_matters": "The dispute shows how a local naming decision can quickly become a federal fight over history, identity and cancel culture. How federal aviation records handle a locally renamed airport could shape similar debates elsewhere.",
+     "what_next": "The airport's renaming is set to continue in phases, extending to exterior roadway signs, terminal displays and digital branding.",
+     "image_subject": "John Wayne Airport",
+     "body": [
+      "The Transportation Department says it has directed the FAA to \"**lock in**\" the airport's name on aviation charts, and plans to add three new navigation waypoints honoring Wayne. The airport says the renaming will roll out in phases, reaching exterior road signs, terminal displays and digital branding.\n\nWayne's name has been on the Southern California airport for decades, and the county's vote was prompted by his past racist comments. Supporters, including county Supervisor Janet Nguyen, say the name carries deep meaning for Vietnamese Americans and military families."
+     ],
+     "key_numbers": [
+      "**3**: new navigation waypoints planned to honor Wayne"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "New York Times",
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/John_Wayne_Airport_2026_by_Don_Ramey_Logan_Alt_2.jpg/960px-John_Wayne_Airport_2026_by_Don_Ramey_Logan_Alt_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 488,
+      "file_page": "https://commons.wikimedia.org/wiki/File:John_Wayne_Airport_2026_by_Don_Ramey_Logan_Alt_2.jpg",
+      "author": "Don Ramey Logan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "John Wayne Airport",
+      "file": "John_Wayne_Airport_2026_by_Don_Ramey_Logan_Alt_2.jpg",
+      "article": "https://en.wikipedia.org/wiki/John_Wayne_Airport"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan",
+       "url": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Federal court allows Kennedy Center's main building to close for renovations",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Judge permits Kennedy Center closure for renovation project",
+       "url": "https://www.washingtonexaminer.com/news/justice/4823471/judge-christopher-cooper-permits-kennedy-center-closure-renovations/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump gets partial win when judge rules Kennedy Center can close for two-year renovation project",
+       "url": "https://nypost.com/2026/12/04/us-news/trump-gets-partial-win-when-judge-rules-kennedy-center-can-close-for-two-year-renovation-project/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Judge allows Trump to close Kennedy Center for two years",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/judge-allows-trump-close-kennedy-center-two-years/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Kennedy Center",
+     "headline": "Judge clears way for Kennedy Center to close for two-year renovation",
+     "lede": "A federal judge has lifted the block on the Trump administration shutting down the Kennedy Center's main building for a planned two-year overhaul.",
+     "why_it_matters": "The ruling clears a major obstacle to a large federal project at one of Washington's most prominent arts venues. It also shows how courts weigh building safety and public interest against legal challenges to government plans.",
+     "what_next": "The Kennedy Center's main building is set to close for the planned two-year renovation.",
+     "image_subject": "John F. Kennedy Center for the Performing Arts",
+     "body": [
+      "The ruling came from U.S. District Judge Christopher Cooper in Washington, who removed the preliminary injunction that had stopped the administration from moving ahead. The center says closing the main building is the best way to make the necessary repairs, and the president has suggested work would not begin until his efforts are recognized.",
+      "The administration argued the building's infrastructure has not been updated since it opened in the 1960s, making it unsafe and out of date. Judge Cooper wrote that the center's facilities and finances are in \"a deeply regrettable state,\" and that anything short of a full closure \"would be detrimental to the public interest.\""
+     ],
+     "key_numbers": [
+      "**Two years**: planned length of the renovation",
+      "**1960s**: when the building's infrastructure was last updated"
+     ],
+     "sources": [
+      "New York Times",
+      "NPR",
+      "Washington Examiner",
+      "New York Post",
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Kennedy_Center_for_the_Performing_Arts%2C_Washington%2C_D.C.%2C_LCCN2011632175_%28cropped%29.jpg/960px-Kennedy_Center_for_the_Performing_Arts%2C_Washington%2C_D.C.%2C_LCCN2011632175_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 365,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kennedy_Center_for_the_Performing_Arts,_Washington,_D.C.,_LCCN2011632175_(cropped).jpg",
+      "author": "Carol M. Highsmith",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Kennedy Center",
+      "file": "Kennedy_Center_for_the_Performing_Arts,_Washington,_D.C.,_LCCN2011632175_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Kennedy_Center"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Judge blocks Trump's massive triumphal arch, says project likely violates federal law",
+       "url": "https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Second federal judge blocks Trump arch",
+       "url": "https://thehill.com/homenews/administration/6259007-second-federal-judge-blocks-trump-arch/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Second US judge blocks Trump's plan to build giant arch",
+       "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Trump arch",
+     "headline": "Second judge blocks Trump's triumphal arch near Arlington",
+     "lede": "A federal judge has put a temporary halt on construction of President Trump's 250-foot triumphal arch, the second court to block the project.",
+     "why_it_matters": "The ruling shows that large federal building projects can be stalled in court when challengers argue they break federal law. It also signals that the arch may face closer congressional scrutiny in the new session.",
+     "what_next": "Democrats in Congress are poised to scrutinize the project further.",
+     "image_subject": "Triumphal arch",
+     "body": [
+      "Judge Tanya Chutkan, in a 69-page opinion, sided with plaintiffs that include Vietnam War veterans and officials from Virginia and Washington, D.C., finding they were likely to succeed. The judge concluded the project could \"harm the public,\" and the order adds to a separate ban already imposed by another judge in a parallel case.",
+      "The arch, planned near Arlington National Cemetery, has now been on **hold in two districts** at once. Democrats, who have taken control of Congress, are expected to look more closely at the project."
+     ],
+     "key_numbers": [
+      "**250 feet**: planned height of the arch",
+      "**69 pages**: length of Judge Chutkan's opinion",
+      "**2**: federal judges who have blocked construction"
+     ],
+     "sources": [
+      "Fox News",
+      "The Hill",
+      "BBC News",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Triumphal_Arch_of_Orange%2C_built_during_the_reign_of_Augustus_on_the_Via_Agrippa_to_Lyon%2C_Arausio_%2814827022832%29.jpg/960px-Triumphal_Arch_of_Orange%2C_built_during_the_reign_of_Augustus_on_the_Via_Agrippa_to_Lyon%2C_Arausio_%2814827022832%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 636,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Triumphal_Arch_of_Orange,_built_during_the_reign_of_Augustus_on_the_Via_Agrippa_to_Lyon,_Arausio_(14827022832).jpg",
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Triumphal arch",
+      "file": "Triumphal_Arch_of_Orange,_built_during_the_reign_of_Augustus_on_the_Via_Agrippa_to_Lyon,_Arausio_(14827022832).jpg",
+      "article": "https://en.wikipedia.org/wiki/Triumphal_arch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "Nvidia says it will miss its quarterly SEC filing deadline after identifying internal control problems, and its shares fell sharply.",
+    "Officials believe China-affiliated hackers, possibly aided by AI, recently breached systems at the CIA, FBI and Agriculture Department, though that link is not confirmed.",
+    "Commerce Secretary Howard Lutnick faces bipartisan scrutiny over Nvidia chips reaching China, and the Senate Banking Committee has subpoenaed him to appear at a December 17 hearing.",
+    "Warren Buffett says buying his home was one of his best investments, though not for the money it earned him."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 7,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+       "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+       "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia filing delay raises new questions for chip group",
+       "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+       "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+       "url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+       "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia shares plunge 8% on report quarterly filing will be further delayed",
+       "url": "https://nypost.com/2026/12/04/business/nvidia-shares-plunge-8-on-report-quarterly-filing-will-be-further-delayed/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Nvidia misses SEC deadline, citing material weaknesses in internal controls",
+     "lede": "Nvidia says it will miss a deadline to file its quarterly report after identifying a series of internal control problems, and its shares fell sharply.",
+     "why_it_matters": "Nvidia is one of the most closely watched companies in the AI boom, so questions about its financial controls reach well beyond its own shareholders. Investors and regulators will be watching how the company handles governance.",
+     "what_next": "Nvidia's quarterly report is expected to be filed in the coming weeks, though the articles do not confirm a firm date.",
+     "image_subject": "Nvidia",
+     "body": [
+      "The chip giant says it is **unable to file** its quarterly report on time as the board's probe into chief executive Jensen Huang widens. The company also says it is investigating a former sales chief over his relationship with a customer, and it had promised investors on November 17 that the filing would arrive within weeks.",
+      "The concerns go beyond paperwork. Commentators point to an improper \"tone at the top\" as casting doubt on the quality of the company's financial reporting. Nvidia is also facing scrutiny from lawmakers over its export-control practices, which adds political pressure to an already uncertain situation."
+     ],
+     "key_numbers": [
+      "**8%**: drop in Nvidia shares following the news"
+     ],
+     "sources": [
+      "Financial Times",
+      "New York Times",
+      "CNBC",
+      "Wall Street Journal",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "China-linked hackers using AI believed to be behind CIA, FBI cyberattacks: report",
+       "url": "https://nypost.com/2026/12/04/us-news/china-linked-hackers-using-ai-believed-to-be-behind-cia-fbi-cyberattacks-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "China-linked hackers likely behind AI-driven breaches of CIA, FBI and USDA networks: report",
+       "url": "https://www.foxnews.com/us/china-linked-hackers-likely-behind-ai-driven-breaches-cia-fbi-usda-networks-report",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+       "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Anthropic and OpenAI’s AI models are highly vulnerable to Chinese hackers: report",
+       "url": "https://nypost.com/2026/12/04/business/anthropic-and-openais-ai-models-are-highly-vulnerable-to-chinese-hackers-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Cybersecurity",
+     "headline": "Suspected China-linked hackers used AI to breach CIA, FBI and USDA systems",
+     "lede": "Officials believe China-affiliated hackers, aided by AI, recently breached systems at the CIA, FBI and Agriculture Department.",
+     "why_it_matters": "Automated AI attacks that work in minutes put pressure on government networks and on the AI labs holding valuable model weights.",
+     "what_next": null,
+     "image_subject": "Central Intelligence Agency",
+     "body": [
+      "The intrusions reportedly involved **Artex**, an AI framework that automates cyberattacks in minutes. Officials say the attacks appear likely to be the work of China-affiliated hackers, though that link is still a likelihood rather than a confirmed finding.",
+      "Separate reviews by the Financial Times found that Anthropic and OpenAI lack sufficient protection against sophisticated attacks aimed at stealing **model weights**, the numerical settings that define their AI models. The National Security Agency also raised AI safety concerns this week."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "New York Post",
+      "Fox News",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "NPR",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Lutnick stands by Trump’s side at TSMC groundbreaking event in Arizona",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4823814/howard-lutnick-attends-trump-tsmc-groundbreaking-ceremony-arizona/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump praises Lutnick amid Nvidia scrutiny",
+       "url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump: Lutnick subpoena 'somewhat insulting'",
+       "url": "https://thehill.com/homenews/administration/6259205-trump-lutnick-senate-subpoena-insulting/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Senate Commerce members push to join Lutnick hearing",
+       "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Nvidia scandal",
+     "headline": "Trump backs Lutnick as Senate subpoena fight over Nvidia chips grows",
+     "lede": "Commerce Secretary Howard Lutnick is facing growing bipartisan scrutiny over Nvidia chips reaching China, even as President Trump publicly backed him in Arizona on Friday.",
+     "why_it_matters": "The dispute centers on how Nvidia's advanced chips ended up in China, a question that goes to the government's oversight of the tech trade. Congress is now using a subpoena to press a sitting Cabinet secretary for answers.",
+     "what_next": "Lutnick is subpoenaed to appear at a December 17 hearing, where Senate Commerce members are pushing to take part.",
+     "image_subject": "Howard Lutnick",
+     "body": [
+      "The Senate Banking Committee subpoenaed Lutnick on Thursday to ensure he appears at a **December 17 hearing**. Trump called the subpoena \"somewhat insulting\" but told reporters to let them issue it. Several Senate Commerce Committee members, including Republican Tim Sheehy and Democrat Jacky Rosen, are pushing to join that hearing too.",
+      "The core of the scrutiny is Lutnick's ties to **Nvidia's advanced chips finding their way to China**. Sen. Chris Van Hollen says Lutnick knew about warnings of chip smuggling to China and \"did nothing about it.\""
+     ],
+     "key_numbers": [
+      "**Dec. 17**: date of the hearing on Lutnick's role in the Nvidia scandal"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "The Hill",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/960px-Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1242,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Howard Lutnick",
+      "file": "Howard_Lutnick_2025.jpg",
+      "article": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+       "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+       "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Buffett’s ‘one of a kind’ example for investors",
+       "url": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Hollywood Tapped Warren Buffett Whenever It Needed an Approachable Money Man",
+       "url": "https://www.wsj.com/arts-culture/television/hollywood-tapped-warren-buffett-whenever-it-needed-an-approachable-money-man-952f7990",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Warren Buffett",
+     "headline": "Warren Buffett's Money Lessons, From Home Buying to Hollywood",
+     "lede": "Warren Buffett's approach to money has plenty to teach ordinary people, even those who aren't professional investors.",
+     "why_it_matters": "Experts see Buffett's choices as practical guidance for everyday people, not just Wall Street insiders. His approach shows that sound thinking about money can matter well beyond professional investing.",
+     "what_next": null,
+     "image_subject": "Warren Buffett",
+     "body": [
+      "One lesson comes from his home. Buffett has said buying it was one of his **best investments**, though not for the money it earned him. He could have made more by investing in stocks instead, but he doesn't regret the purchase.",
+      "Buffett is often described as one of a kind in the investing world. That reputation as an **approachable money man** made him a natural pick for Hollywood, which cast him in numerous roles over the years, most of them based on himself."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+      "author": "USA International Trade Administration",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Warren Buffett",
+      "file": "Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Warren_Buffett"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "The OECD raised its global growth forecast, led by stronger-than-expected U.S. growth, but warned that AI, inflation and high debt could test the economy.",
+    "The OECD expects 89 million net new jobs by 2032, though 64% of workers may need training to keep up.",
+    "Americans' holiday gift-buying plans held flat in November, at an average of $1,011 per adult.",
+    "Brazil's Lula says the country will pursue trade talks on its own, deepening a rift in the Mercosur bloc and escalating a fight with Argentina.",
+    "U.S. consumer sentiment kept climbing into December, driven by brighter expectations about business conditions and unemployment."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+       "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+       "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "AI-led attacks pose ‘significant’ threat to economies, OECD warns",
+       "url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD",
+       "url": "https://www.wsj.com/economy/global/global-economy-to-accelerate-next-year-as-ai-boom-broadens-says-oecd-63c5285e",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Global economy",
+     "headline": "OECD Lifts Global Growth Forecast, But Warns of AI Risks",
+     "lede": "The OECD raised its global growth forecast on Friday, but warned that AI, inflation and high debt could all test a thin economic cushion.",
+     "why_it_matters": "AI is emerging as both a growth driver and a source of risk, and its effect on jobs is becoming a central question for the global economy.",
+     "what_next": null,
+     "image_subject": "Organisation for Economic Co-operation and Development",
+     "body": [
+      "The boost comes from the U.S., where growth is running stronger than expected and is set to lift global activity next year as the AI boom broadens. Looking further out, the forecaster expects **89 million** net new jobs by 2032, though 64% of workers may need training to keep up.",
+      "The same technology carries risks. The OECD flagged AI-led attacks as a **significant threat** to economies, noting that artificial intelligence can cause real-world harm even while it drives growth. That mix leaves the economy with less margin for error."
+     ],
+     "key_numbers": [
+      "**89 million**: net new jobs expected globally by 2032",
+      "**64%**: of workers who may need training to keep pace with changing job demands"
+     ],
+     "sources": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_004.jpg/960px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 521,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_004.jpg",
+      "author": "MySociety",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "OECD",
+      "file": "Château_de_la_Muette,_Paris_20_March_2019_004.jpg",
+      "article": "https://en.wikipedia.org/wiki/OECD"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Gift-buying intentions holding steady: Gallup",
+       "url": "https://thehill.com/business/6259359-americans-gift-spending-steady/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "AI boom is driving up Christmas gift prices — and most Americans have no idea: poll",
+       "url": "https://nypost.com/2026/12/04/us-news/ai-boom-is-driving-up-christmas-gift-prices-and-most-americans-have-no-idea-poll/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Holiday spending",
+     "headline": "Holiday gift spending holds steady despite persistent inflation",
+     "lede": "Americans' plans for holiday gift-buying stayed flat in November, with adults estimating an average of $1,011 each, the same as in October.",
+     "why_it_matters": "Gift budgets offer a read on how households are handling persistent inflation heading into the holiday season. A steady outlook suggests shoppers are sticking with their plans despite rising costs.",
+     "what_next": null,
+     "image_subject": "Gallup, Inc.",
+     "body": [
+      "Gallup noted that holiday spending estimates have **more often declined** between October and November in past years, which makes this year's steady reading stand out.",
+      "The New York Post, in a separate report, links the holiday price climb to the AI boom and cites a poll finding that most Americans don't realize it."
+     ],
+     "key_numbers": [
+      "**$1,011**: average amount U.S. adults estimate they will spend on gifts"
+     ],
+     "sources": [
+      "The Hill",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gallup_DC_Office.jpg/960px-Gallup_DC_Office.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gallup_DC_Office.jpg",
+      "author": "Gallup, Inc.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Gallup, Inc.",
+      "file": "Gallup_DC_Office.jpg",
+      "article": "https://en.wikipedia.org/wiki/Gallup,_Inc."
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
+       "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Mercosur",
+     "headline": "Brazil's Lula eyes solo trade talks as Mercosur split widens",
+     "lede": "Brazilian President Lula says his country will pursue trade talks on its own, a shift that deepens a rift inside the Mercosur customs bloc.",
+     "why_it_matters": "Trade blocs depend on members agreeing on shared rules, so an open dispute between two of the region's biggest members over Mercosur's future matters for regional trade.",
+     "what_next": null,
+     "image_subject": "Mercosur",
+     "body": [
+      "The move has escalated a fight with **Argentina** over what the South American customs bloc should become and who should steer it."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "U.S. Consumer Mood Continuing to Climb in December",
+       "url": "https://www.wsj.com/economy/consumers/u-s-consumer-mood-continuing-to-climb-in-december-83de50dc",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Consumer confidence",
+     "headline": "U.S. Consumer Mood Keeps Climbing Into December",
+     "lede": "American consumer sentiment is still on an upswing as December gets underway.",
+     "why_it_matters": "Consumer sentiment is a gauge of how households feel about the economy, and those feelings can influence how much people choose to spend.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The improvement is being driven by **brighter expectations** about business conditions and unemployment, both of which continue to get better."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Russia has summoned the British and French ambassadors over a transcript of a supposed Macron-Burnham call that Western officials say never took place, and has threatened retaliation.",
+    "Planes dropped leaflets over Havana on Friday demanding free elections and free speech, which Cuban President Miguel Díaz-Canel denounced as a provocation.",
+    "President Trump said he doesn't expect Vladimir Putin to attend the G20 summit at Trump's Florida resort and believes Russia will send a top official instead.",
+    "Experts warn that drone deaths in Africa are surging amid fighting between Sudan's SAF and RSF, with so-called \"ghost\" strikes changing how the war is fought.",
+    "CNBC reports that U.S. soldiers who survived an Iranian drone strike in Kuwait described weak defenses and a chaotic medical response, which conflicts with the Army's claim that it did all it could."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "NPR",
+      "New York Times",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+       "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Leaflets dropped over Havana calling for free elections",
+       "url": "https://www.washingtonexaminer.com/news/world/4823414/leaflet-drop-havana-cuba-free-election/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Leaflets dropped from planes over Cuba call for free elections",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/leaflets-dropped-planes-cuba-call-free-elections/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
+       "url": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Low-Flying Aircraft Enters Cuban Airspace, Drops Leaflets in ‘Operation Meatstick’",
+       "url": "https://www.wsj.com/world/americas/low-flying-aircraft-enters-cuban-airspace-drops-leaflets-calling-for-freedom-9b63676f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+       "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Cuba",
+     "headline": "Leaflets Over Havana Demand Free Elections, Draw Cuban Condemnation",
+     "lede": "Planes dropped leaflets over Havana on Friday demanding free elections and free speech, and Cuban President Miguel Díaz-Canel denounced the flight as a provocation.",
+     "why_it_matters": "The incident puts Cuba's airspace and political tensions in the spotlight while the country is already dealing with a humanitarian crisis.",
+     "what_next": null,
+     "image_subject": "Havana",
+     "body": [
+      "Witnesses said police snatched flyers from people's hands, and one plane reportedly bore a **peace symbol**. Cuban authorities said a fighter jet scrambled after a small plane flew over the Capitol building. Accounts differ on the aircraft, with some describing a jet with a Cuban flag painted on its tail.",
+      "Cuba is in a **humanitarian crisis**, and the pilot reportedly promoted plans to drop beef jerky and other items to help Cubans. The operation was given the nickname \"Operation Meatstick.\""
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "NPR",
+      "Washington Examiner",
+      "Washington Times",
+      "Fox News",
+      "Wall Street Journal",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+      "author": "RenaatPeeters",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Havana",
+      "file": "DJI_0197_crp_wiki.jpg",
+      "article": "https://en.wikipedia.org/wiki/Havana"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Moscow summons UK and French envoys over alleged Macron-Burnham call",
+       "url": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Russia complains to Britain and France over alleged Macron-Burnham transcript branded as a fake",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/russia-complains-britain-france-alleged-macron-burnham-transcript/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
+       "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+       "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "UK-France",
+     "headline": "Russia summons UK and French envoys over a disputed leaders' call",
+     "lede": "Moscow has summoned the British and French ambassadors over a transcript of a supposed call between Emmanuel Macron and Andy Burnham that Western officials say never took place.",
+     "why_it_matters": "The dispute shows how fabricated documents can be used to stir diplomatic tension between Russia and European governments during the war in Ukraine. It also highlights how quickly such material can spread online and in state media.",
+     "what_next": "Russia has threatened retaliatory action, but the articles do not specify what form that would take.",
+     "image_subject": "Emmanuel Macron",
+     "body": [
+      "The transcript, which Moscow presents as a record of the two leaders discussing **seizing Russian territory**, has circulated on social media and in state media. Russia has also threatened retaliatory action, and has formally complained to both London and Paris about it.\n\nBoth governments have condemned the claims, with the UK and France calling them a new low. Analysts looking at the episode are asking why Moscow is so eager to spread a document that most observers consider bogus."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times",
+      "Washington Times",
+      "New York Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/960px-Emmanuel_Macron_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1328,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+      "author": "Nebojša Tejić",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Emmanuel Macron",
+      "file": "Emmanuel_Macron_2025_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Emmanuel_Macron"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "New York Post",
+      "The Hill",
+      "Washington Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump says Putin won't attend G20 summit at his resort",
+       "url": "https://thehill.com/policy/international/6259389-trump-expects-putin-absence-g20/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump reveals ‘I don’t believe’ Putin is coming to Miami G20 summit after controversial invite",
+       "url": "https://nypost.com/2026/12/04/us-news/trump-reveals-i-dont-believe-putin-coming-to-miami-g20-summit-after-controversial-invite/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/trump-says-not-expect-putin-attend-florida-g20-summit-russia-send-top/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Trump",
+     "headline": "Trump says Putin won't attend G20 summit at his Florida resort",
+     "lede": "President Trump says he doesn't expect Vladimir Putin to personally attend the upcoming G20 summit in Florida, and that Russia will be represented by a top official instead.",
+     "why_it_matters": "Who represents Russia at a major international gathering is a signal of how seriously a country takes the event and its host. It also keeps attention on the diplomatic relationship between Washington and Moscow.",
+     "what_next": "The G20 summit is scheduled to be held in Florida later this month.",
+     "image_subject": "Mar-a-Lago",
+     "body": [
+      "The remark came on Friday when reporters asked whether Putin would be coming. Trump said he believed Russia would send someone in his place, and the summit is being hosted at Trump's own resort, which is part of what has drawn attention to the invitation.",
+      "**The G20** is a forum of major economies, and the Russian president's absence would be a notable detail at any gathering. The summit is set to take place later this month, and the exact identity of Russia's representative has not been announced in the articles."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "New York Post",
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/960px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 542,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+      "author": "Jud McCranie",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Mar-a-Lago",
+      "file": "Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+      "article": "https://en.wikipedia.org/wiki/Mar-a-Lago"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "Fox News"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
+       "url": "https://www.foxnews.com/world/terrifying-ghost-drone-strikes-changing-face-war-africa",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+       "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Drone warfare",
+     "headline": "Drones exact a grim toll in Africa; Kuwait attack account disputed",
+     "lede": "Drone warfare is exacting a heavy toll, and a dispute over an Iranian strike in Kuwait has added a new layer.",
+     "why_it_matters": "Drones are playing a major role in current fighting. The Kuwait dispute shows how hard it can be to agree on what happened after an attack.",
+     "what_next": null,
+     "image_subject": "Sudanese Armed Forces",
+     "body": [
+      "In Africa, experts warn that the surge in drone deaths is being driven by fighting between Sudan's SAF and RSF, with so-called \"ghost\" strikes changing how war is waged. In Kuwait, CNBC reports that U.S. soldiers who survived an Iranian drone strike described weak defenses and a chaotic medical response, at odds with the Army's claim it did all it could."
+     ],
+     "key_numbers": [
+      "**9,000**: estimated fatalities from drone warfare in Africa in the past year"
+     ],
+     "sources": [
+      "Fox News",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "TSMC broke ground on an expansion of its Arizona chip campus, with total investment now at $265 billion and over 21,000 direct and indirect jobs expected.",
+    "Bill Gates sent Congress a seven-step proposal urging it to make AI its top priority.",
+    "Bitcoin faces growing pressure to prepare for the threat quantum computers could pose to its encryption, and agreeing on a fix across its decentralized community will be the hard part.",
+    "AI stocks slid after reports that OpenAI is falling short of its internal fourth-quarter revenue targets, which could weigh on its planned 2027 IPO."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 7,
+     "outlets": [
+      "CNBC",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Watch: Trump helps break ground on Arizona chip factory",
+       "url": "https://thehill.com/homenews/administration/6259996-watch-live-donald-trump-arizona-groundbreaking-semiconductor-factory/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump breaks ground on Arizona chip plant while pushing AI boom",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/trump-breaks-ground-arizona-chip-plant-pushing-ai-boom/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "WATCH LIVE: Trump speaks at the inauguration of a new TSMC chip plant in Phoenix",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4823489/watch-live-trump-tsmc-chip-plant-phoenix/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
+       "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+       "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Chips",
+     "headline": "Trump breaks ground on TSMC's Arizona chip campus as investment grows to $265 billion",
+     "lede": "President Trump joined a groundbreaking in Phoenix on Friday for a major expansion of Taiwan Semiconductor Manufacturing Company's Arizona campus.",
+     "why_it_matters": "Advanced chips are the foundation of the AI boom, and the U.S. is competing hard to host more of their production. Large domestic factories signal how seriously the country is pursuing that goal.",
+     "what_next": null,
+     "image_subject": "Taiwan Semiconductor Manufacturing Company",
+     "body": [
+      "The project's investment has grown to **$265 billion**, with TSMC adding $100 billion to the buildout ahead of the event. Trump and U.S. Commerce Secretary Howard Lutnick spoke at the ceremony, and a White House official said the expansion is expected to support more than 21,000 direct and indirect jobs.",
+      "TSMC is the world's leading producer of advanced chips, so its U.S. plant sits at the center of the global race to build artificial intelligence. Trump has made AI a cornerstone of his economic agenda, and the factory is a key piece of that push to bring cutting-edge chipmaking onto American soil."
+     ],
+     "key_numbers": [
+      "**$265 billion**: total U.S. investment plan supporting the plant",
+      "**$100 billion**: added by TSMC to the Arizona buildout",
+      "**21,000+**: direct and indirect jobs expected to be supported"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Times",
+      "Washington Examiner",
+      "New York Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/TSMC_Global_R%EF%BC%86D_Center_at_night.jpg/960px-TSMC_Global_R%EF%BC%86D_Center_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 641,
+      "file_page": "https://commons.wikimedia.org/wiki/File:TSMC_Global_R%EF%BC%86D_Center_at_night.jpg",
+      "author": "曾 成訓",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "TSMC",
+      "file": "TSMC_Global_R＆D_Center_at_night.jpg",
+      "article": "https://en.wikipedia.org/wiki/TSMC"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "Fox News"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+       "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "SOUND OFF: Bill Gates' AI warnings spark big reaction",
+       "url": "https://www.foxnews.com/tech/sound-off-bill-gates-ai-warnings-spark-big-reaction",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Bill Gates urges Congress to make AI its chief priority",
+       "url": "https://www.foxnews.com/politics/bill-gates-urges-congress-make-ai-its-chief-priority",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "AI policy",
+     "headline": "Bill Gates urges Congress to make AI its top priority",
+     "lede": "Microsoft co-founder Bill Gates has written to Congress asking it to make artificial intelligence its top priority.",
+     "why_it_matters": "A tech pioneer pushing AI to the top of Congress's agenda, alongside business leaders worried about who gets left out, shows the stakes extend well beyond the tech industry.",
+     "what_next": null,
+     "image_subject": "Bill Gates",
+     "body": [
+      "His seven-step proposal gives lawmakers a concrete list of next moves, and it has already sparked a big reaction.",
+      "The push comes as business leaders this week raised concerns that the AI boom could be leaving **Black Americans behind**, highlighting the technology's human impact on minority communities."
+     ],
+     "key_numbers": [
+      "**Seven**: steps in Gates' proposal for lawmakers"
+     ],
+     "sources": [
+      "CNBC",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg/960px-Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1282,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg",
+      "author": "Bogdan Hoyaux / European Union",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Bill Gates",
+      "file": "Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg",
+      "article": "https://en.wikipedia.org/wiki/Bill_Gates"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Bitcoin faces a race against time to prepare for quantum threat",
+       "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Bitcoin Falls on Mounting Encryption Security Concerns",
+       "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+       "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Bitcoin",
+     "headline": "Bitcoin races to prepare for the quantum threat to its encryption",
+     "lede": "Bitcoin is under pressure as worries grow about whether the cryptography protecting digital assets can withstand quantum computers.",
+     "why_it_matters": "Bitcoin's security underpins a very large digital asset market, so doubts about its cryptography affect investor confidence across crypto. The episode also shows how hard it is to upgrade a network with no central authority.",
+     "what_next": null,
+     "image_subject": "Bitcoin",
+     "body": [
+      "The bigger test isn't only technical. Bitcoin is run by a decentralized community with no single person or group holding decision-making power, so reaching agreement on a fix and then rolling it out is the hard part. Crypto executives have called the risk \"**existential**\" for the token, which is viewed as uniquely vulnerable for that reason.",
+      "Bitcoin's security rests on cryptographic tools that powerful future quantum computers could, in principle, break. Because changes to the network require broad consensus, any upgrade has to be coordinated across many independent participants before the threat becomes real."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC",
+      "Wall Street Journal",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+       "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+       "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+       "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Tech Stocks Slide After OpenAI Slowdown",
+       "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "OpenAI",
+     "headline": "AI stocks slide as OpenAI reportedly misses revenue targets",
+     "lede": "AI stocks slid after reports that ChatGPT-maker OpenAI is falling short of its internal revenue targets for the fourth quarter.",
+     "why_it_matters": "The selloff shows how closely chip and cloud stocks are tied to OpenAI's growth outlook, which matters more as the company heads toward a public listing.",
+     "what_next": "OpenAI's IPO is expected to take place next year, the company's next major milestone.",
+     "image_subject": "OpenAI",
+     "body": [
+      "Neoclouds and chip stocks took especially hard hits as the selloff spread across tech. Meanwhile, in an internal memo, Brockman told employees to **lean into the pressures** of being a public company.",
+      "OpenAI is gearing up for a potentially massive IPO that is expected to take place next year, and the reported revenue weakness could weigh on that 2027 listing."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "OpenAI",
+      "file": "1515_Third_Street.jpg",
+      "article": "https://en.wikipedia.org/wiki/OpenAI"
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "Common dolphins are now the most frequently recorded cetacean in the Hebrides, a first for the region, with sightings 80 times higher than when monitoring began in 2003.",
+    "A Nepal flood survivor says she still can't return home 100 days after floodwaters swept through her area, and she described believing she would die as the water surrounded her house.",
+    "A newly identified deep-sea worm has been named after Dolly Parton, owing to its pale, hair-like sheaths.",
+    "Writer and doctor Chris Adrian has died at 56; his fiction used fantasy and magical realism to explore death, pain and loss."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "'I can't go home', Nepal flood survivor recalls",
+       "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "The survivor who still can't go home 100 days after Nepal flood",
+       "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nepal",
+     "headline": "Nepal flood survivor still can't go home 100 days on",
+     "lede": "A Nepal flood survivor says she still can't return home, 100 days after floodwaters swept through the area.",
+     "why_it_matters": "Her story shows that the harm from a flood can last long after the water recedes, with families still displaced months later.",
+     "what_next": null,
+     "image_subject": "Nepal",
+     "body": [
+      "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around the house, and she described that fear in her own words. Her family was filmed **huddled together on their balcony** during the flood, footage that captured the moment the water came closest to them. The images have become a striking record of how the disaster unfolded for the people caught in it."
+     ],
+     "key_numbers": [
+      "**100 days**: time since the August flood, with the family still unable to return home"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Dolphin sightings off west coast of Scotland reach record levels",
+       "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Dolphin sightings hit record levels off west coast of Scotland",
+       "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Dolphins",
+     "headline": "Dolphin sightings off Scotland's west coast hit record levels",
+     "lede": "Dolphin sightings off Scotland's west coast have reached record levels, with common dolphins now the animal seen most often in the Hebrides.",
+     "why_it_matters": "The figures give a long-run picture of how common dolphins are showing up in Scottish waters. They show how much the numbers have grown since monitoring started.",
+     "what_next": null,
+     "image_subject": "Hebrides",
+     "body": [
+      "Common dolphins are now the most frequently recorded cetacean in the Hebrides, a first for the region. Cetacean is the collective name for whales, dolphins and porpoises. Sightings of common dolphins are **80 times higher** than when monitoring began in 2003."
+     ],
+     "key_numbers": [
+      "**80 times**: higher sightings of common dolphins than when monitoring began in 2003"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hebrides_topographic_map.png/960px-Hebrides_topographic_map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1440,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Hebrides_topographic_map.png",
+      "author": "Clydiee",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Hebrides",
+      "file": "Hebrides_topographic_map.png",
+      "article": "https://en.wikipedia.org/wiki/Hebrides"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Chris Adrian, Writer and Doctor Attuned to Others’ Pain, Has Died at 56",
+       "url": "https://www.nytimes.com/2026/12/04/science/chris-adrian-dead.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Books",
+     "headline": "Writer and Doctor Chris Adrian Dies at 56",
+     "lede": "Chris Adrian, a writer and doctor, has died at 56.",
+     "why_it_matters": "Adrian's work brought together medicine and fiction, using imaginative storytelling to write about suffering and grief.",
+     "what_next": null,
+     "image_subject": "Chris Adrian",
+     "body": [
+      "Adrian's fiction used **fantasy and magical realism** to examine death, pain and loss as real human experiences."
+     ],
+     "key_numbers": [
+      "**56**: Adrian's age at death"
+     ],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "New deep-sea worm species with ‘pale, hair-like sheaths’ named after blond legend Dolly Parton",
+       "url": "https://nypost.com/2026/12/04/science/new-deep-sea-worm-species-with-pale-hair-like-sheaths-named-after-blond-legend-dolly-parton/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Science",
+     "headline": "Deep-sea worm species gets named after Dolly Parton",
+     "lede": "A newly identified deep-sea worm species has been named after country singer Dolly Parton.",
+     "why_it_matters": "It's a lighthearted reminder that new species are still being discovered in the deep sea. Naming them after well-known public figures can bring them attention beyond the research world.",
+     "what_next": null,
+     "image_subject": "Dolly Parton",
+     "body": [
+      "The worm is known for its **pale, hair-like sheaths**, which give the namesake a playful link to Parton's famous hair."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg/960px-Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1234,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Young-Dolly-Parton_(higher_quality_scan)_(cropped).jpg",
+      "author": "David Gahr",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Dolly Parton",
+      "file": "Young-Dolly-Parton_(higher_quality_scan)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Dolly_Parton"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "A Missouri man died hours after eating a cheesesteak, in what may be the second published death linked to alpha-gal syndrome, a rare allergy many people don't know they have.",
+    "The Supreme Court declined an emergency request to override Maine's school vaccine rules, so an eighth grader seeking a religious exemption remains out of public school.",
+    "California's Medi-Cal program stopped covering weight-loss GLP-1 drugs earlier this year, and a doctor says the drugs carry risks beyond weight loss, especially for eye health.",
+    "Flu activity is rising across the U.S., with more than half of states now reporting high levels of viral activity, which is being tied to shopping and holiday gatherings."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Missouri man dies hours after eating a cheesesteak, revealing rare hidden threat",
+       "url": "https://www.foxnews.com/health/missouri-man-dies-hours-after-eating-cheesesteak-revealing-rare-hidden-threat",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Man dies hours after eating a cheesesteak due disease that’s spiked 5,520%",
+       "url": "https://nypost.com/2026/12/04/health/man-dies-hours-after-eating-a-cheesesteak-due-disease-thats-spiked-5520/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Food allergies",
+     "headline": "Missouri man's fatal cheesesteak meal highlights rare alpha-gal allergy",
+     "lede": "A Missouri man died hours after eating a cheesesteak, in what researchers say may be the second published death linked to alpha-gal syndrome.",
+     "why_it_matters": "The case is a reminder that a rare allergy can be dangerous when people don't know they have it. Experts are urging awareness of the risk.",
+     "what_next": null,
+     "image_subject": "Alpha-gal syndrome",
+     "body": [
+      "Experts warn that others could die **without knowing they have this allergy**, as he did."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Amblyomma_americanum_tick.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 916,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Amblyomma_americanum_tick.jpg",
+      "author": "Photo Credit: James Gathany Content Providers(s): CDC/ Michael L. Levin, Ph. D.",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Alpha-gal syndrome",
+      "file": "Amblyomma_americanum_tick.jpg",
+      "article": "https://en.wikipedia.org/wiki/Alpha-gal_syndrome"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Supreme Court turns down Maine eighth grader’s vaccine exemption bid",
+       "url": "https://www.washingtonexaminer.com/news/supreme-court/4823055/supreme-court-maine-vaccine-exemption/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/supreme-court-refuses-emergency-appeal-religious-exemption-maine/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Vaccines",
+     "headline": "Supreme Court declines Maine religious vaccine exemption appeal",
+     "lede": "The Supreme Court turned down an emergency bid to override Maine's school vaccine rules, leaving an eighth grader out of public school after his father sought a religious exemption.",
+     "why_it_matters": "The ruling leaves a direct question about religious objections to school vaccine requirements unresolved at the highest court. It affects how individual students and families can challenge those rules.",
+     "what_next": null,
+     "image_subject": "Supreme Court of the United States",
+     "body": [
+      "Justices **Samuel Alito and Neil Gorsuch** said they would have granted the emergency request on the student's behalf. The case reached the court as a dispute over the state's school vaccination requirements, with the student's father seeking a religious exemption for his son.",
+      "The core argument is that **required shots violate religious faith**. Maine parents said vaccines needed to enroll in school conflict with their beliefs, and the justices' decision means that objection did not win relief at the Supreme Court."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "I’m a doctor — how to prevent going blind on a GLP-1",
+       "url": "https://nypost.com/2026/12/04/health/im-a-doctor-how-to-prevent-going-blind-on-a-glp-1/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The biggest risks to GLP-1 users in California, according to a doctor",
+       "url": "https://nypost.com/2026/12/04/lifestyle/doctor-details-glp-1-knockoff-risks-amid-medi-cal-coverage-gaps/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "GLP-1s",
+     "headline": "Medi-Cal's weight-loss drug cutoff raises GLP-1 safety concerns",
+     "lede": "California's Medi-Cal program stopped covering weight-loss GLP-1 drugs earlier this year, and a doctor says the medications carry risks beyond weight loss.",
+     "why_it_matters": "Coverage decisions determine who can access GLP-1 drugs, and the reporting highlights health risks that users may need to watch for.",
+     "what_next": null,
+     "image_subject": "Medi-Cal",
+     "body": [
+      "Much of the coverage centers on **eye health**, with one physician explaining how users can prevent vision loss while taking the drugs. For Californians, the coverage change adds another layer, since the state may carry its own distinct set of GLP-1 risks."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Washington Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Flu is surging across the U.S., fueled by shopping and holiday gatherings",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/flu-surging-across-united-states-fueled-shopping-holiday-gatherings/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Flu season",
+     "headline": "Flu Surges Across U.S., Fueled by Shopping and Holiday Gatherings",
+     "lede": "Flu season is intensifying across the U.S., with more than half of states now reporting high levels of viral activity.",
+     "why_it_matters": "With high activity in more than half the states, this is a nationwide concern rather than a local one. It also shows how seasonal habits can shape the spread of illness.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The rise is being tied to **shopping and holiday gatherings**, two activities that bring large numbers of people together during the season."
+     ],
+     "key_numbers": [
+      "**More than half**: of U.S. states reporting high levels of viral activity"
+     ],
+     "sources": [
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-04",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-04",
+      "close": 7297.07,
+      "change": -108.91,
+      "change_pct": -1.47,
+      "week": {
+       "from": "2026-11-27",
+       "change": -0.42,
+       "change_pct": -0.01,
+       "spark": [
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 451.57,
+       "change_pct": 6.6,
+       "spark": [
+        6845.5,
+        6944.82,
+        6963.74,
+        6875.62,
+        6978.03,
+        6882.72,
+        6941.47,
+        6861.89,
+        6908.86,
+        6830.71,
+        6672.62,
+        6606.49,
+        6477.16,
+        6582.69,
+        6816.89,
+        7126.06,
+        7165.08,
+        7230.12,
+        7398.93,
+        7408.5,
+        7473.47,
+        7599.96,
+        7405.73,
+        7554.29,
+        7365.46,
+        7499.36,
+        7482.71,
+        7572.4,
+        7498.96,
+        7316.15,
+        7723.55,
+        7748.5,
+        7707.98,
+        7675.7,
+        7666.6,
+        7591.7,
+        7637.76,
+        7704.13,
+        7666.45,
+        7765.36,
+        7744.06,
+        7663.43,
+        7720.39,
+        7353.73,
+        7592.4,
+        7175.83,
+        7297.49,
+        7297.07
+       ]
+      },
+      "spark": [
+       7376.86,
+       7549.94,
+       7520.93,
+       7619.38,
+       7592.4,
+       7561.67,
+       7416.59,
+       7340.53,
+       7323.63,
+       7175.83,
+       6910.39,
+       7237.17,
+       7201.09,
+       7182.78,
+       7297.49,
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-04",
+      "close": 24186.779,
+      "change": -586.24,
+      "change_pct": -2.37,
+      "week": {
+       "from": "2026-11-27",
+       "change": 57.279,
+       "change_pct": 0.24,
+       "spark": [
+        24129.5,
+        24479.211,
+        24800.051,
+        24689.01,
+        24773.02,
+        24186.779
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 944.789,
+       "change_pct": 4.07,
+       "spark": [
+        23241.99,
+        23547.17,
+        23709.869,
+        23224.82,
+        23857.449,
+        22904.58,
+        23066.471,
+        22682.73,
+        22878.381,
+        22748.99,
+        22311.98,
+        22090.689,
+        21408.08,
+        21879.18,
+        22902.891,
+        24468.48,
+        24836.6,
+        25114.439,
+        26247.08,
+        26225.141,
+        26343.971,
+        27086.811,
+        25929.66,
+        26683.939,
+        25587.039,
+        26213.721,
+        25870.65,
+        26269.23,
+        25690.9,
+        24442.939,
+        26363.439,
+        26588.49,
+        26331.09,
+        26130.199,
+        26217.83,
+        26081.721,
+        26418.301,
+        26939.369,
+        26871.6,
+        27193.34,
+        26713.029,
+        26008.859,
+        26184.721,
+        24315.0,
+        25366.09,
+        23879.199,
+        24129.5,
+        24186.779
+       ]
+      },
+      "spark": [
+       24579.43,
+       25253.141,
+       25065.869,
+       25466.189,
+       25366.09,
+       25136.27,
+       24509.76,
+       24328.381,
+       24429.881,
+       23879.199,
+       22617.73,
+       24089.561,
+       23733.539,
+       23585.801,
+       24129.5,
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-04",
+      "close": 50760.789,
+      "change": -396.082,
+      "change_pct": -0.77,
+      "week": {
+       "from": "2026-11-27",
+       "change": -14.152,
+       "change_pct": -0.03,
+       "spark": [
+        50774.941,
+        50823.73,
+        50935.328,
+        51257.32,
+        51156.871,
+        50760.789
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 2697.5,
+       "change_pct": 5.61,
+       "spark": [
+        48063.289,
+        49462.078,
+        49191.988,
+        49077.23,
+        49015.602,
+        49501.301,
+        50121.398,
+        49395.16,
+        49499.199,
+        47954.738,
+        46677.852,
+        46021.43,
+        45960.109,
+        46504.672,
+        47916.57,
+        49447.43,
+        49230.711,
+        49499.27,
+        49609.16,
+        49526.172,
+        50579.699,
+        51078.879,
+        50786.012,
+        51671.031,
+        51666.84,
+        52319.199,
+        52348.391,
+        52658.641,
+        52218.578,
+        51594.141,
+        54349.121,
+        53770.27,
+        53463.051,
+        53463.879,
+        53061.949,
+        52064.102,
+        51778.039,
+        51349.98,
+        50926.559,
+        51231.641,
+        52177.691,
+        52867.98,
+        52342.559,
+        51523.059,
+        52297.09,
+        49097.059,
+        50774.941,
+        50760.789
+       ]
+      },
+      "spark": [
+       51285.73,
+       52389.75,
+       52231.891,
+       52486.488,
+       52297.09,
+       52347.551,
+       51608.172,
+       50759.422,
+       50198.172,
+       49097.059,
+       48147.328,
+       49595.309,
+       50018.699,
+       50182.949,
+       50774.941,
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-04",
+      "close": 5.022,
+      "change": -0.054,
+      "change_pct": -1.06,
+      "change_bp": -5,
+      "kind": "yield",
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.086,
+       "change_pct": 1.74,
+       "change_bp": 9,
+       "spark": [
+        4.936,
+        4.923,
+        5.054,
+        5.076,
+        5.076,
+        5.022
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.859,
+       "change_pct": 20.63,
+       "change_bp": 86,
+       "spark": [
+        4.163,
+        4.179,
+        4.171,
+        4.253,
+        4.251,
+        4.275,
+        4.172,
+        4.075,
+        4.017,
+        4.146,
+        4.273,
+        4.281,
+        4.416,
+        4.313,
+        4.317,
+        4.246,
+        4.31,
+        4.378,
+        4.364,
+        4.595,
+        4.558,
+        4.475,
+        4.552,
+        4.469,
+        4.493,
+        4.418,
+        4.569,
+        4.545,
+        4.657,
+        4.622,
+        4.617,
+        4.682,
+        4.653,
+        4.664,
+        4.796,
+        4.944,
+        4.947,
+        5.162,
+        5.237,
+        5.231,
+        5.089,
+        4.953,
+        4.989,
+        4.837,
+        5.103,
+        5.052,
+        4.936,
+        5.022
+       ]
+      },
+      "spark": [
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-04",
+      "close": 5.378,
+      "change": -0.04,
+      "change_pct": -0.74,
+      "change_bp": -4,
+      "kind": "yield",
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.053,
+       "change_pct": 1.0,
+       "change_bp": 5,
+       "spark": [
+        5.325,
+        5.301,
+        5.415,
+        5.425,
+        5.418,
+        5.378
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.538,
+       "change_pct": 11.12,
+       "change_bp": 54,
+       "spark": [
+        4.84,
+        4.866,
+        4.828,
+        4.871,
+        4.86,
+        4.915,
+        4.814,
+        4.704,
+        4.669,
+        4.752,
+        4.885,
+        4.852,
+        4.936,
+        4.89,
+        4.914,
+        4.885,
+        4.916,
+        4.966,
+        4.947,
+        5.128,
+        5.064,
+        4.991,
+        5.024,
+        4.971,
+        4.94,
+        4.902,
+        5.065,
+        5.083,
+        5.147,
+        5.143,
+        5.174,
+        5.247,
+        5.194,
+        5.186,
+        5.267,
+        5.361,
+        5.296,
+        5.461,
+        5.603,
+        5.606,
+        5.429,
+        5.287,
+        5.329,
+        5.251,
+        5.433,
+        5.401,
+        5.325,
+        5.378
+       ]
+      },
+      "spark": [
+       5.26,
+       5.256,
+       5.35,
+       5.356,
+       5.433,
+       5.481,
+       5.467,
+       5.458,
+       5.412,
+       5.401,
+       5.303,
+       5.294,
+       5.292,
+       5.235,
+       5.325,
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-04",
+      "close": 5241.55,
+      "change": -276.72,
+      "change_pct": -5.01,
+      "week": {
+       "from": "2026-11-27",
+       "change": 325.87,
+       "change_pct": 6.63,
+       "spark": [
+        4915.68,
+        5221.17,
+        5284.58,
+        5348.86,
+        5518.27,
+        5241.55
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 1027.38,
+       "change_pct": 24.38,
+       "spark": [
+        4214.17,
+        4457.52,
+        4624.79,
+        4904.66,
+        4949.59,
+        4949.67,
+        5298.04,
+        5677.25,
+        6307.27,
+        5584.87,
+        5487.24,
+        5781.2,
+        5438.87,
+        5377.3,
+        5858.87,
+        6191.92,
+        6475.63,
+        6936.99,
+        7643.15,
+        7271.66,
+        8228.7,
+        8639.41,
+        7763.95,
+        9063.84,
+        8930.3,
+        7648.09,
+        7291.91,
+        6820.6,
+        6690.62,
+        6595.45,
+        6258.77,
+        6977.94,
+        6696.96,
+        6820.02,
+        6995.39,
+        6684.37,
+        7007.72,
+        6838.04,
+        6625.93,
+        5668.05,
+        5550.3,
+        5730.74,
+        5059.69,
+        5290.53,
+        4869.96,
+        4915.68,
+        5241.55
+       ]
+      },
+      "spark": [
+       5018.85,
+       5239.13,
+       5375.36,
+       5342.73,
+       5290.53,
+       5100.5,
+       4968.48,
+       5067.44,
+       5137.89,
+       4869.96,
+       4708.54,
+       5006.03,
+       4697.51,
+       4711.21,
+       4915.68,
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-04",
+      "close": 59944.73,
+      "change": -1665.168,
+      "change_pct": -2.7,
+      "week": {
+       "from": "2026-11-27",
+       "change": 1233.621,
+       "change_pct": 2.1,
+       "spark": [
+        58711.109,
+        60070.75,
+        60355.852,
+        60632.73,
+        61609.898,
+        59944.73
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 9605.25,
+       "change_pct": 19.08,
+       "spark": [
+        50339.48,
+        51117.262,
+        53936.172,
+        53846.871,
+        53322.852,
+        54253.68,
+        56806.41,
+        57321.09,
+        56279.051,
+        54248.391,
+        53700.391,
+        53749.621,
+        53739.68,
+        56308.422,
+        58134.238,
+        59585.859,
+        59284.922,
+        62742.57,
+        60550.59,
+        64996.09,
+        66734.242,
+        65416.629,
+        69404.5,
+        69788.383,
+        70062.32,
+        68256.961,
+        67743.5,
+        66115.602,
+        61434.191,
+        66300.438,
+        68308.594,
+        66216.789,
+        66131.977,
+        64214.48,
+        65270.949,
+        64136.25,
+        65481.27,
+        70683.977,
+        67744.289,
+        64621.238,
+        63954.191,
+        61077.898,
+        60819.359,
+        59444.211,
+        58711.109,
+        59944.73
+       ]
+      },
+      "spark": [
+       57434.77,
+       58775.5,
+       60459.578,
+       61248.59,
+       60819.359,
+       61142.352,
+       59662.02,
+       58860.43,
+       59024.281,
+       59444.211,
+       56436.648,
+       58644.629,
+       57011.621,
+       57499.16,
+       58711.109,
+       60070.75,
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-04",
+      "close": 3618.689,
+      "change": -45.332,
+      "change_pct": -1.24,
+      "week": {
+       "from": "2026-11-27",
+       "change": 12.202,
+       "change_pct": 0.34,
+       "spark": [
+        3606.487,
+        3674.492,
+        3653.222,
+        3667.755,
+        3664.021,
+        3618.689
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -350.151,
+       "change_pct": -8.82,
+       "spark": [
+        3968.84,
+        4085.772,
+        4126.093,
+        4116.94,
+        4151.238,
+        4102.202,
+        4131.985,
+        4146.631,
+        4108.567,
+        4129.103,
+        4006.552,
+        3889.083,
+        3919.285,
+        3986.225,
+        4051.425,
+        4079.9,
+        4160.174,
+        4242.572,
+        4162.185,
+        4093.727,
+        4083.974,
+        3993.226,
+        4108.076,
+        4120.281,
+        4028.904,
+        4036.588,
+        3882.413,
+        3876.777,
+        3804.693,
+        3900.352,
+        3926.965,
+        3903.721,
+        3956.571,
+        3942.088,
+        3934.404,
+        3875.604,
+        3888.374,
+        3813.791,
+        3716.284,
+        3690.475,
+        3599.017,
+        3649.177,
+        3634.353,
+        3533.793,
+        3606.487,
+        3618.689
+       ]
+      },
+      "spark": [
+       3660.792,
+       3663.723,
+       3680.643,
+       3655.83,
+       3634.353,
+       3602.57,
+       3584.579,
+       3587.832,
+       3577.617,
+       3533.793,
+       3538.948,
+       3548.369,
+       3476.47,
+       3476.882,
+       3606.487,
+       3674.492,
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-04",
+      "close": 22272.52,
+      "change": -264.1,
+      "change_pct": -1.17,
+      "week": {
+       "from": "2026-11-27",
+       "change": -422.25,
+       "change_pct": -1.86,
+       "spark": [
+        22694.77,
+        22902.43,
+        22800.891,
+        22663.35,
+        22536.619,
+        22272.52
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3358.02,
+       "change_pct": -13.1,
+       "spark": [
+        25630.539,
+        26458.949,
+        26999.811,
+        26585.061,
+        27826.91,
+        26847.32,
+        27266.381,
+        27081.91,
+        26059.85,
+        25408.461,
+        25834.02,
+        24382.471,
+        24750.789,
+        25752.4,
+        26394.26,
+        25915.199,
+        25776.529,
+        26393.711,
+        25962.73,
+        25606.029,
+        25398.18,
+        24657.061,
+        24842.67,
+        23336.279,
+        22881.02,
+        24199.461,
+        24681.1,
+        24892.66,
+        25807.92,
+        25915.82,
+        25440.17,
+        25495.07,
+        25652.971,
+        25311.211,
+        25274.961,
+        24713.779,
+        24834.119,
+        24613.27,
+        23785.789,
+        24062.721,
+        23093.369,
+        23294.42,
+        24481.859,
+        23637.6,
+        22410.801,
+        22694.77,
+        22272.52
+       ]
+      },
+      "spark": [
+       24448.949,
+       24557.039,
+       24315.92,
+       24008.551,
+       23637.6,
+       23753.84,
+       23508.17,
+       23294.75,
+       22841.619,
+       22410.801,
+       22383.74,
+       22219.65,
+       21966.01,
+       22226.881,
+       22694.77,
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-04",
+      "close": 6201.54,
+      "change": -19.47,
+      "change_pct": -0.31,
+      "week": {
+       "from": "2026-11-27",
+       "change": 112.34,
+       "change_pct": 1.84,
+       "spark": [
+        6089.2,
+        6092.09,
+        6137.36,
+        6210.59,
+        6221.01,
+        6201.54
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 405.32,
+       "change_pct": 6.99,
+       "spark": [
+        5796.22,
+        5997.47,
+        6029.45,
+        5948.2,
+        5947.81,
+        5998.4,
+        5985.23,
+        6131.31,
+        6138.41,
+        5719.9,
+        5716.61,
+        5501.28,
+        5505.8,
+        5633.22,
+        5984.51,
+        5930.25,
+        5836.1,
+        6027.13,
+        5861.07,
+        5960.32,
+        6050.54,
+        6062.07,
+        6187.63,
+        6293.13,
+        6221.55,
+        6412.68,
+        6269.97,
+        6230.87,
+        6280.94,
+        6358.01,
+        6523.86,
+        6539.59,
+        6462.22,
+        6485.67,
+        6392.93,
+        6325.13,
+        6236.2,
+        6302.82,
+        6238.5,
+        6173.37,
+        6204.23,
+        6068.22,
+        6131.31,
+        6170.49,
+        6386.86,
+        5941.95,
+        6089.2,
+        6201.54
+       ]
+      },
+      "spark": [
+       6290.45,
+       6327.87,
+       6393.39,
+       6398.98,
+       6386.86,
+       6348.35,
+       6212.11,
+       6154.39,
+       6113.86,
+       5941.95,
+       6074.47,
+       6003.76,
+       5894.46,
+       6014.74,
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-04",
+      "close": 359.9,
+      "change": -4.97,
+      "change_pct": -1.36,
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.5,
+       "change_pct": 0.14,
+       "spark": [
+        359.4,
+        361.08,
+        364.42,
+        364.51,
+        364.87,
+        359.9
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 24.63,
+       "change_pct": 7.35,
+       "spark": [
+        335.27,
+        341.21,
+        342.34,
+        339.08,
+        343.08,
+        338.25,
+        341.47,
+        338.19,
+        340.49,
+        336.0,
+        327.92,
+        325.44,
+        319.55,
+        323.76,
+        335.05,
+        350.53,
+        352.05,
+        355.29,
+        362.87,
+        362.74,
+        366.79,
+        373.4,
+        364.47,
+        372.53,
+        363.7,
+        370.04,
+        368.25,
+        372.42,
+        368.87,
+        360.42,
+        379.65,
+        381.83,
+        379.99,
+        378.23,
+        376.88,
+        373.24,
+        375.34,
+        378.08,
+        375.18,
+        379.56,
+        378.42,
+        374.9,
+        378.24,
+        360.52,
+        372.62,
+        352.41,
+        359.4,
+        359.9
+       ]
+      },
+      "spark": [
+       361.93,
+       370.9,
+       369.55,
+       374.25,
+       372.62,
+       371.11,
+       364.3,
+       360.19,
+       359.48,
+       352.41,
+       340.02,
+       355.27,
+       353.84,
+       353.2,
+       359.4,
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-04",
+      "close": 669.37,
+      "change": -10.11,
+      "change_pct": -1.49,
+      "week": {
+       "from": "2026-11-27",
+       "change": -0.42,
+       "change_pct": -0.06,
+       "spark": [
+        669.79,
+        672.84,
+        679.33,
+        679.17,
+        679.48,
+        669.37
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 42.24,
+       "change_pct": 6.74,
+       "spark": [
+        627.13,
+        636.21,
+        638.03,
+        630.29,
+        639.6,
+        630.91,
+        636.35,
+        629.53,
+        633.95,
+        626.81,
+        612.5,
+        606.75,
+        594.92,
+        602.99,
+        624.6,
+        652.78,
+        656.42,
+        662.52,
+        678.04,
+        679.44,
+        685.55,
+        697.3,
+        679.68,
+        693.83,
+        676.34,
+        686.81,
+        685.26,
+        693.8,
+        687.03,
+        670.63,
+        707.6,
+        710.17,
+        706.91,
+        704.2,
+        703.41,
+        696.65,
+        701.03,
+        706.99,
+        702.35,
+        711.28,
+        709.43,
+        702.3,
+        707.32,
+        673.97,
+        696.0,
+        658.01,
+        669.79,
+        669.37
+       ]
+      },
+      "spark": [
+       675.99,
+       691.87,
+       689.5,
+       698.35,
+       696.0,
+       693.38,
+       680.26,
+       673.19,
+       671.31,
+       658.01,
+       635.54,
+       663.91,
+       660.71,
+       658.87,
+       669.79,
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-04",
+      "close": 80.53,
+      "change": -0.76,
+      "change_pct": -0.93,
+      "week": {
+       "from": "2026-11-27",
+       "change": 1.01,
+       "change_pct": 1.27,
+       "spark": [
+        79.52,
+        80.08,
+        80.76,
+        81.06,
+        81.29,
+        80.53
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 5.09,
+       "change_pct": 6.75,
+       "spark": [
+        75.44,
+        77.62,
+        78.13,
+        78.6,
+        80.74,
+        80.25,
+        82.99,
+        82.38,
+        83.96,
+        78.72,
+        77.47,
+        77.15,
+        75.2,
+        77.48,
+        81.27,
+        83.75,
+        82.49,
+        82.97,
+        85.43,
+        83.11,
+        84.46,
+        86.31,
+        83.74,
+        86.98,
+        84.41,
+        85.49,
+        84.44,
+        84.99,
+        84.46,
+        82.39,
+        86.51,
+        87.54,
+        86.97,
+        87.82,
+        87.16,
+        86.28,
+        86.5,
+        85.59,
+        84.46,
+        84.1,
+        83.84,
+        82.73,
+        83.65,
+        80.8,
+        82.66,
+        77.93,
+        79.52,
+        80.53
+       ]
+      },
+      "spark": [
+       80.92,
+       83.22,
+       82.66,
+       83.44,
+       82.66,
+       82.64,
+       80.99,
+       80.11,
+       79.24,
+       77.93,
+       75.38,
+       78.25,
+       77.94,
+       78.02,
+       79.52,
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-04",
+      "close": 150.86,
+      "change": -1.84,
+      "change_pct": -1.2,
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.68,
+       "change_pct": 0.45,
+       "spark": [
+        150.18,
+        150.92,
+        152.25,
+        152.45,
+        152.7,
+        150.86
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 9.8,
+       "change_pct": 6.95,
+       "spark": [
+        141.06,
+        144.14,
+        144.7,
+        144.12,
+        146.8,
+        145.13,
+        147.98,
+        146.68,
+        148.4,
+        143.57,
+        140.55,
+        139.55,
+        136.44,
+        139.37,
+        144.98,
+        150.84,
+        150.34,
+        151.44,
+        155.18,
+        153.52,
+        155.57,
+        158.6,
+        154.48,
+        158.72,
+        154.33,
+        156.95,
+        155.81,
+        157.29,
+        156.02,
+        152.22,
+        160.17,
+        161.53,
+        160.7,
+        160.87,
+        160.11,
+        158.53,
+        159.22,
+        159.05,
+        157.8,
+        158.73,
+        158.31,
+        156.52,
+        157.97,
+        151.38,
+        155.75,
+        147.17,
+        150.18,
+        150.86
+       ]
+      },
+      "spark": [
+       151.73,
+       155.68,
+       154.94,
+       156.71,
+       155.75,
+       155.3,
+       152.36,
+       150.65,
+       149.93,
+       147.17,
+       142.08,
+       148.21,
+       147.56,
+       147.54,
+       150.18,
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-04",
+      "close": 70.91,
+      "change": 0.27,
+      "change_pct": 0.38,
+      "week": {
+       "from": "2026-11-27",
+       "change": -0.47,
+       "change_pct": -0.66,
+       "spark": [
+        71.38,
+        71.37,
+        70.67,
+        70.64,
+        70.64,
+        70.91
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3.16,
+       "change_pct": -4.27,
+       "spark": [
+        74.07,
+        74.18,
+        74.28,
+        74.14,
+        74.25,
+        73.9,
+        74.32,
+        74.82,
+        75.02,
+        74.34,
+        73.62,
+        73.76,
+        73.11,
+        73.58,
+        73.64,
+        74.06,
+        73.86,
+        73.36,
+        73.55,
+        72.74,
+        73.0,
+        73.18,
+        72.81,
+        73.3,
+        73.22,
+        73.41,
+        72.7,
+        72.82,
+        72.4,
+        72.38,
+        72.46,
+        72.28,
+        72.56,
+        72.58,
+        71.83,
+        71.27,
+        71.47,
+        70.45,
+        70.09,
+        70.22,
+        70.81,
+        71.36,
+        71.38,
+        71.65,
+        70.65,
+        70.91,
+        71.38,
+        70.91
+       ]
+      },
+      "spark": [
+       71.59,
+       71.62,
+       71.13,
+       71.1,
+       70.65,
+       70.56,
+       70.62,
+       70.71,
+       70.87,
+       70.91,
+       71.33,
+       71.36,
+       71.36,
+       71.6,
+       71.38,
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-04",
+      "close": 3783.3,
+      "change": 12.4,
+      "change_pct": 0.33,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-11-27",
+       "change": 143.7,
+       "change_pct": 3.95,
+       "spark": [
+        3639.6,
+        3665.8,
+        3627.7,
+        3679.5,
+        3770.9,
+        3783.3
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -557.8,
+       "change_pct": -12.85,
+       "spark": [
+        4341.1,
+        4496.1,
+        4599.1,
+        4837.5,
+        5303.6,
+        4950.8,
+        5098.5,
+        4997.4,
+        5194.2,
+        5078.7,
+        5125.8,
+        4605.7,
+        4376.3,
+        4679.7,
+        4787.4,
+        4879.6,
+        4740.9,
+        4644.5,
+        4730.7,
+        4561.9,
+        4523.2,
+        4506.3,
+        4363.4,
+        4351.6,
+        4149.4,
+        4038.5,
+        4082.4,
+        4051.8,
+        4151.9,
+        4036.3,
+        4305.2,
+        4467.5,
+        4545.3,
+        4653.3,
+        4414.6,
+        4407.3,
+        4399.7,
+        4298.0,
+        4202.3,
+        4157.0,
+        4170.1,
+        4060.4,
+        4031.4,
+        4113.5,
+        3885.3,
+        3685.5,
+        3639.6,
+        3783.3
+       ]
+      },
+      "spark": [
+       4074.9,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-04",
+      "close": 91.63,
+      "change": -1.31,
+      "change_pct": -1.41,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-11-27",
+       "change": -3.81,
+       "change_pct": -3.99,
+       "spark": [
+        95.44,
+        95.66,
+        94.79,
+        95.33,
+        92.94,
+        91.63
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 30.78,
+       "change_pct": 50.58,
+       "spark": [
+        60.85,
+        60.7,
+        65.47,
+        65.24,
+        68.4,
+        69.46,
+        69.4,
+        71.66,
+        70.75,
+        85.41,
+        100.46,
+        108.65,
+        108.01,
+        109.03,
+        95.2,
+        90.38,
+        105.33,
+        108.17,
+        101.29,
+        109.26,
+        103.54,
+        94.98,
+        94.25,
+        83.17,
+        77.08,
+        72.92,
+        78.02,
+        84.95,
+        94.07,
+        90.74,
+        79.45,
+        88.98,
+        91.62,
+        87.84,
+        95.63,
+        107.63,
+        104.82,
+        106.6,
+        102.31,
+        104.28,
+        105.92,
+        113.17,
+        114.88,
+        98.29,
+        95.82,
+        91.98,
+        95.44,
+        91.63
+       ]
+      },
+      "spark": [
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-04",
+      "close": 83.15,
+      "change": -1.21,
+      "change_pct": -1.43,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.07,
+       "change_pct": 0.08,
+       "spark": [
+        83.08,
+        82.4,
+        86.41,
+        86.99,
+        84.36,
+        83.15
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 25.73,
+       "change_pct": 44.81,
+       "spark": [
+        57.42,
+        57.13,
+        61.15,
+        60.62,
+        63.21,
+        65.14,
+        64.63,
+        66.43,
+        65.21,
+        81.01,
+        95.73,
+        96.14,
+        94.48,
+        111.54,
+        96.57,
+        83.85,
+        94.4,
+        101.94,
+        95.42,
+        105.42,
+        96.6,
+        92.16,
+        91.3,
+        80.75,
+        73.21,
+        69.5,
+        73.52,
+        79.6,
+        86.83,
+        84.46,
+        75.22,
+        83.27,
+        85.83,
+        82.23,
+        91.01,
+        102.48,
+        101.91,
+        94.61,
+        92.87,
+        91.49,
+        97.97,
+        99.47,
+        102.0,
+        90.52,
+        88.74,
+        83.21,
+        83.08,
+        83.15
+       ]
+      },
+      "spark": [
+       90.83,
+       86.85,
+       86.04,
+       86.53,
+       88.74,
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-04",
+      "close": 3.584,
+      "change": -0.075,
+      "change_pct": -2.05,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.093,
+       "change_pct": 2.66,
+       "spark": [
+        3.491,
+        3.383,
+        3.485,
+        3.552,
+        3.659,
+        3.584
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.102,
+       "change_pct": -2.77,
+       "spark": [
+        3.686,
+        3.35,
+        3.419,
+        4.875,
+        7.46,
+        3.465,
+        3.159,
+        2.996,
+        2.827,
+        3.003,
+        3.233,
+        3.166,
+        2.999,
+        2.8,
+        2.648,
+        2.674,
+        2.523,
+        2.78,
+        2.757,
+        2.96,
+        2.907,
+        3.179,
+        3.147,
+        3.147,
+        3.147,
+        3.275,
+        3.212,
+        2.924,
+        2.925,
+        2.725,
+        2.688,
+        2.804,
+        2.814,
+        2.842,
+        2.956,
+        2.834,
+        2.901,
+        3.297,
+        2.967,
+        3.168,
+        3.236,
+        2.796,
+        2.952,
+        2.947,
+        3.34,
+        3.268,
+        3.491,
+        3.584
+       ]
+      },
+      "spark": [
+       2.998,
+       3.218,
+       3.296,
+       3.215,
+       3.34,
+       3.23,
+       3.122,
+       3.208,
+       3.372,
+       3.268,
+       3.411,
+       3.184,
+       3.323,
+       3.269,
+       3.491,
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-04",
+      "close": 5.578,
+      "change": -0.04,
+      "change_pct": -0.71,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.061,
+       "change_pct": 1.11,
+       "spark": [
+        5.517,
+        5.462,
+        5.504,
+        5.589,
+        5.618,
+        5.578
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.052,
+       "change_pct": -0.92,
+       "spark": [
+        5.63,
+        6.01,
+        5.97,
+        5.729,
+        5.892,
+        5.826,
+        5.949,
+        5.73,
+        5.947,
+        5.753,
+        5.825,
+        5.433,
+        5.446,
+        5.563,
+        5.871,
+        6.103,
+        6.023,
+        5.932,
+        6.249,
+        6.252,
+        6.342,
+        6.524,
+        6.33,
+        6.483,
+        6.141,
+        6.193,
+        6.055,
+        6.293,
+        6.451,
+        6.273,
+        6.703,
+        6.597,
+        6.488,
+        6.595,
+        6.501,
+        6.467,
+        6.587,
+        6.719,
+        6.482,
+        6.519,
+        6.511,
+        6.363,
+        6.581,
+        6.249,
+        6.182,
+        5.625,
+        5.517,
+        5.578
+       ]
+      },
+      "spark": [
+       6.218,
+       6.328,
+       6.22,
+       6.274,
+       6.182,
+       6.08,
+       5.997,
+       5.976,
+       5.66,
+       5.625,
+       5.477,
+       5.627,
+       5.363,
+       5.332,
+       5.517,
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.578
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-05",
+    "code": 63,
+    "summary": "Rain",
+    "icon": "🌧️",
+    "hi": 65,
+    "lo": 48,
+    "rain": 73,
+    "wind": 11,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-06",
+    "code": 55,
+    "summary": "Heavy drizzle",
+    "icon": "🌧️",
+    "hi": 53,
+    "lo": 39,
+    "rain": 69,
+    "wind": 21,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
