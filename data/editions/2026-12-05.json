@@ -1,0 +1,4252 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-06T05:18:16+00:00",
+ "model": "haiku",
+ "item_count": 415,
+ "event_count": 286,
+ "usage": {
+  "input_tokens": 86,
+  "output_tokens": 71123,
+  "cache_creation_input_tokens": 69571,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 56037,
+  "cost_usd": 0.0495,
+  "calls": 43,
+  "total_tokens": 140780
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "How was Nidal Hasan executed at Fort Hood?",
+     "options": [
+      "By electric chair",
+      "By lethal injection",
+      "By firing squad",
+      "By hanging"
+     ],
+     "answer": 2,
+     "why": "The Army carried out the sentence by firing squad of 14 volunteer soldiers at Fort Hood, the site of his 2009 attack.",
+     "story": 1
+    },
+    {
+     "q": "What job is Mike Waltz set to take over at the White House?",
+     "options": [
+      "National security adviser",
+      "White House press secretary",
+      "Chief of staff",
+      "Deputy press secretary"
+     ],
+     "answer": 1,
+     "why": "Trump tapped Waltz, currently U.N. ambassador, to be the next White House press secretary, a role that had been empty since Katie Zacharia left in October.",
+     "story": 2
+    },
+    {
+     "q": "What personal matter is at the center of the scrutiny of Nvidia CEO Jensen Huang on Capitol Hill?",
+     "options": [
+      "A patent dispute with a rival chipmaker",
+      "His tax filings abroad",
+      "His extramarital affairs",
+      "His company's stock buyback plan"
+     ],
+     "answer": 2,
+     "why": "Lawmakers have treated Huang's extramarital affairs as a national security scandal, and he gave details about one of them in a closed-door session.",
+     "story": 3
+    },
+    {
+     "q": "Which Pakistani region was the site of the attack on the Reko Diq mine?",
+     "options": [
+      "Sindh",
+      "Punjab",
+      "Balochistan",
+      "Khyber Pakhtunkhwa"
+     ],
+     "answer": 2,
+     "why": "Separatist militants attacked the Canadian Barrick-linked gold and copper mine in Balochistan, Pakistan's largest province.",
+     "story": 4
+    },
+    {
+     "q": "What conviction did Trump posthumously pardon Billie Holiday for?",
+     "options": [
+      "A 1958 assault conviction",
+      "A 1939 obscenity charge",
+      "A 1950 tax evasion case",
+      "A 1947 federal drug conviction"
+     ],
+     "answer": 3,
+     "why": "The pardon clears Holiday's 1947 federal drug conviction, which stemmed from a Philadelphia hotel room raid and carried a sentence of one year and a day.",
+     "story": 5
+    },
+    {
+     "q": "Which California national forest did Trump rename after John Wayne?",
+     "options": [
+      "San Bernardino National Forest",
+      "Angeles National Forest",
+      "Cleveland National Forest",
+      "Sequoia National Forest"
+     ],
+     "answer": 0,
+     "why": "Trump's executive order renamed the San Bernardino National Forest after Wayne, after Orange County's airport removed the actor's name.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 12,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Fort Hood terrorist set to be executed by firing squad for killing 13 in Texas massacre",
+       "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-set-to-be-executed-by-firing-squad-for-2009-texas-massacre/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+       "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Live updates: Nidal Hasan execution scheduled at Fort Hood; Trump names Waltz press secretary",
+       "url": "https://thehill.com/homenews/administration/6260956-live-trump-press-secretary-army-execution/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Fort Hood terrorist Nidal Hasan to be executed by Army volunteers with up to 90 survivors, victims’ loved ones watching",
+       "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-to-be-executed-by-army-volunteers-with-up-to-90-survivors-victims-loved-ones-watching/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Fort Hood execution of Nidal Hasan will be the first by firing squad since 1945",
+       "url": "https://nypost.com/2026/12/05/us-news/fort-hood-execution-is-first-by-firing-squad-since-1945/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Inside the Pentagon’s specially built death chamber where Fort Hood terrorist Nidal Hasan will be executed",
+       "url": "https://nypost.com/2026/12/05/us-news/inside-the-pentagons-specially-built-death-chamber-where-fort-hood-terrorist-nidal-hasan-will-be-executed/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+       "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
+       "url": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+       "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Fort Hood Shooter Executed by Military Firing Squad",
+       "url": "https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Army executes Fort Hood shooter Nidal Hasan, the first military execution in 65 years",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4823622/army-execute-nidal-hasan-first-military-execution-65-years/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Firing squad that executed Fort Hood terrorist Nidal Hasan made up of 14 soldiers — including one woman",
+       "url": "https://nypost.com/2026/12/05/us-news/firing-squad-that-executed-fort-hood-terrorist-nidal-hasan-made-up-of-14-soldiers/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nidal Hasan, terrorist responsible for Fort Hood massacre, executed by firing squad",
+       "url": "https://nypost.com/2026/12/05/us-news/nidal-hasan-terrorist-responsible-for-fort-hood-massacre-executed-by-firing-squad/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Hasan executed by firing squad at Fort Hood",
+       "url": "https://www.washingtontimes.com/news/2026/dec/5/nidal-hasan-executed-firing-squad-fort-hood/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "US military executes Fort Hood murderer by firing squad",
+       "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Survivors and witnesses recount Nidal Hasan's firing squad execution 17 years after Fort Hood attack",
+       "url": "https://www.foxnews.com/us/survivors-witnesses-recount-nidal-hasans-firing-squad-execution-17-years-after-fort-hood-attack",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump reacts to execution of ‘vicious murderer’ Nidal Hasan for Fort Hood massacre: ‘Act of Justice’",
+       "url": "https://nypost.com/2026/12/05/us-news/trump-reacts-to-execution-of-vicious-murderer-nidal-hasan-for-fort-hood-massacre-act-of-justice/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The Firing Squad Execution of the Fort Hood Killer",
+       "url": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+       "url": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Witnesses recount execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://www.washingtonexaminer.com/news/crime/4824373/witnesses-recount-execution-fort-hood-shooter-nidal-hasan/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nidal Hasan’s firing squad execution set for Saturday after latest appeal is denied",
+       "url": "https://www.foxnews.com/us/nidal-hasan-firing-squad-execution-set-saturday-latest-appeal-denied",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Federal court rejects Fort Hood shooter’s last-ditch legal effort",
+       "url": "https://www.washingtonexaminer.com/news/justice/4824235/federal-court-reject-fort-hood-shooter-nidal-hasan-legal-effort/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nidal Hasan lawyers appeal to Supreme Court to stay execution",
+       "url": "https://www.washingtonexaminer.com/news/supreme-court/4824299/nidal-hasan-lawyer-appeal-supreme-court-stay-execution/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+       "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "US military executes Fort Hood attacker by firing squad",
+       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Fort Hood shooter's attorney calls execution a 'barbaric and politicized spectacle'",
+       "url": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Fort Hood terrorist Nidal Hasan declined final meal — but US granted dying request to comply with Islamic beliefs",
+       "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-refused-last-minute-accomodations-before-execution/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Hasan files last-minute Supreme Court push to delay execution",
+       "url": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Families of Fort Hood victims head to Texas to watch terrorist Nidal Hasan’s execution: ‘A rough 17 years’",
+       "url": "https://nypost.com/2026/12/05/us-news/families-of-fort-hood-victims-to-watch-nidal-hasans-execution-in-texas/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Pete Hegseth weighs in on execution of Fort Hood terrorist Nidal Hasan",
+       "url": "https://nypost.com/2026/12/05/us-news/pete-hegseth-posts-about-fort-hood-terrorist-nidal-hasans-execution/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Inside Fort Hood terrorist Nidal Hasan’s ‘pretty fast’ execution inside ‘garage’",
+       "url": "https://nypost.com/2026/12/05/us-news/inside-fort-hood-terrorist-nidal-hasans-pretty-fast-execution-inside-garage/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Fort Hood",
+     "headline": "Nidal Hasan executed by firing squad at Fort Hood, the site of his 2009 attack",
+     "lede": "The U.S. Army has executed former Army Major Nidal Hasan by firing squad at Fort Hood in Texas, the base where he killed 13 people in 2009.",
+     "why_it_matters": "The execution ends a long legal process for one of the deadliest attacks ever on a U.S. military base. It also marks a rare use of the firing squad by the military, a method not used in decades.",
+     "what_next": null,
+     "image_subject": "Fort Hood",
+     "body": [
+      "The execution took place Saturday afternoon after the Supreme Court declined to halt it just minutes earlier. The Army carried out the sentence with a firing squad made up of 14 volunteer soldiers, including one woman, who fired military sniper rifles. Hasan, 56, was a former Army psychiatrist who had been convicted of the shooting, and the Army confirmed the execution shortly after 1 p.m. Central time. Up to 90 survivors and victims' relatives were expected to watch.",
+      "The Army's last firing-squad execution for a purely military offense was in 1945, when deserter Private Eddie Slovik was shot. Hasan's death marks the first time in roughly 65 years the military has carried out a death sentence, and it is the first firing-squad execution by the U.S. military since World War II. The sentence closes a case that began with an attack on fellow soldiers at the same base, 17 years earlier."
+     ],
+     "key_numbers": [
+      "**13**: people killed in the 2009 Fort Hood shooting",
+      "**14**: soldiers on the firing squad",
+      "**65**: years since the Army last carried out a death penalty case"
+     ],
+     "sources": [
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "CNBC",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/960px-Nidal_Hasan%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Nidal_Hasan,_2007.jpg",
+      "author": "Uniformed Services University of the Health Sciences",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Nidal Hasan",
+      "file": "Nidal_Hasan,_2007.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nidal_Hasan"
+     }
+    },
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "NPR",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump taps Mike Waltz as next press secretary after exile at United Nations following ‘Signalgate’",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4824134/trump-mike-waltz-white-house-press-secretary-united-nations/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+       "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+       "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump names Michael Waltz as White House press secretary",
+       "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Who is Mike Waltz, Trump’s next White House press secretary?",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4824247/who-is-mike-waltz-trump-white-house-press-secretary/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Who is Mike Waltz, ousted national security adviser turned press secretary?",
+       "url": "https://thehill.com/homenews/administration/6261425-who-mike-waltz-new-press-secretary/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "President Trump has selected U.N. Ambassador Mike Waltz to become his next White House press secretary. Here are five things to know.",
+       "url": "https://www.wsj.com/politics/five-things-to-know-about-mike-waltz-trumps-new-press-secretary-6820bb93",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump picks U.N. Ambassador Mike Waltz as press secretary",
+       "url": "https://www.washingtontimes.com/news/2026/dec/5/trump-picks-un-ambassador-mike-waltz-press-secretary/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "What you need to know about new White House press secretary Mike Waltz",
+       "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Zacharia congratulates Waltz on press secretary role: 'Trump chose the right man'",
+       "url": "https://thehill.com/homenews/administration/6261238-katie-zacharia-mike-waltz-press-secretary/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "White House",
+     "headline": "Trump taps U.N. Ambassador Mike Waltz as next White House press secretary",
+     "lede": "President Trump has tapped U.N. Ambassador Mike Waltz to be his next White House press secretary.",
+     "why_it_matters": "The press secretary serves as the president's key spokesperson, so this pick puts a former national security adviser back in a highly public role.",
+     "what_next": "Waltz is set to take over the press secretary role in January 2027.",
+     "image_subject": "Mike Waltz",
+     "body": [
+      "Waltz is set to take over in January 2027, after the job sat empty since Katie Zacharia left in October following just five days on the role. A former Green Beret, Waltz is getting a warm welcome from his predecessor, who posted on X that \"Trump chose the right man.\"",
+      "Waltz's name is tied to **Signalgate**, the scandal over a Signal group chat about airstrikes on Houthi rebels. He accidentally added the editor-in-chief of The Atlantic to the chat, and he left his national security adviser post after that. He was then assigned to the U.N. role in May 2025."
+     ],
+     "key_numbers": [
+      "**January 2027**: start date for Waltz's press secretary role",
+      "**Five days**: Katie Zacharia's tenure before she left in October",
+      "**May 2025**: Waltz's move to the U.N. post"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "NPR",
+      "The Hill",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped%29.jpg/960px-Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1245,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_UN_Ambassador_Mike_Waltz_(cropped).jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Mike Waltz",
+      "file": "Official_Portrait_of_UN_Ambassador_Mike_Waltz_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Mike_Waltz"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "CNBC",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "5 new details from Huang's closed-door House hearing",
+       "url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Huang set to appear before House Intelligence Committee",
+       "url": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Jensen Huang gave details about his affair with Alice Huang while sidestepping hundreds of questions in a closed-door congressional interview earlier this week",
+       "url": "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Sunday shows preview: Huang saga continues as Congress faces down funding deadline",
+       "url": "https://thehill.com/homenews/sunday-talk-shows/6261652-nvidia-ceo-huang-congress-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "The writing is on the wall for Nvidia’s Jensen Huang after disastrous Senate showing — expect another ouster",
+       "url": "https://nypost.com/2026/12/05/business/the-writing-is-on-the-wall-for-nvidias-jensen-huang-after-disastrous-senate-showing-expect-another-ouster/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Understanding the stakes of Jensen Huang's heated appearance before congress",
+       "url": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill",
+       "url": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jensen Huang divides Silicon Valley from Congress",
+       "url": "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "The Memo: Jensen Huang controversy exposes Trump’s weaker hold on GOP",
+       "url": "https://thehill.com/homenews/analysis/6260720-senate-questions-jensen-huang-ai/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+       "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+       "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Jensen Huang's Capitol Hill grilling isn't over yet",
+     "lede": "Nvidia CEO Jensen Huang's Capitol Hill ordeal keeps rolling, with a newly public transcript and more hearings ahead.",
+     "why_it_matters": "The case shows how a tech CEO's personal life can become a national security question on Capitol Hill. It also has investors asking whether what Huang told lawmakers matches Nvidia's official numbers.",
+     "what_next": "Huang is set to testify before the House Intelligence Committee next, and Nvidia's delayed 10-Q filing will keep investors watching.",
+     "image_subject": "Jensen Huang",
+     "body": [
+      "The fallout centers on Huang's **extramarital affairs**, which lawmakers have treated as a national security scandal. Huang gave details about his affair with Alice Huang while sidestepping hundreds of questions in his closed-door session. Reps. Brian Mast and John Moolenaar, who chair two committees involved in the matter, are leading the scrutiny, and House Intelligence Committee Chair Rick Crawford says **the American people deserve transparency** on the issue.",
+      "Reaction has split along geographic lines. Bay Area support for Huang has grown, while many lawmakers say his grilling left them with more questions than answers. Investors are also watching closely: Nvidia's delayed 10-Q filing has added to anxiety over whether Huang's testimony lines up with the company's official accounting, and Congress is racing a government funding deadline in the meantime."
+     ],
+     "key_numbers": [
+      "**Nearly 11 hours**: length of Huang's closed-door House testimony",
+      "**Hundreds**: questions Huang sidestepped during the session"
+     ],
+     "sources": [
+      "The Hill",
+      "Wall Street Journal",
+      "New York Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan",
+       "url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
+       "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+       "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Watch: What we know about attack on Pakistan mine",
+       "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "At least 5 killed in separatist attack on Pakistan copper mine",
+       "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Pakistan",
+     "headline": "Militants attack Canadian-run mine in Pakistan, taking foreign hostages",
+     "lede": "Separatist militants in Pakistan's Balochistan region have attacked a gold and copper mine run by Canada's Barrick, killing several people and seizing others as hostages.",
+     "why_it_matters": "The attack puts renewed pressure on foreign investment in Pakistan's resource sector and on security around major projects. It also highlights the continuing instability in Balochistan.",
+     "what_next": null,
+     "image_subject": "Reko Diq",
+     "body": [
+      "Authorities say three foreign nationals and five Pakistanis were killed in the assault on the Reko Diq project, which is part-owned by Barrick. A top official said about two dozen people, including foreigners, remain held, and reports indicate that Australians and South Africans are among them. Barrick has confirmed the attack.",
+      "**Balochistan** is Pakistan's largest province and has long been the scene of separatist violence, with militants there frequently targeting infrastructure and foreign-linked projects. Reko Diq is one of the country's most significant mining developments, and its gold and copper output makes it an important investment for the government and its partners."
+     ],
+     "key_numbers": [
+      "**5**: Pakistanis killed in the attack",
+      "**3**: foreign nationals killed in the attack",
+      "**About 24**: people still held hostage"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "Fox News",
+      "NPR",
+      "BBC News",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+       "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Billie Holiday pardoned by President Donald Trump nearly 80 years after notorious hotel room drug raid",
+       "url": "https://www.foxnews.com/entertainment/billie-holiday-pardoned-president-donald-trump-nearly-80-years-notorious-hotel-room-drug-raid",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Singer Billie Holiday granted posthumous pardon for a federal drug conviction",
+       "url": "https://www.washingtontimes.com/news/2026/dec/5/singer-billie-holiday-granted-posthumous-pardon-federal-drug/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Billie Holiday pardoned by Trump nearly 80 years after notorious hotel room drug raid",
+       "url": "https://nypost.com/2026/12/05/us-news/billie-holiday-pardoned-by-trump-nearly-80-years-after-notorious-hotel-room-drug-raid/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Pardons",
+     "headline": "Trump pardons Billie Holiday nearly 80 years after her drug conviction",
+     "lede": "President Trump has posthumously pardoned jazz legend Billie Holiday over a 1947 federal drug conviction.",
+     "why_it_matters": "The batch shows how a presidential pardon can reach back decades to clear a conviction. It also means a case from the 1940s is being formally revisited long after the person at its center has died.",
+     "what_next": null,
+     "image_subject": "Billie Holiday",
+     "body": [
+      "The Justice Department announced the move on Friday, and Holiday wasn't the only name on the list. NPR reports that the president pardoned **dozens of others** in the same batch. The case began with a hotel room drug raid in Philadelphia. The conviction was handed down in Pennsylvania, where the raid took place.",
+      "Holiday was one of the most influential singers in jazz, so her case has long drawn attention. She received a sentence of one year and a day in prison, and the pardon now clears that conviction from her record. The pardon is **posthumous**, meaning it was granted after Holiday's death."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR",
+      "Fox News",
+      "Washington Times",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg/960px-Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1069,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Billie_Holiday_and_Mister,_Downbeat,_New_York,_N.Y.,_ca._Feb._1947_(LOC,_5020400274,_cropped).jpg",
+      "author": "William P. Gottlieb",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Billie Holiday",
+      "file": "Portrait_of_Billie_Holiday_and_Mister,_Downbeat,_New_York,_N.Y.,_ca._Feb._1947_(LOC,_5020400274,_cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Billie_Holiday"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "NPR"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+       "url": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+       "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump renames California forest for John Wayne after nearby airport removes the actor's name",
+       "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "John Wayne",
+     "headline": "Trump Renames California Forest for John Wayne After Airport Drops Star's Name",
+     "lede": "Trump has renamed a California national forest after John Wayne, after the Orange County airport removed the late actor's name.",
+     "why_it_matters": "The dispute shows how a famous name can become a federal issue, with the president and transportation agencies both weighing in on how public land and aviation maps are labeled. It also shows how quickly a local naming decision can draw a response from Washington.",
+     "what_next": null,
+     "image_subject": "San Bernardino National Forest",
+     "body": [
+      "Trump's executive order renames two California landmarks, including the **San Bernardino National Forest**, after Wayne, and he called the airport's decision \"terrible.\" Transportation chief Sean Duffy has ordered the FAA to keep John Wayne Airport's name on federal aviation charts and to add three new waypoints over Orange County: JOHNW, WAYNN and TDUKE.",
+      "The two actions target different things. The FAA is protecting the airport's name on official aviation charts, which pilots use for navigation, while Trump's order applies to public landmarks. Waypoints are navigation points that pilots use to route flights, so the new ones add the airport's name to federal flight records."
+     ],
+     "key_numbers": [
+      "**2**: California landmarks renamed under Trump's executive order",
+      "**3**: new FAA waypoints added over Orange County (JOHNW, WAYNN, TDUKE)"
+     ],
+     "sources": [
+      "Fox News",
+      "NPR",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/San_Bernardino_National_Forest_%2853267902736%29.jpg/960px-San_Bernardino_National_Forest_%2853267902736%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:San_Bernardino_National_Forest_(53267902736).jpg",
+      "author": "blmcalifornia",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "San Bernardino National Forest",
+      "file": "San_Bernardino_National_Forest_(53267902736).jpg",
+      "article": "https://en.wikipedia.org/wiki/San_Bernardino_National_Forest"
+     }
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "Luigi Mangione wants a federal judge to cap his sentence at 25 years, while prosecutors are seeking life in prison.",
+    "Thousands marched from the Brooklyn Bridge to City Hall on Saturday to demand action on subway violence after chef Jacky Liang died from a subway beating.",
+    "Drill rapper Keemari Porter, who performs as Kush Binflockin, is in critical condition after being shot inside a Brooklyn barbershop, and police have accused a man with a long criminal record.",
+    "Mayor Zohran Mamdani's sports injury, new mustache and changed appearance are drawing attention, highlighting how closely public officials are watched."
+   ],
+   "quiz": [
+    {
+     "q": "What sentence cap is Luigi Mangione asking the federal judge to impose?",
+     "options": [
+      "life in prison",
+      "10 years",
+      "25 years",
+      "40 years"
+     ],
+     "answer": 2,
+     "why": "Mangione wants Judge Margaret Garnett to cap his sentence at 25 years, while prosecutors are seeking life in prison.",
+     "story": 1
+    },
+    {
+     "q": "What drew thousands of marchers from the Brooklyn Bridge to City Hall?",
+     "options": [
+      "A march honoring a local election result",
+      "A rally for a new subway line",
+      "Demands for action on subway violence after chef Jacky Liang died from a subway beating",
+      "A protest over city budget cuts"
+     ],
+     "answer": 2,
+     "why": "Marchers demanded action on subway violence after chef Jie Cai \"Jacky\" Liang died from a subway beating.",
+     "story": 2
+    },
+    {
+     "q": "Where was drill rapper Keemari Porter shot?",
+     "options": [
+      "Outside a subway station in Ocean Hill",
+      "Inside a bodega near Eastern Parkway",
+      "Inside the DL Pro Cuts barbershop in Brooklyn",
+      "At a recording studio in Manhattan"
+     ],
+     "answer": 2,
+     "why": "Porter, who performs as Kush Binflockin, was shot inside the DL Pro Cuts barbershop at 377 Thomas Boyland Street in Brooklyn.",
+     "story": 3
+    },
+    {
+     "q": "What larger point does the story draw from Mayor Mamdani's mustache, injury and physique changes?",
+     "options": [
+      "Voters are upset about the mayor's health",
+      "The mayor is planning a campaign for higher office",
+      "Public officials are watched closely, so small personal changes can take on political weight",
+      "Those changes affect city policy decisions"
+     ],
+     "answer": 2,
+     "why": "The story treats these personal details as a sign of how closely a mayor is observed and how small things can gain political weight.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 12,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "Gothamist",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Luigi Mangione says he’s ‘not a hero,’ asks for 25 years for murder of UnitedHealthcare CEO",
+       "url": "https://nypost.com/2026/12/05/us-news/luigi-mangione-says-hes-not-a-hero-asks-for-25-years-for-murder-of-unitedhealthcare-ceo/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Luigi Mangione asks for 25-year sentence; lawyers argue chronic pain drove him to kill",
+       "url": "https://gothamist.com/news/luigi-mangione-asks-for-25-years-attorneys-argue-chronic-pain-drove-him-to-kill",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing",
+       "url": "https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+       "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Luigi Mangione Says He’s ‘Truly Sorry’ and ‘Not a Hero’ for Insurance CEO Killing",
+       "url": "https://www.wsj.com/us-news/law/luigi-mangione-says-hes-truly-sorry-and-not-a-hero-for-insurance-ceo-killing-91ee63cc",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing healthcare CEO",
+       "url": "https://www.washingtontimes.com/news/2026/dec/5/luigi-mangione-says-hes-not-hero-apologizes-killing-healthcare-ceo/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Mangione offers stern words to admirers in court letter",
+       "url": "https://www.washingtonexaminer.com/news/crime/4824361/mangione-stern-words-admirers-court-letter/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Luigi Mangione asks judge to cap prison sentence at 25 years",
+       "url": "https://thehill.com/regulation/court-battles/6261275-luigi-mangione-25-year-sentence-judge/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
+       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Luigi Mangione's lawyers request 25-year sentence for health exec murderer",
+       "url": "https://www.foxnews.com/us/luigi-mangione-lawyers-request-25-year-sentence-health-exec-murderer",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Luigi Mangione fangirl still calls CEO slayer a hero after apparent courtroom diss",
+       "url": "https://nypost.com/2026/12/05/us-news/luigi-mangione-groupie-cries-cold-blooded-killer-will-always-be-her-hero-after-he-appeared-to-diss-her-in-court/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Mangione case",
+     "headline": "Mangione Seeks 25-Year Sentence Cap, Says He's 'Not a Hero'",
+     "lede": "Luigi Mangione wants a federal judge to cap his sentence at 25 years, admitting he is \"certainly not a hero\" for killing UnitedHealthcare CEO Brian Thompson.",
+     "why_it_matters": "The sentencing will decide how a high-profile killing of a health insurance executive ends in federal court, with the defense's account of his suffering set against prosecutors' push for life.",
+     "what_next": "U.S. District Judge Margaret Garnett will decide the sentence.",
+     "image_subject": "Luigi Mangione",
+     "body": [
+      "His lawyers argue that **crippling pain** and struggles with the health care system drove him to kill the CEO. In a letter to U.S. District Judge Margaret Garnett, he apologized to the Thompson family and said supporters who celebrated the killing were wrong. Federal prosecutors want life in prison, the top penalty on the charges.",
+      "Mangione pleaded guilty in August to federal charges, and his lawyers trace his path from Ivy League student to a depressed spinal injury patient. Family members have also vouched for his character ahead of sentencing."
+     ],
+     "key_numbers": [
+      "**25 years**: maximum sentence requested by his lawyers",
+      "**Life**: sentence federal prosecutors are seeking",
+      "**28**: Mangione's age when he pleaded guilty in August"
+     ],
+     "sources": [
+      "New York Times",
+      "NPR",
+      "Wall Street Journal",
+      "Washington Times",
+      "The Hill",
+      "BBC News",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Merged_CCTV_of_suspect_in_Thompson%27s_murder_%28no_watermark_or_cursor%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1177,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Merged_CCTV_of_suspect_in_Thompson%27s_murder_(no_watermark_or_cursor).jpg",
+      "author": "Surveillance camera in a subway",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Luigi Mangione",
+      "file": "Merged_CCTV_of_suspect_in_Thompson's_murder_(no_watermark_or_cursor).jpg",
+      "article": "https://en.wikipedia.org/wiki/Luigi_Mangione"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "Gothamist",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Thousands rally on Saturday for victim of Brooklyn subway attack",
+       "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Thousands march on City Hall, demand Mamdani curb subway violence after fatal beatdown of NYC chef",
+       "url": "https://nypost.com/2026/12/05/us-news/thousands-march-on-city-hall-to-demand-mamdani-curb-subway-violence-following-deadly-attack-on-chinese-immigrant/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death",
+       "url": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Subway violence",
+     "headline": "Thousands march for chef Jacky Liang, demanding action on subway violence",
+     "lede": "Thousands marched from the Brooklyn Bridge to City Hall on Saturday, demanding action on subway violence after chef Jie Cai \"Jacky\" Liang died from a subway beating.",
+     "why_it_matters": "The march puts the spotlight on subway safety and anti-Asian hate, with protesters directing their demands at Mayor Zohran Mamdani.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Many marchers held signs reading **\"Stop Asian Hate,\"** \"Safety for All\" and \"Stand Together,\" and many carried photos of Liang and of Asian victims of hate crimes. Several elected officials joined the rally held for him. Crowd estimates reached roughly 10,000, and Fox News reported chants of \"Where is Mamdani?\" as the group crossed the Brooklyn Bridge toward City Hall."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Gothamist",
+      "New York Post",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 320,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
+      "author": "Christian David",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Brooklyn Bridge",
+      "file": "Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
+      "article": "https://en.wikipedia.org/wiki/Brooklyn_Bridge"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "New York Post",
+      "amNY"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Career criminal accused of shooting rapper inside NYC barbershop: cops",
+       "url": "https://nypost.com/2026/12/05/us-news/suspect-with-long-rap-sheet-identified-in-shooting-of-brooklyn-drill-rapper-cops/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Drill rapper critically wounded after being shot in Brooklyn barber shop: cops",
+       "url": "https://www.amny.com/news/drill-rapper-shot-brooklyn-barber-shop-12052026/",
+       "source": "amNY",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "NYC crime",
+     "headline": "Drill rapper critically wounded in Brooklyn barbershop shooting",
+     "lede": "A drill rapper is in critical condition after being shot inside a Brooklyn barbershop on Friday evening, and police have accused a man with a lengthy criminal record.",
+     "why_it_matters": "The shooting took place in a neighborhood barbershop, a everyday gathering place, which puts a spotlight on gun violence in public spaces. It also raises questions about how people with long records come into contact with weapons.",
+     "what_next": null,
+     "image_subject": "Ocean Hill, Brooklyn",
+     "body": [
+      "The injured man is Keemari Porter, 27, who performs as **Kush Binflockin**. The shooting happened inside the DL Pro Cuts barbershop at 377 Thomas Boyland Street, near Eastern Parkway in Ocean Hill, at about 5:15 p.m.",
+      "The man accused has a **rap sheet** that the New York Post says includes 11 prior arrests dating back to 1993. Those charges cover attempted murder, robbery, illegal weapons possession and drug offenses."
+     ],
+     "key_numbers": [
+      "**27**: age of the injured rapper",
+      "**11**: prior arrests on the accused's record, dating to 1993"
+     ],
+     "sources": [
+      "New York Post",
+      "amNY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Herkimer_and_Prescott.jpg/960px-Herkimer_and_Prescott.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 631,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Herkimer_and_Prescott.jpg",
+      "author": "MMZach at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Ocean Hill, Brooklyn",
+      "file": "Herkimer_and_Prescott.jpg",
+      "article": "https://en.wikipedia.org/wiki/Ocean_Hill,_Brooklyn"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The Political Weight of Being Mayor Mamdani: Some People Notice Everything",
+       "url": "https://www.nytimes.com/2026/12/05/nyregion/mayor-mamdani-appearance-injury-physique.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "NYC politics",
+     "headline": "Mayor Mamdani's Mustache and Injury Draw Political Notice",
+     "lede": "New York City Mayor Zohran Mamdani's sports injury, new mustache and changed physique are catching the attention of people who watch him closely.",
+     "why_it_matters": "Public officials are judged on far more than their policies, and personal appearance can shape how voters see them. The story shows how everyday life becomes political when a politician is in the spotlight.",
+     "what_next": null,
+     "image_subject": "Zohran Mamdani",
+     "body": [
+      "The bigger point is **scrutiny**. When a public official is watched this closely, even ordinary personal changes can become part of the conversation. The story treats these details as a sign of how a mayor's private life is observed, and how small things can take on political weight."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/960px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1303,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "author": "Dmitryshein",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Zohran Mamdani",
+      "file": "Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Zohran_Mamdani"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "The U.S. military is investigating whether friendly fire brought down an F-16 near Iran's Strait of Hormuz, while Iran says it recovered the drone boat that rescued the American pilot.",
+    "The Tohono O'odham Nation has ended border security talks with DHS and asked a court to block a 62-mile section of Trump's wall across its reservation.",
+    "Wisconsin Republicans ousted their state party chairman after a rough midterm, and the winner is a state lawmaker who lost his seat in those midterms.",
+    "Joon Kim, the former prosecutor known for high-profile cases, is now investigating what happened at Nvidia."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran",
+       "url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "US military investigating if friendly fire downed F-16 near Iran",
+       "url": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
+       "url": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Iran",
+     "headline": "U.S. Probes Whether Friendly Fire Downed F-16 Near Iran",
+     "lede": "The U.S. military is investigating whether friendly fire brought down an F-16 fighter jet in the Strait of Hormuz near Iran.",
+     "why_it_matters": "Losing a U.S. fighter jet draws close scrutiny, and whether American forces were responsible is a serious question for the military. Competing claims about the rescue add another layer to an already sensitive episode.",
+     "what_next": null,
+     "image_subject": "Strait of Hormuz",
+     "body": [
+      "Iran has claimed it recovered the drone boat that rescued the American pilot. Officials also say a leading theory is that another U.S. aircraft was involved, though investigators are examining several possible causes.",
+      "A Pentagon official confirmed the investigation but did not say which possibilities are being probed. Washington is examining its own forces, while Tehran is publicly claiming a role in the pilot's rescue, so the two accounts now sit side by side."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "The Hill",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/960px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 770,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "author": "MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Strait of Hormuz",
+      "file": "Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "article": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Tribe battling Trump’s border wall in court abruptly cancels talks, draws blunt reply from Border Patrol chief",
+       "url": "https://www.foxnews.com/politics/tribe-battling-trumps-border-wall-court-abruptly-cancels-talks-draws-blunt-reply-from-border-patrol-chief",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Border Patrol Chief gives blunt response to Native American tribe fighting Trump’s wall in court",
+       "url": "https://nypost.com/2026/12/05/us-news/border-patrol-chief-gives-blunt-response-to-native-american-tribe-fighting-trumps-wall-in-court/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Border wall",
+     "headline": "Tribe cancels border talks as it fights Trump's wall in court",
+     "lede": "The Tohono O'odham Nation has walked away from border security talks with DHS while it fights to stop a 62-mile section of Trump's wall.",
+     "why_it_matters": "The case pits a Native American tribe's legal challenge directly against one of Trump's border projects. How the court rules could shape how similar disputes over the wall play out.",
+     "what_next": null,
+     "image_subject": "Tohono O'odham Nation",
+     "body": [
+      "The tribe has also asked a court for an **emergency injunction** to block the wall across its reservation. Border Patrol's chief has responded to the tribe's fight in blunt terms, putting the dispute in the spotlight on both the legal and negotiating fronts.",
+      "The wall is part of Trump's border agenda, and the tribe is opposing it through the courts. Its security talks with the Department of Homeland Security were the other route, and that route is now off the table."
+     ],
+     "key_numbers": [
+      "**62 miles**: length of border wall the tribe is seeking to block"
+     ],
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
+       "url": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
+       "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Wisconsin GOP",
+     "headline": "Wisconsin Republicans Oust Chairman After Brutal Midterm Loss",
+     "lede": "Wisconsin Republicans voted out their state party chairman after a dismal midterm showing, and a parallel leadership fight is unfolding at the national level.",
+     "why_it_matters": "Midterm losses are pushing the Republican Party to settle its direction, and leadership fights at both the state and national level show that debate playing out in public.",
+     "what_next": null,
+     "image_subject": "Republican Party of Wisconsin",
+     "body": [
+      "The new chair is a state lawmaker who was swept out of office in the midterms, yet still captured the party's top job by channeling **frustration** over the drubbing. The state party sits in a key battleground, so the choice carries weight beyond Wisconsin's borders.",
+      "The two contests share a root: a party absorbing heavy midterm losses and still deciding how closely to tie its future to Trump. A separate challenge to the Republican National Committee chair, a **Trump handpick**, has made that divide visible in public."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+       "url": "https://www.wsj.com/us-news/law/nvidia-investigation-who-is-joon-kim-60081d11",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Veteran prosecutor Joon Kim takes on Nvidia investigation",
+     "lede": "Joon Kim, the veteran former prosecutor who helped bring down a governor and an FDIC chair, now faces what may be his toughest assignment yet: investigating what happened at Nvidia.",
+     "why_it_matters": "Nvidia is one of the largest companies in the tech industry, so an investigation led by an experienced former prosecutor draws attention. Kim's track record makes him a notable choice for the role.",
+     "what_next": null,
+     "image_subject": "Nvidia",
+     "body": [
+      "Kim's reputation rests on a long run of **high-profile prosecutions**, which is why this new job stands out as a particularly difficult one."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "Warren Buffett, who died Nov. 30 at 96, was buried Thursday in a small ceremony.",
+    "Houthi attacks on oil and financial targets are adding pressure to Saudi Arabia's economy, which has been hurt by two wars.",
+    "Pension plans around the world are moving money out of US assets and into Europe and emerging markets.",
+    "Buffett's pledged wealth is going to family foundations, one of which is a major backer of global family planning efforts."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "CNBC",
+      "NPR",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+       "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Buffett legacy hangs over coming Trump-Democratic tax clashes",
+       "url": "https://www.washingtonexaminer.com/premium/4819853/warren-buffett-legacy-hangs-over-trump-democratic-tax-clashes/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
+       "url": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Warren Buffett",
+     "headline": "Warren Buffett Laid to Rest in Small Ceremony",
+     "lede": "Warren Buffett, who built one of the world's great fortunes, died Nov. 30 at 96, and his philanthropic legacy is still making headlines.",
+     "why_it_matters": "Buffett's giving has reached well beyond his own fortune, and his legacy is now part of the debate over how the wealthy should be taxed. How his foundations spend their money will remain a talking point.",
+     "what_next": "Tax policy clashes between the incoming congressional majorities and President Trump are expected, and Buffett's name is likely to be invoked repeatedly.",
+     "image_subject": "Warren Buffett",
+     "body": [
+      "Buffett was buried Thursday in a **small ceremony**, his son Howard said. Attention has since shifted to how his fortune is being put to work.",
+      "Buffett pledged nearly all of his wealth to family foundations, and one of them has quietly become a major backer of global family planning efforts. His name is also expected to come up often as incoming congressional majorities clash with President Donald Trump over tax policy, a debate that has featured Buffett before."
+     ],
+     "key_numbers": [
+      "**96**: Buffett's age at death",
+      "**Nov. 30**: date of Buffett's death"
+     ],
+     "sources": [
+      "CNBC",
+      "Washington Examiner",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+      "author": "USA International Trade Administration",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Warren Buffett",
+      "file": "Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Warren_Buffett"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+       "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
+       "url": "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Saudi Arabia",
+     "headline": "Houthi attacks add pressure to Saudi Arabia's strained economy",
+     "lede": "Houthi strikes on oil and financial targets are adding fresh pressure to a Saudi economy already reeling from two wars.",
+     "why_it_matters": "The conflict is now reaching the core of Saudi Arabia's economic plans, which depended on growth and moving beyond energy. Attacks on oil and financial targets put that agenda directly at risk.",
+     "what_next": null,
+     "image_subject": "Riyadh",
+     "body": [
+      "The Saudi-led coalition has launched what it calls a **\"decisive\" response** to Iran-backed Houthi \"terrorist acts.\" Officials said Saudi air defenses intercepted drones fired toward Riyadh and the south, while a ballistic missile struck a pier on Farasan Island.",
+      "The kingdom had entered the year expecting **strong growth** and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+      "author": "B.alotaby",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Riyadh",
+      "file": "Riyadh_Skyline.jpg",
+      "article": "https://en.wikipedia.org/wiki/Riyadh"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+       "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "What I Saw Inside Warren Buffett’s World in Omaha",
+       "url": "https://www.wsj.com/business/what-i-saw-inside-warren-buffetts-world-in-omaha-b6b28f33",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Warren Buffett",
+     "headline": "Omaha grieves its most famous resident, Warren Buffett",
+     "lede": "Omaha is mourning the man who has long been woven into its identity, Warren Buffett.",
+     "why_it_matters": "A city's sense of itself can become closely tied to one person, and losing that figure reshapes how the community sees its own story.",
+     "what_next": null,
+     "image_subject": "Warren Buffett",
+     "body": [
+      "For years, the Midwestern city's identity has been **tightly bound** to its best-known resident. The Wall Street Journal's Krystal Hur visited Omaha to explore the city that shaped him."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Omaha_Beach_vista.jpg/960px-Omaha_Beach_vista.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 552,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Omaha_Beach_vista.jpg",
+      "author": "Follash",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Ōmaha",
+      "file": "Omaha_Beach_vista.jpg",
+      "article": "https://en.wikipedia.org/wiki/Ōmaha"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+       "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Global pension plans shift away from US assets",
+       "url": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Pensions",
+     "headline": "Global pension plans are moving money away from US assets",
+     "lede": "Pension plans around the world are shifting money out of American assets and into Europe and emerging markets.",
+     "why_it_matters": "Where large institutional investors put their money can shape capital flows across markets, so a pullback from US assets is worth watching.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The shift is driven by two concerns: policies from the **Trump administration** and risks tied to market concentration. Those worries are pushing investors to look for diversification elsewhere, with Europe and emerging markets as the main destinations."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Britain's MI6 chief warned that AI could bring catastrophic risks, from speeding up chemical, biological or autonomous weapons to cyber disruption.",
+    "Drone strikes and incursions into Poland are pulling the war in Ukraine closer to NATO's eastern border.",
+    "Gambians began voting Saturday by dropping marbles into metal drums, with incumbent Adama Barrow favored to win a third term.",
+    "New York Mayor Zohran Mamdani faces criticism over his response to a fatal subway beating in Brooklyn that killed a chef."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "Financial Times",
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "British spy chief warns of 'potentially catastrophic risks' with AI, calls for crisis hotlines with China",
+       "url": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "British spy chief warns of AI’s ‘catastrophic risks’ and widespread cyber disruption ahead",
+       "url": "https://nypost.com/2026/12/05/world-news/british-spy-chief-warns-of-ais-catastrophic-risks-and-widespread-cyber-disruption-ahead/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+       "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI",
+     "headline": "UK spy chief warns AI could bring catastrophic risks and cyber disruption",
+     "lede": "Britain's MI6 chief has warned that artificial intelligence could bring potentially catastrophic risks, from weapons development to cyber disruption.",
+     "why_it_matters": "Intelligence chiefs warning about AI signals that governments increasingly see the technology as a security issue as well as an economic one. The same tools that could help people could also make conflict and disinformation easier to wage.",
+     "what_next": null,
+     "image_subject": "MI6",
+     "body": [
+      "Blaise Metreweli, head of the UK's foreign intelligence agency, made the case in a speech at the Doha Forum, saying AI is being used to accelerate conflict and drive mistrust even as it offers **life-enhancing potential**. She singled out the possibility that AI could speed up access to chemical, biological or autonomous weapons.",
+      "The concern centres on Russia, which Metreweli says is using AI for what is known as **cognitive warfare**, aimed at sowing division. Britain and its allies, she argued, should prepare for Moscow's efforts to intensify."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "New York Post",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/SIS_building_%2826327425611%29.jpg/960px-SIS_building_%2826327425611%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:SIS_building_(26327425611).jpg",
+      "author": "Laurie Nevay",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "MI6",
+      "file": "SIS_building_(26327425611).jpg",
+      "article": "https://en.wikipedia.org/wiki/MI6"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
+       "url": "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Mamdani slammed for his soft-on-crime response to NYC chef’s death after heinous subway attack: ‘Took you over a week’",
+       "url": "https://nypost.com/2026/12/05/us-news/mamdani-slammed-for-his-soft-on-crime-response-to-nyc-chefs-death-after-heinous-subway-attack/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC crime",
+     "headline": "Mamdani draws criticism over response to fatal Brooklyn subway attack",
+     "lede": "A subway beating in Brooklyn that ended in the death of a chef has drawn sharp criticism of New York Mayor Zohran Mamdani, including from actor Daniel Dae Kim.",
+     "why_it_matters": "The case has become a test of how Mayor Zohran Mamdani responds to violent crime, with critics judging both his words and his timing.",
+     "what_next": null,
+     "image_subject": "Zohran Mamdani",
+     "body": [
+      "**Critics say the mayor's response fell short.** The New York Post faulted Mamdani's reaction as **soft on crime**, arguing it took him more than a week to respond publicly. Kim, a star of *Lost*, aimed his criticism directly at the mayor, asking whether he would be the change he had promised. The exchange has turned the case into a wider debate over how the city's leadership handles violent crime and how quickly it speaks out."
+     ],
+     "key_numbers": [
+      "**Over a week**: time critics say Mamdani took to respond"
+     ],
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/960px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1303,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "author": "Dmitryshein",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Zohran Mamdani",
+      "file": "Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Zohran_Mamdani"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+       "url": "https://www.washingtontimes.com/news/2026/dec/5/gambians-vote-marbles-next-president-incumbent-barrow-seeking-3rd/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+       "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Gambia",
+     "headline": "Gambians vote with marbles as Barrow seeks third term",
+     "lede": "Gambians began voting Saturday by dropping marbles into metal drums, and incumbent Adama Barrow is favored to win a third term.",
+     "why_it_matters": "The election puts a long-running voting method and the country's unfinished reforms in the spotlight. It also highlights the economic pressure pushing young people to leave Gambia.",
+     "what_next": null,
+     "image_subject": "Adama Barrow",
+     "body": [
+      "Dropping marbles into metal drums has been part of Gambian elections for **more than half a century**, but some people now want to replace the tradition with artificial intelligence.",
+      "Behind the vote are stalled democratic reforms and a shortage of jobs that has pushed many young Gambians to risk dangerous sea crossings to Europe. Barrow's bid for a third term comes against that backdrop."
+     ],
+     "key_numbers": [
+      "**50+ years**: length of the marble voting tradition"
+     ],
+     "sources": [
+      "Washington Times",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Adama_Barrow_at_the_15th_OIC_Summit_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Adama_Barrow_at_the_15th_OIC_Summit_2.jpg",
+      "author": "Марсель Бадышкин",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Adama Barrow",
+      "file": "Adama_Barrow_at_the_15th_OIC_Summit_2.jpg",
+      "article": "https://en.wikipedia.org/wiki/Adama_Barrow"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "In Poland, the Ukraine War Feels Closer Than Ever Before",
+       "url": "https://www.wsj.com/world/europe/in-poland-the-ukraine-war-feels-closer-than-ever-before-d4e379d6",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+       "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Ukraine war",
+     "headline": "Ukraine War Spillover Reaches Poland as Conflicts Begin to Merge",
+     "lede": "The Ukraine war's effects are increasingly felt beyond the battlefield, with drone strikes and incursions reaching Poland, while Britain's spy chief warns that global conflicts are converging.",
+     "why_it_matters": "When separate conflicts start feeding into each other, diplomacy gets harder and the risk of a wider confrontation rises. Europe's frontline states are now living with that risk directly.",
+     "what_next": null,
+     "image_subject": "Poland",
+     "body": [
+      "Drone strikes and incursions into Poland are bringing the fighting in Ukraine uncomfortably close to NATO's eastern border, shifting the conflict from distant headlines to local worry. Residents and officials are feeling the strain of a war that no longer stays neatly inside Ukraine's frontiers.",
+      "The head of MI6, Britain's foreign intelligence service, says the danger goes beyond any single front. She argues that overlapping crises are making each one harder to resolve, and she names Russia and Iran as the most acute threats to peace."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "Anthropic and OpenAI are speeding up a move to post-quantum cryptography after their AI models found weaknesses in internet encryption, with the switch targeted for the first half of 2027.",
+    "Bitcoin has fallen by half in a single month, as investors worry that advances in AI could eventually crack the cryptographic codes that secure it.",
+    "AI hasn't caused massive U.S. job losses yet, but it is changing how companies hire, how people job-hunt and how employees spend their time.",
+    "An AI chatbot modeled on a real person has gone viral, with some of its clips viewed more than 70 million times."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Anthropic and OpenAI say their discovery of cybersecurity weaknesses prompted nationwide cryptography push",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4824334/anthropic-openai-cybersecurity-weakness-cryptography/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
+       "url": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+       "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+       "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Cybersecurity",
+     "headline": "Anthropic and OpenAI speed up encryption overhaul after AI finds flaws",
+     "lede": "Anthropic and OpenAI say their AI models independently uncovered weaknesses in the encryption protecting the internet, and both are speeding up a move to new security standards.",
+     "why_it_matters": "Encryption protects sensitive information across the internet, so these findings matter well beyond the two companies involved.",
+     "what_next": "The companies will keep coordinating with U.S. officials as they move toward the new standard.",
+     "image_subject": "Anthropic",
+     "body": [
+      "Researchers were testing unreleased models when the flaws surfaced, and both firms passed the findings to the **National Security Agency**. They are also coordinating with U.S. officials and tightening access to their research.",
+      "The new standard is **post-quantum cryptography**, and the switch is targeted for the first half of 2027. The effort is a nationwide cryptography push covering the systems that protect sensitive information online."
+     ],
+     "key_numbers": [
+      "**First half of 2027**: target for switching to post-quantum cryptography"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "Wall Street Journal",
+      "Financial Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/960px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 989,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "author": "HaeB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Anthropic",
+      "file": "Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "article": "https://en.wikipedia.org/wiki/Anthropic"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+       "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
+       "url": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Bitcoin",
+     "headline": "Bitcoin tumbles below $41,000 as AI encryption fears mount",
+     "lede": "Bitcoin has been sliding fast, falling by half in a single month and showing no signs of recovering over the weekend.",
+     "why_it_matters": "Bitcoin's price depends heavily on trust in its security, so a perceived threat to its encryption can move the whole crypto market quickly. It also shows how new technology can create unexpected risks for digital assets.",
+     "what_next": null,
+     "image_subject": "Bitcoin",
+     "body": [
+      "Investors are worried that advances in artificial intelligence could eventually crack the cryptographic codes that keep bitcoin secure, and that concern has become the main story behind the sell-off. Bloomberg News' David Pan, speaking with NPR, described the crash and the security fears now hanging over the virtual currency.",
+      "**Bitcoin's security** rests on encryption, so any credible threat to that code-breaking defense goes straight to the heart of the asset's value. Because the coin has no central authority to backstop it, confidence is what holds prices up, and that confidence is what has been draining away."
+     ],
+     "key_numbers": [
+      "**Below $41,000**: where bitcoin was trading at last report",
+      "**50%**: drop in bitcoin's value over one month"
+     ],
+     "sources": [
+      "CNBC",
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "AI is changing the labor market — even if it’s not killing jobs",
+       "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Economists study AI’s effect on labour. Now it is coming for their jobs",
+       "url": "https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI",
+     "headline": "AI isn't killing jobs yet, but it's reshaping how people get hired",
+     "lede": "AI hasn't caused massive U.S. job losses, but it is changing how companies hire, how people job-hunt and how employees spend their working hours.",
+     "why_it_matters": "The early picture is that AI is reshaping how people get hired, look for work and spend their days, rather than wiping out jobs wholesale. That shifts the question from whether work disappears to how it changes.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The disruption is also reaching the people who study it. Economists researching AI's effect on labour are now feeling the technology in their own work, and in economics teaching, **soft skills** that technology cannot replicate may come to matter more."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Meet the face behind a viral AI chatbot",
+       "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Meet the face behind a viral AI chatbot",
+       "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI",
+     "headline": "Viral AI chatbot modeled on a real person draws huge audience",
+     "lede": "An AI chatbot modeled on a real person has gone viral, with some of its clips viewed more than 70 million times.",
+     "why_it_matters": "It shows how quickly AI characters built on real people can capture a large online audience. The phenomenon highlights how short clips can drive attention far beyond the original platform.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Much of the attention centers on **short clips of the chatbot's interactions**, which have spread widely online as viewers share them with one another."
+     ],
+     "key_numbers": [
+      "**70 million+**: views for some of the chatbot's clips"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "A 131-year-old fish was found in a US river, older than the automobile.",
+    "A Missouri man likely died from a tick-induced meat allergy after eating a cheesesteak, according to a new journal paper.",
+    "Goats on an Angus farm are helping revive Scottish-grown cashmere, and the effort is in a soft launch phase.",
+    "Five sky events to watch this winter include meteor showers, supermoons and a comet."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Five celestial events to look out for this winter",
+       "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Stargazing",
+     "headline": "Five sky events to watch this winter",
+     "lede": "Meteor showers, supermoons and a comet are among the five celestial events to look out for this winter.",
+     "why_it_matters": "A seasonal sky guide gives casual stargazers a simple reason to spend time outside on cold nights. It is a light, timely read rather than a major news development.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The piece presents the five events as a seasonal guide to the winter night sky, so the months ahead are framed as a good time to look up. It is a short preview rather than a detailed schedule, so the article does not go into how or when each event will be visible."
+     ],
+     "key_numbers": [
+      "**5**: celestial events highlighted for this winter"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Meet the goats soft-launching Scottish-grown cashmere",
+       "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Cashmere",
+     "headline": "Meet the goats reviving Scottish-grown cashmere",
+     "lede": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+     "why_it_matters": "It's a small-scale push to revive a Scottish textile tradition, with the goats at the centre of it.",
+     "what_next": null,
+     "image_subject": "Angus, Scotland",
+     "body": [
+      "The effort is in a **soft launch** phase, an early stage before a full rollout."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "‘Just wild’: Scientists discover 131-year-old fish in US river — older than the automobile",
+       "url": "https://nypost.com/2026/12/05/science/the-blue-sucker-fish-can-live-for-over-130-years-study/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Wildlife",
+     "headline": "Scientists find 131-year-old fish in US river, older than the automobile",
+     "lede": "Scientists have discovered a 131-year-old fish in a US river, one that predates the automobile.",
+     "why_it_matters": "A fish that has been alive since before the car is a striking reminder of how long some wildlife can live. It puts a very long timescale into everyday terms.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The story so far is a single, striking finding, reported by one outlet. It is a vivid reminder of how much history a single animal can carry."
+     ],
+     "key_numbers": [
+      "**131 years**: age of the fish"
+     ],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
+       "url": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Allergies",
+     "headline": "Missouri Man's Cheesesteak Death Likely Linked to Tick-Induced Meat Allergy",
+     "lede": "A 36-year-old Missouri man likely died from a tick-induced meat allergy after eating a cheesesteak, according to a new journal paper.",
+     "why_it_matters": "Experts say the syndrome is spreading, so this case points to a health problem that could affect more people.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "He had eaten a **cheesesteak** before he died, but the tick, not the meat, is the likely cause."
+     ],
+     "key_numbers": [
+      "**36**: age of the Missouri man who died"
+     ],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "A heart surgeon whose failures were linked to seven patient deaths at a Newcastle hospital has been dismissed by her NHS trust.",
+    "Alaska has identified two new cases of borealpox, an animal-to-human disease once called Alaskapox, bringing the known total to nine.",
+    "A new study suggests a food most people throw away could help prevent Parkinson's.",
+    "Warmer summers may be linked to a bigger waistline, though this is presented as a possibility rather than a settled finding."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+       "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+       "url": "https://www.bbc.co.uk/news/videos/cqr7g3450j2eo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "NHS",
+     "headline": "Heart surgeon linked to seven patient deaths dismissed by NHS trust",
+     "lede": "A heart surgeon whose failures contributed to multiple deaths at a Newcastle hospital has been dismissed by her NHS trust.",
+     "why_it_matters": "The case puts a spotlight on how surgical competence is checked and how patient safety is protected in NHS hospitals.",
+     "what_next": null,
+     "image_subject": "Newcastle upon Tyne",
+     "body": [
+      "An investigation found that **Karen Booth** carried out operations she was not skilled enough to perform."
+     ],
+     "key_numbers": [
+      "**Seven**: patient deaths linked to the surgeon's failures"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Newcastle-upon-Tyne-bridges-and-skyline_cropped.jpg/960px-Newcastle-upon-Tyne-bridges-and-skyline_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 498,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Newcastle-upon-Tyne-bridges-and-skyline_cropped.jpg",
+      "author": "JimmyGuano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Newcastle upon Tyne",
+      "file": "Newcastle-upon-Tyne-bridges-and-skyline_cropped.jpg",
+      "article": "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The surprising food waste you’re throwing out that could prevent Parkinson’s: study",
+       "url": "https://nypost.com/2026/12/05/health/the-food-youre-throwing-out-that-could-prevent-parkinsons-study/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Brain health",
+     "headline": "Study says a surprising food waste could help prevent Parkinson's",
+     "lede": "A new study suggests that a food people usually throw away could help prevent Parkinson's.",
+     "why_it_matters": "If the finding holds up, it points to everyday kitchen scraps as possibly relevant to a serious brain disease. It is a single study, so the claim is still early.",
+     "what_next": null,
+     "image_subject": "Parkinson's disease",
+     "body": [
+      "The finding centers on a food most people toss out, and the study frames it around **brain health**."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Parkinson%E2%80%99s_disease_1880s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1319,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Parkinson%E2%80%99s_disease_1880s.jpg",
+      "author": "William Gowers; retouched by User:Dustfreeworld",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Parkinson's disease",
+      "file": "Parkinson’s_disease_1880s.jpg",
+      "article": "https://en.wikipedia.org/wiki/Parkinson's_disease"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Global warming could be making you fat — why hotter summers are bad for your waistline",
+       "url": "https://nypost.com/2026/12/05/health/global-warming-could-be-making-you-fat-study-suggests/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Climate health",
+     "headline": "Hotter summers might be expanding your waistline, too",
+     "lede": "Rising temperatures could be doing more than making you sweat, with warmer summers possibly weighing on your waistline.",
+     "why_it_matters": "If warmer weather does affect body weight, climate change could reach into everyday health in ways beyond heat waves and energy bills.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The idea is that a warming climate may be weighing on Americans in a way people don't expect. The link is presented as a possibility, not a settled finding, so it's worth holding onto that caveat."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Rare animal-to-human disease once known as ‘Alaskapox’ is on the rise",
+       "url": "https://nypost.com/2026/12/05/health/rare-disease-once-known-as-alaskapox-is-on-the-rise/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Public health",
+     "headline": "Rare animal-to-human borealpox, once called Alaskapox, is on the rise",
+     "lede": "Alaska has identified two new cases of borealpox, the rare animal-to-human disease once known as Alaskapox, bringing the known total to nine.",
+     "why_it_matters": "Because the disease is rare, even a few new cases represent a noticeable jump in the known total.",
+     "what_next": null,
+     "image_subject": "Borealpox",
+     "body": [
+      "Borealpox spreads from **animals to people**, and each new case adds to a small but growing count."
+     ],
+     "key_numbers": [
+      "**2**: new borealpox cases identified in Alaska",
+      "**9**: total known borealpox cases"
+     ],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-05",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-04",
+      "close": 7297.07,
+      "change": -108.91,
+      "change_pct": -1.47,
+      "week": {
+       "from": "2026-11-27",
+       "change": -0.42,
+       "change_pct": -0.01,
+       "spark": [
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 451.57,
+       "change_pct": 6.6,
+       "spark": [
+        6845.5,
+        6944.82,
+        6963.74,
+        6875.62,
+        6978.03,
+        6882.72,
+        6941.47,
+        6861.89,
+        6908.86,
+        6830.71,
+        6672.62,
+        6606.49,
+        6477.16,
+        6582.69,
+        6816.89,
+        7126.06,
+        7165.08,
+        7230.12,
+        7398.93,
+        7408.5,
+        7473.47,
+        7599.96,
+        7405.73,
+        7554.29,
+        7365.46,
+        7499.36,
+        7482.71,
+        7572.4,
+        7498.96,
+        7316.15,
+        7723.55,
+        7748.5,
+        7707.98,
+        7675.7,
+        7666.6,
+        7591.7,
+        7637.76,
+        7704.13,
+        7666.45,
+        7765.36,
+        7744.06,
+        7663.43,
+        7720.39,
+        7353.73,
+        7592.4,
+        7175.83,
+        7297.49,
+        7297.07
+       ]
+      },
+      "spark": [
+       7376.86,
+       7549.94,
+       7520.93,
+       7619.38,
+       7592.4,
+       7561.67,
+       7416.59,
+       7340.53,
+       7323.63,
+       7175.83,
+       6910.39,
+       7237.17,
+       7201.09,
+       7182.78,
+       7297.49,
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-04",
+      "close": 24186.779,
+      "change": -586.24,
+      "change_pct": -2.37,
+      "week": {
+       "from": "2026-11-27",
+       "change": 57.279,
+       "change_pct": 0.24,
+       "spark": [
+        24129.5,
+        24479.211,
+        24800.051,
+        24689.01,
+        24773.02,
+        24186.779
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 944.789,
+       "change_pct": 4.07,
+       "spark": [
+        23241.99,
+        23547.17,
+        23709.869,
+        23224.82,
+        23857.449,
+        22904.58,
+        23066.471,
+        22682.73,
+        22878.381,
+        22748.99,
+        22311.98,
+        22090.689,
+        21408.08,
+        21879.18,
+        22902.891,
+        24468.48,
+        24836.6,
+        25114.439,
+        26247.08,
+        26225.141,
+        26343.971,
+        27086.811,
+        25929.66,
+        26683.939,
+        25587.039,
+        26213.721,
+        25870.65,
+        26269.23,
+        25690.9,
+        24442.939,
+        26363.439,
+        26588.49,
+        26331.09,
+        26130.199,
+        26217.83,
+        26081.721,
+        26418.301,
+        26939.369,
+        26871.6,
+        27193.34,
+        26713.029,
+        26008.859,
+        26184.721,
+        24315.0,
+        25366.09,
+        23879.199,
+        24129.5,
+        24186.779
+       ]
+      },
+      "spark": [
+       24579.43,
+       25253.141,
+       25065.869,
+       25466.189,
+       25366.09,
+       25136.27,
+       24509.76,
+       24328.381,
+       24429.881,
+       23879.199,
+       22617.73,
+       24089.561,
+       23733.539,
+       23585.801,
+       24129.5,
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-04",
+      "close": 50760.789,
+      "change": -396.082,
+      "change_pct": -0.77,
+      "week": {
+       "from": "2026-11-27",
+       "change": -14.152,
+       "change_pct": -0.03,
+       "spark": [
+        50774.941,
+        50823.73,
+        50935.328,
+        51257.32,
+        51156.871,
+        50760.789
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 2697.5,
+       "change_pct": 5.61,
+       "spark": [
+        48063.289,
+        49462.078,
+        49191.988,
+        49077.23,
+        49015.602,
+        49501.301,
+        50121.398,
+        49395.16,
+        49499.199,
+        47954.738,
+        46677.852,
+        46021.43,
+        45960.109,
+        46504.672,
+        47916.57,
+        49447.43,
+        49230.711,
+        49499.27,
+        49609.16,
+        49526.172,
+        50579.699,
+        51078.879,
+        50786.012,
+        51671.031,
+        51666.84,
+        52319.199,
+        52348.391,
+        52658.641,
+        52218.578,
+        51594.141,
+        54349.121,
+        53770.27,
+        53463.051,
+        53463.879,
+        53061.949,
+        52064.102,
+        51778.039,
+        51349.98,
+        50926.559,
+        51231.641,
+        52177.691,
+        52867.98,
+        52342.559,
+        51523.059,
+        52297.09,
+        49097.059,
+        50774.941,
+        50760.789
+       ]
+      },
+      "spark": [
+       51285.73,
+       52389.75,
+       52231.891,
+       52486.488,
+       52297.09,
+       52347.551,
+       51608.172,
+       50759.422,
+       50198.172,
+       49097.059,
+       48147.328,
+       49595.309,
+       50018.699,
+       50182.949,
+       50774.941,
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-04",
+      "close": 5.022,
+      "change": -0.054,
+      "change_pct": -1.06,
+      "change_bp": -5,
+      "kind": "yield",
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.086,
+       "change_pct": 1.74,
+       "change_bp": 9,
+       "spark": [
+        4.936,
+        4.923,
+        5.054,
+        5.076,
+        5.076,
+        5.022
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.859,
+       "change_pct": 20.63,
+       "change_bp": 86,
+       "spark": [
+        4.163,
+        4.179,
+        4.171,
+        4.253,
+        4.251,
+        4.275,
+        4.172,
+        4.075,
+        4.017,
+        4.146,
+        4.273,
+        4.281,
+        4.416,
+        4.313,
+        4.317,
+        4.246,
+        4.31,
+        4.378,
+        4.364,
+        4.595,
+        4.558,
+        4.475,
+        4.552,
+        4.469,
+        4.493,
+        4.418,
+        4.569,
+        4.545,
+        4.657,
+        4.622,
+        4.617,
+        4.682,
+        4.653,
+        4.664,
+        4.796,
+        4.944,
+        4.947,
+        5.162,
+        5.237,
+        5.231,
+        5.089,
+        4.953,
+        4.989,
+        4.837,
+        5.103,
+        5.052,
+        4.936,
+        5.022
+       ]
+      },
+      "spark": [
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-04",
+      "close": 5.378,
+      "change": -0.04,
+      "change_pct": -0.74,
+      "change_bp": -4,
+      "kind": "yield",
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.053,
+       "change_pct": 1.0,
+       "change_bp": 5,
+       "spark": [
+        5.325,
+        5.301,
+        5.415,
+        5.425,
+        5.418,
+        5.378
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.538,
+       "change_pct": 11.12,
+       "change_bp": 54,
+       "spark": [
+        4.84,
+        4.866,
+        4.828,
+        4.871,
+        4.86,
+        4.915,
+        4.814,
+        4.704,
+        4.669,
+        4.752,
+        4.885,
+        4.852,
+        4.936,
+        4.89,
+        4.914,
+        4.885,
+        4.916,
+        4.966,
+        4.947,
+        5.128,
+        5.064,
+        4.991,
+        5.024,
+        4.971,
+        4.94,
+        4.902,
+        5.065,
+        5.083,
+        5.147,
+        5.143,
+        5.174,
+        5.247,
+        5.194,
+        5.186,
+        5.267,
+        5.361,
+        5.296,
+        5.461,
+        5.603,
+        5.606,
+        5.429,
+        5.287,
+        5.329,
+        5.251,
+        5.433,
+        5.401,
+        5.325,
+        5.378
+       ]
+      },
+      "spark": [
+       5.26,
+       5.256,
+       5.35,
+       5.356,
+       5.433,
+       5.481,
+       5.467,
+       5.458,
+       5.412,
+       5.401,
+       5.303,
+       5.294,
+       5.292,
+       5.235,
+       5.325,
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-04",
+      "close": 5241.55,
+      "change": -276.72,
+      "change_pct": -5.01,
+      "week": {
+       "from": "2026-11-27",
+       "change": 325.87,
+       "change_pct": 6.63,
+       "spark": [
+        4915.68,
+        5221.17,
+        5284.58,
+        5348.86,
+        5518.27,
+        5241.55
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 1027.38,
+       "change_pct": 24.38,
+       "spark": [
+        4214.17,
+        4457.52,
+        4624.79,
+        4904.66,
+        4949.59,
+        4949.67,
+        5298.04,
+        5677.25,
+        6307.27,
+        5584.87,
+        5487.24,
+        5781.2,
+        5438.87,
+        5377.3,
+        5858.87,
+        6191.92,
+        6475.63,
+        6936.99,
+        7643.15,
+        7271.66,
+        8228.7,
+        8639.41,
+        7763.95,
+        9063.84,
+        8930.3,
+        7648.09,
+        7291.91,
+        6820.6,
+        6690.62,
+        6595.45,
+        6258.77,
+        6977.94,
+        6696.96,
+        6820.02,
+        6995.39,
+        6684.37,
+        7007.72,
+        6838.04,
+        6625.93,
+        5668.05,
+        5550.3,
+        5730.74,
+        5059.69,
+        5290.53,
+        4869.96,
+        4915.68,
+        5241.55
+       ]
+      },
+      "spark": [
+       5018.85,
+       5239.13,
+       5375.36,
+       5342.73,
+       5290.53,
+       5100.5,
+       4968.48,
+       5067.44,
+       5137.89,
+       4869.96,
+       4708.54,
+       5006.03,
+       4697.51,
+       4711.21,
+       4915.68,
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-04",
+      "close": 59944.73,
+      "change": -1665.168,
+      "change_pct": -2.7,
+      "week": {
+       "from": "2026-11-27",
+       "change": 1233.621,
+       "change_pct": 2.1,
+       "spark": [
+        58711.109,
+        60070.75,
+        60355.852,
+        60632.73,
+        61609.898,
+        59944.73
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 9605.25,
+       "change_pct": 19.08,
+       "spark": [
+        50339.48,
+        51117.262,
+        53936.172,
+        53846.871,
+        53322.852,
+        54253.68,
+        56806.41,
+        57321.09,
+        56279.051,
+        54248.391,
+        53700.391,
+        53749.621,
+        53739.68,
+        56308.422,
+        58134.238,
+        59585.859,
+        59284.922,
+        62742.57,
+        60550.59,
+        64996.09,
+        66734.242,
+        65416.629,
+        69404.5,
+        69788.383,
+        70062.32,
+        68256.961,
+        67743.5,
+        66115.602,
+        61434.191,
+        66300.438,
+        68308.594,
+        66216.789,
+        66131.977,
+        64214.48,
+        65270.949,
+        64136.25,
+        65481.27,
+        70683.977,
+        67744.289,
+        64621.238,
+        63954.191,
+        61077.898,
+        60819.359,
+        59444.211,
+        58711.109,
+        59944.73
+       ]
+      },
+      "spark": [
+       57434.77,
+       58775.5,
+       60459.578,
+       61248.59,
+       60819.359,
+       61142.352,
+       59662.02,
+       58860.43,
+       59024.281,
+       59444.211,
+       56436.648,
+       58644.629,
+       57011.621,
+       57499.16,
+       58711.109,
+       60070.75,
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-04",
+      "close": 3618.689,
+      "change": -45.332,
+      "change_pct": -1.24,
+      "week": {
+       "from": "2026-11-27",
+       "change": 12.202,
+       "change_pct": 0.34,
+       "spark": [
+        3606.487,
+        3674.492,
+        3653.222,
+        3667.755,
+        3664.021,
+        3618.689
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -350.151,
+       "change_pct": -8.82,
+       "spark": [
+        3968.84,
+        4085.772,
+        4126.093,
+        4116.94,
+        4151.238,
+        4102.202,
+        4131.985,
+        4146.631,
+        4108.567,
+        4129.103,
+        4006.552,
+        3889.083,
+        3919.285,
+        3986.225,
+        4051.425,
+        4079.9,
+        4160.174,
+        4242.572,
+        4162.185,
+        4093.727,
+        4083.974,
+        3993.226,
+        4108.076,
+        4120.281,
+        4028.904,
+        4036.588,
+        3882.413,
+        3876.777,
+        3804.693,
+        3900.352,
+        3926.965,
+        3903.721,
+        3956.571,
+        3942.088,
+        3934.404,
+        3875.604,
+        3888.374,
+        3813.791,
+        3716.284,
+        3690.475,
+        3599.017,
+        3649.177,
+        3634.353,
+        3533.793,
+        3606.487,
+        3618.689
+       ]
+      },
+      "spark": [
+       3660.792,
+       3663.723,
+       3680.643,
+       3655.83,
+       3634.353,
+       3602.57,
+       3584.579,
+       3587.832,
+       3577.617,
+       3533.793,
+       3538.948,
+       3548.369,
+       3476.47,
+       3476.882,
+       3606.487,
+       3674.492,
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-04",
+      "close": 22272.52,
+      "change": -264.1,
+      "change_pct": -1.17,
+      "week": {
+       "from": "2026-11-27",
+       "change": -422.25,
+       "change_pct": -1.86,
+       "spark": [
+        22694.77,
+        22902.43,
+        22800.891,
+        22663.35,
+        22536.619,
+        22272.52
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3358.02,
+       "change_pct": -13.1,
+       "spark": [
+        25630.539,
+        26458.949,
+        26999.811,
+        26585.061,
+        27826.91,
+        26847.32,
+        27266.381,
+        27081.91,
+        26059.85,
+        25408.461,
+        25834.02,
+        24382.471,
+        24750.789,
+        25752.4,
+        26394.26,
+        25915.199,
+        25776.529,
+        26393.711,
+        25962.73,
+        25606.029,
+        25398.18,
+        24657.061,
+        24842.67,
+        23336.279,
+        22881.02,
+        24199.461,
+        24681.1,
+        24892.66,
+        25807.92,
+        25915.82,
+        25440.17,
+        25495.07,
+        25652.971,
+        25311.211,
+        25274.961,
+        24713.779,
+        24834.119,
+        24613.27,
+        23785.789,
+        24062.721,
+        23093.369,
+        23294.42,
+        24481.859,
+        23637.6,
+        22410.801,
+        22694.77,
+        22272.52
+       ]
+      },
+      "spark": [
+       24448.949,
+       24557.039,
+       24315.92,
+       24008.551,
+       23637.6,
+       23753.84,
+       23508.17,
+       23294.75,
+       22841.619,
+       22410.801,
+       22383.74,
+       22219.65,
+       21966.01,
+       22226.881,
+       22694.77,
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-04",
+      "close": 6201.54,
+      "change": -19.47,
+      "change_pct": -0.31,
+      "week": {
+       "from": "2026-11-27",
+       "change": 112.34,
+       "change_pct": 1.84,
+       "spark": [
+        6089.2,
+        6092.09,
+        6137.36,
+        6210.59,
+        6221.01,
+        6201.54
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 405.32,
+       "change_pct": 6.99,
+       "spark": [
+        5796.22,
+        5997.47,
+        6029.45,
+        5948.2,
+        5947.81,
+        5998.4,
+        5985.23,
+        6131.31,
+        6138.41,
+        5719.9,
+        5716.61,
+        5501.28,
+        5505.8,
+        5633.22,
+        5984.51,
+        5930.25,
+        5836.1,
+        6027.13,
+        5861.07,
+        5960.32,
+        6050.54,
+        6062.07,
+        6187.63,
+        6293.13,
+        6221.55,
+        6412.68,
+        6269.97,
+        6230.87,
+        6280.94,
+        6358.01,
+        6523.86,
+        6539.59,
+        6462.22,
+        6485.67,
+        6392.93,
+        6325.13,
+        6236.2,
+        6302.82,
+        6238.5,
+        6173.37,
+        6204.23,
+        6068.22,
+        6131.31,
+        6170.49,
+        6386.86,
+        5941.95,
+        6089.2,
+        6201.54
+       ]
+      },
+      "spark": [
+       6290.45,
+       6327.87,
+       6393.39,
+       6398.98,
+       6386.86,
+       6348.35,
+       6212.11,
+       6154.39,
+       6113.86,
+       5941.95,
+       6074.47,
+       6003.76,
+       5894.46,
+       6014.74,
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-04",
+      "close": 359.9,
+      "change": -4.97,
+      "change_pct": -1.36,
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.5,
+       "change_pct": 0.14,
+       "spark": [
+        359.4,
+        361.08,
+        364.42,
+        364.51,
+        364.87,
+        359.9
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 24.63,
+       "change_pct": 7.35,
+       "spark": [
+        335.27,
+        341.21,
+        342.34,
+        339.08,
+        343.08,
+        338.25,
+        341.47,
+        338.19,
+        340.49,
+        336.0,
+        327.92,
+        325.44,
+        319.55,
+        323.76,
+        335.05,
+        350.53,
+        352.05,
+        355.29,
+        362.87,
+        362.74,
+        366.79,
+        373.4,
+        364.47,
+        372.53,
+        363.7,
+        370.04,
+        368.25,
+        372.42,
+        368.87,
+        360.42,
+        379.65,
+        381.83,
+        379.99,
+        378.23,
+        376.88,
+        373.24,
+        375.34,
+        378.08,
+        375.18,
+        379.56,
+        378.42,
+        374.9,
+        378.24,
+        360.52,
+        372.62,
+        352.41,
+        359.4,
+        359.9
+       ]
+      },
+      "spark": [
+       361.93,
+       370.9,
+       369.55,
+       374.25,
+       372.62,
+       371.11,
+       364.3,
+       360.19,
+       359.48,
+       352.41,
+       340.02,
+       355.27,
+       353.84,
+       353.2,
+       359.4,
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-04",
+      "close": 669.37,
+      "change": -10.11,
+      "change_pct": -1.49,
+      "week": {
+       "from": "2026-11-27",
+       "change": -0.42,
+       "change_pct": -0.06,
+       "spark": [
+        669.79,
+        672.84,
+        679.33,
+        679.17,
+        679.48,
+        669.37
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 42.24,
+       "change_pct": 6.74,
+       "spark": [
+        627.13,
+        636.21,
+        638.03,
+        630.29,
+        639.6,
+        630.91,
+        636.35,
+        629.53,
+        633.95,
+        626.81,
+        612.5,
+        606.75,
+        594.92,
+        602.99,
+        624.6,
+        652.78,
+        656.42,
+        662.52,
+        678.04,
+        679.44,
+        685.55,
+        697.3,
+        679.68,
+        693.83,
+        676.34,
+        686.81,
+        685.26,
+        693.8,
+        687.03,
+        670.63,
+        707.6,
+        710.17,
+        706.91,
+        704.2,
+        703.41,
+        696.65,
+        701.03,
+        706.99,
+        702.35,
+        711.28,
+        709.43,
+        702.3,
+        707.32,
+        673.97,
+        696.0,
+        658.01,
+        669.79,
+        669.37
+       ]
+      },
+      "spark": [
+       675.99,
+       691.87,
+       689.5,
+       698.35,
+       696.0,
+       693.38,
+       680.26,
+       673.19,
+       671.31,
+       658.01,
+       635.54,
+       663.91,
+       660.71,
+       658.87,
+       669.79,
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-04",
+      "close": 80.53,
+      "change": -0.76,
+      "change_pct": -0.93,
+      "week": {
+       "from": "2026-11-27",
+       "change": 1.01,
+       "change_pct": 1.27,
+       "spark": [
+        79.52,
+        80.08,
+        80.76,
+        81.06,
+        81.29,
+        80.53
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 5.09,
+       "change_pct": 6.75,
+       "spark": [
+        75.44,
+        77.62,
+        78.13,
+        78.6,
+        80.74,
+        80.25,
+        82.99,
+        82.38,
+        83.96,
+        78.72,
+        77.47,
+        77.15,
+        75.2,
+        77.48,
+        81.27,
+        83.75,
+        82.49,
+        82.97,
+        85.43,
+        83.11,
+        84.46,
+        86.31,
+        83.74,
+        86.98,
+        84.41,
+        85.49,
+        84.44,
+        84.99,
+        84.46,
+        82.39,
+        86.51,
+        87.54,
+        86.97,
+        87.82,
+        87.16,
+        86.28,
+        86.5,
+        85.59,
+        84.46,
+        84.1,
+        83.84,
+        82.73,
+        83.65,
+        80.8,
+        82.66,
+        77.93,
+        79.52,
+        80.53
+       ]
+      },
+      "spark": [
+       80.92,
+       83.22,
+       82.66,
+       83.44,
+       82.66,
+       82.64,
+       80.99,
+       80.11,
+       79.24,
+       77.93,
+       75.38,
+       78.25,
+       77.94,
+       78.02,
+       79.52,
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-04",
+      "close": 150.86,
+      "change": -1.84,
+      "change_pct": -1.2,
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.68,
+       "change_pct": 0.45,
+       "spark": [
+        150.18,
+        150.92,
+        152.25,
+        152.45,
+        152.7,
+        150.86
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 9.8,
+       "change_pct": 6.95,
+       "spark": [
+        141.06,
+        144.14,
+        144.7,
+        144.12,
+        146.8,
+        145.13,
+        147.98,
+        146.68,
+        148.4,
+        143.57,
+        140.55,
+        139.55,
+        136.44,
+        139.37,
+        144.98,
+        150.84,
+        150.34,
+        151.44,
+        155.18,
+        153.52,
+        155.57,
+        158.6,
+        154.48,
+        158.72,
+        154.33,
+        156.95,
+        155.81,
+        157.29,
+        156.02,
+        152.22,
+        160.17,
+        161.53,
+        160.7,
+        160.87,
+        160.11,
+        158.53,
+        159.22,
+        159.05,
+        157.8,
+        158.73,
+        158.31,
+        156.52,
+        157.97,
+        151.38,
+        155.75,
+        147.17,
+        150.18,
+        150.86
+       ]
+      },
+      "spark": [
+       151.73,
+       155.68,
+       154.94,
+       156.71,
+       155.75,
+       155.3,
+       152.36,
+       150.65,
+       149.93,
+       147.17,
+       142.08,
+       148.21,
+       147.56,
+       147.54,
+       150.18,
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-04",
+      "close": 70.91,
+      "change": 0.27,
+      "change_pct": 0.38,
+      "week": {
+       "from": "2026-11-27",
+       "change": -0.47,
+       "change_pct": -0.66,
+       "spark": [
+        71.38,
+        71.37,
+        70.67,
+        70.64,
+        70.64,
+        70.91
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3.16,
+       "change_pct": -4.27,
+       "spark": [
+        74.07,
+        74.18,
+        74.28,
+        74.14,
+        74.25,
+        73.9,
+        74.32,
+        74.82,
+        75.02,
+        74.34,
+        73.62,
+        73.76,
+        73.11,
+        73.58,
+        73.64,
+        74.06,
+        73.86,
+        73.36,
+        73.55,
+        72.74,
+        73.0,
+        73.18,
+        72.81,
+        73.3,
+        73.22,
+        73.41,
+        72.7,
+        72.82,
+        72.4,
+        72.38,
+        72.46,
+        72.28,
+        72.56,
+        72.58,
+        71.83,
+        71.27,
+        71.47,
+        70.45,
+        70.09,
+        70.22,
+        70.81,
+        71.36,
+        71.38,
+        71.65,
+        70.65,
+        70.91,
+        71.38,
+        70.91
+       ]
+      },
+      "spark": [
+       71.59,
+       71.62,
+       71.13,
+       71.1,
+       70.65,
+       70.56,
+       70.62,
+       70.71,
+       70.87,
+       70.91,
+       71.33,
+       71.36,
+       71.36,
+       71.6,
+       71.38,
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-04",
+      "close": 3783.3,
+      "change": 12.4,
+      "change_pct": 0.33,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-11-27",
+       "change": 143.7,
+       "change_pct": 3.95,
+       "spark": [
+        3639.6,
+        3665.8,
+        3627.7,
+        3679.5,
+        3770.9,
+        3783.3
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -557.8,
+       "change_pct": -12.85,
+       "spark": [
+        4341.1,
+        4496.1,
+        4599.1,
+        4837.5,
+        5303.6,
+        4950.8,
+        5098.5,
+        4997.4,
+        5194.2,
+        5078.7,
+        5125.8,
+        4605.7,
+        4376.3,
+        4679.7,
+        4787.4,
+        4879.6,
+        4740.9,
+        4644.5,
+        4730.7,
+        4561.9,
+        4523.2,
+        4506.3,
+        4363.4,
+        4351.6,
+        4149.4,
+        4038.5,
+        4082.4,
+        4051.8,
+        4151.9,
+        4036.3,
+        4305.2,
+        4467.5,
+        4545.3,
+        4653.3,
+        4414.6,
+        4407.3,
+        4399.7,
+        4298.0,
+        4202.3,
+        4157.0,
+        4170.1,
+        4060.4,
+        4031.4,
+        4113.5,
+        3885.3,
+        3685.5,
+        3639.6,
+        3783.3
+       ]
+      },
+      "spark": [
+       4074.9,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-04",
+      "close": 91.63,
+      "change": -1.31,
+      "change_pct": -1.41,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-11-27",
+       "change": -3.81,
+       "change_pct": -3.99,
+       "spark": [
+        95.44,
+        95.66,
+        94.79,
+        95.33,
+        92.94,
+        91.63
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 30.78,
+       "change_pct": 50.58,
+       "spark": [
+        60.85,
+        60.7,
+        65.47,
+        65.24,
+        68.4,
+        69.46,
+        69.4,
+        71.66,
+        70.75,
+        85.41,
+        100.46,
+        108.65,
+        108.01,
+        109.03,
+        95.2,
+        90.38,
+        105.33,
+        108.17,
+        101.29,
+        109.26,
+        103.54,
+        94.98,
+        94.25,
+        83.17,
+        77.08,
+        72.92,
+        78.02,
+        84.95,
+        94.07,
+        90.74,
+        79.45,
+        88.98,
+        91.62,
+        87.84,
+        95.63,
+        107.63,
+        104.82,
+        106.6,
+        102.31,
+        104.28,
+        105.92,
+        113.17,
+        114.88,
+        98.29,
+        95.82,
+        91.98,
+        95.44,
+        91.63
+       ]
+      },
+      "spark": [
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-04",
+      "close": 83.15,
+      "change": -1.21,
+      "change_pct": -1.43,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.07,
+       "change_pct": 0.08,
+       "spark": [
+        83.08,
+        82.4,
+        86.41,
+        86.99,
+        84.36,
+        83.15
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 25.73,
+       "change_pct": 44.81,
+       "spark": [
+        57.42,
+        57.13,
+        61.15,
+        60.62,
+        63.21,
+        65.14,
+        64.63,
+        66.43,
+        65.21,
+        81.01,
+        95.73,
+        96.14,
+        94.48,
+        111.54,
+        96.57,
+        83.85,
+        94.4,
+        101.94,
+        95.42,
+        105.42,
+        96.6,
+        92.16,
+        91.3,
+        80.75,
+        73.21,
+        69.5,
+        73.52,
+        79.6,
+        86.83,
+        84.46,
+        75.22,
+        83.27,
+        85.83,
+        82.23,
+        91.01,
+        102.48,
+        101.91,
+        94.61,
+        92.87,
+        91.49,
+        97.97,
+        99.47,
+        102.0,
+        90.52,
+        88.74,
+        83.21,
+        83.08,
+        83.15
+       ]
+      },
+      "spark": [
+       90.83,
+       86.85,
+       86.04,
+       86.53,
+       88.74,
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-04",
+      "close": 3.584,
+      "change": -0.075,
+      "change_pct": -2.05,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.093,
+       "change_pct": 2.66,
+       "spark": [
+        3.491,
+        3.383,
+        3.485,
+        3.552,
+        3.659,
+        3.584
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.102,
+       "change_pct": -2.77,
+       "spark": [
+        3.686,
+        3.35,
+        3.419,
+        4.875,
+        7.46,
+        3.465,
+        3.159,
+        2.996,
+        2.827,
+        3.003,
+        3.233,
+        3.166,
+        2.999,
+        2.8,
+        2.648,
+        2.674,
+        2.523,
+        2.78,
+        2.757,
+        2.96,
+        2.907,
+        3.179,
+        3.147,
+        3.147,
+        3.147,
+        3.275,
+        3.212,
+        2.924,
+        2.925,
+        2.725,
+        2.688,
+        2.804,
+        2.814,
+        2.842,
+        2.956,
+        2.834,
+        2.901,
+        3.297,
+        2.967,
+        3.168,
+        3.236,
+        2.796,
+        2.952,
+        2.947,
+        3.34,
+        3.268,
+        3.491,
+        3.584
+       ]
+      },
+      "spark": [
+       2.998,
+       3.218,
+       3.296,
+       3.215,
+       3.34,
+       3.23,
+       3.122,
+       3.208,
+       3.372,
+       3.268,
+       3.411,
+       3.184,
+       3.323,
+       3.269,
+       3.491,
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-04",
+      "close": 5.655,
+      "change": 0.037,
+      "change_pct": 0.67,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-11-27",
+       "change": 0.138,
+       "change_pct": 2.51,
+       "spark": [
+        5.517,
+        5.462,
+        5.504,
+        5.589,
+        5.618,
+        5.655
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.025,
+       "change_pct": 0.45,
+       "spark": [
+        5.63,
+        6.01,
+        5.97,
+        5.729,
+        5.892,
+        5.826,
+        5.949,
+        5.73,
+        5.947,
+        5.753,
+        5.825,
+        5.433,
+        5.446,
+        5.563,
+        5.871,
+        6.103,
+        6.023,
+        5.932,
+        6.249,
+        6.252,
+        6.342,
+        6.524,
+        6.33,
+        6.483,
+        6.141,
+        6.193,
+        6.055,
+        6.293,
+        6.451,
+        6.273,
+        6.703,
+        6.597,
+        6.488,
+        6.595,
+        6.501,
+        6.467,
+        6.587,
+        6.719,
+        6.482,
+        6.519,
+        6.511,
+        6.363,
+        6.581,
+        6.249,
+        6.182,
+        5.625,
+        5.517,
+        5.655
+       ]
+      },
+      "spark": [
+       6.218,
+       6.328,
+       6.22,
+       6.274,
+       6.182,
+       6.08,
+       5.997,
+       5.976,
+       5.66,
+       5.625,
+       5.477,
+       5.627,
+       5.363,
+       5.332,
+       5.517,
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.655
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-06",
+    "code": 63,
+    "summary": "Rain",
+    "icon": "🌧️",
+    "hi": 53,
+    "lo": 40,
+    "rain": 43,
+    "wind": 13,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-07",
+    "code": 63,
+    "summary": "Rain",
+    "icon": "🌧️",
+    "hi": 64,
+    "lo": 42,
+    "rain": 100,
+    "wind": 21,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
