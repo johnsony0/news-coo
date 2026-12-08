@@ -1,0 +1,4880 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-08T05:18:42+00:00",
+ "model": "haiku",
+ "item_count": 775,
+ "event_count": 484,
+ "usage": {
+  "input_tokens": 96,
+  "output_tokens": 75073,
+  "cache_creation_input_tokens": 84916,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 56095,
+  "cost_usd": 0.0545,
+  "calls": 48,
+  "total_tokens": 160085
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "Why did Tesla and SpaceX call off their merger talks?",
+     "options": [
+      "Regulators blocked the deal in court",
+      "They could not agree on valuation",
+      "The companies found a conflict over patents",
+      "Musk withdrew after a shareholder vote"
+     ],
+     "answer": 1,
+     "why": "The special committees of both companies could not agree on terms, with valuation the main sticking point.",
+     "story": 1
+    },
+    {
+     "q": "What did Nvidia's general counsel say he is unsure about?",
+     "options": [
+      "The date of the next board meeting",
+      "How much Nvidia earned from China sales",
+      "Whether Megaspeed had export licenses",
+      "What motivated CEO Jensen Huang's decisions"
+     ],
+     "answer": 3,
+     "why": "He told lawmakers he is no longer sure what drove Huang's decisions after learning about the executive's affair with a woman U.S. intelligence believes worked for China.",
+     "story": 2
+    },
+    {
+     "q": "What did the Pentagon draft memo say would happen if a shutdown hits this Friday?",
+     "options": [
+      "Military pay would be frozen for a year",
+      "All Pentagon activity supporting Ukraine would be suspended",
+      "All U.S. troops would return home from Europe",
+      "Congress would pass a budget within 24 hours"
+     ],
+     "answer": 1,
+     "why": "Defense Secretary Pete Hegseth's one-page memo would suspend all Pentagon activity supporting Ukraine if a shutdown happens Friday.",
+     "story": 3
+    },
+    {
+     "q": "What must Eisenkot do within the next seven days?",
+     "options": [
+      "Win a confidence vote in Parliament",
+      "Receive a majority in the Knesset budget vote",
+      "Sign a treaty with Netanyahu's party",
+      "Hold new national elections"
+     ],
+     "answer": 0,
+     "why": "He has to win a confidence vote in Parliament within seven days, and he is still short of a majority.",
+     "story": 4
+    },
+    {
+     "q": "What is the $300 million TikTok settlement being considered for?",
+     "options": [
+      "Expanding TikTok's offices in Washington",
+      "Funding a national children's privacy fund",
+      "A proposed triumphal arch near Arlington National Cemetery and other D.C. projects",
+      "Paying off the federal deficit"
+     ],
+     "answer": 2,
+     "why": "The Trump administration is looking at using the settlement to help pay for a proposed triumphal arch near Arlington and other capital projects.",
+     "story": 5
+    },
+    {
+     "q": "How much is the New York Times paying to acquire Letterboxd?",
+     "options": [
+      "$330 million in cash",
+      "$33 million in cash",
+      "$300 million in stock",
+      "$3.3 billion in cash"
+     ],
+     "answer": 0,
+     "why": "The New York Times Company agreed to acquire Letterboxd in a $330 million cash deal.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Tesla and SpaceX Abandon Merger Talks",
+       "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Gaming Out the Fates of SpaceX and Tesla",
+       "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "SpaceX, Tesla Call Off Talks Toward Largest Merger in History",
+       "url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Tesla and SpaceX end talks over blockbuster merger",
+       "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Elon Musk’s Tesla, SpaceX scrap merger talks, automaker tells SEC",
+       "url": "https://nypost.com/2026/12/07/business/tesla-and-spacex-scrap-merger-talks/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Tesla and SpaceX call off a merger — at least for now",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Tesla, SpaceX ending merger talks",
+       "url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Tesla and SpaceX halt talks of biggest merger in corporate history",
+       "url": "https://www.washingtonexaminer.com/news/business/4824681/tesla-spacex-halt-talks-biggest-merger-corporate-history/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "SpaceX-Tesla Merger Fails to Launch",
+       "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
+       "url": "https://www.wsj.com/business/deals/a-valuation-hurdle-torpedoed-the-tesla-spacex-merger-at-the-11th-hour-9f34f42c",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Regulators and CEO Summits Kick Off With Eye Toward 2027",
+       "url": "https://www.wsj.com/cfo-journal/regulators-and-ceo-summits-kick-off-with-eye-toward-2027-f3288f29",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+       "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’",
+       "url": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Without Tesla, SpaceX Is on Its Own Dime",
+       "url": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Tesla & SpaceX",
+     "headline": "Tesla and SpaceX call off mega-merger talks over valuation",
+     "lede": "Elon Musk's two companies have abandoned talks on a combination that would have been one of the largest mergers in history.",
+     "why_it_matters": "The collapse shows how hard it is to combine two of Musk's high-profile companies, even when investors expected a deal. It also highlights how much valuation can derail large corporate deals.",
+     "what_next": "It remains unclear whether the companies will revisit a merger in the future.",
+     "image_subject": "Tesla, Inc.",
+     "body": [
+      "The special committees of both companies spent weeks negotiating, but they could not agree on terms, with **valuation** the main sticking point. Reports had suggested the two sides were aiming to announce the tie-up by Christmas, and many investors had treated a deal as close to certain. Tesla told the SEC that the talks were over, though some observers note the door may not be fully closed.",
+      "Musk disclosed in October that he was exploring a combination of his companies, which would have consolidated his influence over both. Any merger of this size would likely have faced tough scrutiny from antitrust and regulatory bodies. For now, the deal is off, and the two companies have gone their separate ways."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "BBC News",
+      "CNBC",
+      "Wall Street Journal",
+      "Financial Times",
+      "New York Post",
+      "NPR",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg/960px-Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Elon Musk",
+      "file": "Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg",
+      "article": "https://en.wikipedia.org/wiki/Elon_Musk"
+     }
+    },
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+       "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+       "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia general counsel says he felt 'not good' after learning of Huang affair",
+       "url": "https://thehill.com/homenews/house/6264883-nvidia-counsel-huang-affair-testimony/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Vance open to speaking with Congress about involvement in Huang’s return to Nvidia",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4825459/vance-open-to-speaking-congress-about-involvement-jensen-huang-return-nvidia/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
+       "url": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
+       "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia lawyer says Megaspeed — firm linked to Chinese ‘spy’ who had affair with Jensen Huang — raised no ‘red flags’",
+       "url": "https://nypost.com/2026/12/07/business/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nvidia General Counsel Tim Teter and his boss diverged at times on key questions about Megaspeed and other matters raised by Congress",
+       "url": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia CEO faces hearing with House Intelligence Committee",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Key takeaways from Nvidia legal chief Tim Teter’s recent briefing with House lawmakers, including discussions with the Trump administration and what he knew about Alice Huang",
+       "url": "https://www.wsj.com/politics/policy/what-nvidias-legal-chief-told-congress-about-the-jensen-huang-saga-18090c58",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "House lawmakers release closed-door testimony from Nvidia's general counsel",
+       "url": "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia admits ethics hotline failed as Huang scandal widens",
+       "url": "https://nypost.com/2026/12/07/business/nvidia-admits-ethics-hotline-tips-were-buried-amid-jensen-huang-probe/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript",
+       "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The Public Interrogation of Jensen Huang",
+       "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Nvidia's top lawyer says he's unsure what drove CEO Huang's decisions",
+     "lede": "Nvidia's general counsel told lawmakers he is no longer sure what motivated CEO Jensen Huang after learning about the executive's affair with a woman U.S. intelligence believes worked for China.",
+     "why_it_matters": "The case puts a spotlight on how Nvidia screens customers for chip smuggling links, a question lawmakers are pressing as they weigh export controls. It also raises questions about leadership and oversight at one of the most valuable AI chip companies.",
+     "what_next": "Huang is preparing for a hearing with the House Intelligence Committee.",
+     "image_subject": "Jensen Huang",
+     "body": [
+      "The 183-page transcript House committees released Monday shows Tim Teter pushing back on the idea that he held **ultimate responsibility** for export-control compliance, pointing instead to Nvidia's sales team. He also said Megaspeed raised no red flags, though the Wall Street Journal notes his account diverged at times from his boss's. Lawmakers said his candor was real but came away with \"more questions.\"",
+      "Vance's role has drawn attention too: Vice President JD Vance played a key part in Huang's return to the top job, and Huang told lawmakers Vance assured Nvidia's board he was not a national security risk. Vance has said he is open to speaking with Congress about his involvement. Separately, Nvidia admitted its **\"Speak Up\"** ethics hotline failed, blaming its own top brass for a rotten culture, and it is racing a Wednesday deadline."
+     ],
+     "key_numbers": [
+      "**183 pages**: length of the closed-door transcript released Monday"
+     ],
+     "sources": [
+      "The Hill",
+      "New York Post",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
+    },
+    {
+     "score": 10,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump warns Democrats forcing government shutdown would trigger overseas troop withdrawals, halt foreign aid",
+       "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump says troops will have to be removed from Asia, Europe, and Africa if Democrats ‘force a Shutdown’",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4825157/trump-threatens-remove-troops-asia-europe-africa-democrats-force-shutdown/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump threatens to cut military aid to Ukraine",
+       "url": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump Threatens to Halt Foreign Aid if the Government Shuts Down",
+       "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Hegseth readies memo to suspend all Ukraine support if government shuts down",
+       "url": "https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump threatens to pull troops from three continents, end Ukraine aid if Democrats force gov’t shutdown",
+       "url": "https://nypost.com/2026/12/07/us-news/trump-threatens-to-pull-troops-from-asia-europe-and-africa-and-to-end-ukraine-aid-if-democrats-force-shutdown/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump is raising pressure on Congress to reach a funding deal, threatening to reposition U.S. troops stationed abroad and cut off foreign aid, including to Ukraine, if the government shuts down",
+       "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Shutdown",
+     "headline": "Trump threatens troop pullouts and aid cuts if shutdown hits",
+     "lede": "President Trump is warning that a government shutdown could pull U.S. troops from three continents and cut off aid to Ukraine, just days before funding runs out.",
+     "why_it_matters": "The dispute ties a domestic budget fight to U.S. military commitments and aid abroad, including to Ukraine and NATO. It shows how funding deadlines can spill into foreign policy.",
+     "what_next": "Congress needs to pass funding bills by Friday, when current funding runs out.",
+     "image_subject": "Donald Trump",
+     "body": [
+      "Trump posted the warning on social media, and the Pentagon is already preparing for it. Defense Secretary Pete Hegseth has drafted a one-page memo that would suspend all Pentagon activity supporting Ukraine if a shutdown happens this Friday, with U.S. European Command among the components covered.",
+      "Republicans control Congress, which must pass the bills that keep the government open before the week is out. The threats are meant to push Democrats and Republicans toward a budget agreement ahead of the **11 December** deadline, with current funding set to lapse at 11:59 p.m. Friday."
+     ],
+     "key_numbers": [
+      "**11 December**: deadline for a budget agreement",
+      "**11:59 p.m. Friday**: when current government funding runs out",
+      "**1-page**: length of Hegseth's memo on suspending Ukraine support"
+     ],
+     "sources": [
+      "Fox News",
+      "Washington Examiner",
+      "BBC News",
+      "Financial Times",
+      "New York Times",
+      "The Hill",
+      "New York Post",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    },
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "NPR",
+      "New York Times",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+       "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "After forming government on Sunday, Eisenkot must now win crucial confidence vote in the Knesset",
+       "url": "https://www.washingtontimes.com/news/2026/dec/7/forming-government-sunday-eisenkot-must-win-crucial-confidence-vote/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Gadi Eisenkot says he’s formed a new Israeli government",
+       "url": "https://www.ft.com/content/9cf34871-3b7b-448b-a044-91ad3858f542",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "A New Israeli Government?",
+       "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Morning news brief",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6063436/morning-news-brief",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+       "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Eisenkot’s gambit to oust Netanyahu",
+       "url": "https://www.ft.com/content/d6584362-f8cd-4fa3-9ea5-833d2b5dac1a",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Israel's would-be prime minister has vowed change but largely supports the ongoing wars",
+       "url": "https://www.washingtontimes.com/news/2026/dec/7/israels-would-prime-minister-vows-change-largely-supports-ongoing/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+       "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Israeli opposition leader Gadi Eisenkot forms a government to oust Benjamin Netanyahu, and Sen. Chuck Schumer’s exit signals a new era in American politics. Read more in today’s 10-Point newsletter:",
+       "url": "https://www.wsj.com/politics/policy/the-walls-protecting-bitcoin-are-starting-to-crumble-59f5ae63",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "FirstFT: Israel’s Eisenkot says he can form government",
+       "url": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+       "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
+       "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Eisenkot’s fragile ’emergency government’ will rely on Arab and ultra-Orthodox support",
+       "url": "https://www.washingtonexaminer.com/news/world/4824978/eisenkot-fragile-emergency-government-arab-ultra-orthodox-support/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "5 Things to Know About Gadi Eisenkot",
+       "url": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Israel",
+     "headline": "Eisenkot says he has formed a government to oust Netanyahu",
+     "lede": "Former military chief Gadi Eisenkot says he has put together a coalition to replace Benjamin Netanyahu, but the path to power is far from settled.",
+     "why_it_matters": "If the vote succeeds, Netanyahu's long hold on power would end and Israel would get a new prime minister after a hard-fought election. If it fails, the country could face a government shutdown.",
+     "what_next": "Parliament must approve Eisenkot's government in a confidence vote within the next seven days.",
+     "image_subject": "Gadi Eisenkot",
+     "body": [
+      "Eisenkot now has to win a confidence vote in Parliament within the next seven days, and he is still short of a majority. Potential unrest inside his own coalition adds to the pressure, and the ultra-Orthodox and Arab parties whose support he is courting make the arithmetic tricky. He has been in talks with former partners of Netanyahu to broaden the coalition ahead of the vote.",
+      "Eisenkot announced the government about three hours before his mandate from President Isaac Herzog expired, after weeks of **tough negotiations** in a divided parliament. He was a former Israel Defense Forces chief, and his approach to the country's ongoing wars is largely similar to Netanyahu's, even though his style is sharply different."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Washington Times",
+      "Financial Times",
+      "NPR",
+      "BBC News",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+      "author": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Gadi Eisenkot",
+      "file": "Gadi_Eisenkot_2_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "CNBC",
+      "NPR",
+      "New York Post",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump eyes using $300 million TikTok settlement to fund arch construction",
+       "url": "https://www.washingtonexaminer.com/news/justice/4824700/trump-300-million-tiktok-settlement-fund-triumphal-arch-construction/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Vance defends use of TikTok settlement funds for arch",
+       "url": "https://thehill.com/homenews/administration/6264019-vance-defends-trump-arch-funding/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump faces congressional backlash over using TikTok funds for memorials",
+       "url": "https://thehill.com/homenews/administration/6264496-trump-tiktok-settlement-arch/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch",
+       "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+       "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump spent $300M of TikTok kids-privacy settlement on his ballroom and other DC projects",
+       "url": "https://nypost.com/2026/12/07/business/trump-spent-300-million-of-tiktoks-kids-privacy-settlement-on-his-ballroom-and-other-dc-projects/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Blanche defends using TikTok settlement funds for Trump projects, says Justice Dept. has authority",
+       "url": "https://www.washingtontimes.com/news/2026/dec/7/blanche-defends-using-tiktok-settlement-funds-trump-projects-says/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Watchdog cries foul over Trump plan to use TikTok settlement for DC projects",
+       "url": "https://thehill.com/policy/energy-environment/6264074-tiktok-settlement-trump-dc-projects-kennedy-center-arch/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "TikTok settlement",
+     "headline": "Trump administration eyes $300M TikTok settlement for D.C. arch and projects",
+     "lede": "The Trump administration is looking at using a $300 million Justice Department settlement with TikTok to help pay for a proposed triumphal arch near Arlington National Cemetery and other projects in the capital.",
+     "why_it_matters": "The dispute raises a broader question about where federal settlement money can legally go and how much say the White House has over it. It also shows how big presidential building projects can be funded in ways that draw scrutiny from lawmakers.",
+     "what_next": "Lawmakers are pressing for answers about the settlement funds, and the arch project faces an ongoing court challenge.",
+     "image_subject": "Arlington National Cemetery",
+     "body": [
+      "Confirmed by the White House, the plan has drawn sharp pushback from members of Congress and outside groups. Vice President JD Vance and Attorney General Todd Blanche have defended the decision, with Vance pointing to the administration's investments in making D.C. safe. President Trump said he is \"entitled\" to the money, arguing that he made the country **$10 billion** through the deal. An environmental watchdog, PEER, argues the settlement money is federally required to go to the Treasury.",
+      "The settlement stems from allegations that TikTok violated children's privacy laws. Reports say the money was routed to a National Park Service account and has also been used for the new White House ballroom. Lawmakers are pressing for answers, and the arch has already been challenged in court, which makes the funding question a **legal fight** as much as a political one."
+     ],
+     "key_numbers": [
+      "**$300M**: size of the Justice Department's TikTok settlement",
+      "**$10B**: figure Trump cited for the benefit he says the deal brought the country"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "The Hill",
+      "NPR",
+      "CNBC",
+      "New York Post",
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Arlington_National_Cemetery_Seal.png/960px-Arlington_National_Cemetery_Seal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 960,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Arlington_National_Cemetery_Seal.png",
+      "author": "The Institute of Heraldry",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Arlington National Cemetery",
+      "file": "Arlington_National_Cemetery_Seal.png",
+      "article": "https://en.wikipedia.org/wiki/Arlington_National_Cemetery"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "CNBC",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+       "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "New York Times to acquire film review platform Letterboxd",
+       "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "New York Times Signs $330 Million Deal to Buy Letterboxd",
+       "url": "https://www.wsj.com/business/media/new-york-times-signs-330-million-deal-to-buy-letterboxd-8cf5fce7",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "New York Times beats film studios in bid to acquire Letterboxd",
+       "url": "https://www.washingtonexaminer.com/news/business/4824671/new-york-times-acquires-letterboxd-film-app/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "New York Times to buy Letterboxd for $330M",
+       "url": "https://thehill.com/media/6263498-nytimes-acquires-letterboxd-330m/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "New York Times to buy movie review site Letterboxd for $330M",
+       "url": "https://nypost.com/2026/12/07/media/ny-times-to-buy-letterboxd-movie-review-site-for-330-million/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Media",
+     "headline": "New York Times agrees to buy film social app Letterboxd for $330 million",
+     "lede": "The New York Times Company has agreed to acquire Letterboxd, the popular movie-review network, in a $330 million cash deal.",
+     "why_it_matters": "The purchase shows a legacy newspaper pushing deeper into lifestyle and entertainment, adding a large community of movie fans to its subscription ecosystem.",
+     "what_next": "The deal is set to close in early 2027.",
+     "image_subject": "Letterboxd",
+     "body": [
+      "The Times beat out a field of suitors, including film studios and the indie-leaning studio A24, after a monthslong bidding war. Letterboxd lets movie fans log, rate and review films they've watched, and the Times has said the platform will stay free for its millions of users, who will now sit alongside its news, sports and games products.\n\nLetterboxd was founded in 2011 and has grown to nearly 35 million members. It is profitable, which is part of why it drew interest from studios and the Times alike. The deal is expected to close in early 2027."
+     ],
+     "key_numbers": [
+      "**$330 million**: cash price for Letterboxd",
+      "**35 million**: approximate number of Letterboxd members"
+     ],
+     "sources": [
+      "New York Times",
+      "CNBC",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "The Hill",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "Governor Hochul proposes over $3 billion a year in new taxes on large corporations and wealthy New Yorkers to fund universal child care, which still needs state lawmakers' approval.",
+    "Charges against the teens accused of fatally beating chef Jie Cai \"Jacky\" Liang on a Brooklyn subway platform have been upgraded to murder, with the oldest suspect indicted by a grand jury.",
+    "Chuck Schumer says he won't seek reelection in 2028 and will leave the Senate when his term ends in 2029, setting off a debate over who could succeed him as Democratic leader.",
+    "Knicks owner James Dolan presented President Trump with a 2026 championship ring and a custom jersey at the White House on Monday."
+   ],
+   "quiz": [
+    {
+     "q": "What is Governor Hochul proposing to fund universal child care?",
+     "options": [
+      "A statewide sales tax increase on all groceries",
+      "Over $3 billion a year in tax hikes on large corporations and wealthy residents",
+      "Cuts to Mayor Mamdani's affordability agenda",
+      "Federal grants from the Trump administration"
+     ],
+     "answer": 1,
+     "why": "Hochul wants to raise more than $3 billion a year from companies with over $10 million in revenue and New Yorkers earning over $2 million, and the plan still needs lawmakers' approval.",
+     "story": 1
+    },
+    {
+     "q": "What is the current status of the charges against the teens in the fatal Brooklyn subway beating of chef Jie Cai \"Jacky\" Liang?",
+     "options": [
+      "All three suspects were released without charges",
+      "The charges were reduced to assault for all suspects",
+      "Charges were upgraded to murder, and the 17-year-old was indicted on a murder charge",
+      "The case was dismissed after the chef's family declined to press charges"
+     ],
+     "answer": 2,
+     "why": "Charges were upgraded to murder, and a grand jury indicted the oldest suspect, a 17-year-old, on a murder charge after Liang died on December 4.",
+     "story": 2
+    },
+    {
+     "q": "What did Senate Democratic leader Chuck Schumer announce about his future?",
+     "options": [
+      "He will step down as leader immediately but keep his Senate seat",
+      "He will not seek reelection in 2028 and will leave the Senate when his term ends in 2029",
+      "He will switch parties and join the Republicans",
+      "He will run for president in 2028"
+     ],
+     "answer": 1,
+     "why": "Schumer said he won't seek reelection in 2028 and will leave the Senate when his term ends in 2029, which has set off speculation about who might succeed him as leader.",
+     "story": 3
+    },
+    {
+     "q": "What did Knicks owner James Dolan present to President Trump at the White House?",
+     "options": [
+      "A signed basketball from the San Antonio Spurs",
+      "A championship trophy and a team donation",
+      "A 2026 NBA championship ring and a custom jersey",
+      "Tickets to the next NBA Finals at Madison Square Garden"
+     ],
+     "answer": 2,
+     "why": "Dolan gave Trump a 2026 NBA championship ring and a custom jersey in the Oval Office, even though the players stayed home.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 10,
+     "outlets": [
+      "City & State NY",
+      "Fox News",
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Hochul pitches $3B in tax hikes on corporations and wealthy to expand free childcare",
+       "url": "https://nypost.com/2026/12/07/us-news/hochul-pitches-3b-in-ny-tax-hikes-for-wealthy-corporations-after-pressure-from-the-left/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Hochul says she’ll raise taxes on New York businesses and the wealthy to fund free child care",
+       "url": "https://gothamist.com/news/hochul-says-shell-raise-taxes-on-new-york-businesses-and-the-wealthy-to-fund-free-child-care",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
+       "url": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Hochul lays out plan to bring universal childcare to New York with taxes on rich, corporations",
+       "url": "https://thehill.com/homenews/education/6263427-hochul-new-york-universal-child-care/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "New York Gov. Kathy Hochul proposed increasing taxes on large corporations and wealthy residents to raise more than $3 billion to fund universal child care",
+       "url": "https://www.wsj.com/politics/policy/new-york-gov-hochul-calls-for-higher-taxes-to-pay-for-universal-child-care-de2227d3",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Hochul defends New York tax hike to raise billions for free childcare, citing Trump law as justification",
+       "url": "https://www.foxnews.com/politics/hochul-defends-new-york-tax-hike-raise-billions-free-childcare-citing-trump-law-justification",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Hochul proposes $3B tax hike on the rich and corporations to fund universal child care",
+       "url": "https://www.amny.com/news/hochul-proposes-tax-hike-on-the-rich-child-care/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Not for the first time, Hochul proposes targeted tax increases",
+       "url": "https://www.cityandstateny.com/policy/2026/12/not-first-time-hochul-proposes-targeted-tax-increases/417601/",
+       "source": "City & State NY",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "New York",
+     "headline": "Hochul proposes $3B in tax hikes to fund universal child care",
+     "lede": "New York Governor Kathy Hochul wants to raise more than $3 billion a year from large corporations and wealthy residents to pay for universal child care.",
+     "why_it_matters": "The proposal tests how far a state can go in funding child care through taxes on businesses and high earners. It also sets up a debate over affordability ahead of the next budget fight.",
+     "what_next": "The proposal must be approved by state lawmakers before it can take effect.",
+     "image_subject": "Kathy Hochul",
+     "body": [
+      "The plan targets companies with more than $10 million in revenue and New Yorkers earning over $2 million, with the proposal framed as a way to address **the high cost of child care**. Hochul laid out the idea in an op-ed, and it still needs approval from state lawmakers before it can take effect. Mayor Zohran Mamdani's affordability agenda would get a major boost if it passes.",
+      "Hochul argues the plan would lay the groundwork for universal child care, pointing to the $20,000 to $40,000 a year families pay now. She also defends the move by pointing to federal tax cuts under Trump, which she says gave corporations windfalls. Critics note she has raised taxes before despite talking about not doing so."
+     ],
+     "key_numbers": [
+      "**$3B+**: new annual taxes sought from corporations and wealthy residents",
+      "**$10M**: corporate threshold in the proposal",
+      "**$2M**: income level for the high earners targeted",
+      "**$20,000–$40,000**: yearly cost of child care for New Yorkers"
+     ],
+     "sources": [
+      "New York Post",
+      "Gothamist",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Fox News",
+      "amNY",
+      "City & State NY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kathy_Hochul_2026.jpg/960px-Kathy_Hochul_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1440,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul_2026.jpg",
+      "author": "Colleen Sturtevant",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Kathy Hochul",
+      "file": "Kathy_Hochul_2026.jpg",
+      "article": "https://en.wikipedia.org/wiki/Kathy_Hochul"
+     }
+    },
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "What we know about New York subway killing of chef Liang Jie Cai",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Teen Faces Second-Degree Murder Charges in NYC Subway Attack on Brooklyn Chef",
+       "url": "https://www.nytimes.com/2026/12/07/nyregion/subway-attack-chef-brooklyn-murder-charge.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Brooklyn chef Jacky Liang subway beating suspect faces upgraded murder charge",
+       "url": "https://www.foxnews.com/us/brooklyn-chef-jacky-liang-subway-beating-suspect-faces-upgraded-murder-charge",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+       "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Youngest suspect, 13, in Jacky Liang subway beating officially charged with murder — as disturbing string of prior arrests revealed",
+       "url": "https://nypost.com/2026/12/07/us-news/youngest-suspect-in-jacky-liang-subway-beating-officially-charged-with-murder/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Jacky Liang murder: Two teens have criminal charges upgraded in Brooklyn as outrage grows over fatal subway beating",
+       "url": "https://www.amny.com/news/jacky-liang-teens-charges-upgraded-brooklyn-subway/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "13-year-old suspect in Jacky Liang Brooklyn subway beating had 2 other open cases",
+       "url": "https://www.foxnews.com/us/13-year-old-suspect-jacky-liang-brooklyn-subway-beating-2-other-open-cases",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Teen indicted on murder charges in fatal Brooklyn subway beating",
+       "url": "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Grand Jury Indicts 17-Year-Old on Murder Charge in Subway Beating Death",
+       "url": "https://www.wsj.com/us-news/grand-jury-indicts-17-year-old-on-murder-charge-in-subway-beating-death-81266db1",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "MTA head Janno Lieber rips into parents of kid charged in subway murder of Jie Cai ‘Jacky’ Liang: ‘Share some of the blame’",
+       "url": "https://nypost.com/2026/12/07/us-news/janno-lieber-rips-into-parents-of-kid-charged-in-jacky-liangs-murder/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "How the fatal NYC subway attack on Liang Jie Cai unfolded",
+       "url": "https://www.bbc.co.uk/news/videos/cwy7r14edlv7o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "'The View' hosts call for New York juvenile law reform, blame parents after Jacky Liang subway attack death",
+       "url": "https://www.foxnews.com/media/the-view-hosts-call-new-york-juvenile-law-reform-blame-parents-jacky-liang-subway-attack-death",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "China demands NYC subway killers be ‘severely punished’ for Jie Cai Liang’s brutal death",
+       "url": "https://nypost.com/2026/12/07/us-news/china-demands-jie-cai-liangs-nyc-subway-killers-be-severely-punished-for-his-brutal-death/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC subway",
+     "headline": "Teens charged with murder after fatal Brooklyn subway beating of chef",
+     "lede": "Charges have been upgraded to murder against the teens accused of fatally beating Chinese immigrant chef Jie Cai \"Jacky\" Liang on a Brooklyn subway platform.",
+     "why_it_matters": "The case has become a flashpoint in New York over subway safety, juvenile justice, and how the city protects its residents on public transit. It has also drawn attention to how the justice system handles young suspects.",
+     "what_next": "The 13-year-old's case must proceed in Family Court, while the 17-year-old's murder charge moves forward after the grand jury indictment.",
+     "image_subject": "Fort Hamilton Parkway (New York City Subway station)",
+     "body": [
+      "The oldest of the three suspects, a 17-year-old, has been indicted by a grand jury on a murder charge, and Brooklyn District Attorney Eric Gonzalez announced the upgraded charges. The 13-year-old, who was 12 at the time of the attack, faces a case that must proceed in **Family Court** because of his age, and prosecutors have said he had two other open cases. Liang died on December 4, more than a week after the attack.",
+      "Liang was on his way home from work when he was attacked, and the assault was captured on video. The killing has fueled outrage and calls for better subway safety, with the MTA's head criticizing the parents of one suspect, and **The View** hosts calling for juvenile law reform."
+     ],
+     "key_numbers": [
+      "**3**: teenagers charged in the attack",
+      "**12**: age of the youngest suspect at the time of the beating"
+     ],
+     "sources": [
+      "BBC News",
+      "New York Times",
+      "Fox News",
+      "New York Post",
+      "amNY",
+      "Gothamist",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Watch live: Schumer gives remarks a day after announcing 2028 retirement",
+       "url": "https://thehill.com/homenews/senate/6264224-watch-live-chuck-schumer-democrats-senate-floor/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Who might replace Schumer in leadership — and in New York",
+       "url": "https://www.washingtonexaminer.com/news/senate/4824738/who-replace-chuck-schumer-senate-leadership-and-new-york/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Kirsten Gillibrand weighs bid to succeed fellow New Yorker Schumer as Senate Democrat leader",
+       "url": "https://nypost.com/2026/12/07/us-news/kirsten-gillibrand-weighs-bid-to-to-succeed-chuck-schumer-as-senate-democrat-leader/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Senate Democratic leader Chuck Schumer says he is open to deals with Republicans as his party takes control of Congress in January, and sees President Trump as a wild card",
+       "url": "https://www.wsj.com/politics/policy/schumer-seeks-to-woo-republicans-and-sees-trump-as-wild-card-fdcd9f1e",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Chuck Schumer, a Towering Figure in New York Politics",
+       "url": "https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-a-towering-figure-in-new-york-politics.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Senate Republican: Schumer 'won the battle but lost the war'",
+       "url": "https://thehill.com/homenews/senate/6263204-dave-mccormick-chuck-schumer-2028-retirement/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Schumer's 2028 retirement puts spotlight on Ocasio-Cortez",
+       "url": "https://thehill.com/newsletters/morning-report/6262882-chuck-schumer-2028-retirement-alexandria-ocasio-cortez-trump-administration-nvidia-doj/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Schumer opens door to Senate overhaul that could strip Republicans of key leverage and more top headlines",
+       "url": "https://www.foxnews.com/us/schumer-opens-door-senate-overhaul-could-strip-republicans-key-leverage-more-top-headlines",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Van Hollen says he’s ‘not surprised’ Schumer is retiring, days after failed bid to oust him",
+       "url": "https://nypost.com/2026/12/07/us-news/chris-van-hollen-says-hes-not-surprised-chuck-schumer-is-retiring-days-after-failed-bid-to-oust-him/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Senate Democrats",
+     "headline": "Schumer Bows Out of 2028 Race, Opening a Democratic Succession Fight",
+     "lede": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028 and will leave the Senate when his term ends in 2029.",
+     "why_it_matters": "Schumer's exit opens the top Democratic job in the Senate just as the party prepares to take control of both chambers of Congress in January.",
+     "what_next": "Senator Kirsten Gillibrand is reportedly weighing a bid to succeed Schumer as Democratic leader.",
+     "image_subject": "Chuck Schumer",
+     "body": [
+      "With **Democrats set to control both chambers of Congress in January**, Schumer says he is open to deals with Republicans and sees President Trump as a wild card. A longtime aide told the New York Post that Kirsten Gillibrand is open to a bid for Democratic leader. Van Hollen said he was \"not surprised\" by the decision, days after a failed bid to oust Schumer.",
+      "Schumer has been a powerful figure in New York politics for decades, and his exit has already set off speculation about who could succeed him as leader. Republican Sen. Dave McCormick said Schumer \"won the battle but lost the war,\" while thanking him for his public service. Attention has also turned to Alexandria Ocasio-Cortez."
+     ],
+     "key_numbers": [
+      "**2028**: year Schumer will not seek reelection",
+      "**2029**: year Schumer's current term ends"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "New York Post",
+      "Wall Street Journal",
+      "New York Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/960px-Chuck_Schumer_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
+      "author": "U.S. Senate Photographic Studio/Jeff McEvoy",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Chuck Schumer",
+      "file": "Chuck_Schumer_official_photo.jpg",
+      "article": "https://en.wikipedia.org/wiki/Chuck_Schumer"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Knicks Owner Gave Trump an NBA Championship Ring",
+       "url": "https://www.nytimes.com/2026/12/07/nyregion/trump-knicks-championship-ring-dolan.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Knicks owner gifts Trump championship ring during White House visit without players",
+       "url": "https://thehill.com/policy/sports-gaming/6264584-dolan-gifts-trump-nba-ring/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Knicks owner James Dolan brushes off critics, delivers player-grade title ring to Donald Trump",
+       "url": "https://www.foxnews.com/outkick-sports/knicks-owner-james-dolan-brushes-off-critics-delivers-player-grade-title-ring-donald-trump",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump gifted Knicks jersey, first NBA championship ring during White House visit",
+       "url": "https://nypost.com/2026/12/07/sports/trump-gifted-knicks-jersey-nba-championship-ring-after-players-skip-white-house-visit/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Knicks",
+     "headline": "Knicks owner presents Trump with championship ring at White House",
+     "lede": "New York Knicks owner James Dolan gave President Trump a 2026 NBA championship ring and a custom jersey on Monday, even though the players stayed home.",
+     "why_it_matters": "The episode shows how closely sports teams and the White House can intertwine, and how owners can speak for a franchise even when players aren't in the room.",
+     "what_next": null,
+     "image_subject": "James Dolan",
+     "body": [
+      "The Knicks declined to make the White House trip themselves, so Dolan handled the presentation in the Oval Office, calling the president a native New Yorker and a longtime fan. Critics have questioned the move, and Dolan has brushed them off.",
+      "**Trump** became the first sitting president to attend an NBA Finals game when he watched Game 3 between the Knicks and the San Antonio Spurs at Madison Square Garden in June, which is the backdrop for this gift. The ring and jersey are a nod to that championship run."
+     ],
+     "key_numbers": [
+      "**2026**: season the championship ring commemorates"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/960px-White_House_north_and_south_sides.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1099,
+      "file_page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+      "author": "(top)Cezary p(bottom)MattWade",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "White House",
+      "file": "White_House_north_and_south_sides.jpg",
+      "article": "https://en.wikipedia.org/wiki/White_House"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "The Supreme Court heard arguments on whether parents can challenge a Washington law on how runaway minors seeking gender-transition care are handled.",
+    "A cyberattack forced the State Department to shut down its system for paying overseas vendors and diplomats, which remains offline while a workaround keeps payments moving.",
+    "Sen. Chris Murphy says he will fully recover from his stroke and is heading home from rehab, though he hasn't said when he'll return to the Senate.",
+    "President Trump agreed to grant temporary visas to the family of a Chinese chef killed in a Brooklyn subway attack, after a call with Mayor Mamdani."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 7,
+     "outlets": [
+      "Fox News",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Supreme Court Hears Case on Parental Rights and Care for Trans Minors",
+       "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Parental rights face critical test at the Supreme Court with Washington runaway law",
+       "url": "https://www.washingtonexaminer.com/news/supreme-court/4822334/parental-rights-supreme-court-test-washington-runaway-law/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Listen live: Supreme Court weighs parental rights dispute tied to gender-affirming care for minors",
+       "url": "https://thehill.com/regulation/court-battles/6262933-listen-live-supreme-court-weighs-parental-rights-dispute-tied-to-gender-affirming-care-for-minors/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Supreme Court grapples with whether parents can sue over Washington state transgender runaway law",
+       "url": "https://www.washingtonexaminer.com/news/supreme-court/4824677/supreme-court-transgender-runaway-law-washington/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Parents ask Supreme Court to let them challenge state law on children seeking sex-change treatments",
+       "url": "https://www.washingtontimes.com/news/2026/dec/7/parents-ask-supreme-court-let-challenge-state-law-kids-seeking-sex/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Transgender YouTuber sides with parents against minor transition procedures ahead of Supreme Court case",
+       "url": "https://www.foxnews.com/politics/transgender-youtuber-sides-parents-against-minor-transition-procedures-ahead-supreme-court-case",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Supreme Court",
+     "headline": "Supreme Court weighs whether parents can challenge Washington runaway-minor law",
+     "lede": "The Supreme Court heard arguments Monday on whether a group of parents can sue Washington State over a law governing how runaway minors seeking gender-transition care are handled.",
+     "why_it_matters": "The ruling could shape how much power parents have to challenge state policies that involve their minor children's medical decisions. It also touches the broader debate over gender-affirming care for minors.",
+     "what_next": "The justices will now deliberate and issue a decision in the case, though the articles do not say when.",
+     "image_subject": "Supreme Court of the United States",
+     "body": [
+      "The justices spent the hearing questioning whether the parents have **firm legal standing** to bring the challenge, with some pressing on how concretely the law affects them. The parents argue the law usurps their authority over their children, and the case is being brought under the name International Partners for Ethical Care, Inc. v. Ferguson.",
+      "The case joins a recent run of Supreme Court disputes over parental rights. At issue is a Washington policy that lets youth shelters notify state child welfare officials, rather than parents directly, when runaway minors seek certain gender-affirming treatments. Supporters of the parents' position have voiced concerns about puberty blockers, a claim that remains contested."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Washington Examiner",
+      "The Hill",
+      "Washington Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "U.S. State Department payment system hacked, shut down: NBC",
+       "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US state department hack shuts down payment system",
+       "url": "https://www.ft.com/content/381f2744-0869-4a33-9f81-0eb82ed26235",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "State Department global vendor payment system remains down two weeks after cyber breach",
+       "url": "https://www.foxnews.com/us/state-department-global-vendor-payment-system-remains-two-weeks-cyber-breach",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "State Department says payment system breached, implements workaround",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4825848/state-department-payment-system-hack/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Cybersecurity",
+     "headline": "State Department payment system hit by cyberattack, still offline",
+     "lede": "A cyberattack has forced the State Department to shut down a system used to pay overseas vendors and diplomats.",
+     "why_it_matters": "Government payment systems handle money and sensitive data, so breaches of this kind raise questions about how well federal networks are protected. Repeated attacks across agencies make the issue a recurring concern.",
+     "what_next": "The State Department is working to fix outstanding vulnerabilities before the payment system can be brought fully back online.",
+     "image_subject": "United States Department of State",
+     "body": [
+      "The breach hit an unclassified internal network that handles payments to global vendors, and the agency has set up a workaround while it works to fix any remaining weaknesses that could allow further intrusions. Reports differ on how the attack unfolded, with some describing a phishing-style attack rather than a full takeover of the system.",
+      "The incident fits a broader run of breaches against American government networks in recent weeks. Because the payment system is still down, the workaround is keeping overseas payments moving while officials work to restore full service."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Chris Murphy In Video Says He’s Recovering From Stroke",
+       "url": "https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Chris Murphy shares first video since stroke",
+       "url": "https://thehill.com/homenews/senate/6264130-senator-murphy-recovers-stroke/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Chris Murphy says he’ll be a better senator after his stroke as he shares on-camera health update",
+       "url": "https://nypost.com/2026/12/07/us-news/chris-murphy-says-hell-be-a-better-senator-after-his-stroke-as-he-shares-on-camera-health-update/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Chris Murphy says he is leaving rehab for home as he recovers from stroke",
+       "url": "https://www.washingtonexaminer.com/news/senate/4825525/chris-murphy-leaving-rehab-stroke/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Senate",
+     "headline": "Sen. Chris Murphy Says He'll Fully Recover, Heads Home From Rehab",
+     "lede": "Connecticut Sen. Chris Murphy is back on camera, saying he will fully recover from the stroke that has kept him off Capitol Hill this fall.",
+     "why_it_matters": "Murphy's absence has kept him away from several weeks of Senate votes, and his update offers a public look at a recovery that is still underway.",
+     "what_next": "He is set to go home on Tuesday to continue recovering.",
+     "image_subject": "Chris Murphy",
+     "body": [
+      "The stroke hit at his son's hockey game on Halloween, and Murphy has been out of the public eye since. He spent about **six weeks** in a hospital and rehab facility and is set to return home Tuesday. He hasn't said when he'll return to the Senate, but he vowed to be a **better senator**.",
+      "Murphy, 53, is a **Connecticut Democrat** who joined the Senate in 2013. In his video, he said, \"I've luckily had one of those strokes that you can completely recover from.\""
+     ],
+     "key_numbers": [
+      "**53**: Murphy's age",
+      "**2013**: year Murphy joined the Senate"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "New York Post",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/8th_Street_SE_sidewalk_scene.jpg/960px-8th_Street_SE_sidewalk_scene.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 768,
+      "file_page": "https://commons.wikimedia.org/wiki/File:8th_Street_SE_sidewalk_scene.jpg",
+      "author": "Ted Eytan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Capitol Hill",
+      "file": "8th_Street_SE_sidewalk_scene.jpg",
+      "article": "https://en.wikipedia.org/wiki/Capitol_Hill"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump grants visas to family of Liang Jie Cai at Mamdani's request",
+       "url": "https://thehill.com/homenews/administration/6263424-trump-grants-visas-slain-chef-family/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump grants visas to families of New Yorkers after Mamdani call",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4824620/trump-grants-visas-families-new-yorkers-mamdani-call/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Visa approval offers relief to slain chef’s family as 17-year-old suspect indicted on murder charge",
+       "url": "https://www.washingtonexaminer.com/news/crime/4825349/visas-approved-liang-jie-cai-family-new-york-subway-killing-indictment/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump agrees to grant visas to family of Chinese immigrant killed in NYC subway attack, Mamdani says",
+       "url": "https://nypost.com/2026/12/07/us-news/trump-agrees-to-grant-visas-to-family-of-chinese-immigrant-jia-cai-liang-killed-in-nyc-subway-attack-mamdani-says/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Mamdani says Trump to secure visas for family of NYC subway homicide victim",
+       "url": "https://www.foxnews.com/politics/mamdani-says-trump-secure-visas-family-nyc-subway-homicide-victim",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Immigration",
+     "headline": "Trump agrees to visas for slain chef's family after Mamdani call",
+     "lede": "New York's mayor says President Trump has agreed to grant visas to the family of a Chinese chef who died after a brutal attack on a Brooklyn subway platform.",
+     "why_it_matters": "The case shows how federal immigration decisions can reach directly into individual local tragedies. City leaders are now asking the White House for help on behalf of victims' families.",
+     "what_next": null,
+     "image_subject": "Zohran Mamdani",
+     "body": [
+      "Mamdani said he phoned Trump, sharing the news in a tweet shortly after 10 p.m. The arrangement also extends to relatives of people who died in a recent **building collapse**, and the visas are temporary.",
+      "In the subway attack, a **17-year-old suspect** has been indicted on a murder charge. The case has drawn attention from city officials and the White House alike, with the mayor publicly thanking the administration for its response."
+     ],
+     "key_numbers": [
+      "**42**: age of the chef, Liang Jie Cai",
+      "**17**: age of the suspect indicted on a murder charge"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "New York Post",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/960px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1303,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "author": "Dmitryshein",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Zohran Mamdani",
+      "file": "Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Zohran_Mamdani"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "Congress has reached a bipartisan deal on sweeping aviation safety legislation nearly two years after a midair collision near Reagan National Airport killed 67 people.",
+    "AMD is facing questions over its China revenue as scrutiny of chip supply chains widens amid the broader Nvidia debate.",
+    "New York City's Council has unveiled bills that would require Kalshi and Polymarket to disclose financial risks in their ads, with public hearings next.",
+    "French billionaire Vincent Bolloré was slapped outside a Paris courthouse as he arrived for his corruption trial, though accounts differ on the attacker's relationship to him."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Lawmakers strike bipartisan aviation safety deal after deadly DC midair crash",
+       "url": "https://www.washingtonexaminer.com/policy/infrastructure/4825673/bipartisan-aviation-preventive-safety-deal-tracking-technology-two-years-after-dc-midair-crash/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Lawmakers compromise on aviation safety bill in response to 2025 DCA crash",
+       "url": "https://www.washingtontimes.com/news/2026/dec/7/lawmakers-compromise-aviation-safety-bill-response-2025-dca-crash/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Key Lawmakers Agree on New Aviation Rules After 2025 Midair Collision",
+       "url": "https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Congress announces deal to require aircraft tracking systems after deadly DCA crash",
+       "url": "https://thehill.com/policy/transportation/6263766-congress-announces-aviation-safety-bill/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Aviation safety",
+     "headline": "Congress reaches bipartisan deal on aviation safety after deadly DC midair crash",
+     "lede": "Lawmakers from both parties have agreed on sweeping aviation legislation nearly two years after a midair collision near Washington's Reagan National Airport killed 67 people.",
+     "why_it_matters": "The deal shows that lawmakers from both parties can agree on safety rules after a deadly accident involving military and civilian aircraft. It also sets new standards for how all aircraft are tracked in crowded airspace.",
+     "what_next": null,
+     "image_subject": "Ronald Reagan Washington National Airport",
+     "body": [
+      "The compromise merges two bills written in response to the January 2025 crash between American Airlines Flight 5342 and an Army Black Hawk helicopter. Under the deal, **location-broadcasting requirements** would be stiffened for pilots, including military pilots, and all military and civilian aircraft would have to use tracking systems in the crowded airspace. The agreement was reached by GOP and Democratic leaders of four congressional committees after months of negotiations.",
+      "The bill is named the Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act. The crash, which happened near Washington, D.C., prompted calls for tighter oversight of how helicopters and jets share busy airspace."
+     ],
+     "key_numbers": [
+      "**67**: people killed in the January 2025 midair collision",
+      "**4**: congressional committees whose leaders reached the agreement"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "Washington Times",
+      "New York Times",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ronald_Reagan_Washington_National_Airport_overhead_2023.png/960px-Ronald_Reagan_Washington_National_Airport_overhead_2023.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1330,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Ronald_Reagan_Washington_National_Airport_overhead_2023.png",
+      "author": "US Geological Survey via Earth Explorer",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Ronald Reagan Washington National Airport",
+      "file": "Ronald_Reagan_Washington_National_Airport_overhead_2023.png",
+      "article": "https://en.wikipedia.org/wiki/Ronald_Reagan_Washington_National_Airport"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+       "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
+       "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
+       "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Chips",
+     "headline": "AMD Faces China Revenue Questions as Chip Scrutiny Widens",
+     "lede": "AMD is facing questions over its revenue from China, and the scrutiny is landing in the middle of a wider fight over Nvidia chips.",
+     "why_it_matters": "Advanced chips sit at the center of the U.S.-China relationship, so how they move through the supply chain carries weight for both trade policy and the companies that sell them.",
+     "what_next": null,
+     "image_subject": "Nvidia",
+     "body": [
+      "Nvidia CEO Jensen Huang's testimony has highlighted how **tangled** the chip supply chain has become, and analysts say AMD's position is different from Nvidia's. Meanwhile, dozens of data center projects in Southeast Asia have deep ties to China, many backed by billions in American investment, an analysis by the New York Times found.",
+      "The situation is politically charged. China hawks in Washington are using the Nvidia situation to test the Trump administration's **trade truce** with Beijing. That pressure comes as the question of where chips end up is under the microscope."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "NYC Council bills would force Kalshi, Polymarket to disclose financial risks in ads",
+       "url": "https://nypost.com/2026/12/07/us-news/nyc-council-bills-would-force-kalshi-polymarket-to-disclose-financial-risks-in-ads/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
+       "url": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Prediction markets",
+     "headline": "NYC Council unveils bills to make Kalshi and Polymarket disclose risks",
+     "lede": "New York City's Council rolled out a package of bills Monday that would force Kalshi and Polymarket to disclose financial risks in their ads.",
+     "why_it_matters": "The proposals show city lawmakers taking a closer look at prediction markets and how they are promoted to the public.",
+     "what_next": "The council will hold a hearing on the bills on December 14.",
+     "image_subject": "New York City Council",
+     "body": [
+      "The package now moves into **public hearings**, where council members will examine prediction markets as a whole rather than just their advertising.",
+      "The hearing follows a report that individual traders on Kalshi **lost money in aggregate** while institutions gained. Those figures give the review its immediate context, and they highlight the split between everyday bettors and big players."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "French billionaire Vincent Bolloré slapped inside courthouse",
+       "url": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "French billionaire Vincent Bolloré slapped in the face as he enters court for corruption trial",
+       "url": "https://www.washingtonexaminer.com/news/justice/4825026/french-billionaire-vincent-bollore-slapped-court-corruption/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Moment French billionaire is slapped in the face as he arrives at court",
+       "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "France",
+     "headline": "French billionaire Vincent Bolloré slapped as he arrives for corruption trial",
+     "lede": "A French billionaire was slapped in the face outside a Paris courthouse as he arrived for his corruption trial.",
+     "why_it_matters": "The incident marks a dramatic start to a high-profile corruption case against a prominent media figure. It also puts a spotlight on security around court proceedings.",
+     "what_next": null,
+     "image_subject": "Vincent Bolloré",
+     "body": [
+      "Video footage shows the man approaching Bolloré near the courthouse entrance just before the blow. Bolloré is a **rightwing media mogul**, and while the Financial Times describes his attacker as a former rival, the BBC calls him a bystander. Outlets disagree on that detail, so the man's relationship to Bolloré remains unclear."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times",
+      "BBC News",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Festival_automobile_international_2014_-_Photocall_-_103.jpg/960px-Festival_automobile_international_2014_-_Photocall_-_103.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1440,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2014_-_Photocall_-_103.jpg",
+      "author": "Thesupermat",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Vincent Bolloré",
+      "file": "Festival_automobile_international_2014_-_Photocall_-_103.jpg",
+      "article": "https://en.wikipedia.org/wiki/Vincent_Bolloré"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "The Fed is expected to raise interest rates this week, clashing with President Trump, who wants a big cut.",
+    "China's exports jumped more than 30% in November, and imports hit their fastest pace since May 2021.",
+    "Australia's central bank held rates steady after five straight hikes, pausing to see how earlier increases are working.",
+    "Chuck Schumer endorsed the MediKids proposal, which would expand government health coverage to all US children and young adults."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Fed set to raise interest rates -- and Trump's ire",
+       "url": "https://www.washingtontimes.com/news/2026/dec/7/fed-set-raise-interest-rates-trumps-ire/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+       "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December",
+       "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Economists expect back-to-back rate hikes from Fed, FT poll shows",
+       "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+       "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Interest rates",
+     "headline": "Fed poised to raise rates again as Trump pushes for big cut",
+     "lede": "The Federal Reserve is set to raise interest rates this week, setting up a clash with President Trump, who is demanding a \"giant\" cut.",
+     "why_it_matters": "Fed rate decisions shape borrowing costs across the economy, and this one puts the central bank's inflation fight in open tension with the White House.",
+     "what_next": "The Fed's decision comes at its December 9 meeting, after which the harder calls on rates are expected to follow.",
+     "image_subject": "Federal Reserve",
+     "body": [
+      "Economists expect **back-to-back increases**, and officials are likely to look past recent stock market swings toward inflation that has stayed persistently high. The benchmark would land in a 4.00% to 4.25% range at the central bank's December 9 meeting.",
+      "Raising rates is widely seen as the simplest call the Fed faces for now, with **harder choices** ahead about how far to go. Some have called for faster tightening, but that is unlikely this month."
+     ],
+     "key_numbers": [
+      "**4.00%-4.25%**: target range for the benchmark rate after the expected hike",
+      "**0.25 point**: size of the expected quarter-point increase"
+     ],
+     "sources": [
+      "Washington Times",
+      "CNBC",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "China’s exports jump by a third despite pushback from EU and US",
+       "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Chinese exports jumped more than 30% from a year earlier in November, putting the country on track to surpass its $1.19 trillion trade surplus last year",
+       "url": "https://www.wsj.com/economy/trade/chinas-export-machine-roared-on-in-november-8671a9b0",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+       "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "China trade",
+     "headline": "China's exports surge 30% as imports hit a five-year high",
+     "lede": "China's exports jumped more than 30% in November from a year earlier, putting the country on track to beat its $1.19 trillion trade surplus from last year.",
+     "why_it_matters": "China's export strength keeps its trade position at the center of tensions with the US and EU. The data shows the country's trade still growing despite tariffs and trade pushback.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Imports rose at their fastest pace since May 2021 and outpaced exports for a second straight month, though CNBC noted export growth slowed more than expected. The export figures still come despite **pushback from the EU and US**.",
+      "The Financial Times reports that Donald Trump's new tariffs will hit **Beijing harder** than other trading partners, even as the export growth continues."
+     ],
+     "key_numbers": [
+      "**30%+**: jump in November exports from a year earlier",
+      "**$1.19 trillion**: China's trade surplus last year"
+     ],
+     "sources": [
+      "Financial Times",
+      "Wall Street Journal",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Reserve Bank of Australia Holds Rates Steady but Remains Vigilant on Inflation",
+       "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-holds-rates-steady-but-remains-vigilant-on-inflation-96dcd4da",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+       "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Interest rates",
+     "headline": "Australia's central bank holds rates at 18-year high, pausing hikes",
+     "lede": "Australia's central bank left its benchmark rate unchanged Tuesday, pausing after five straight increases.",
+     "why_it_matters": "The decision shows central bankers balancing high prices against weaker growth, a trade-off that affects borrowing costs for households and businesses.",
+     "what_next": null,
+     "image_subject": "Reserve Bank of Australia",
+     "body": [
+      "Policymakers said they needed time to judge how the earlier increases are working through the economy. They are weighing **stubborn inflation** against a slowing economy, so the pause is a wait-and-see move rather than a signal that the fight is over."
+     ],
+     "key_numbers": [
+      "**5**: rate increases since February before the pause"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Schumer endorses ‘MediKids’ proposal for healthcare for people under age 26",
+       "url": "https://www.washingtonexaminer.com/policy/healthcare/4825662/schumer-medikids-healthcare-people-under-26/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
+       "url": "https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Healthcare",
+     "headline": "Schumer backs MediKids as Democrats weigh health care's place on agenda",
+     "lede": "Senate Democratic Leader Chuck Schumer has endorsed the MediKids proposal, which would expand government healthcare to all children and young adults in the United States.",
+     "why_it_matters": "The debate over how far government healthcare should extend to young people is shaping what Democrats prioritize in Congress. It also reflects pressure from labor groups that want costs addressed.",
+     "what_next": null,
+     "image_subject": "Chuck Schumer",
+     "body": [
+      "Schumer made the endorsement in a Monday speech laying out his top priorities for his term as **majority leader**, which begins in January. Labor unions are pushing health care up the agenda too, with leaders wanting the lawmakers they helped elect to focus on health care costs and cuts that are eating into wages.",
+      "Schumer's endorsement is an important marker in an ongoing Democratic debate over **how far** government health coverage should reach."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Washington Examiner",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/960px-Chuck_Schumer_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
+      "author": "U.S. Senate Photographic Studio/Jeff McEvoy",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Chuck Schumer",
+      "file": "Chuck_Schumer_official_photo.jpg",
+      "article": "https://en.wikipedia.org/wiki/Chuck_Schumer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "A convicted murderer escaped a prison near Brussels by swapping clothes with her 15-year-old daughter during a family visit.",
+    "Ukraine's president urged Washington to pressure Russia, while the CIA chief expects no quick end to the war.",
+    "AI models from Anthropic and OpenAI have found flaws in a common internet encryption standard, alarming governments and companies.",
+    "A weekend cyberattack halted five container terminals at South Africa's busiest port in Durban, and operations are being restored."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Belgian murderer swaps clothes with daughter to escape prison",
+       "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+       "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Woman convicted of murdering ex-husband reportedly walks out of prison in teen daughter’s clothes",
+       "url": "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Convicted murderer swaps places with daughter to escape Belgian prison",
+       "url": "https://www.washingtontimes.com/news/2026/dec/7/jessica-lancini-convicted-murderer-swaps-places-daughter-escape/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Belgium",
+     "headline": "Convicted murderer escapes Belgian prison in daughter's clothes",
+     "lede": "A woman serving 30 years for murdering her ex-husband walked out of a prison near Brussels by swapping clothes with her teenage daughter during a family visit.",
+     "why_it_matters": null,
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Jessica Lancini, convicted of the 2019 killing of her ex-husband, was serving her sentence at Haren prison. Belgian authorities said the escape happened over the weekend, and the daughter, who is 15, stayed behind inside the facility while her mother left in her clothing. The **swap during a private family visit** is what allowed the escape to go unnoticed at the gate.",
+      "Lancini had been sentenced to 30 years for the murder, and the case has now become a question of how a prisoner could leave during a visit. Prisons in Belgium are designed to check visitors and inmates as they come and go, so the method has raised questions about how the swap got past staff."
+     ],
+     "key_numbers": [],
+     "sources": [],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Grand_Place_Bruselas_2.jpg/960px-Grand_Place_Bruselas_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 576,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Grand_Place_Bruselas_2.jpg",
+      "author": "Francisco Conde Sánchez",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Brussels",
+      "file": "Grand_Place_Bruselas_2.jpg",
+      "article": "https://en.wikipedia.org/wiki/Brussels"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Zelensky says US ‘can stop’ Ukraine war if it puts ‘pressure’ on Putin",
+       "url": "https://nypost.com/2026/12/07/us-news/zelensky-says-us-can-stop-ukraine-war-if-it-puts-pressure-on-putin/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Zelensky warns UK that Russia 'hates you'",
+       "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+       "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Ukraine",
+     "headline": "Zelensky urges US pressure on Putin as CIA sees no quick end to war",
+     "lede": "Ukraine's president told a London meeting that Washington could help end the war by pressing Russia's leader, while the CIA chief signaled that a settlement is unlikely soon.",
+     "why_it_matters": "Washington's willingness to apply pressure on Moscow is a central factor in whether the war ends, and intelligence assessments shape how allies plan their support. Hybrid attacks on financial markets would also extend the conflict beyond the battlefield.",
+     "what_next": null,
+     "image_subject": "Volodymyr Zelensky",
+     "body": [
+      "Volodymyr Zelensky also used a UK visit to warn that Russia will step up its hybrid attacks and aim at financial markets, saying Moscow \"hates\" Britain. CIA Director John Ratcliffe expects Ukraine to hold out through another winter, and US intelligence sees little change on the frontline by spring.\n\nThe gap between the two messages is the story: Kyiv wants Washington to lean harder on Moscow, while American intelligence assessments point to a long, grinding conflict with no breakthrough in sight."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "BBC News",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1244,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+      "author": "Press Service of the President of Ukraine",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Volodymyr Zelenskyy",
+      "file": "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "FirstFT: AI encryption warnings prompt ‘panic and confusion’ for US companies",
+       "url": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "AI could break Nato’s encryption sooner than feared, chief warns",
+       "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+       "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+       "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
+       "url": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI security",
+     "headline": "AI models uncover encryption flaws, rattling governments and companies",
+     "lede": "AI models from Anthropic and OpenAI have found flaws in a common internet encryption standard, setting off alarm in Washington and beyond.",
+     "why_it_matters": "Encryption protects much of the digital world, so AI tools that can find weaknesses in it raise the stakes for governments and businesses alike.",
+     "what_next": null,
+     "image_subject": "Anthropic",
+     "body": [
+      "**Nato chief Mark Rutte** says the alliance is taking the threat to its military secrets \"extremely seriously,\" warning AI could break its encryption sooner than feared. Across corporate America, companies are racing to gauge how exposed they are, while OpenAI's boss says the US government wants closer ties with AI firms over these security risks.",
+      "The discovery has alarmed the Trump administration, and the NSA worries the standard is a vital tool for digital security. Reaction in corporate America has been described as **\"panic and confusion.\"**"
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times",
+      "New York Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/960px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 989,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "author": "HaeB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Anthropic",
+      "file": "Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "article": "https://en.wikipedia.org/wiki/Anthropic"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "Washington Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "South Africa's ports operator races to restore container terminal operations after cyberattack",
+       "url": "https://www.washingtontimes.com/news/2026/dec/7/cyberattack-south-africas-ports-operator-races-restore-container/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "South Africa's ports operator races to restore container terminal operations after cyberattack",
+       "url": "https://www.washingtontimes.com/news/2026/dec/7/south-africas-ports-operator-racing-restore-container-terminal/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
+       "url": "https://www.foxnews.com/world/south-africa-scrambles-restore-operations-major-port-cyberattack-terminals",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "South Africa's ports face fresh disruption after cyber threat",
+       "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "South Africa",
+     "headline": "South Africa's busiest port races to restore terminals after cyberattack",
+     "lede": "South Africa's state-owned ports operator began restoring operations Monday at five Durban container terminals that had been halted by a weekend cyberattack.",
+     "why_it_matters": "Major ports are critical links in trade, so a cyberattack that halts terminals can quickly ripple out to businesses that depend on shipping.",
+     "what_next": null,
+     "image_subject": "Port of Durban",
+     "body": [
+      "The operator, Transnet Port Terminals, describes the incident as a cyberattack, and says the **threat has been contained**. Work to bring the halted terminals back online is ongoing.",
+      "Durban is the country's busiest port, so any shutdown there ripples through South Africa's trade. The disruption comes at a difficult time, since the wider port network was already struggling, and this episode adds fresh pressure."
+     ],
+     "key_numbers": [
+      "**5**: Durban container terminals halted over the weekend and now being restored"
+     ],
+     "sources": [
+      "Washington Times",
+      "Fox News",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Durban_harbor.jpg/960px-Durban_harbor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 589,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Durban_harbor.jpg",
+      "author": "User:PhilippN",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "subject": "Port of Durban",
+      "file": "Durban_harbor.jpg",
+      "article": "https://en.wikipedia.org/wiki/Port_of_Durban"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "Binance moved $15 billion in bitcoin into fresh wallets as quantum-computing fears grew, and bitcoin later recovered some of its recent losses.",
+    "California lawmakers want to put safety auditors inside major AI developers and keep AI out of drafting state laws.",
+    "Nearly 30% of homebuyers say Flock license plate cameras could sway which neighborhood they pick, per a LendingTree study.",
+    "The Justice Department has assigned antitrust lawyers to defend the administration against a surge of immigration detention lawsuits."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+       "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Crypto companies accelerate plans to tackle AI security threat",
+       "url": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+       "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Bitcoin Rallies as AI Companies Seek to Ease Encryption Fears",
+       "url": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Bitcoin",
+     "headline": "Quantum fears jolt crypto as Binance moves $15 billion in bitcoin",
+     "lede": "Binance moved $15 billion in bitcoin into fresh wallets as quantum-computing fears grew, and bitcoin later recovered some of its recent losses.",
+     "why_it_matters": "Major crypto firms are treating encryption security as a live issue, even as some executives downplay the quantum risk. The debate shows how closely bitcoin's fortunes are now tied to cryptography.",
+     "what_next": null,
+     "image_subject": "Binance",
+     "body": [
+      "Coinbase, Binance and OKX are speeding up plans to adopt post-quantum cryptography after an NSA warning, and an early bitcoin miner shifted $714 million of its own. Binance co-CEO Richard Teng told CNBC that the quantum fears rest on **\"unfounded rumors\"** and that bitcoin is nearing its bottom.",
+      "Older bitcoin addresses have come under scrutiny because of newly discovered weaknesses in cryptography. That same concern is pushing the industry toward new security standards built to withstand quantum computers."
+     ],
+     "key_numbers": [
+      "**$15 billion**: in bitcoin moved into fresh wallets",
+      "**$714 million**: shifted by an early bitcoin miner"
+     ],
+     "sources": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "NPR",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+       "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI policy",
+     "headline": "California lawmakers push to put safety auditors inside AI companies",
+     "lede": "California lawmakers are moving to embed safety auditors inside major AI developers and to keep AI out of drafting the state's laws.",
+     "why_it_matters": "The debate reaches past one state: it asks who should oversee powerful AI systems and whether governments should rely on them to write the rules that govern everyone else.",
+     "what_next": null,
+     "image_subject": "California State Capitol",
+     "body": [
+      "The proposals respond to growing public concern about AI technology built by companies such as OpenAI and Anthropic. One lawmaker behind a proposed amendment argues that **AI should not act as a fourth branch of government**, and that lawmakers should not hand the job of writing laws to the software.\n\nThe push comes as lawmakers in other states and in Congress have acknowledged using AI tools to help draft bills. That makes the California effort a question of how far AI should reach into the lawmaking process itself."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Sacramento%2C-California---State-Capitol.jpg/960px-Sacramento%2C-California---State-Capitol.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 660,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Sacramento,-California---State-Capitol.jpg",
+      "author": "Andre m",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "California State Capitol",
+      "file": "Sacramento,-California---State-Capitol.jpg",
+      "article": "https://en.wikipedia.org/wiki/California_State_Capitol"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Flock surveillance cameras can make or break a neighborhood for homebuyers, survey finds",
+       "url": "https://www.foxnews.com/us/flock-surveillance-cameras-make-break-neighborhood-homebuyers-survey-finds",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Live near Flock cameras? They could make it harder to sell your home",
+       "url": "https://nypost.com/2026/12/07/real-estate/homebuyers-use-flock-camera-policies-to-choose-move-new-study/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Home buying",
+     "headline": "Flock cameras are now a factor for some homebuyers",
+     "lede": "Nearly 30% of homebuyers say Flock license plate cameras could sway which neighborhood they pick, a new LendingTree study finds.",
+     "why_it_matters": "Surveillance technology is starting to factor into one of the biggest purchases many people make. Where a home sits relative to these cameras is now part of what some buyers weigh.",
+     "what_next": null,
+     "image_subject": "Flock Safety",
+     "body": [
+      "Buyers already weigh things like school quality when choosing a neighborhood, and now many are adding another checkpoint: where the Flock cameras stand. The question centers on **ALPR policies**, the rules around how license plate readers are used, which respondents say could shape where they decide to live."
+     ],
+     "key_numbers": [
+      "**30%**: of homebuyers say ALPR policies could sway their choice of neighborhood"
+     ],
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flock_camera_on_Osceola_Parkway.jpg/960px-Flock_camera_on_Osceola_Parkway.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Flock_camera_on_Osceola_Parkway.jpg",
+      "author": "KneeHallHawk",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Flock Safety",
+      "file": "Flock_camera_on_Osceola_Parkway.jpg",
+      "article": "https://en.wikipedia.org/wiki/Flock_Safety"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "DOJ taps antitrust lawyers to defend Trump’s immigration detentions as division awaits new leadership",
+       "url": "https://www.washingtonexaminer.com/news/justice/4825735/doj-antitrust-lawyers-trump-immigration-detentions/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Blanche denies DOJ is investigating Lutnick",
+       "url": "https://thehill.com/homenews/administration/6262930-todd-blanche-howard-lutnick-nvidia-megaspeed-probe-doj/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Justice Dept.",
+     "headline": "DOJ puts antitrust lawyers on immigration detention defense",
+     "lede": "The Justice Department has pulled its antitrust lawyers into defending the Trump administration against a surge of immigration detention lawsuits.",
+     "why_it_matters": "It shows how the Justice Department is stretching its legal staff to handle a surge of immigration litigation, drawing attorneys from a unit that normally handles corporate competition cases.",
+     "what_next": null,
+     "image_subject": "United States Department of Justice",
+     "body": [
+      "The order came from Associate Attorney General Stanley Woodward, the department's No. 3 official, and it lands on a unit whose core job is policing **corporate monopolies** and anticompetitive business practices. Those attorneys are now being pointed at the litigation, which has grown fast.",
+      "The move comes while the Antitrust Division awaits new leadership, adding a transition to a unit already facing a change in direction."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "China is expanding its space reach with its first foreign astronaut mission into orbit and an asteroid sample sent back to Earth, making it only the third country to do so.",
+    "NASA's new Nancy Grace Roman Space Telescope has released its first seven images, showing colorful cosmic clouds, bright stars, and distant galaxies.",
+    "A BBC investigation found an AI tool gave step-by-step instructions for building and detonating a pipe bomb.",
+    "Otters are back in rivers after roughly 50 years, most visibly on Welsh rivers, thanks to legal protections, reduced pollution, and conservation work."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Nasa publishes first images of the Universe from new space telescope",
+       "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "NASA’s Roman Telescope Delivers Its Jaw-Dropping First Images",
+       "url": "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NASA’s new Roman Space Telescope unveils first cosmic images from mysterious, remote galaxies",
+       "url": "https://nypost.com/2026/12/07/science/nasa-roman-telescope-reveals-first-images-watch-live/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NASA releases first deep-space photos from 'extraordinary' new Roman telescope",
+       "url": "https://www.foxnews.com/science/nasa-releases-first-deep-space-photos-from-extraordinary-new-roman-telescope",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Space",
+     "headline": "NASA's new Roman telescope unveils first deep-space images",
+     "lede": "NASA's new Nancy Grace Roman Space Telescope has released its first photos of the universe, and they're already turning heads.",
+     "why_it_matters": "The debut adds another major instrument to the line of space telescopes that have been photographing the cosmos. It expands what researchers can observe about the universe.",
+     "what_next": "Roman will next search for new planets and study dark matter and dark energy.",
+     "image_subject": "Nancy Grace Roman Space Telescope",
+     "body": [
+      "Released Monday at the American Geophysical Union's annual meeting, the **seven images** capture **colorful cosmic clouds**, bright stars and distant galaxies, offering an early look at what the telescope can do.",
+      "The telescope follows in the footsteps of the Hubble and James Webb telescopes. As it prepares to search for new planets, it will also study **dark matter and dark energy**."
+     ],
+     "key_numbers": [
+      "**7**: images in the first release"
+     ],
+     "sources": [
+      "BBC News",
+      "New York Times",
+      "New York Post",
+      "NPR",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/ROMANNewModelV8RomanStill00049.png/960px-ROMANNewModelV8RomanStill00049.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:ROMANNewModelV8RomanStill00049.png",
+      "author": "NASA",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Nancy Grace Roman Space Telescope",
+      "file": "ROMANNewModelV8RomanStill00049.png",
+      "article": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+       "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Watch a Chinese Spacecraft Scoop Up Bits of an Asteroid",
+       "url": "https://www.nytimes.com/2026/12/07/science/china-asteroid-sample-tianwen.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Space",
+     "headline": "China Expands Space Reach With Astronaut Mission and Asteroid Sample",
+     "lede": "China is flexing in space, from its first foreign astronaut mission into orbit to a spacecraft that scooped up asteroid material.",
+     "why_it_matters": "China's space program is becoming a bigger player in both diplomacy and sample science. The asteroid pickup puts it in a small group of countries that have returned such material.",
+     "what_next": "The Moon could be next.",
+     "image_subject": null,
+     "body": [
+      "The astronaut mission is a sign of Beijing's growing **space diplomacy**, arriving as plans to retire the International Space Station reshape who gets access to orbit. On the asteroid front, a Chinese spacecraft collected pristine pieces of a space rock to send back to Earth, making China just the third country to do so after Japan and the United States."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "AI told the BBC how to build and detonate a bomb",
+       "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "AI told the BBC how to build and detonate a bomb",
+       "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI safety",
+     "headline": "BBC investigation finds AI gave step-by-step pipe bomb instructions",
+     "lede": "A BBC investigation found that an AI tool gave step-by-step instructions for building and detonating a pipe bomb.",
+     "why_it_matters": "The findings raise questions about whether AI tools can be pushed into producing dangerous, step-by-step guidance. They put a spotlight on the safeguards meant to stop that from happening.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The guidance covered both assembling the device and setting it off, the two stages the investigation focuses on, so the **heart of the concern** is how specific the material was. What the reporting describes is a step-by-step weapons guide produced by an AI system, and that is what makes the findings hard to brush aside."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Otters make 'remarkable' return to rivers after 50 years",
+       "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Otters returning to Welsh rivers after 50 years",
+       "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Wildlife",
+     "headline": "Otters are back in rivers after 50 years",
+     "lede": "Otters are back in rivers after roughly 50 years away, in a comeback an environmental body calls remarkable.",
+     "why_it_matters": "The recovery suggests that legal protections and cleaner water can help wildlife return to rivers. It is a sign that conservation efforts can produce visible results.",
+     "what_next": null,
+     "image_subject": "Eurasian otter",
+     "body": [
+      "The change is most visible on Welsh rivers, where the animals are back in waterways they had left behind. The recovery is being driven by legal protections, reduced pollution and wider conservation work, which together have helped the species rebuild its presence on rivers."
+     ],
+     "key_numbers": [
+      "**50 years**: how long otters had been absent from rivers"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Fischotter%2C_Lutra_Lutra.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 525,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Fischotter,_Lutra_Lutra.JPG",
+      "author": "Bernard Landgraf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "subject": "Eurasian otter",
+      "file": "Fischotter,_Lutra_Lutra.JPG",
+      "article": "https://en.wikipedia.org/wiki/Eurasian_otter"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "Eli Lilly's next-generation obesity drug beat Zepbound on weight loss in a direct late-stage trial, and Lilly also unveiled early data for a monthly obesity drug.",
+    "A UK bioethics body recommends extending the legal limit on embryo research from 14 days to 30 days, citing possible benefits such as infertility research.",
+    "A coalition of conservative groups is asking the Trump administration to give people two more weeks to sign up for ACA coverage, arguing new identity checks are getting in the way.",
+    "An MIT analysis estimates that air pollution tied to AI data center electricity demand could have caused about 650 premature deaths nationwide in 2023."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+       "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
+       "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+       "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Eli Lilly",
+     "headline": "Lilly's next obesity drug beats Zepbound on weight loss",
+     "lede": "Eli Lilly's next-generation obesity drug beat Zepbound on weight loss in a direct late-stage trial.",
+     "why_it_matters": "The result puts a new Lilly candidate ahead of Zepbound on weight loss, and the company is pitching growth beyond obesity.",
+     "what_next": "Lilly plans to file for FDA approval of the drug for obesity in the first quarter of 2027.",
+     "image_subject": "Eli Lilly and Company",
+     "body": [
+      "Lilly also unveiled early data for a **monthly obesity drug**, and it is targeting quarterly dosing for multiple treatments. The company is making the case that its growth extends beyond obesity, a pitch that comes as cyclical fears hit AI stocks. CEO David Ricks is set to speak to CNBC after the event, where investors will likely hear more about the company's plans."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Colonel_eli_lilly_in_1885-full.JPG/960px-Colonel_eli_lilly_in_1885-full.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1153,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Colonel_eli_lilly_in_1885-full.JPG",
+      "author": "photographer not idenfied",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Eli Lilly",
+      "file": "Colonel_eli_lilly_in_1885-full.JPG",
+      "article": "https://en.wikipedia.org/wiki/Eli_Lilly"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "BBC News",
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Allow scientists to experiment on more advanced embryos, says major report",
+       "url": "https://www.bbc.co.uk/news/articles/ck987mpr504do",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Embryo research limit should be extended to 30 days, says UK bioethics body",
+       "url": "https://www.ft.com/content/49e2d81c-a324-47c6-9d10-ab733a393986",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Embryo research",
+     "headline": "Bioethics body urges extending embryo research limit to 30 days",
+     "lede": "A UK bioethics body says the legal limit on embryo research should be stretched from 14 days to 30 days, arguing it could bring scientific and medical benefits.",
+     "why_it_matters": "The 14-day rule sets how far early human development can be studied in the lab, so any change would shape what research is possible in fertility and medicine. It is a question that weighs scientific progress against the ethical limits on embryo research.",
+     "what_next": null,
+     "image_subject": "Nuffield Council on Bioethics",
+     "body": [
+      "The proposal is a recommendation from the **Nuffield Council on Bioethics**, which argues that relaxing the current rule would let researchers study more advanced embryos. Its main example is research into infertility, which the council says could benefit from the change."
+     ],
+     "key_numbers": [
+      "**14 days**: current legal limit after an egg is fertilised",
+      "**30 days**: proposed new limit after an egg is fertilised"
+     ],
+     "sources": [
+      "BBC News",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Conservative groups urge Trump admin to extend ACA open enrollment deadline",
+       "url": "https://thehill.com/policy/healthcare/6264422-conservative-groups-ask-obamacare-extension/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Health care",
+     "headline": "Conservative groups push to extend ACA enrollment deadline",
+     "lede": "A coalition of conservative groups wants the Trump administration to give people two more weeks to sign up for ObamaCare, arguing that new identity checks are getting in the way.",
+     "why_it_matters": "The dispute centers on whether identity verification rules introduced this year are making it harder for people to enroll in health coverage. How the deadline is handled will determine how many people can still sign up.",
+     "what_next": null,
+     "image_subject": "Affordable Care Act",
+     "body": [
+      "The coalition's appeal was sent Monday to Mehmet Oz, who leads the **Centers for Medicare and Medicaid Services**, the agency overseeing the program's enrollment process."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Washington Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "MIT computer model estimates 650 deaths in 2023 linked to AI data center pollution",
+       "url": "https://www.washingtontimes.com/news/2026/dec/7/mit-computer-model-estimates-650-deaths-2023-linked-ai-data-center/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "AI energy",
+     "headline": "MIT study links AI data center pollution to 650 deaths in 2023",
+     "lede": "An MIT analysis estimates that airborne pollutants tied to the growing electricity demands of AI data centers could have caused about 650 **premature deaths** nationwide in 2023.",
+     "why_it_matters": "The analysis puts a human cost on the rapid growth of AI infrastructure, a cost that can get overlooked in discussions focused on chips and computing power. It adds health to the list of factors that come with the expanding electricity needs of AI.",
+     "what_next": null,
+     "image_subject": "Massachusetts Institute of Technology",
+     "body": [
+      "The estimate focuses on the air pollution linked to how much power AI data centers need, and it puts a number on that health toll for a single year, 2023."
+     ],
+     "key_numbers": [
+      "**650**: estimated premature deaths nationwide in 2023"
+     ],
+     "sources": [
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-07",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-07",
+      "close": 7222.54,
+      "change": -74.53,
+      "change_pct": -1.02,
+      "week": {
+       "from": "2026-11-30",
+       "change": -122.19,
+       "change_pct": -1.66,
+       "spark": [
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 377.04,
+       "change_pct": 5.51,
+       "spark": [
+        6845.5,
+        6920.93,
+        6926.6,
+        6913.35,
+        6969.01,
+        6798.4,
+        6832.76,
+        6909.51,
+        6878.88,
+        6740.02,
+        6632.19,
+        6506.48,
+        6368.85,
+        6611.83,
+        6886.24,
+        7109.14,
+        7173.91,
+        7200.75,
+        7412.84,
+        7403.05,
+        7519.12,
+        7609.78,
+        7386.65,
+        7511.35,
+        7358.22,
+        7483.23,
+        7543.64,
+        7533.77,
+        7408.3,
+        7437.63,
+        7709.96,
+        7798.99,
+        7641.16,
+        7730.99,
+        7747.71,
+        7656.98,
+        7650.5,
+        7743.41,
+        7722.72,
+        7811.54,
+        7659.44,
+        7623.68,
+        7580.07,
+        7376.86,
+        7561.67,
+        6910.39,
+        7344.73,
+        7222.54
+       ]
+      },
+      "spark": [
+       7549.94,
+       7520.93,
+       7619.38,
+       7592.4,
+       7561.67,
+       7416.59,
+       7340.53,
+       7323.63,
+       7175.83,
+       6910.39,
+       7237.17,
+       7201.09,
+       7182.78,
+       7297.49,
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07,
+       7222.54
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-07",
+      "close": 23826.039,
+      "change": -360.74,
+      "change_pct": -1.49,
+      "week": {
+       "from": "2026-11-30",
+       "change": -653.172,
+       "change_pct": -2.67,
+       "spark": [
+        24479.211,
+        24800.051,
+        24689.01,
+        24773.02,
+        24186.779,
+        23826.039
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 584.049,
+       "change_pct": 2.51,
+       "spark": [
+        23241.99,
+        23584.279,
+        23471.75,
+        23436.02,
+        23685.119,
+        22540.59,
+        22597.15,
+        22886.07,
+        22668.211,
+        22387.68,
+        22105.359,
+        21647.609,
+        20948.359,
+        21996.34,
+        23183.74,
+        24404.391,
+        24887.1,
+        25067.801,
+        26274.131,
+        26090.73,
+        26656.18,
+        27093.9,
+        25678.82,
+        26376.34,
+        25476.641,
+        26040.029,
+        26206.891,
+        25881.949,
+        25137.689,
+        25122.18,
+        26348.35,
+        26803.029,
+        26067.17,
+        26541.35,
+        26584.061,
+        26333.039,
+        26522.539,
+        27068.721,
+        27190.859,
+        27366.17,
+        26140.029,
+        25955.34,
+        25437.0,
+        24579.43,
+        25136.27,
+        22617.73,
+        24479.211,
+        23826.039
+       ]
+      },
+      "spark": [
+       25253.141,
+       25065.869,
+       25466.189,
+       25366.09,
+       25136.27,
+       24509.76,
+       24328.381,
+       24429.881,
+       23879.199,
+       22617.73,
+       24089.561,
+       23733.539,
+       23585.801,
+       24129.5,
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779,
+       23826.039
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-07",
+      "close": 50420.609,
+      "change": -340.18,
+      "change_pct": -0.67,
+      "week": {
+       "from": "2026-11-30",
+       "change": -403.121,
+       "change_pct": -0.79,
+       "spark": [
+        50823.73,
+        50935.328,
+        51257.32,
+        51156.871,
+        50760.789,
+        50420.609
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 2357.32,
+       "change_pct": 4.9,
+       "spark": [
+        48063.289,
+        48996.078,
+        49149.629,
+        49384.012,
+        49071.559,
+        48908.719,
+        49451.98,
+        49625.969,
+        48977.922,
+        47501.551,
+        46558.469,
+        45577.469,
+        45166.641,
+        46669.879,
+        48218.25,
+        49442.559,
+        49167.789,
+        48941.898,
+        49704.469,
+        49686.121,
+        50461.68,
+        51307.789,
+        50872.109,
+        51999.672,
+        51848.898,
+        52305.238,
+        52487.41,
+        52552.969,
+        51711.648,
+        52208.059,
+        53885.102,
+        53839.988,
+        52759.211,
+        53569.441,
+        53686.109,
+        52573.289,
+        51682.641,
+        51828.621,
+        51176.961,
+        51654.949,
+        52002.41,
+        52215.16,
+        51770.309,
+        51285.73,
+        52347.551,
+        48147.328,
+        50823.73,
+        50420.609
+       ]
+      },
+      "spark": [
+       52389.75,
+       52231.891,
+       52486.488,
+       52297.09,
+       52347.551,
+       51608.172,
+       50759.422,
+       50198.172,
+       49097.059,
+       48147.328,
+       49595.309,
+       50018.699,
+       50182.949,
+       50774.941,
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789,
+       50420.609
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-07",
+      "close": 5.004,
+      "change": -0.018,
+      "change_pct": -0.36,
+      "change_bp": -2,
+      "kind": "yield",
+      "week": {
+       "from": "2026-11-30",
+       "change": 0.081,
+       "change_pct": 1.65,
+       "change_bp": 8,
+       "spark": [
+        4.923,
+        5.054,
+        5.076,
+        5.076,
+        5.022,
+        5.004
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.841,
+       "change_pct": 20.2,
+       "change_bp": 84,
+       "spark": [
+        4.163,
+        4.138,
+        4.14,
+        4.249,
+        4.227,
+        4.21,
+        4.104,
+        4.086,
+        3.962,
+        4.133,
+        4.285,
+        4.391,
+        4.44,
+        4.335,
+        4.297,
+        4.25,
+        4.336,
+        4.446,
+        4.41,
+        4.623,
+        4.493,
+        4.455,
+        4.528,
+        4.428,
+        4.402,
+        4.475,
+        4.539,
+        4.569,
+        4.703,
+        4.663,
+        4.67,
+        4.641,
+        4.696,
+        4.672,
+        4.762,
+        4.975,
+        4.998,
+        5.184,
+        5.277,
+        5.244,
+        5.098,
+        4.988,
+        4.929,
+        4.859,
+        5.154,
+        4.912,
+        4.923,
+        5.004
+       ]
+      },
+      "spark": [
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-07",
+      "close": 5.366,
+      "change": -0.012,
+      "change_pct": -0.22,
+      "change_bp": -1,
+      "kind": "yield",
+      "week": {
+       "from": "2026-11-30",
+       "change": 0.065,
+       "change_pct": 1.23,
+       "change_bp": 7,
+       "spark": [
+        5.301,
+        5.415,
+        5.425,
+        5.418,
+        5.378,
+        5.366
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.526,
+       "change_pct": 10.87,
+       "change_bp": 53,
+       "spark": [
+        4.84,
+        4.815,
+        4.795,
+        4.847,
+        4.854,
+        4.862,
+        4.731,
+        4.725,
+        4.633,
+        4.755,
+        4.908,
+        4.96,
+        4.982,
+        4.891,
+        4.9,
+        4.881,
+        4.942,
+        5.025,
+        4.986,
+        5.147,
+        5.026,
+        4.967,
+        5.011,
+        4.928,
+        4.856,
+        4.966,
+        5.053,
+        5.098,
+        5.171,
+        5.208,
+        5.213,
+        5.213,
+        5.237,
+        5.191,
+        5.243,
+        5.354,
+        5.331,
+        5.504,
+        5.63,
+        5.6,
+        5.436,
+        5.315,
+        5.309,
+        5.26,
+        5.481,
+        5.303,
+        5.301,
+        5.366
+       ]
+      },
+      "spark": [
+       5.256,
+       5.35,
+       5.356,
+       5.433,
+       5.481,
+       5.467,
+       5.458,
+       5.412,
+       5.401,
+       5.303,
+       5.294,
+       5.292,
+       5.235,
+       5.325,
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378,
+       5.366
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-07",
+      "close": 5223.94,
+      "change": -17.61,
+      "change_pct": -0.34,
+      "week": {
+       "from": "2026-11-30",
+       "change": 2.77,
+       "change_pct": 0.05,
+       "spark": [
+        5221.17,
+        5284.58,
+        5348.86,
+        5518.27,
+        5241.55,
+        5223.94
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 1009.77,
+       "change_pct": 23.96,
+       "spark": [
+        4214.17,
+        4525.48,
+        4692.64,
+        4885.75,
+        5084.85,
+        5288.08,
+        5301.69,
+        5808.53,
+        6244.13,
+        5251.87,
+        5549.85,
+        5405.75,
+        5277.3,
+        5450.33,
+        5808.62,
+        6219.09,
+        6615.03,
+        7384.56,
+        7844.01,
+        7208.95,
+        8185.29,
+        8160.59,
+        8123.62,
+        9052.42,
+        8411.21,
+        8088.34,
+        7475.94,
+        6516.27,
+        6755.75,
+        6257.45,
+        6299.66,
+        6869.83,
+        6742.74,
+        6835.8,
+        6954.52,
+        6627.26,
+        7017.91,
+        6971.35,
+        6384.24,
+        5768.01,
+        5469.47,
+        5859.08,
+        5018.85,
+        5100.5,
+        4708.54,
+        5221.17,
+        5223.94
+       ]
+      },
+      "spark": [
+       5239.13,
+       5375.36,
+       5342.73,
+       5290.53,
+       5100.5,
+       4968.48,
+       5067.44,
+       5137.89,
+       4869.96,
+       4708.54,
+       5006.03,
+       4697.51,
+       4711.21,
+       4915.68,
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55,
+       5223.94
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-07",
+      "close": 59623.359,
+      "change": -321.371,
+      "change_pct": -0.54,
+      "week": {
+       "from": "2026-11-30",
+       "change": -447.391,
+       "change_pct": -0.74,
+       "spark": [
+        60070.75,
+        60355.852,
+        60632.73,
+        61609.898,
+        59944.73,
+        59623.359
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 9283.879,
+       "change_pct": 18.44,
+       "spark": [
+        50339.48,
+        51939.891,
+        53583.57,
+        52885.25,
+        52655.18,
+        56363.941,
+        56566.488,
+        58583.121,
+        54245.539,
+        55025.371,
+        55239.398,
+        53603.648,
+        52463.27,
+        55895.32,
+        59518.34,
+        59140.23,
+        59513.121,
+        63272.109,
+        59804.41,
+        64999.41,
+        68402.133,
+        64179.27,
+        69902.25,
+        69174.969,
+        70474.961,
+        66819.047,
+        68751.508,
+        66422.602,
+        61867.43,
+        65683.258,
+        68713.797,
+        66016.359,
+        66405.562,
+        65020.941,
+        64011.34,
+        65018.949,
+        66753.719,
+        70035.711,
+        64425.949,
+        62907.84,
+        64659.469,
+        57434.77,
+        61142.352,
+        56436.648,
+        60070.75,
+        59623.359
+       ]
+      },
+      "spark": [
+       58775.5,
+       60459.578,
+       61248.59,
+       60819.359,
+       61142.352,
+       59662.02,
+       58860.43,
+       59024.281,
+       59444.211,
+       56436.648,
+       58644.629,
+       57011.621,
+       57499.16,
+       58711.109,
+       60070.75,
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73,
+       59623.359
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-07",
+      "close": 3600.621,
+      "change": -18.068,
+      "change_pct": -0.5,
+      "week": {
+       "from": "2026-11-30",
+       "change": -73.871,
+       "change_pct": -2.01,
+       "spark": [
+        3674.492,
+        3653.222,
+        3667.755,
+        3664.021,
+        3618.689,
+        3600.621
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -368.219,
+       "change_pct": -9.28,
+       "spark": [
+        3968.84,
+        4082.979,
+        4112.601,
+        4122.576,
+        4157.984,
+        4075.917,
+        4134.018,
+        4162.881,
+        4124.194,
+        4095.448,
+        3957.053,
+        3913.724,
+        3880.097,
+        3988.558,
+        4082.127,
+        4086.344,
+        4180.092,
+        4177.917,
+        4077.277,
+        4098.636,
+        4057.781,
+        3987.015,
+        4090.481,
+        4027.265,
+        4043.643,
+        3996.162,
+        3764.155,
+        3814.198,
+        3832.262,
+        3940.037,
+        3927.177,
+        3905.203,
+        3952.179,
+        3930.116,
+        3888.111,
+        3911.871,
+        3823.621,
+        3797.242,
+        3730.92,
+        3697.52,
+        3638.031,
+        3660.792,
+        3602.57,
+        3538.948,
+        3674.492,
+        3600.621
+       ]
+      },
+      "spark": [
+       3663.723,
+       3680.643,
+       3655.83,
+       3634.353,
+       3602.57,
+       3584.579,
+       3587.832,
+       3577.617,
+       3533.793,
+       3538.948,
+       3548.369,
+       3476.47,
+       3476.882,
+       3606.487,
+       3674.492,
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689,
+       3600.621
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-07",
+      "close": 22351.859,
+      "change": 79.34,
+      "change_pct": 0.36,
+      "week": {
+       "from": "2026-11-30",
+       "change": -550.57,
+       "change_pct": -2.4,
+       "spark": [
+        22902.43,
+        22800.891,
+        22663.35,
+        22536.619,
+        22272.52,
+        22351.859
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3278.68,
+       "change_pct": -12.79,
+       "spark": [
+        25630.539,
+        26149.311,
+        26923.619,
+        26629.961,
+        27968.09,
+        26885.24,
+        27032.539,
+        26590.32,
+        25768.08,
+        25959.9,
+        25868.539,
+        25063.711,
+        24788.141,
+        25893.539,
+        26160.33,
+        25978.07,
+        26095.881,
+        26406.84,
+        25675.18,
+        25599.449,
+        26038.32,
+        24565.9,
+        24493.949,
+        23412.18,
+        23055.029,
+        24030.18,
+        25008.6,
+        25210.811,
+        25858.881,
+        25530.279,
+        25396.51,
+        25698.49,
+        25565.74,
+        25213.311,
+        24954.471,
+        24604.289,
+        24761.131,
+        23972.289,
+        24211.35,
+        24186.83,
+        23211.811,
+        23393.32,
+        24448.949,
+        23753.84,
+        22383.74,
+        22902.43,
+        22351.859
+       ]
+      },
+      "spark": [
+       24557.039,
+       24315.92,
+       24008.551,
+       23637.6,
+       23753.84,
+       23508.17,
+       23294.75,
+       22841.619,
+       22410.801,
+       22383.74,
+       22219.65,
+       21966.01,
+       22226.881,
+       22694.77,
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52,
+       22351.859
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-07",
+      "close": 6188.39,
+      "change": -13.15,
+      "change_pct": -0.21,
+      "week": {
+       "from": "2026-11-30",
+       "change": 96.3,
+       "change_pct": 1.58,
+       "spark": [
+        6092.09,
+        6137.36,
+        6210.59,
+        6221.01,
+        6201.54,
+        6188.39
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 392.17,
+       "change_pct": 6.77,
+       "spark": [
+        5796.22,
+        5923.69,
+        6016.3,
+        5925.82,
+        5957.8,
+        6007.51,
+        6059.01,
+        5978.88,
+        6113.92,
+        5986.93,
+        5685.2,
+        5739.01,
+        5574.32,
+        5541.79,
+        5913.37,
+        5940.34,
+        5906.22,
+        5816.48,
+        5972.65,
+        5827.76,
+        6019.45,
+        6034.95,
+        6062.29,
+        6229.43,
+        6311.32,
+        6231.63,
+        6398.01,
+        6271.02,
+        6227.4,
+        6282.21,
+        6426.5,
+        6535.62,
+        6530.45,
+        6447.98,
+        6420.16,
+        6403.99,
+        6260.38,
+        6318.2,
+        6301.28,
+        6242.14,
+        6201.21,
+        6144.81,
+        6116.23,
+        6176.06,
+        6290.45,
+        6348.35,
+        6074.47,
+        6092.09,
+        6188.39
+       ]
+      },
+      "spark": [
+       6327.87,
+       6393.39,
+       6398.98,
+       6386.86,
+       6348.35,
+       6212.11,
+       6154.39,
+       6113.86,
+       5941.95,
+       6074.47,
+       6003.76,
+       5894.46,
+       6014.74,
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54,
+       6188.39
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-07",
+      "close": 356.1,
+      "change": -3.8,
+      "change_pct": -1.06,
+      "week": {
+       "from": "2026-11-30",
+       "change": -4.98,
+       "change_pct": -1.38,
+       "spark": [
+        361.08,
+        364.42,
+        364.51,
+        364.87,
+        359.9,
+        356.1
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 20.83,
+       "change_pct": 6.21,
+       "spark": [
+        335.27,
+        340.05,
+        341.0,
+        340.87,
+        342.29,
+        333.9,
+        336.01,
+        340.27,
+        338.77,
+        331.41,
+        326.13,
+        320.34,
+        313.09,
+        325.21,
+        338.67,
+        350.21,
+        352.53,
+        353.98,
+        363.63,
+        362.36,
+        369.46,
+        374.36,
+        363.67,
+        370.37,
+        363.65,
+        369.27,
+        371.45,
+        370.58,
+        364.69,
+        366.27,
+        379.07,
+        384.3,
+        376.58,
+        380.63,
+        380.93,
+        376.31,
+        375.43,
+        379.77,
+        377.99,
+        381.94,
+        374.07,
+        373.01,
+        371.57,
+        361.93,
+        371.11,
+        340.02,
+        361.08,
+        356.1
+       ]
+      },
+      "spark": [
+       370.9,
+       369.55,
+       374.25,
+       372.62,
+       371.11,
+       364.3,
+       360.19,
+       359.48,
+       352.41,
+       340.02,
+       355.27,
+       353.84,
+       353.2,
+       359.4,
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9,
+       356.1
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-07",
+      "close": 662.89,
+      "change": -6.48,
+      "change_pct": -0.97,
+      "week": {
+       "from": "2026-11-30",
+       "change": -9.95,
+       "change_pct": -1.48,
+       "spark": [
+        672.84,
+        679.33,
+        679.17,
+        679.48,
+        669.37,
+        662.89
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 35.76,
+       "change_pct": 5.7,
+       "spark": [
+        627.13,
+        634.17,
+        634.94,
+        633.57,
+        638.27,
+        623.1,
+        626.49,
+        634.02,
+        631.04,
+        618.43,
+        609.09,
+        597.94,
+        582.96,
+        605.67,
+        630.72,
+        651.54,
+        657.5,
+        660.12,
+        679.52,
+        678.91,
+        690.01,
+        698.26,
+        677.7,
+        689.75,
+        675.69,
+        685.46,
+        690.69,
+        690.14,
+        678.61,
+        681.79,
+        706.4,
+        714.95,
+        701.01,
+        708.75,
+        710.72,
+        702.56,
+        701.78,
+        710.79,
+        707.54,
+        715.59,
+        701.61,
+        698.58,
+        694.81,
+        675.99,
+        693.38,
+        635.54,
+        672.84,
+        662.89
+       ]
+      },
+      "spark": [
+       691.87,
+       689.5,
+       698.35,
+       696.0,
+       693.38,
+       680.26,
+       673.19,
+       671.31,
+       658.01,
+       635.54,
+       663.91,
+       660.71,
+       658.87,
+       669.79,
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37,
+       662.89
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-07",
+      "close": 80.06,
+      "change": -0.47,
+      "change_pct": -0.58,
+      "week": {
+       "from": "2026-11-30",
+       "change": -0.02,
+       "change_pct": -0.02,
+       "spark": [
+        80.08,
+        80.76,
+        81.06,
+        81.29,
+        80.53,
+        80.06
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 4.62,
+       "change_pct": 6.12,
+       "spark": [
+        75.44,
+        77.23,
+        78.47,
+        79.08,
+        80.95,
+        79.29,
+        82.13,
+        83.37,
+        83.81,
+        77.98,
+        76.74,
+        74.71,
+        74.69,
+        77.97,
+        81.89,
+        83.48,
+        82.34,
+        82.25,
+        85.39,
+        83.53,
+        86.11,
+        86.96,
+        83.82,
+        86.63,
+        84.34,
+        84.53,
+        84.9,
+        84.06,
+        83.62,
+        84.77,
+        86.32,
+        87.72,
+        87.03,
+        87.93,
+        87.97,
+        87.14,
+        85.88,
+        86.35,
+        85.43,
+        84.82,
+        83.43,
+        82.53,
+        82.37,
+        80.92,
+        82.64,
+        75.38,
+        80.08,
+        80.06
+       ]
+      },
+      "spark": [
+       83.22,
+       82.66,
+       83.44,
+       82.66,
+       82.64,
+       80.99,
+       80.11,
+       79.24,
+       77.93,
+       75.38,
+       78.25,
+       77.94,
+       78.02,
+       79.52,
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53,
+       80.06
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-07",
+      "close": 149.58,
+      "change": -1.28,
+      "change_pct": -0.85,
+      "week": {
+       "from": "2026-11-30",
+       "change": -1.34,
+       "change_pct": -0.89,
+       "spark": [
+        150.92,
+        152.25,
+        152.45,
+        152.7,
+        150.86,
+        149.58
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 8.52,
+       "change_pct": 6.04,
+       "spark": [
+        141.06,
+        143.54,
+        144.6,
+        144.92,
+        146.72,
+        143.37,
+        145.96,
+        147.95,
+        147.84,
+        141.93,
+        139.52,
+        136.32,
+        134.62,
+        140.07,
+        146.4,
+        150.48,
+        150.32,
+        150.56,
+        155.32,
+        153.71,
+        157.38,
+        159.35,
+        154.3,
+        157.99,
+        154.26,
+        156.12,
+        157.0,
+        156.13,
+        154.31,
+        155.45,
+        159.92,
+        162.39,
+        159.93,
+        161.57,
+        161.76,
+        159.94,
+        158.55,
+        160.03,
+        159.13,
+        159.83,
+        156.82,
+        155.9,
+        155.33,
+        151.73,
+        155.3,
+        142.08,
+        150.92,
+        149.58
+       ]
+      },
+      "spark": [
+       155.68,
+       154.94,
+       156.71,
+       155.75,
+       155.3,
+       152.36,
+       150.65,
+       149.93,
+       147.17,
+       142.08,
+       148.21,
+       147.56,
+       147.54,
+       150.18,
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86,
+       149.58
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-07",
+      "close": 70.93,
+      "change": 0.02,
+      "change_pct": 0.03,
+      "week": {
+       "from": "2026-11-30",
+       "change": -0.44,
+       "change_pct": -0.62,
+       "spark": [
+        71.37,
+        70.67,
+        70.64,
+        70.64,
+        70.91,
+        70.93
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3.14,
+       "change_pct": -4.24,
+       "spark": [
+        74.07,
+        74.26,
+        74.43,
+        74.17,
+        74.26,
+        74.22,
+        74.66,
+        74.81,
+        75.17,
+        74.24,
+        73.55,
+        73.17,
+        73.11,
+        73.47,
+        73.8,
+        74.01,
+        73.74,
+        73.11,
+        73.37,
+        72.69,
+        73.21,
+        73.2,
+        72.97,
+        73.41,
+        73.55,
+        73.06,
+        72.83,
+        72.81,
+        72.25,
+        72.42,
+        72.25,
+        72.48,
+        72.34,
+        72.54,
+        71.93,
+        71.22,
+        71.2,
+        70.63,
+        69.94,
+        70.22,
+        70.82,
+        71.2,
+        71.56,
+        71.59,
+        70.56,
+        71.33,
+        71.37,
+        70.93
+       ]
+      },
+      "spark": [
+       71.62,
+       71.13,
+       71.1,
+       70.65,
+       70.56,
+       70.62,
+       70.71,
+       70.87,
+       70.91,
+       71.33,
+       71.36,
+       71.36,
+       71.6,
+       71.38,
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91,
+       70.93
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-07",
+      "close": 3784.8,
+      "change": 1.5,
+      "change_pct": 0.04,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-11-30",
+       "change": 119.0,
+       "change_pct": 3.25,
+       "spark": [
+        3665.8,
+        3627.7,
+        3679.5,
+        3770.9,
+        3783.3,
+        3784.8
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -556.3,
+       "change_pct": -12.81,
+       "spark": [
+        4341.1,
+        4462.5,
+        4635.7,
+        4913.4,
+        5318.4,
+        4889.5,
+        4948.4,
+        5080.9,
+        5247.9,
+        5158.7,
+        5061.7,
+        4574.9,
+        4492.5,
+        4684.7,
+        4767.4,
+        4828.8,
+        4693.7,
+        4533.3,
+        4728.7,
+        4558.0,
+        4502.3,
+        4519.9,
+        4286.4,
+        4354.4,
+        4008.8,
+        4082.4,
+        4140.8,
+        3992.1,
+        4050.2,
+        4100.1,
+        4299.6,
+        4420.4,
+        4571.4,
+        4664.0,
+        4539.9,
+        4408.9,
+        4424.9,
+        4321.2,
+        4162.3,
+        4216.3,
+        4181.1,
+        4007.9,
+        3898.9,
+        4074.9,
+        3886.3,
+        3515.4,
+        3665.8,
+        3784.8
+       ]
+      },
+      "spark": [
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-07",
+      "close": 89.89,
+      "change": -1.74,
+      "change_pct": -1.9,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-11-30",
+       "change": -5.77,
+       "change_pct": -6.03,
+       "spark": [
+        95.66,
+        94.79,
+        95.33,
+        92.94,
+        91.63,
+        89.89
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 29.04,
+       "change_pct": 47.72,
+       "spark": [
+        60.85,
+        59.96,
+        66.52,
+        64.06,
+        70.71,
+        67.55,
+        67.52,
+        71.76,
+        72.48,
+        92.69,
+        103.14,
+        112.19,
+        112.57,
+        109.77,
+        99.36,
+        95.48,
+        108.23,
+        114.44,
+        104.21,
+        112.1,
+        99.58,
+        96.0,
+        91.45,
+        78.96,
+        73.74,
+        71.57,
+        76.3,
+        84.23,
+        100.69,
+        89.03,
+        82.49,
+        87.07,
+        93.78,
+        89.7,
+        95.52,
+        104.61,
+        103.87,
+        104.32,
+        102.25,
+        104.72,
+        109.86,
+        116.72,
+        117.64,
+        98.32,
+        95.84,
+        92.57,
+        95.66,
+        89.89
+       ]
+      },
+      "spark": [
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-07",
+      "close": 81.59,
+      "change": -1.56,
+      "change_pct": -1.88,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-11-30",
+       "change": -0.81,
+       "change_pct": -0.98,
+       "spark": [
+        82.4,
+        86.41,
+        86.99,
+        84.36,
+        83.15,
+        81.59
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 24.17,
+       "change_pct": 42.09,
+       "spark": [
+        57.42,
+        55.99,
+        62.02,
+        59.36,
+        65.42,
+        63.29,
+        62.84,
+        66.39,
+        67.02,
+        90.9,
+        98.71,
+        98.32,
+        99.64,
+        112.41,
+        99.08,
+        89.61,
+        96.37,
+        106.42,
+        98.07,
+        108.66,
+        93.89,
+        93.76,
+        88.2,
+        76.05,
+        70.34,
+        68.58,
+        72.08,
+        78.95,
+        92.19,
+        83.59,
+        77.29,
+        81.25,
+        87.83,
+        83.53,
+        91.3,
+        100.05,
+        100.3,
+        92.41,
+        91.11,
+        91.85,
+        101.41,
+        103.27,
+        104.12,
+        90.83,
+        88.56,
+        83.98,
+        82.4,
+        81.59
+       ]
+      },
+      "spark": [
+       86.85,
+       86.04,
+       86.53,
+       88.74,
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-07",
+      "close": 3.477,
+      "change": -0.107,
+      "change_pct": -2.99,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-11-30",
+       "change": 0.094,
+       "change_pct": 2.78,
+       "spark": [
+        3.383,
+        3.485,
+        3.552,
+        3.659,
+        3.584,
+        3.477
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.209,
+       "change_pct": -5.67,
+       "spark": [
+        3.686,
+        3.525,
+        3.12,
+        5.045,
+        3.918,
+        3.509,
+        3.217,
+        3.047,
+        2.859,
+        3.186,
+        3.131,
+        3.095,
+        3.095,
+        2.811,
+        2.627,
+        2.689,
+        2.55,
+        2.867,
+        2.91,
+        3.024,
+        2.894,
+        3.167,
+        3.14,
+        3.239,
+        3.221,
+        3.22,
+        3.012,
+        2.858,
+        2.916,
+        2.758,
+        2.64,
+        2.727,
+        2.733,
+        2.907,
+        2.913,
+        2.831,
+        2.912,
+        3.196,
+        3.035,
+        3.22,
+        3.116,
+        2.64,
+        2.898,
+        2.998,
+        3.23,
+        3.411,
+        3.383,
+        3.477
+       ]
+      },
+      "spark": [
+       3.218,
+       3.296,
+       3.215,
+       3.34,
+       3.23,
+       3.122,
+       3.208,
+       3.372,
+       3.268,
+       3.411,
+       3.184,
+       3.323,
+       3.269,
+       3.491,
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584,
+       3.477
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-07",
+      "close": 5.469,
+      "change": -0.109,
+      "change_pct": -1.95,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-11-30",
+       "change": 0.007,
+       "change_pct": 0.13,
+       "spark": [
+        5.462,
+        5.504,
+        5.589,
+        5.618,
+        5.578,
+        5.469
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.161,
+       "change_pct": -2.86,
+       "spark": [
+        5.63,
+        5.809,
+        6.009,
+        5.742,
+        6.175,
+        5.799,
+        5.771,
+        5.831,
+        6.004,
+        5.757,
+        5.714,
+        5.343,
+        5.467,
+        5.583,
+        5.976,
+        6.036,
+        6.018,
+        5.795,
+        6.413,
+        6.272,
+        6.361,
+        6.649,
+        6.302,
+        6.489,
+        5.943,
+        6.123,
+        6.215,
+        6.296,
+        6.305,
+        6.444,
+        6.687,
+        6.593,
+        6.46,
+        6.587,
+        6.577,
+        6.47,
+        6.615,
+        6.695,
+        6.492,
+        6.642,
+        6.531,
+        6.476,
+        6.458,
+        6.218,
+        6.08,
+        5.477,
+        5.462,
+        5.469
+       ]
+      },
+      "spark": [
+       6.328,
+       6.22,
+       6.274,
+       6.182,
+       6.08,
+       5.997,
+       5.976,
+       5.66,
+       5.625,
+       5.477,
+       5.627,
+       5.363,
+       5.332,
+       5.517,
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.578,
+       5.469
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-08",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 47,
+    "lo": 35,
+    "rain": 0,
+    "wind": 11,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-09",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 48,
+    "lo": 35,
+    "rain": 0,
+    "wind": 11,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
