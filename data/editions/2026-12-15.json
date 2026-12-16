@@ -1,0 +1,4406 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-16T05:16:03+00:00",
+ "model": null,
+ "item_count": 761,
+ "event_count": 475,
+ "usage": null,
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 12,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+       "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Watch live: Trump hosts G20 leaders for Day 2 plenary session",
+       "url": "https://thehill.com/homenews/administration/6281708-watch-live-donald-trump-day-2-g20-summit-ai-energy-innovation/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Watch live: Trump gives remarks as G20 summit wraps up",
+       "url": "https://thehill.com/homenews/administration/6282475-watch-live-donald-trump-press-conference-g20-summit-wrap/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "WATCH LIVE: Trump closes G20 summit with press conference",
+       "url": "https://www.washingtonexaminer.com/news/world/4835151/watch-live-trump-closes-g20-summit-with-press-conference/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump tells G20 leaders there are ‘a few I don’t respect even in the slightest’",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4834371/trump-g20-leaders-no-respect/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump tells G20 leaders he doesn't respect some of them 'even the slightest'",
+       "url": "https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump tells world leaders there are some at G20 ‘I don’t respect, even in the slightest’",
+       "url": "https://nypost.com/2026/12/15/us-news/trump-tells-world-leaders-there-are-some-at-g20-i-dont-respect-even-in-the-slightest/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump closes G20 summit by defending relationship with Putin",
+       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "G20 exposes rifts between Trump and allies on Russia",
+       "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "A Delicate Question for G20 Leaders: Where to Stay in Florida?",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "WATCH LIVE: World leaders meet in Florida for Day 2 of G20 summit",
+       "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4834480/watch-live-world-leader-meet-florida-day-2-g20-summit/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "'Respected like never before': Trump touts U.S. wins on trade deals, peacemaking to close G20 summit",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/respected-like-never-trump-savors-role-dealmaker-peacemaker-close-g20/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump denies profiting from G20 summit at his resort, calls reporter 'corrupt'",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/trump-denies-profiting-g20-summit-resort-calls-reporter-corrupt/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump joins world leaders for signing ceremony amid G20 summit",
+       "url": "https://thehill.com/homenews/administration/6280809-watch-live-donald-trump-multinational-signing-ceremony-miami/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Why This G20 Summit Is Unprecedented",
+       "url": "https://www.nytimes.com/video/us/politics/100000011339981/why-this-g20-summit-is-unprecedented.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Lieu calls on Trump to 'stop sleeping' at G20 summit",
+       "url": "https://thehill.com/homenews/house/6282640-lieu-criticizes-trump-g20/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "The G-20 Summit Was the Trump Show—but Some World Leaders Tuned Out",
+       "url": "https://www.wsj.com/world/the-g-20-summit-was-the-trump-showbut-some-world-leaders-tuned-out-d461c8d0",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+       "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "5 Takeaways From the G20 Summit",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "At President Trump’s G-20 summit in Miami, an awkward sense of decorum has kept things from spiraling, but the tension is there. Read more in today’s WSJ Politics Newsletter:",
+       "url": "https://www.wsj.com/politics/policy/here-at-trumps-g-20-tension-is-everywhere-8de03c05",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "A defiant Putin at the G20",
+       "url": "https://www.ft.com/content/3df5e0d2-81d3-478e-aeb1-39a2697661de",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "'Some of them I do not like', Trump on G20 leaders",
+       "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "At his golf resort outside Miami, President Trump is leading a two-day G-20 summit of the world’s major economies.",
+       "url": "https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump is speaking to reporters Tuesday afternoon at the close of a two-day summit of world leaders in Florida",
+       "url": "https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump faces ethics questions as world leaders gather at his Miami resort",
+       "url": "https://thehill.com/homenews/administration/6280209-trump-hosts-g20-doral-resort/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Corporate power was everywhere at the G-20 summit in Miami. Read more in today’s WSJ Economics newsletter:",
+       "url": "https://www.wsj.com/economy/at-g-20-its-business-over-diplomacy-088b6aa9",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
+       "url": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Russia gets the G20 photos it wanted as Trump says the quiet part aloud",
+       "url": "https://www.washingtonexaminer.com/news/washington-secrets/4834411/russia-gets-g20-photos-it-wanted/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump puts himself at the center of G20 in Miami",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Live updates: House pulls FISA vote; Trump wraps G20 with 'Doral Declaration'",
+       "url": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+     "lede": null,
+     "body": [
+      "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 12,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Minnesota brings charges against officer for fatal shooting of Alex Pretti",
+       "url": "https://thehill.com/homenews/state-watch/6282778-minnesota-officer-charged-pretti-killing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+       "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Minnesota Charges Federal Agent With Murder in Alex Pretti Shooting",
+       "url": "https://www.wsj.com/us-news/minnesota-charges-federal-agent-with-murder-in-alex-pretti-shooting-42f2af87",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Border Patrol agent charged with murder in fatal shooting of Alex Pretti during Minnesota operation",
+       "url": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Minnesota prosecutor charges Border Patrol agent Jesus Ochoa in killing of Alex Pretti",
+       "url": "https://www.washingtonexaminer.com/news/justice/4835162/border-patrol-agent-jesus-ochoa-charged-murder-minnesota-alex-pretti-minneapolis-ice/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Federal immigration officer charged with murdering Minnesota nurse Alex Pretti",
+       "url": "https://nypost.com/2026/12/15/us-news/federal-immigration-officer-charged-with-murdering-minnesota-nurse-alex-pretti/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "US immigration agent charged with murder over Alex Pretti shooting",
+       "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Border patrol agent charged with murder over Minneapolis shooting",
+       "url": "https://www.ft.com/content/601d7694-6e50-46d6-9169-c0555e30a5d2",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Minnesota charges Border Patrol agent with murder for killing of Alex Pretti",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/minnesota-charges-border-patrol-agent-murder-killing-alex-pretti/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "5 Takeaways on the Charges in Alex Pretti’s Death",
+       "url": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
+       "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Minnesota brings charges against officer for fatal shooting of Alex Pretti",
+     "lede": null,
+     "body": [
+      "Minnesota authorities have filed second-degree murder charges against the immigration officer who shot nurse Alex Pretti during a January protest of President Trump’s enforcement sweep of the city. Jesus Ochoa, 44, was seen firing at Pretti after the Minnesota man stepped in between protesters and an officer who had shoved a female protester. The case..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "CNBC",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang admitted to more affairs with foreign women during closed-door congressional grilling: report",
+       "url": "https://nypost.com/2026/12/15/us-news/nvidia-ceo-jensen-huang-admitted-to-more-affairs-with-foreign-women-during-closed-door-congressional-grilling-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Jensen Huang admitted to sex with more foreign women: Report",
+       "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "In the lead-up to Commerce Secretary Howard Lutnick’s Thursday Senate Banking Committee hearing, Capitol Hill is swarming with feuds over how Nvidia chips ended up in China",
+       "url": "https://www.wsj.com/politics/policy/lutnicks-enemies-turn-the-screws-ahead-of-high-stakes-congressional-hearing-ceef64d8",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+       "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+       "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Behind the Nvidia Affair: How Beijing’s Spies Find and Exploit Access",
+       "url": "https://www.wsj.com/world/china/behind-the-nvidia-affair-how-beijings-spies-find-and-exploit-access-d3261c50",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4835528/trump-jensen-huang-china/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+     "lede": null,
+     "body": [
+      "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "CNBC",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
+       "url": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "FDA approves first blood test to screen for dozens of cancers in older adults",
+       "url": "https://www.foxnews.com/health/fda-approves-first-blood-test-screen-dozens-cancers-older-adults",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "FDA approves blood test that can detect more than 50 types of cancer",
+       "url": "https://nypost.com/2026/12/15/health/fda-approves-blood-test-that-can-detect-dozens-of-types-of-cancer/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "New blood test could catch a deadly cancer before it’s too late, researchers say",
+       "url": "https://www.foxnews.com/health/new-blood-test-catch-deadly-cancer-before-too-late-researchers-say",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
+       "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "F.D.A. Approves Blood Test for Detecting Cancer",
+       "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The F.D.A. Has Approved a Cancer-Detecting Blood Test. Should You Get One?",
+       "url": "https://www.nytimes.com/2026/12/15/well/fda-cancer-blood-test.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "FDA OKs blood test that detects cancer forms for patients ages 50 and up",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/fda-oks-blood-test-detects-cancer-forms-patients-ages-50/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "First-Ever Blood Test That Looks for Dozens of Cancers Gets U.S. Approval",
+       "url": "https://www.wsj.com/health/healthcare/first-ever-blood-test-that-looks-for-dozens-of-cancers-gets-u-s-approval-2807be27",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
+     "lede": null,
+     "body": [
+      "The Food and Drug Administration (FDA) on Tuesday announced it has approved a first-of-its-kind blood test that can detect dozens of different cancers, including those for which there are no recommended screening options. The agency granted approval to Galleri, a multi-cancer prescription test developed by the biotechnology company GRAIL. According to the company, the single..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "Fox News",
+      "NPR",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Supreme Court refuses Washington wrestler's emergency request over state's transgender athletes policy",
+       "url": "https://thehill.com/regulation/court-battles/6283588-washington-transgender-athlete-ruling/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Alito slams Supreme Court for waiting months to deny girl’s emergency petition in transgender sports case: ‘Hard to defend’",
+       "url": "https://www.washingtonexaminer.com/news/supreme-court/4835618/alito-supreme-court-emergency-petition-transgender-sports/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Supreme Court Rules Against Teen Who Doesn’t Want to Compete Against Trans Athletes",
+       "url": "https://www.wsj.com/us-news/law/supreme-court-rules-against-teen-who-doesnt-want-to-compete-against-trans-athletes-1daae9b6",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Supreme Court rebuffs girl wrestler who asked to avoid facing transgender opponents",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/supreme-court-rebuffs-wrestler-kallie-keeler-who-asked-avoid-facing/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "SCOTUS denies female wrestler's emergency appeal over concerns about trans athletes",
+       "url": "https://www.foxnews.com/outkick-sports/scotus-denies-female-wrestlers-emergency-appeal-over-concerns-about-trans-athletes",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Lawyers fight sanctions for ‘judge shopping’ in transgender procedure ban case",
+       "url": "https://www.washingtonexaminer.com/news/justice/4834688/lawyers-fight-sanctions-for-judge-shopping-in-transgender-procedure-ban-case/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Supreme Court refuses Washington wrestler's emergency request over state's transgender athletes policy",
+     "lede": null,
+     "body": [
+      "The Supreme Court on Tuesday sided against a high school wrestler in Washington state who wanted to avoid competing against transgender girls after she says she was sexually assaulted. Stephanie Brown and her daughter, identified in court filings as K.M.K. because she is a minor, had turned to the justices after lower courts rejected their arguments. ..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "NPR",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump to sit for January deposition in $10B BBC defamation case",
+       "url": "https://thehill.com/homenews/administration/6282193-trump-deposition-bbc-defamation-case-jan-6-capitol-riot/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump will sit for deposition in $10B defamation suit against BBC",
+       "url": "https://nypost.com/2026/12/15/us-news/trump-will-sit-for-deposition-in-10b-defamation-suit-against-bbc/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "January deposition set for Trump in $10B BBC defamation lawsuit",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/january-deposition-set-trump-10b-bbc-defamation-lawsuit/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC, lawyers say",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/donald-trump-sit-deposition-starting-jan-19-10b-defamation-lawsuit/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+       "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "BBC lawyers to question Trump under oath next month in defamation case",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump to Be Deposed in BBC Case in January",
+       "url": "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Trump to sit for January deposition in $10B BBC defamation case",
+     "lede": null,
+     "body": [
+      "President Trump will sit for a deposition next month as a part of his $10 billion defamation case against the BBC. According to the court scheduling order released on Tuesday, Trump is slated to sit for the deposition on Jan. 19 and 20. Judge Jeffrey Kuntz, who was appointed by the president in the Southern..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 8,
+     "outlets": [
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang",
+       "url": "https://www.nytimes.com/2026/12/15/nyregion/jacky-liang-subway-gates-hochul.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Hochul announces $350M for subway safety after killing of Liang Jiecai",
+       "url": "https://thehill.com/homenews/state-watch/6281439-hochul-pledges-subway-safety/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Hochul Pledges $350 Million for More Subway Gates After Fatal Attack",
+       "url": "https://www.wsj.com/us-news/hochul-pledges-350-million-for-more-subway-gates-after-fatal-attack-e86483af",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Hochul commits $350 million in subway safety funding in response to Jacky Liang’s death",
+       "url": "https://www.washingtonexaminer.com/news/campaigns/state/4834482/hochul-commits-350-million-subway-safety-fund-following-jacky-liang-death/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Hochul to install $350M modern fare gates at over 50 NYC subway stations in wake of Jacky Liang murder",
+       "url": "https://nypost.com/2026/12/15/us-news/hochul-plans-to-install-350m-modern-fare-gates-at-over-50-nyc-subway-stations/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "MTA expedites new subway gates after video shows Liang murder suspects skipped fare",
+       "url": "https://gothamist.com/news/mta-expedites-new-subway-gates-after-video-shows-liang-murder-suspects-skipped-fare",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang",
+     "lede": null,
+     "body": [
+      "More sophisticated fare gates are now scheduled in 200 of the system’s 472 stations after video showed three youths accused in the fatal beating of Liang Jiecai had skipped the fare."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "City & State NY",
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "THE CITY",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes",
+       "url": "https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Ex-Adams buildings chief convicted of bribery charges after 2-month trial in Manhattan",
+       "url": "https://gothamist.com/news/ex-adams-buildings-chief-acquitted-of-bribery-charges-after-2-month-trial-in-manhattan",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Former Adams Buildings Chief Found Guilty in Bribery Scheme",
+       "url": "https://www.thecityreporter.nyc/2026/12/15/eric-adams-nyc-buildings-eric-ulrich-guilty-bribery-mixed-verdict/",
+       "source": "THE CITY",
+       "bias": "Center"
+      },
+      {
+       "title": "Eric Ulrich found guilty of accepting bribes, filing false finance reports in split verdict",
+       "url": "https://www.amny.com/news/eric-ulrich-found-guilty-of-accepting-bribes-filing-false-finance-reports-in-split-verdict/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Eric Ulrich convicted in bribery case",
+       "url": "https://www.cityandstateny.com/politics/2026/12/eric-ulrich-convicted-bribery-case/417799/",
+       "source": "City & State NY",
+       "bias": "Center"
+      },
+      {
+       "title": "Eric Ulrich found guilty of accepting bribes, filing false finance reports in split verdict",
+       "url": "https://qns.com/2026/12/ulrich-guilty-accepting-bribes/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Disgraced ex-NYC Buildings boss learns fate in bribery scheme",
+       "url": "https://nypost.com/2026/12/15/us-news/disgraced-ex-nyc-buildings-boss-eric-ulrich-learns-fate-in-bribery-scheme/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes",
+     "lede": null,
+     "body": [
+      "Eric Ulrich, who served briefly under Mayor Eric Adams, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "City & State NY",
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "THE CITY",
+      "amNY"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash",
+       "url": "https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "6 workers fired after fatal LaGuardia Airport crash, feds say",
+       "url": "https://gothamist.com/news/6-workers-fired-after-deadly-laguardia-airport-crash-feds-say",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Two LaGuardia air traffic controllers fired for leaving early before deadly crash",
+       "url": "https://www.washingtonexaminer.com/policy/infrastructure/4835668/laguardia-air-traffic-controllers-fired-deadly-crash/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "2 LaGuardia controllers were fired for leaving early on night jet struck truck: memo",
+       "url": "https://nypost.com/2026/12/15/us-news/2-laguardia-controllers-were-fired-for-leaving-early-on-night-jet-struck-truck-memo/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "LaGuardia Air-Traffic Controllers Fired After Leaving Work Early Before Collision",
+       "url": "https://www.wsj.com/us-news/laguardia-air-traffic-controllers-fired-after-leaving-work-early-before-collision-838c2083",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash",
+     "lede": null,
+     "body": [
+      "The Transportation Department said the two left before the end of their shifts on the night that a plane and a fire truck collided."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Gothamist",
+      "New York Post",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Man shot dead in Flushing by licensed gun owner, NYPD says. Queens DA weighing charges.",
+       "url": "https://gothamist.com/news/man-shot-dead-in-flushing-by-licensed-gun-owner-nypd-says-queens-da-weighing-charges",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Licensed gun owner shoots 2 robbery suspects, 1 fatally, in botched robbery at NYC parking lot",
+       "url": "https://nypost.com/2026/12/15/us-news/licensed-gun-owner-shoots-2-robbery-suspects-1-fatally-in-botched-robbery-at-nyc-parking-lot/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Deadly Queens shooting still under investigation after licensed gun owner opens fire on armed robbery suspects in confrontation",
+       "url": "https://www.amny.com/news/deadly-queens-shooting-gun-owner-12152026/",
+       "source": "amNY",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Man shot dead in Flushing by licensed gun owner, NYPD says. Queens DA weighing charges.",
+     "lede": null,
+     "body": [
+      "An image of the building where police say a shooting took place. The police said no one was charged immediately after the incident. [ more › ]"
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Gothamist",
+      "New York Post",
+      "amNY"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 8,
+     "outlets": [
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Grand Jury Didn’t Approve James Comey Indictment on Leak Charges",
+       "url": "https://www.wsj.com/us-news/law/grand-jury-didnt-approve-james-comey-indictment-on-leak-charges-3ecdb4e9",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Grand jury declines to indict James Comey over alleged leak to New York Times",
+       "url": "https://www.washingtonexaminer.com/news/justice/4835480/grand-jury-declines-to-indict-james-comey-over-alleged-leak-to-new-york-times/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Grand jury rejected Comey indictment in classified leak case",
+       "url": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/prosecutor-says-grand-jury-refused-indict-ex-fbi-chief-comey/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+     "lede": null,
+     "body": [
+      "It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "Fox News",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "House passes Protect College Sports Act, sending bill back to Senate",
+       "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks",
+       "url": "https://www.foxnews.com/outkick-sports/left-dead-protect-college-sports-act-passes-house-vote-sets-senate-showdown-clock-ticks",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "House sends Trump-backed college sports overhaul back to Senate",
+       "url": "https://www.washingtonexaminer.com/news/house/4835602/house-trump-college-sports-overhaul-senate/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "House Revives College Sports Bill, but Its Fate Remains Uncertain",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The Protect College Sports Act seeks to limit coaching movement and money—though chances of its passage are slim.",
+       "url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-4b6dca1d",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "EXCLUSIVE: College football coaches press House to reject changes to bill",
+       "url": "https://thehill.com/homenews/6281638-house-votes-on-college-sports-bill/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "House passes Protect College Sports Act, sending bill back to Senate",
+     "lede": null,
+     "body": [
+      "The House on Tuesday passed the Protect College Sports Act, a landmark piece of legislation regulating the big business of college sports and granting the NCAA a key antitrust protection shielding it from litigation over the enforcement of its rules. The bill's passage came less than a week after the House rejected the measure on..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Katsura_Imperial_Villa_in_Spring.jpg/960px-Katsura_Imperial_Villa_in_Spring.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Katsura_Imperial_Villa_in_Spring.jpg",
+      "author": "John Chang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "House",
+      "file": "Katsura_Imperial_Villa_in_Spring.jpg",
+      "article": "https://en.wikipedia.org/wiki/House"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "Fox News",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Pennsylvania Will Join the National Voucher Program Dividing Democrats",
+       "url": "https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Shapiro opts Pennsylvania in to Trump-backed federal scholarship program",
+       "url": "https://thehill.com/homenews/state-watch/6283609-shapiro-pennsylvania-school-tax-credit/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Josh Shapiro breaks from Democratic Party, joins Trump's education tax credit program",
+       "url": "https://www.foxnews.com/media/josh-shapiro-breaks-from-democratic-party-joins-trumps-education-tax-credit-program",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Shapiro opts in to Trump education tax credit despite Democratic skepticism",
+       "url": "https://www.washingtonexaminer.com/policy/education/4835135/josh-shapiro-trump-education-tax-credit/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Pennsylvania Gov. Shapiro opts into Trump school choice tax credit, bucking fellow Democrats",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/pennsylvania-gov-shapiro-opts-trump-school-choice-tax-credit-bucking/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Pennsylvania Will Join the National Voucher Program Dividing Democrats",
+     "lede": null,
+     "body": [
+      "Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Russia shares photos of Lavrov chatting with Rubio, Vance at G20 dinner",
+       "url": "https://thehill.com/homenews/administration/6281457-russia-sergey-lavrov-jd-vance-marco-rubio-g20-dinner-florida/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+       "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Russia gloats as JD Vance, Marco Rubio yuk it up with Sergey Lavrov at G20 summit",
+       "url": "https://nypost.com/2026/12/15/us-news/russia-gloats-as-jd-vance-marco-rubio-yuk-it-up-with-sergey-lavrov-at-g20-summit/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "JD Vance and Marco Rubio chatted amicably at a cocktail party with Russian Foreign Minister Sergei Lavrov, who has been shunned by European leaders. Read more in today’s WSJ Politics newsletter:",
+       "url": "https://www.wsj.com/politics/policy/top-trump-officials-schmoozing-with-lavrov-is-the-g-20s-viral-moment-3a870833",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Russia trolls Vance and Rubio by posting photos of them laughing with foreign minister at G20 party",
+       "url": "https://www.washingtonexaminer.com/news/world/4834453/russia-vance-rubio-sergey-lavrov-g20-photo/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Russia shares photos of Lavrov chatting with Rubio, Vance at G20 dinner",
+     "lede": null,
+     "body": [
+      "Russian state media shared photos of Vice President Vance and Secretary of State Marco Rubio smiling and chatting with the country’s Foreign Minister Sergey Lavrov at the Group of 20 (G20) summit dinner at President Trump's Mar-a-Lago resort in Florida on Monday evening. TASS, a Russian state-owned news agency, shared the photos of Rubio and..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2_%2821-01-2022%29_%28cropped%29_%282%29.jpg/960px-%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2_%2821-01-2022%29_%28cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1405,
+      "file_page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2_(21-01-2022)_(cropped)_(2).jpg",
+      "author": "Пресс-служба МИД РФ / Interkomitet.ru",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "subject": "Sergey Lavrov",
+      "file": "Сергей_Лавров_(21-01-2022)_(cropped)_(2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Sergey_Lavrov"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Two Planes Collide on Taxiway at JFK Airport",
+       "url": "https://www.wsj.com/us-news/two-planes-collide-on-taxiway-at-jfk-airport-87a6d804",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
+       "url": "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Delta, El Al passenger planes collide at JFK airport",
+       "url": "https://nypost.com/2026/12/15/us-news/delta-el-al-passenger-planes-collide-at-jfk-airport/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "At Least 3 Injured in Plane Collision at J.F.K.",
+       "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Three people injured after planes clip tails at JFK airport in New York",
+       "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Air traffic control audio captures drama after planes collide at JFK: ‘It doesn’t look good’",
+       "url": "https://nypost.com/2026/12/15/us-news/hear-jfk-plane-collision-audio-moments-after-787-dreamliner-clips-tail-of-smaller-delta-jet/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Passenger jet forced to abort landing at last second as unexpected hazard appears",
+       "url": "https://www.foxnews.com/travel/passenger-jet-forced-abort-landing-last-second-hazard-appears",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Two Planes Collide on Taxiway at JFK Airport",
+     "lede": null,
+     "body": [
+      "Three people were left with minor injuries after one of the planes backed into the other on a terminal ramp."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Tesla Wins EU Approval for Assisted Driving Rollout",
+       "url": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Tesla gets EU approval for ‘hands-off’ driving technology",
+       "url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Tesla's self-driving system approved for whole of EU",
+       "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Tesla’s Future Hangs on Self-Driving. Europe Is About to Test That Bet.",
+       "url": "https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Tesla gets green light from EU regulators for hands-free driving software",
+       "url": "https://www.washingtonexaminer.com/news/business/4835255/tesla-eu-approval-hands-free-driving-software/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+       "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Tesla Wins EU Approval for Assisted Driving Rollout",
+     "lede": null,
+     "body": [
+      "Tesla said European Union countries voted in favor of its assisted-driving technology, paving the way for Elon Musk’s electric-vehicle maker to soon roll out the software across the bloc."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Oracle pops 10% as analysts applaud earnings momentum",
+       "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Is Oracle’s Good News Enough to Bolster the A.I. Rally?",
+       "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Oracle Earnings Give Nasdaq a Lift",
+       "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Oracle pops 10% as analysts applaud earnings momentum",
+     "lede": null,
+     "body": [
+      "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\""
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "CNBC",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
+       "url": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+       "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape",
+       "url": "https://www.wsj.com/business/autos/gm-names-mark-reuss-as-vice-chair-sterling-anderson-as-president-89233ceb",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
+     "lede": null,
+     "body": [
+      "General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "CNBC",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump touts trade deals with India, Vietnam",
+       "url": "https://thehill.com/newsletters/business-economy/6283346-trump-touts-trade-deals-with-india-vietnam/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear",
+       "url": "https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+       "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Trump touts trade deals with India, Vietnam",
+     "lede": null,
+     "body": [
+      "Welcome to The Hill's Business & Economy newsletter {beacon} Business & Economy Business & Economy The Big Story Trump signs trade deals with Vietnam, India at G20 President Trump this week has agreed to a pair of trade deals with India and Vietnam, two of the country's top trading partners. © Julia Demaree Nikhinson, Associated..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "CNBC",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost",
+       "url": "https://www.wsj.com/economy/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+       "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost",
+     "lede": null,
+     "body": [
+      "Japan’s export growth slowed but rose for a 15th straight month on artificial-intelligence-related demand, adding to the case for the central bank to raise interest rates this week."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
+       "url": "https://www.wsj.com/economy/central-banking/lower-fuel-costs-have-reduced-inflation-risks-bank-of-canada-governor-says-eda75820",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+       "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
+     "lede": null,
+     "body": [
+      "Bank of Canada Gov. Tiff Macklem said November’s consumer-price index report was a welcome development."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bank_of_Canada_Facade.jpg/960px-Bank_of_Canada_Facade.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 803,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Canada_Facade.jpg",
+      "author": "方畢可",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Bank of Canada",
+      "file": "Bank_of_Canada_Facade.jpg",
+      "article": "https://en.wikipedia.org/wiki/Bank_of_Canada"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves",
+       "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+       "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves",
+     "lede": null,
+     "body": [
+      "Australia’s central bank received US$4.65 billion from its sale of around 36 metric tons of gold since September."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Venezuela pardons more than 1,000 people detained over political protests",
+       "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+       "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Venezuelans Sense a Democratic Opening With Political Prisoner Amnesty",
+       "url": "https://www.wsj.com/world/americas/venezuelans-sense-a-democratic-opening-with-political-prisoner-amnesty-dd303cd6",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "María Corina Machado declares ‘infinite victory’ as Venezuela pardons over 1,000 detainees",
+       "url": "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Venezuela pardons more than 1,000 people detained over political protests",
+     "lede": null,
+     "body": [
+      "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "Fox News",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "New York Times",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Eisenkot has Trump’s enthusiastic support if fragile alliance survives internal conflict and Netanyahu’s attacks",
+       "url": "https://www.washingtonexaminer.com/news/world/4833290/eisenkot-trump-support-alliance-survives-netanyahu/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump: Eisenkot meeting likely next week to discuss path forward on Iran",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/trump-eisenkot-meeting-likely-next-week-discuss-path-forward-iran/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+       "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Eisenkot has Trump’s enthusiastic support if fragile alliance survives internal conflict and Netanyahu’s attacks",
+     "lede": null,
+     "body": [
+      "If former Israeli Prime Minister Benjamin Netanyahu was hoping his longtime ally in the White House would oppose his replacement, he is likely disappointed. In fact, the president seems downright excited. President Donald Trump is slated to meet with Prime Minister Gadi Eisenkot for a bilateral meeting in Florida this month, rolling out the red […]"
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Times",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1314,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023_(cropped)(b).jpg",
+      "author": "Avi Ohayon",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Benjamin Netanyahu",
+      "file": "Benjamin_Netanyahu,_February_2023_(cropped)(b).jpg",
+      "article": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "First stage of Russia-Ukraine prisoner swap completed in Belarus",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/biggest-russia-ukraine-prisoner-swap-take-place-next-two-days/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+       "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Russia and Ukraine Swap Record Number of POWs",
+       "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+     "lede": null,
+     "body": [
+      "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "New York Times",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart",
+       "url": "https://www.wsj.com/world/china/as-trump-and-xi-draw-closer-the-u-s-and-china-are-drifting-farther-apart-17af0887",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+       "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump-Xi bonhomie conceals deep US-China tensions",
+       "url": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart",
+     "lede": null,
+     "body": [
+      "The two leaders have crafted a seemingly deep personal rapport while political forces drive a wedge between their countries."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+       "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "OpenAI pitches Congress on federal, international AI panel",
+       "url": "https://thehill.com/policy/technology/6282694-openai-proposes-federal-ai-agency/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "The AI Spending Spree Is Biting Back",
+       "url": "https://www.wsj.com/tech/ai/the-ai-spending-spree-is-biting-back-2198dbbd",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+       "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+     "lede": null,
+     "body": [
+      "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "CNBC",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_%2848838200316%29_%28cropped%29.jpg/960px-Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_%2848838200316%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1194,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_(48838200316)_(cropped).jpg",
+      "author": "TechCrunch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Greg Brockman",
+      "file": "Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_(48838200316)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Greg_Brockman"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "If the AI boom is going to unravel, now would be a good time",
+       "url": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+       "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "If the AI boom is going to unravel, now would be a good time",
+     "lede": null,
+     "body": [
+      "Given the trillions of dollars yet to be spent, an early reckoning is the lesser evil"
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "Financial Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Top bipartisan lawmakers say AI panel unnecessary, would cost 'valuable time'",
+       "url": "https://thehill.com/policy/technology/6282025-house-lawmakers-reject-ai-panel/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Lawmakers clash over AI select committee",
+       "url": "https://thehill.com/newsletters/technology/6283480-lawmakers-clash-over-ai-select-committee/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Senate Democrats unveil bill to tax AI data centers",
+       "url": "https://thehill.com/homenews/senate/6283221-democrats-unveil-ai-data-center-tax/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Top bipartisan lawmakers say AI panel unnecessary, would cost 'valuable time'",
+     "lede": null,
+     "body": [
+      "The top lawmakers on the House Energy and Commerce Committee are pouring cold water on the idea of creating a new panel dedicated to artificial intelligence, arguing now is the time for \"bipartisan legislation.\" “The American people want Congress to address the challenges and opportunities of AI technologies, and so do we,\" House Committee on..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "The Hill"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "BBC News",
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Microsoft President discusses his warning of AI risks",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Dangerous AI incident could be weeks away, warns PM",
+       "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Microsoft President discusses his warning of AI risks",
+     "lede": null,
+     "body": [
+      "NPR's Steve Inskeep asks Microsoft President Brad Smith about his stark warning of the risks of AI."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "NPR"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aerial_Microsoft_West_Campus_August_2009.jpg/960px-Aerial_Microsoft_West_Campus_August_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg",
+      "author": "Jelson25",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Microsoft",
+      "file": "Aerial_Microsoft_West_Campus_August_2009.jpg",
+      "article": "https://en.wikipedia.org/wiki/Microsoft"
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Science has debunked the so-called 'curse of the drummer'",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Science has debunked the so-called 'curse of the drummer'",
+     "lede": null,
+     "body": [
+      "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "NPR"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Broadway’s ‘Galileo’ Musical Will Close After Brief Run",
+       "url": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Broadway’s ‘Galileo’ Musical Will Close After Brief Run",
+     "lede": null,
+     "body": [
+      "The show, about the Italian scientist whose ideas landed him in trouble with the Catholic Church, will end its short run on Jan. 10."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "NASA astronaut witnesses mysterious red ‘sprites’ phenomenon above Earth",
+       "url": "https://nypost.com/2026/12/15/science/nasa-astronaut-witnesses-mysterious-red-sprites-phenomenon-above-earth/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "NASA astronaut witnesses mysterious red ‘sprites’ phenomenon above Earth",
+     "lede": null,
+     "body": [
+      "An astronaut has witnessed mysterious red sprites over Earth."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Post"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Meteosat-12-fci-march-equinox-2025-noon.jpg/960px-Meteosat-12-fci-march-equinox-2025-noon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 960,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg",
+      "author": "EUMETSAT",
+      "license": "Attribution",
+      "license_url": null,
+      "subject": "Earth",
+      "file": "Meteosat-12-fci-march-equinox-2025-noon.jpg",
+      "article": "https://en.wikipedia.org/wiki/Earth"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Europe votes to develop independent astronaut programme",
+       "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Europe votes to develop independent astronaut programme",
+     "lede": null,
+     "body": [
+      "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "Washington Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Christa Pike's botched execution sparks fight over lethal drug testing and supplier secrecy",
+       "url": "https://www.foxnews.com/us/christa-pikes-botched-execution-sparks-fight-lethal-drug-testing-supplier-secrecy",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Christa Pike’s attorneys seek independent test of drugs used in botched execution",
+       "url": "https://nypost.com/2026/12/15/us-news/christa-pikes-attorneys-seek-independent-test-of-drugs-used-in-botched-execution/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Tennessee is working to test drugs used on Christa Pike but wants supplier kept secret, lawyers says",
+       "url": "https://www.washingtontimes.com/news/2026/dec/15/tennessee-working-test-drugs-used-christa-pike-wants-supplier-kept/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Christa Pike's botched execution sparks fight over lethal drug testing and supplier secrecy",
+     "lede": null,
+     "body": [
+      "Christa Pike's attorneys want the pentobarbital from her botched lethal injection tested, but Tennessee warns testing could expose its drug supplier."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "New York Post",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Common nutrient in red meat and workout pills could turn dangerous when you get sick",
+       "url": "https://www.foxnews.com/food-drink/common-nutrient-red-meat-workout-pills-could-turn-dangerous-when-you-get-sick",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "How common nutrient in red meat, workout supplements could turn dangerous",
+       "url": "https://nypost.com/2026/12/15/health/how-common-nutrient-in-red-meat-workout-supplements-could-turn-dangerous/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Common nutrient in red meat and workout pills could turn dangerous when you get sick",
+     "lede": null,
+     "body": [
+      "Yale School of Medicine researchers found L-carnitine, abundant in red meat, can trigger the immune system and worsen inflammation in mice with sepsis."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Former Iowa GOP governor candidate to lead RFK Jr.-aligned group",
+       "url": "https://thehill.com/policy/healthcare/6283271-zach-lahn-maha-action-leader/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Former Iowa GOP governor candidate to lead RFK Jr.-aligned group",
+     "lede": null,
+     "body": [
+      "Former Iowa gubernatorial candidate Zach Lahn was named as the new leader of an advocacy group supporting Health and Human Services Secretary Robert F. Kennedy Jr’s Make America Healthy Again (MAHA) agenda. MAHA Action on Monday said Lahn, who lost the race for Iowa governor last month to Democrat Rob Sand, would succeed Tony Lyons as..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "The Hill"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Woman fears contraceptive jab could have caused her brain tumours",
+       "url": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Woman fears contraceptive jab could have caused her brain tumours",
+     "lede": null,
+     "body": [
+      "Michelle is one of hundreds of women joining legal action against Pfizer, which makes Depo-Provera."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-15",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-14",
+      "close": 6984.58,
+      "change": -81.59,
+      "change_pct": -1.15,
+      "week": {
+       "from": "2026-12-07",
+       "change": -237.96,
+       "change_pct": -3.29,
+       "spark": [
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 139.08,
+       "change_pct": 2.03,
+       "spark": [
+        6845.5,
+        6920.93,
+        6926.6,
+        6913.35,
+        6969.01,
+        6798.4,
+        6832.76,
+        6909.51,
+        6878.88,
+        6740.02,
+        6632.19,
+        6506.48,
+        6368.85,
+        6611.83,
+        6886.24,
+        7109.14,
+        7173.91,
+        7200.75,
+        7412.84,
+        7403.05,
+        7519.12,
+        7609.78,
+        7386.65,
+        7511.35,
+        7358.22,
+        7483.23,
+        7543.64,
+        7533.77,
+        7408.3,
+        7437.63,
+        7709.96,
+        7798.99,
+        7641.16,
+        7730.99,
+        7747.71,
+        7656.98,
+        7650.5,
+        7743.41,
+        7722.72,
+        7811.54,
+        7659.44,
+        7623.68,
+        7580.07,
+        7376.86,
+        7561.67,
+        6910.39,
+        7344.73,
+        7222.54,
+        6984.58
+       ]
+      },
+      "spark": [
+       7416.59,
+       7340.53,
+       7323.63,
+       7175.83,
+       6910.39,
+       7237.17,
+       7201.09,
+       7182.78,
+       7297.49,
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07,
+       7222.54,
+       7257.08,
+       7258.07,
+       7046.57,
+       7066.17,
+       6984.58
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-14",
+      "close": 23308.75,
+      "change": -279.211,
+      "change_pct": -1.18,
+      "week": {
+       "from": "2026-12-07",
+       "change": -517.289,
+       "change_pct": -2.17,
+       "spark": [
+        23826.039,
+        24026.109,
+        24063.381,
+        23334.34,
+        23587.961,
+        23308.75
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 66.76,
+       "change_pct": 0.29,
+       "spark": [
+        23241.99,
+        23584.279,
+        23471.75,
+        23436.02,
+        23685.119,
+        22540.59,
+        22597.15,
+        22886.07,
+        22668.211,
+        22387.68,
+        22105.359,
+        21647.609,
+        20948.359,
+        21996.34,
+        23183.74,
+        24404.391,
+        24887.1,
+        25067.801,
+        26274.131,
+        26090.73,
+        26656.18,
+        27093.9,
+        25678.82,
+        26376.34,
+        25476.641,
+        26040.029,
+        26206.891,
+        25881.949,
+        25137.689,
+        25122.18,
+        26348.35,
+        26803.029,
+        26067.17,
+        26541.35,
+        26584.061,
+        26333.039,
+        26522.539,
+        27068.721,
+        27190.859,
+        27366.17,
+        26140.029,
+        25955.34,
+        25437.0,
+        24579.43,
+        25136.27,
+        22617.73,
+        24479.211,
+        23826.039,
+        23308.75
+       ]
+      },
+      "spark": [
+       24509.76,
+       24328.381,
+       24429.881,
+       23879.199,
+       22617.73,
+       24089.561,
+       23733.539,
+       23585.801,
+       24129.5,
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779,
+       23826.039,
+       24026.109,
+       24063.381,
+       23334.34,
+       23587.961,
+       23308.75
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-14",
+      "close": 48499.551,
+      "change": -494.328,
+      "change_pct": -1.01,
+      "week": {
+       "from": "2026-12-07",
+       "change": -1921.059,
+       "change_pct": -3.81,
+       "spark": [
+        50420.609,
+        50738.801,
+        50735.172,
+        49148.59,
+        48993.879,
+        48499.551
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 436.262,
+       "change_pct": 0.91,
+       "spark": [
+        48063.289,
+        48996.078,
+        49149.629,
+        49384.012,
+        49071.559,
+        48908.719,
+        49451.98,
+        49625.969,
+        48977.922,
+        47501.551,
+        46558.469,
+        45577.469,
+        45166.641,
+        46669.879,
+        48218.25,
+        49442.559,
+        49167.789,
+        48941.898,
+        49704.469,
+        49686.121,
+        50461.68,
+        51307.789,
+        50872.109,
+        51999.672,
+        51848.898,
+        52305.238,
+        52487.41,
+        52552.969,
+        51711.648,
+        52208.059,
+        53885.102,
+        53839.988,
+        52759.211,
+        53569.441,
+        53686.109,
+        52573.289,
+        51682.641,
+        51828.621,
+        51176.961,
+        51654.949,
+        52002.41,
+        52215.16,
+        51770.309,
+        51285.73,
+        52347.551,
+        48147.328,
+        50823.73,
+        50420.609,
+        48499.551
+       ]
+      },
+      "spark": [
+       51608.172,
+       50759.422,
+       50198.172,
+       49097.059,
+       48147.328,
+       49595.309,
+       50018.699,
+       50182.949,
+       50774.941,
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789,
+       50420.609,
+       50738.801,
+       50735.172,
+       49148.59,
+       48993.879,
+       48499.551
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-15",
+      "close": 4.839,
+      "change": -0.02,
+      "change_pct": -0.41,
+      "change_bp": -2,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-08",
+       "change": -0.165,
+       "change_pct": -3.3,
+       "change_bp": -17,
+       "spark": [
+        5.004,
+        4.937,
+        4.929,
+        4.883,
+        4.859,
+        4.839
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.676,
+       "change_pct": 16.24,
+       "change_bp": 68,
+       "spark": [
+        4.163,
+        4.183,
+        4.16,
+        4.239,
+        4.241,
+        4.206,
+        4.056,
+        4.029,
+        4.048,
+        4.136,
+        4.22,
+        4.334,
+        4.342,
+        4.343,
+        4.256,
+        4.292,
+        4.354,
+        4.416,
+        4.463,
+        4.667,
+        4.481,
+        4.491,
+        4.542,
+        4.463,
+        4.392,
+        4.485,
+        4.569,
+        4.541,
+        4.679,
+        4.745,
+        4.66,
+        4.696,
+        4.738,
+        4.72,
+        4.784,
+        4.961,
+        4.963,
+        5.24,
+        5.311,
+        5.24,
+        5.136,
+        4.986,
+        4.894,
+        4.864,
+        5.121,
+        4.918,
+        5.054,
+        5.004,
+        4.839
+       ]
+      },
+      "spark": [
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-15",
+      "close": 5.243,
+      "change": 0.001,
+      "change_pct": 0.02,
+      "change_bp": 0,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-08",
+       "change": -0.124,
+       "change_pct": -2.31,
+       "change_bp": -12,
+       "spark": [
+        5.367,
+        5.312,
+        5.303,
+        5.267,
+        5.242,
+        5.243
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.403,
+       "change_pct": 8.33,
+       "change_bp": 40,
+       "spark": [
+        4.84,
+        4.858,
+        4.787,
+        4.833,
+        4.872,
+        4.855,
+        4.698,
+        4.696,
+        4.698,
+        4.74,
+        4.859,
+        4.912,
+        4.905,
+        4.921,
+        4.868,
+        4.898,
+        4.944,
+        4.984,
+        5.031,
+        5.181,
+        5.011,
+        4.99,
+        5.025,
+        4.926,
+        4.858,
+        4.985,
+        5.071,
+        5.064,
+        5.162,
+        5.275,
+        5.211,
+        5.265,
+        5.276,
+        5.206,
+        5.246,
+        5.329,
+        5.296,
+        5.561,
+        5.665,
+        5.598,
+        5.472,
+        5.301,
+        5.269,
+        5.256,
+        5.467,
+        5.294,
+        5.415,
+        5.367,
+        5.243
+       ]
+      },
+      "spark": [
+       5.458,
+       5.412,
+       5.401,
+       5.303,
+       5.294,
+       5.292,
+       5.235,
+       5.325,
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378,
+       5.366,
+       5.367,
+       5.312,
+       5.303,
+       5.267,
+       5.242,
+       5.243
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-14",
+      "close": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32,
+      "week": {
+       "from": "2026-12-07",
+       "change": -92.7,
+       "change_pct": -1.77,
+       "spark": [
+        5223.94,
+        5328.41,
+        5260.88,
+        5351.09,
+        5064.32,
+        5131.24
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 917.07,
+       "change_pct": 21.76,
+       "spark": [
+        4214.17,
+        4525.48,
+        4692.64,
+        4885.75,
+        5084.85,
+        5288.08,
+        5301.69,
+        5808.53,
+        6244.13,
+        5251.87,
+        5549.85,
+        5405.75,
+        5277.3,
+        5450.33,
+        5808.62,
+        6219.09,
+        6615.03,
+        7384.56,
+        7844.01,
+        7208.95,
+        8185.29,
+        8160.59,
+        8123.62,
+        9052.42,
+        8411.21,
+        8088.34,
+        7475.94,
+        6516.27,
+        6755.75,
+        6257.45,
+        6299.66,
+        6869.83,
+        6742.74,
+        6835.8,
+        6954.52,
+        6627.26,
+        7017.91,
+        6971.35,
+        6384.24,
+        5768.01,
+        5469.47,
+        5859.08,
+        5018.85,
+        5100.5,
+        4708.54,
+        5221.17,
+        5223.94,
+        5131.24
+       ]
+      },
+      "spark": [
+       4968.48,
+       5067.44,
+       5137.89,
+       4869.96,
+       4708.54,
+       5006.03,
+       4697.51,
+       4711.21,
+       4915.68,
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55,
+       5223.94,
+       5328.41,
+       5260.88,
+       5351.09,
+       5064.32,
+       5131.24
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-14",
+      "close": 58683.559,
+      "change": 1118.949,
+      "change_pct": 1.94,
+      "week": {
+       "from": "2026-12-07",
+       "change": -939.801,
+       "change_pct": -1.58,
+       "spark": [
+        59623.359,
+        60012.328,
+        59354.988,
+        59814.039,
+        57564.609,
+        58683.559
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 8344.078,
+       "change_pct": 16.58,
+       "spark": [
+        50339.48,
+        51939.891,
+        53583.57,
+        52885.25,
+        52655.18,
+        56363.941,
+        56566.488,
+        58583.121,
+        54245.539,
+        55025.371,
+        55239.398,
+        53603.648,
+        52463.27,
+        55895.32,
+        59518.34,
+        59140.23,
+        59513.121,
+        63272.109,
+        59804.41,
+        64999.41,
+        68402.133,
+        64179.27,
+        69902.25,
+        69174.969,
+        70474.961,
+        66819.047,
+        68751.508,
+        66422.602,
+        61867.43,
+        65683.258,
+        68713.797,
+        66016.359,
+        66405.562,
+        65020.941,
+        64011.34,
+        65018.949,
+        66753.719,
+        70035.711,
+        64425.949,
+        62907.84,
+        64659.469,
+        57434.77,
+        61142.352,
+        56436.648,
+        60070.75,
+        59623.359,
+        58683.559
+       ]
+      },
+      "spark": [
+       59662.02,
+       58860.43,
+       59024.281,
+       59444.211,
+       56436.648,
+       58644.629,
+       57011.621,
+       57499.16,
+       58711.109,
+       60070.75,
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73,
+       59623.359,
+       60012.328,
+       59354.988,
+       59814.039,
+       57564.609,
+       58683.559
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-14",
+      "close": 3632.585,
+      "change": 3.487,
+      "change_pct": 0.1,
+      "week": {
+       "from": "2026-12-07",
+       "change": 31.964,
+       "change_pct": 0.89,
+       "spark": [
+        3600.621,
+        3639.595,
+        3635.071,
+        3652.708,
+        3629.098,
+        3632.585
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -336.255,
+       "change_pct": -8.47,
+       "spark": [
+        3968.84,
+        4082.979,
+        4112.601,
+        4122.576,
+        4157.984,
+        4075.917,
+        4134.018,
+        4162.881,
+        4124.194,
+        4095.448,
+        3957.053,
+        3913.724,
+        3880.097,
+        3988.558,
+        4082.127,
+        4086.344,
+        4180.092,
+        4177.917,
+        4077.277,
+        4098.636,
+        4057.781,
+        3987.015,
+        4090.481,
+        4027.265,
+        4043.643,
+        3996.162,
+        3764.155,
+        3814.198,
+        3832.262,
+        3940.037,
+        3927.177,
+        3905.203,
+        3952.179,
+        3930.116,
+        3888.111,
+        3911.871,
+        3823.621,
+        3797.242,
+        3730.92,
+        3697.52,
+        3638.031,
+        3660.792,
+        3602.57,
+        3538.948,
+        3674.492,
+        3600.621,
+        3632.585
+       ]
+      },
+      "spark": [
+       3584.579,
+       3587.832,
+       3577.617,
+       3533.793,
+       3538.948,
+       3548.369,
+       3476.47,
+       3476.882,
+       3606.487,
+       3674.492,
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689,
+       3600.621,
+       3639.595,
+       3635.071,
+       3652.708,
+       3629.098,
+       3632.585
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-14",
+      "close": 22332.369,
+      "change": 104.959,
+      "change_pct": 0.47,
+      "week": {
+       "from": "2026-12-07",
+       "change": -19.49,
+       "change_pct": -0.09,
+       "spark": [
+        22351.859,
+        22552.779,
+        22443.289,
+        22424.43,
+        22227.41,
+        22332.369
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3298.17,
+       "change_pct": -12.87,
+       "spark": [
+        25630.539,
+        26149.311,
+        26923.619,
+        26629.961,
+        27968.09,
+        26885.24,
+        27032.539,
+        26590.32,
+        25768.08,
+        25959.9,
+        25868.539,
+        25063.711,
+        24788.141,
+        25893.539,
+        26160.33,
+        25978.07,
+        26095.881,
+        26406.84,
+        25675.18,
+        25599.449,
+        26038.32,
+        24565.9,
+        24493.949,
+        23412.18,
+        23055.029,
+        24030.18,
+        25008.6,
+        25210.811,
+        25858.881,
+        25530.279,
+        25396.51,
+        25698.49,
+        25565.74,
+        25213.311,
+        24954.471,
+        24604.289,
+        24761.131,
+        23972.289,
+        24211.35,
+        24186.83,
+        23211.811,
+        23393.32,
+        24448.949,
+        23753.84,
+        22383.74,
+        22902.43,
+        22351.859,
+        22332.369
+       ]
+      },
+      "spark": [
+       23508.17,
+       23294.75,
+       22841.619,
+       22410.801,
+       22383.74,
+       22219.65,
+       21966.01,
+       22226.881,
+       22694.77,
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52,
+       22351.859,
+       22552.779,
+       22443.289,
+       22424.43,
+       22227.41,
+       22332.369
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-14",
+      "close": 6075.15,
+      "change": -0.28,
+      "change_pct": -0.0,
+      "week": {
+       "from": "2026-12-07",
+       "change": -113.24,
+       "change_pct": -1.83,
+       "spark": [
+        6188.39,
+        6173.87,
+        6210.3,
+        6120.96,
+        6075.43,
+        6075.15
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 278.93,
+       "change_pct": 4.81,
+       "spark": [
+        5796.22,
+        5923.69,
+        6016.3,
+        5925.82,
+        5957.8,
+        6007.51,
+        6059.01,
+        5978.88,
+        6113.92,
+        5986.93,
+        5685.2,
+        5739.01,
+        5574.32,
+        5541.79,
+        5913.37,
+        5940.34,
+        5906.22,
+        5816.48,
+        5972.65,
+        5827.76,
+        6019.45,
+        6034.95,
+        6062.29,
+        6229.43,
+        6311.32,
+        6231.63,
+        6398.01,
+        6271.02,
+        6227.4,
+        6282.21,
+        6426.5,
+        6535.62,
+        6530.45,
+        6447.98,
+        6420.16,
+        6403.99,
+        6260.38,
+        6318.2,
+        6301.28,
+        6242.14,
+        6201.21,
+        6144.81,
+        6116.23,
+        6176.06,
+        6290.45,
+        6348.35,
+        6074.47,
+        6092.09,
+        6188.39,
+        6075.15
+       ]
+      },
+      "spark": [
+       6212.11,
+       6154.39,
+       6113.86,
+       5941.95,
+       6074.47,
+       6003.76,
+       5894.46,
+       6014.74,
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54,
+       6188.39,
+       6173.87,
+       6210.3,
+       6120.96,
+       6075.43,
+       6075.15
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-14",
+      "close": 344.55,
+      "change": -3.83,
+      "change_pct": -1.1,
+      "week": {
+       "from": "2026-12-07",
+       "change": -11.55,
+       "change_pct": -3.24,
+       "spark": [
+        356.1,
+        357.76,
+        357.97,
+        347.49,
+        348.38,
+        344.55
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 9.28,
+       "change_pct": 2.77,
+       "spark": [
+        335.27,
+        340.05,
+        341.0,
+        340.87,
+        342.29,
+        333.9,
+        336.01,
+        340.27,
+        338.77,
+        331.41,
+        326.13,
+        320.34,
+        313.09,
+        325.21,
+        338.67,
+        350.21,
+        352.53,
+        353.98,
+        363.63,
+        362.36,
+        369.46,
+        374.36,
+        363.67,
+        370.37,
+        363.65,
+        369.27,
+        371.45,
+        370.58,
+        364.69,
+        366.27,
+        379.07,
+        384.3,
+        376.58,
+        380.63,
+        380.93,
+        376.31,
+        375.43,
+        379.77,
+        377.99,
+        381.94,
+        374.07,
+        373.01,
+        371.57,
+        361.93,
+        371.11,
+        340.02,
+        361.08,
+        356.1,
+        344.55
+       ]
+      },
+      "spark": [
+       364.3,
+       360.19,
+       359.48,
+       352.41,
+       340.02,
+       355.27,
+       353.84,
+       353.2,
+       359.4,
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9,
+       356.1,
+       357.76,
+       357.97,
+       347.49,
+       348.38,
+       344.55
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-14",
+      "close": 641.02,
+      "change": -7.41,
+      "change_pct": -1.14,
+      "week": {
+       "from": "2026-12-07",
+       "change": -21.87,
+       "change_pct": -3.3,
+       "spark": [
+        662.89,
+        665.88,
+        666.08,
+        646.73,
+        648.43,
+        641.02
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 13.89,
+       "change_pct": 2.21,
+       "spark": [
+        627.13,
+        634.17,
+        634.94,
+        633.57,
+        638.27,
+        623.1,
+        626.49,
+        634.02,
+        631.04,
+        618.43,
+        609.09,
+        597.94,
+        582.96,
+        605.67,
+        630.72,
+        651.54,
+        657.5,
+        660.12,
+        679.52,
+        678.91,
+        690.01,
+        698.26,
+        677.7,
+        689.75,
+        675.69,
+        685.46,
+        690.69,
+        690.14,
+        678.61,
+        681.79,
+        706.4,
+        714.95,
+        701.01,
+        708.75,
+        710.72,
+        702.56,
+        701.78,
+        710.79,
+        707.54,
+        715.59,
+        701.61,
+        698.58,
+        694.81,
+        675.99,
+        693.38,
+        635.54,
+        672.84,
+        662.89,
+        641.02
+       ]
+      },
+      "spark": [
+       680.26,
+       673.19,
+       671.31,
+       658.01,
+       635.54,
+       663.91,
+       660.71,
+       658.87,
+       669.79,
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37,
+       662.89,
+       665.88,
+       666.08,
+       646.73,
+       648.43,
+       641.02
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-14",
+      "close": 77.42,
+      "change": -0.84,
+      "change_pct": -1.07,
+      "week": {
+       "from": "2026-12-07",
+       "change": -2.64,
+       "change_pct": -3.3,
+       "spark": [
+        80.06,
+        80.28,
+        80.69,
+        78.13,
+        78.26,
+        77.42
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1.98,
+       "change_pct": 2.62,
+       "spark": [
+        75.44,
+        77.23,
+        78.47,
+        79.08,
+        80.95,
+        79.29,
+        82.13,
+        83.37,
+        83.81,
+        77.98,
+        76.74,
+        74.71,
+        74.69,
+        77.97,
+        81.89,
+        83.48,
+        82.34,
+        82.25,
+        85.39,
+        83.53,
+        86.11,
+        86.96,
+        83.82,
+        86.63,
+        84.34,
+        84.53,
+        84.9,
+        84.06,
+        83.62,
+        84.77,
+        86.32,
+        87.72,
+        87.03,
+        87.93,
+        87.97,
+        87.14,
+        85.88,
+        86.35,
+        85.43,
+        84.82,
+        83.43,
+        82.53,
+        82.37,
+        80.92,
+        82.64,
+        75.38,
+        80.08,
+        80.06,
+        77.42
+       ]
+      },
+      "spark": [
+       80.99,
+       80.11,
+       79.24,
+       77.93,
+       75.38,
+       78.25,
+       77.94,
+       78.02,
+       79.52,
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53,
+       80.06,
+       80.28,
+       80.69,
+       78.13,
+       78.26,
+       77.42
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-14",
+      "close": 144.65,
+      "change": -1.46,
+      "change_pct": -1.0,
+      "week": {
+       "from": "2026-12-07",
+       "change": -4.93,
+       "change_pct": -3.3,
+       "spark": [
+        149.58,
+        150.14,
+        150.5,
+        146.0,
+        146.11,
+        144.65
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 3.59,
+       "change_pct": 2.55,
+       "spark": [
+        141.06,
+        143.54,
+        144.6,
+        144.92,
+        146.72,
+        143.37,
+        145.96,
+        147.95,
+        147.84,
+        141.93,
+        139.52,
+        136.32,
+        134.62,
+        140.07,
+        146.4,
+        150.48,
+        150.32,
+        150.56,
+        155.32,
+        153.71,
+        157.38,
+        159.35,
+        154.3,
+        157.99,
+        154.26,
+        156.12,
+        157.0,
+        156.13,
+        154.31,
+        155.45,
+        159.92,
+        162.39,
+        159.93,
+        161.57,
+        161.76,
+        159.94,
+        158.55,
+        160.03,
+        159.13,
+        159.83,
+        156.82,
+        155.9,
+        155.33,
+        151.73,
+        155.3,
+        142.08,
+        150.92,
+        149.58,
+        144.65
+       ]
+      },
+      "spark": [
+       152.36,
+       150.65,
+       149.93,
+       147.17,
+       142.08,
+       148.21,
+       147.56,
+       147.54,
+       150.18,
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86,
+       149.58,
+       150.14,
+       150.5,
+       146.0,
+       146.11,
+       144.65
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-14",
+      "close": 71.51,
+      "change": 0.17,
+      "change_pct": 0.24,
+      "week": {
+       "from": "2026-12-07",
+       "change": 0.58,
+       "change_pct": 0.82,
+       "spark": [
+        70.93,
+        70.88,
+        71.13,
+        71.25,
+        71.34,
+        71.51
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -2.56,
+       "change_pct": -3.46,
+       "spark": [
+        74.07,
+        74.26,
+        74.43,
+        74.17,
+        74.26,
+        74.22,
+        74.66,
+        74.81,
+        75.17,
+        74.24,
+        73.55,
+        73.17,
+        73.11,
+        73.47,
+        73.8,
+        74.01,
+        73.74,
+        73.11,
+        73.37,
+        72.69,
+        73.21,
+        73.2,
+        72.97,
+        73.41,
+        73.55,
+        73.06,
+        72.83,
+        72.81,
+        72.25,
+        72.42,
+        72.25,
+        72.48,
+        72.34,
+        72.54,
+        71.93,
+        71.22,
+        71.2,
+        70.63,
+        69.94,
+        70.22,
+        70.82,
+        71.2,
+        71.56,
+        71.59,
+        70.56,
+        71.33,
+        71.37,
+        70.93,
+        71.51
+       ]
+      },
+      "spark": [
+       70.62,
+       70.71,
+       70.87,
+       70.91,
+       71.33,
+       71.36,
+       71.36,
+       71.6,
+       71.38,
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91,
+       70.93,
+       70.88,
+       71.13,
+       71.25,
+       71.34,
+       71.51
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-15",
+      "close": 3738.1,
+      "change": 48.5,
+      "change_pct": 1.31,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-12-08",
+       "change": -59.0,
+       "change_pct": -1.55,
+       "spark": [
+        3797.1,
+        3801.8,
+        3745.8,
+        3743.7,
+        3689.6,
+        3738.1
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -603.0,
+       "change_pct": -13.89,
+       "spark": [
+        4341.1,
+        4460.7,
+        4623.7,
+        4979.7,
+        4745.1,
+        4979.8,
+        5046.3,
+        5225.6,
+        5311.6,
+        5103.7,
+        5002.2,
+        4407.3,
+        4526.0,
+        4684.7,
+        4850.1,
+        4719.6,
+        4608.4,
+        4568.5,
+        4686.7,
+        4511.2,
+        4448.4,
+        4466.9,
+        4133.3,
+        4381.4,
+        4047.6,
+        4125.7,
+        4113.7,
+        4018.8,
+        4070.8,
+        4107.0,
+        4399.7,
+        4437.3,
+        4680.6,
+        4529.9,
+        4476.6,
+        4351.9,
+        4383.9,
+        4168.4,
+        4156.8,
+        4190.6,
+        4160.1,
+        4038.4,
+        3969.6,
+        4114.5,
+        3853.0,
+        3651.4,
+        3627.7,
+        3797.1,
+        3738.1
+       ]
+      },
+      "spark": [
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-15",
+      "close": 83.17,
+      "change": -1.61,
+      "change_pct": -1.9,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-08",
+       "change": -7.58,
+       "change_pct": -8.35,
+       "spark": [
+        90.75,
+        89.7,
+        90.18,
+        84.77,
+        84.78,
+        83.17
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 22.32,
+       "change_pct": 36.68,
+       "spark": [
+        60.85,
+        61.99,
+        63.76,
+        65.88,
+        70.69,
+        68.05,
+        67.75,
+        71.49,
+        77.74,
+        98.96,
+        100.21,
+        99.94,
+        112.78,
+        109.27,
+        94.79,
+        98.48,
+        111.26,
+        109.87,
+        107.77,
+        111.28,
+        94.29,
+        97.81,
+        93.1,
+        79.55,
+        75.26,
+        71.8,
+        76.01,
+        88.1,
+        96.78,
+        90.12,
+        83.55,
+        88.52,
+        94.39,
+        89.31,
+        96.28,
+        105.68,
+        100.34,
+        105.28,
+        100.32,
+        106.65,
+        109.55,
+        115.81,
+        104.77,
+        92.57,
+        92.44,
+        89.37,
+        94.79,
+        90.75,
+        83.17
+       ]
+      },
+      "spark": [
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-15",
+      "close": 76.08,
+      "change": -1.44,
+      "change_pct": -1.86,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-08",
+       "change": -6.21,
+       "change_pct": -7.55,
+       "spark": [
+        82.29,
+        82.01,
+        81.91,
+        77.2,
+        77.52,
+        76.08
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 18.66,
+       "change_pct": 32.5,
+       "spark": [
+        57.42,
+        57.76,
+        59.19,
+        61.07,
+        65.21,
+        63.55,
+        62.89,
+        66.31,
+        71.23,
+        94.77,
+        93.5,
+        88.13,
+        102.88,
+        112.95,
+        91.28,
+        92.13,
+        99.93,
+        102.27,
+        102.18,
+        107.77,
+        88.68,
+        96.02,
+        90.03,
+        76.79,
+        71.92,
+        68.69,
+        71.41,
+        82.49,
+        89.31,
+        84.67,
+        78.18,
+        82.4,
+        87.06,
+        83.4,
+        91.48,
+        101.39,
+        95.78,
+        92.6,
+        89.43,
+        93.74,
+        103.66,
+        101.76,
+        96.46,
+        86.85,
+        85.72,
+        80.17,
+        86.41,
+        82.29,
+        76.08
+       ]
+      },
+      "spark": [
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-15",
+      "close": 3.852,
+      "change": -0.087,
+      "change_pct": -2.21,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-12-08",
+       "change": 0.245,
+       "change_pct": 6.79,
+       "spark": [
+        3.607,
+        3.648,
+        3.974,
+        3.971,
+        3.939,
+        3.852
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.166,
+       "change_pct": 4.5,
+       "spark": [
+        3.686,
+        3.407,
+        3.128,
+        5.275,
+        4.354,
+        3.422,
+        3.243,
+        2.985,
+        2.96,
+        3.12,
+        3.023,
+        2.891,
+        2.887,
+        2.87,
+        2.599,
+        2.697,
+        2.559,
+        2.788,
+        2.843,
+        3.114,
+        3.04,
+        3.214,
+        3.185,
+        3.145,
+        3.343,
+        3.196,
+        2.94,
+        2.911,
+        2.871,
+        2.747,
+        2.662,
+        2.733,
+        2.773,
+        2.888,
+        2.975,
+        2.896,
+        2.836,
+        3.0,
+        3.066,
+        3.167,
+        3.058,
+        2.602,
+        2.856,
+        3.218,
+        3.122,
+        3.184,
+        3.485,
+        3.607,
+        3.852
+       ]
+      },
+      "spark": [
+       3.208,
+       3.372,
+       3.268,
+       3.411,
+       3.184,
+       3.323,
+       3.269,
+       3.491,
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584,
+       3.477,
+       3.607,
+       3.648,
+       3.974,
+       3.971,
+       3.939,
+       3.852
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-15",
+      "close": 5.244,
+      "change": 0.009,
+      "change_pct": 0.16,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-12-08",
+       "change": -0.259,
+       "change_pct": -4.71,
+       "spark": [
+        5.503,
+        5.578,
+        5.475,
+        5.389,
+        5.235,
+        5.244
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.386,
+       "change_pct": -6.87,
+       "spark": [
+        5.63,
+        5.747,
+        5.948,
+        5.911,
+        5.897,
+        5.864,
+        5.793,
+        5.773,
+        5.894,
+        5.8,
+        5.791,
+        5.439,
+        5.476,
+        5.544,
+        6.07,
+        6.002,
+        5.915,
+        5.943,
+        6.485,
+        6.165,
+        6.305,
+        6.481,
+        6.249,
+        6.482,
+        6.07,
+        6.115,
+        6.234,
+        6.22,
+        6.32,
+        6.436,
+        6.57,
+        6.6,
+        6.58,
+        6.562,
+        6.597,
+        6.33,
+        6.687,
+        6.566,
+        6.585,
+        6.699,
+        6.538,
+        6.508,
+        6.543,
+        6.328,
+        5.997,
+        5.627,
+        5.504,
+        5.503,
+        5.244
+       ]
+      },
+      "spark": [
+       5.976,
+       5.66,
+       5.625,
+       5.477,
+       5.627,
+       5.363,
+       5.332,
+       5.517,
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.578,
+       5.469,
+       5.503,
+       5.578,
+       5.475,
+       5.389,
+       5.235,
+       5.244
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-16",
+    "code": 61,
+    "summary": "Light rain",
+    "icon": "🌦️",
+    "hi": 54,
+    "lo": 33,
+    "rain": 89,
+    "wind": 18,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-17",
+    "code": 1,
+    "summary": "Mostly clear",
+    "icon": "🌤️",
+    "hi": 42,
+    "lo": 32,
+    "rain": 0,
+    "wind": 10,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
