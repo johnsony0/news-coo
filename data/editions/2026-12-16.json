@@ -1,0 +1,5095 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-17T05:18:38+00:00",
+ "model": "haiku",
+ "item_count": 863,
+ "event_count": 547,
+ "usage": {
+  "input_tokens": 96,
+  "output_tokens": 69273,
+  "cache_creation_input_tokens": 88302,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 49069,
+  "cost_usd": 0.0523,
+  "calls": 48,
+  "total_tokens": 157671
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "What is Commerce Secretary Howard Lutnick set to face on Thursday?",
+     "options": [
+      "A White House briefing on the Russia-Ukraine prisoner swap",
+      "A federal court hearing over Cantor Fitzgerald's conflict-of-interest fact sheet",
+      "A House vote on new children's privacy rules",
+      "A Senate Banking Committee hearing on how advanced AI chips ended up with Chinese buyers"
+     ],
+     "answer": 3,
+     "why": "Lutnick is set to testify before the Senate Banking Committee about how advanced AI chips reached Chinese buyers.",
+     "story": 1
+    },
+    {
+     "q": "How much is Google paying to settle the FTC's charges over AI in search for children and schools?",
+     "options": [
+      "$5 million",
+      "$100 million",
+      "$83 million",
+      "$1 billion"
+     ],
+     "answer": 3,
+     "why": "Google agreed to pay a record $1 billion to settle the FTC's charges.",
+     "story": 2
+    },
+    {
+     "q": "Where did Trump and Xi hold the dinner where Trump reportedly said the U.S. was willing to export more chips?",
+     "options": [
+      "Trump National Doral Miami",
+      "The White House",
+      "Beijing's state guesthouse",
+      "The G20 summit venue in Brazil"
+     ],
+     "answer": 0,
+     "why": "Trump and Xi met for a three-hour dinner at Trump National Doral Miami after the G20 summit wrapped up.",
+     "story": 3
+    },
+    {
+     "q": "Which state led the bipartisan group of four states suing major AI companies?",
+     "options": [
+      "New Hampshire",
+      "Kentucky",
+      "Rhode Island",
+      "New Mexico"
+     ],
+     "answer": 3,
+     "why": "The bipartisan group was led by New Mexico, joined by Rhode Island, Kentucky and New Hampshire.",
+     "story": 4
+    },
+    {
+     "q": "What is the central question the Supreme Court will weigh in the Carroll case?",
+     "options": [
+      "Whether the federal government should replace Trump as the defendant under the Westfall Act",
+      "Whether Trump sexually assaulted E. Jean Carroll in the 1990s",
+      "Whether Carroll's column was defamatory",
+      "Whether the $5 million award should be increased"
+     ],
+     "answer": 0,
+     "why": "The justices will decide whether the federal government should replace Trump as the defendant under the Westfall Act, a procedural issue rather than the underlying claims.",
+     "story": 5
+    },
+    {
+     "q": "How many prisoners of war did Russia and Ukraine swap in their largest exchange of the war?",
+     "options": [
+      "About 1,000",
+      "Just over 5,000",
+      "Just over 2,000",
+      "About 700"
+     ],
+     "answer": 2,
+     "why": "Russia and Ukraine swapped just over 2,000 prisoners of war across two days, the largest exchange of the conflict.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Christian Science Monitor",
+      "Financial Times",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia",
+       "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "China got Nvidia chips. From Lutnick, senators want to know how it happened.",
+       "url": "https://www.csmonitor.com/USA/Politics/2026/1216/lutnick-hearing-nvidia-chips-china",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Thursday’s Nvidia hearing ‘could be a very bad day’ for Howard Lutnick",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4836010/thursdays-nvidia-hearing-could-be-a-very-bad-day-for-howard-lutnick/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Wall Street is scrambling to influence lawmakers as Nvidia saga unwinds on Capitol Hill: sources",
+       "url": "https://nypost.com/2026/12/16/business/wall-street-is-scrambling-to-influence-lawmakers-as-nvidia-saga-unwinds-on-capitol-hill-sources/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Lutnick takes defiant tone as he prepares to face Senate",
+       "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Under Howard Lutnick, the Commerce Department largely ignored red flags dating back to early last year about chip smuggling as it also lost droves of career staff",
+       "url": "https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+       "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Lutnick threatens lawyer with 'cease & desist' for comments on Nvidia scandal",
+       "url": "https://thehill.com/homenews/administration/6284850-lutnick-demands-retractions-lawyer-comments/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Cantor Fitzgerald distances itself from Lutnick ahead of Senate hearing",
+       "url": "https://www.washingtonexaminer.com/news/business/4835999/cantor-fitzgerald-distance-from-lutnick-senate-hearing/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+       "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Lutnick plays defense in preparation for Senate hearing",
+       "url": "https://thehill.com/newsletters/technology/6286431-lutnick-plays-defense-in-preparation-for-senate-hearing/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nvidia scandal",
+     "headline": "Commerce Secretary Lutnick faces Senate grilling over Nvidia chips reaching China",
+     "lede": "Commerce Secretary Howard Lutnick is set to testify before the Senate Banking Committee on Thursday about how advanced AI chips ended up with Chinese buyers.",
+     "why_it_matters": "The hearing puts the government's ability to police the flow of advanced AI chips to China under a national spotlight. It also tests how much scrutiny senior Trump administration officials will face from their own party.",
+     "what_next": "Lutnick will testify before the Senate Banking Committee on Thursday at 9 a.m. ET.",
+     "image_subject": "Howard Lutnick",
+     "body": [
+      "Lutnick is expected to face pointed questions from Republicans, a group that has mostly deferred to President Trump's top advisers. His agency's handling of chip export controls is at the center of the scrutiny, and reporting indicates the Commerce Department largely ignored red flags about chip smuggling dating back to early last year, even as it lost many career staff. Lutnick has responded with a defiant tone, defending the agency's and his own record on enforcement, and his social media posts preview what he plans to tell lawmakers.",
+      "**Lutnick's ties** run deep. He is a close personal friend of Trump and led investment firm Cantor Fitzgerald for years before handing leadership to his son, Brandon, when he joined the administration. That firm has since published a fact sheet distancing itself from him amid accusations of conflicts of interest. Lutnick's lawyers also sent a cease-and-desist letter to an attorney who claimed to be his personal counsel, demanding a retraction of media statements."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times",
+      "Christian Science Monitor",
+      "BBC News",
+      "Washington Examiner",
+      "New York Post",
+      "The Hill",
+      "Wall Street Journal",
+      "CNBC",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/960px-Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1242,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Howard Lutnick",
+      "file": "Howard_Lutnick_2025.jpg",
+      "article": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+     }
+    },
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Gothamist",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Google to let schools opt out of AI search engine tools, will pay $1B in historic FTC settlement",
+       "url": "https://nypost.com/2026/12/16/business/google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Google settles with FTC, will let schools opt out of AI mode",
+       "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+       "url": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
+       "url": "https://www.ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+       "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Google to allow schools to opt out of Gemini AI mode after FTC settlement",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4836555/google-must-create-control-for-parents-and-schools-opt-out-gemini-ai-ftc-settlement/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Google to let NYC schools opt out of AI search features under $1B settlement",
+       "url": "https://gothamist.com/news/google-to-let-nyc-schools-opt-out-of-ai-search-features-under-1-billion-settlement",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+       "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+       "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Google",
+     "headline": "Google to pay $1B FTC settlement and let schools opt out of AI search",
+     "lede": "Google has agreed to pay a record $1 billion to settle charges from the Federal Trade Commission over how it rolled out AI in search for children and schools.",
+     "why_it_matters": "The deal puts a concrete price on how tech companies introduce AI tools to young users and gives schools and parents a say in whether those features appear at all.",
+     "what_next": null,
+     "image_subject": "Google",
+     "body": [
+      "The FTC alleged that Google chose to turn on AI search features powered by its Gemini chatbot by default, without adequately notifying parents. Under the deal, Google will offer a version of its search engine without AI overviews or AI Mode, and will give parents and schools a control to use it. Schools that ban AI will still be able to use Google Search, a reversal from the company's earlier plan to turn off AI tools by default on school accounts without offering a way to disable the embedded chatbot.\n\n**Children's privacy law** sits at the center of the case. The FTC accused Google of violating it, and the settlement follows a standoff in New York City, where the schools chancellor praised the change after a dispute with the city's administration over AI in classrooms."
+     ],
+     "key_numbers": [
+      "**$1B**: record payment Google agreed to make to settle the FTC's charges"
+     ],
+     "sources": [
+      "New York Post",
+      "The Hill",
+      "Wall Street Journal",
+      "Financial Times",
+      "NPR",
+      "BBC News",
+      "Washington Examiner",
+      "Gothamist",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/960px-Googleplex_HQ_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 702,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+      "author": "Asoundd",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Google",
+      "file": "Googleplex_HQ_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Google"
+     }
+    },
+    {
+     "score": 11,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+       "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump told Xi US 'willing to export more chips to China,' Beijing says",
+       "url": "https://thehill.com/homenews/administration/6284736-trump-xi-chip-exports-dinner/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "China says Trump told Xi US is 'willing to export more chips'",
+       "url": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump says he is willing to export more AI chips to China: Beijing state media",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4835778/trump-willing-export-more-ai-chips-china-state-media-report/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "U.S. willing to export more chips to China, Beijing says after Trump-Xi meeting",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/us-willing-export-chips-china-beijing-says-trump-xi-meeting/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "China claims Trump will give Beijing more computer chips as Congress weighs export crackdown",
+       "url": "https://nypost.com/2026/12/16/us-news/china-claims-trump-will-give-beijing-more-computer-chips-amid-export-crackdown/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "State Dept. officials warned AI chips were being smuggled to China at ‘industrial-scale’: report",
+       "url": "https://nypost.com/2026/12/16/us-news/state-dept-officials-warned-ai-chips-were-being-smuggled-to-china-at-industrial-scale-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+       "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans",
+       "url": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+       "url": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Chips",
+     "headline": "Trump Tells Xi the U.S. Is Willing to Export More Chips",
+     "lede": "China says President Trump told Xi Jinping the U.S. is willing to export more computer chips to China, a claim the White House has yet to confirm.",
+     "why_it_matters": "Advanced chips sit at the center of the U.S.-China tech rivalry. Any loosening of export rules would run straight into a Congress already pushing for tighter limits.",
+     "what_next": "Congressional hawks are preparing to grill Commerce Secretary Howard Lutnick about sensitive U.S. technology.",
+     "image_subject": "Donald Trump",
+     "body": [
+      "The talks happened over dinner. Trump and Xi met Tuesday at Trump National Doral Miami, after the Group of 20 summit wrapped up, in what was their fourth meeting. Beijing says the three-hour dinner included steak and Dover sole, and that the two agreed to **cooperate** on chips. The readout did not specify which products would be covered or whether U.S. export rules would change.",
+      "The announcement lands in a tense debate. Lawmakers on Capitol Hill are pushing to further restrict Beijing's access to advanced American technology, and congressional hawks are preparing to grill Commerce Secretary Howard Lutnick. A State Department cable describes AI chips, including Nvidia's **Blackwell Ultra**, being smuggled to China at an \"industrial-scale.\" Chinese AI companies, meanwhile, say they are cut off from Nvidia, and the Wall Street Journal reports China's military is ordering Nvidia chips for robots and drones despite U.S. bans."
+     ],
+     "key_numbers": [
+      "**3 hours**: length of the Trump-Xi dinner",
+      "**4th**: meeting between Trump and Xi"
+     ],
+     "sources": [
+      "CNBC",
+      "The Hill",
+      "New York Post",
+      "Washington Times",
+      "Wall Street Journal",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    },
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+       "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
+       "url": "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "States sue to stop advanced AI development",
+       "url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Four-state coalition sues to stop training of frontier AI models",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4835848/four-states-sue-stop-training-frontier-ai-models/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Four states suing AI companies including Anthropic, SpaceX, over high-risk models: ‘Breakneck race to the AI bottom’",
+       "url": "https://nypost.com/2026/12/16/business/states-suing-openai-anthropic-spacex-meta-over-high-risk-models-breakneck-race-to-the-ai-bottom/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Four states seek court injunction to halt high-risk AI development",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/four-states-seek-court-injunction-halt-high-risk-ai-development/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+       "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+       "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI safety",
+     "headline": "Four states sue AI giants over 'ultrahazardous' models",
+     "lede": "Four states have sued major AI companies, including OpenAI, Anthropic, Meta and Google, asking a federal court to force tougher safety rules on advanced AI.",
+     "why_it_matters": "The case asks courts to treat frontier AI as a hazard states can regulate, a question that could shape how the industry builds and releases its most powerful models. It also raises who bears liability when AI causes harm.",
+     "what_next": null,
+     "image_subject": "OpenAI",
+     "body": [
+      "The **bipartisan group**, led by New Mexico and joined by Rhode Island, Kentucky and New Hampshire, wants the court to require tougher rules: mandatory independent safety oversight, whistleblower protections and liability for harms models cause. SpaceX and Alphabet are among the defendants too. The states argue the companies are engaged in \"abnormally dangerous activities\" and ask for an injunction that would halt further development and release of high-risk models until a safety regime is in place.",
+      "The states say they **aren't against AI itself**, but want protection from leading-edge models they liken to nuclear weapons. The suit also claims developers are racing to build technology they don't fully understand. These are allegations that have not yet been tested in court."
+     ],
+     "key_numbers": [
+      "**4**: state attorneys general in the bipartisan suit"
+     ],
+     "sources": [
+      "NPR",
+      "BBC News",
+      "Wall Street Journal",
+      "The Hill",
+      "Washington Examiner",
+      "New York Post",
+      "Washington Times",
+      "New York Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "OpenAI",
+      "file": "1515_Third_Street.jpg",
+      "article": "https://en.wikipedia.org/wiki/OpenAI"
+     }
+    },
+    {
+     "score": 10,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Supreme Court Will Hear Appeal of $83 Million E. Jean Carroll Payment",
+       "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Supreme Court agrees to hear DOJ appeal on E. Jean Carroll verdict",
+       "url": "https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+       "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+       "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Supreme Court to Hear Appeal of $83 Million E. Jean Carroll Verdict Against Trump",
+       "url": "https://www.wsj.com/us-news/law/supreme-court-to-hear-appeal-of-83-million-e-jean-carroll-verdict-against-trump-ef043eda",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Supreme Court takes up DOJ bid to overturn Trump’s $83 million E. Jean Carroll verdict",
+       "url": "https://www.washingtonexaminer.com/news/supreme-court/4835831/supreme-court-doj-overturn-trump-e-jean-carroll-verdict/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Supreme Court to decide whether DOJ can appeal E. Jean Carroll's $83 million verdict vs. Trump",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/supreme-court-decide-whether-doj-appeal-e-jean-carrolls-83-million/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Supreme Court",
+     "headline": "Supreme Court Takes Up Bid to Overturn Trump's $83M Carroll Verdict",
+     "lede": "The Supreme Court said Wednesday it will take up the Justice Department's bid to overturn the $83.3 million defamation verdict against President Trump in writer E. Jean Carroll's case.",
+     "why_it_matters": "The case turns on whether the federal government can be substituted for Trump as the defendant under the Westfall Act, which could determine who is responsible for the $83.3 million judgment.",
+     "what_next": "The justices will now hear the case and decide whether the Justice Department can pursue its appeal.",
+     "image_subject": "E. Jean Carroll",
+     "body": [
+      "The central question is whether the federal government should replace Trump as the defendant under the **Westfall Act**, the law the Justice Department is invoking in its bid to overturn the judgment. The justices will weigh that procedural issue rather than the underlying claims, which Trump has denied.",
+      "The case stems from Carroll's account that Trump sexually assaulted her in the 1990s, an allegation he denied. The Supreme Court had previously left in place a separate $5 million award tied to that alleged assault, and that award was separate from the defamation verdict now before the justices. Carroll, a former magazine columnist, brought the defamation suit that led to the larger verdict."
+     ],
+     "key_numbers": [
+      "**$83.3 million**: defamation judgment against Trump",
+      "**$5 million**: earlier award tied to the alleged assault, previously left in place"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "BBC News",
+      "CNBC",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/E._Jean_Carroll_%2854884668475%29_%28cropped%29.jpg/960px-E._Jean_Carroll_%2854884668475%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1281,
+      "file_page": "https://commons.wikimedia.org/wiki/File:E._Jean_Carroll_(54884668475)_(cropped).jpg",
+      "author": "Unknown author",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "E. Jean Carroll",
+      "file": "E._Jean_Carroll_(54884668475)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/E._Jean_Carroll"
+     }
+    },
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Russia and Ukraine conduct their biggest prisoner swap as Witkoff and Kushner look on",
+       "url": "https://www.washingtonexaminer.com/news/world/4835972/russia-ukraine-prisoner-swap-witkoff-kushner/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys, officials say",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Witnessing a Russia-Ukraine Prisoner Swap",
+       "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+       "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War",
+       "url": "https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+       "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "U.S. Envoys Decline to Call War in Ukraine an Invasion",
+       "url": "https://www.wsj.com/world/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Ukraine war",
+     "headline": "Russia and Ukraine complete their biggest prisoner swap of the war",
+     "lede": "Russia and Ukraine swapped just over 2,000 prisoners of war across two days, the largest exchange of their nearly five-year-old conflict.",
+     "why_it_matters": "Prisoner exchanges are among the few concrete steps both sides have taken, and this one is being framed as progress in U.S.-led efforts to end the war. It gives the diplomacy a tangible result at a time when broader peace talks remain unresolved.",
+     "what_next": "Further stages of the exchange are expected later this month.",
+     "image_subject": "Gomel",
+     "body": [
+      "President Trump thanked Vladimir Putin and Volodymyr Zelensky, along with envoys Steve Witkoff and Jared Kushner, who traveled to Belarus to oversee the handover. The exchange began Tuesday and is happening in stages, and the Washington Examiner reports that Moscow and Kyiv plan to swap another 700 soldiers before the year ends, while the New York Times reports that each side is set to release 1,702 soldiers.",
+      "The envoys have faced criticism that they have been **too soft on Russia**, so the swap gives them a concrete result to point to as peace talks continue. While in Belarus, Witkoff and Kushner also declined to describe the war as an invasion, a stance that sits alongside their push for progress toward ending the fighting."
+     ],
+     "key_numbers": [
+      "**2,000+**: prisoners of war released by both sides over two days",
+      "**500–502**: prisoners released from each side on Wednesday, as reported figures differ"
+     ],
+     "sources": [
+      "NPR",
+      "Washington Examiner",
+      "Washington Times",
+      "New York Times",
+      "BBC News",
+      "Wall Street Journal",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%D0%9F%D0%B0%D0%BB%D0%B0%D1%86%D0%B0%D0%B2%D0%B0-%D0%BF%D0%B0%D1%80%D0%BA%D0%B0%D0%B2%D1%8B_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D1%9E_%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%96._%D0%A4%D0%B0%D1%81%D0%B0%D0%B4_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0.jpg/960px-%D0%9F%D0%B0%D0%BB%D0%B0%D1%86%D0%B0%D0%B2%D0%B0-%D0%BF%D0%B0%D1%80%D0%BA%D0%B0%D0%B2%D1%8B_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D1%9E_%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%96._%D0%A4%D0%B0%D1%81%D0%B0%D0%B4_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BB%D0%B0%D1%86%D0%B0%D0%B2%D0%B0-%D0%BF%D0%B0%D1%80%D0%BA%D0%B0%D0%B2%D1%8B_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D1%9E_%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%96._%D0%A4%D0%B0%D1%81%D0%B0%D0%B4_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0.jpg",
+      "author": "Аляксей Мацеша (дазвол - http://fgb.by/viewtopic.php?p=46703#46703)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Gomel",
+      "file": "Палацава-паркавы_комплекс_ў_Гомелі._Фасад_палаца.jpg",
+      "article": "https://en.wikipedia.org/wiki/Gomel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "New York is sending 200 more officers onto subways next week, after the killing of a chef on a Brooklyn platform.",
+    "Mayor Zohran Mamdani unveiled a $60M \"Best in Class\" education plan that would merge undersized schools and add 256 specialized programs.",
+    "Amazon warned that a New York City delivery bill could cost 5,000 jobs ahead of a City Council vote Thursday.",
+    "Landlords are asking a higher court to revive their lawsuit against the rent freeze on nearly a million apartments."
+   ],
+   "quiz": [
+    {
+     "q": "What prompted New York to move 200 extra officers onto subways?",
+     "options": [
+      "A federal order to reduce subway staffing",
+      "The killing of a chef on a Brooklyn platform",
+      "A rise in fare evasion across the system",
+      "Complaints about late-night train delays"
+     ],
+     "answer": 1,
+     "why": "The 200 officers are being sent in after the killing of a chef on a Brooklyn subway platform renewed safety concerns underground.",
+     "story": 1
+    },
+    {
+     "q": "What is the main goal of Mayor Mamdani's \"Best in Class\" education plan?",
+     "options": [
+      "Expanding charter schools across all five boroughs",
+      "Merging undersized public schools and adding specialized programs",
+      "Raising teacher pay with a $60M budget",
+      "Ending algebra requirements for eighth graders"
+     ],
+     "answer": 1,
+     "why": "The plan would merge undersized public schools while adding 256 specialized programs that don't require admissions screening, in response to falling enrollment.",
+     "story": 2
+    },
+    {
+     "q": "Why does Amazon say the NYC delivery bill could hurt its workforce?",
+     "options": [
+      "It could cost about 5,000 jobs",
+      "It would move the vote to a later date",
+      "It would require Amazon to hire 5,000 more employees",
+      "It would ban third-party delivery contractors outright"
+     ],
+     "answer": 0,
+     "why": "Amazon has warned the bill could cost 5,000 jobs, days before the City Council votes on it.",
+     "story": 3
+    },
+    {
+     "q": "What are the NYC landlords asking a higher court to do?",
+     "options": [
+      "Block the Rent Guidelines Board from meeting in June",
+      "Overturn Eric Adams's rent guidelines",
+      "Revive their lawsuit challenging the rent freeze",
+      "Lift the rent freeze on nearly a million apartments"
+     ],
+     "answer": 2,
+     "why": "The landlords filed an appeal asking the First Department to revive their lawsuit against the rent freeze, which a November ruling had upheld.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 10,
+     "outlets": [
+      "Fox News",
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "NYPD accelerating placement of 200 new officers on subways amid fears of violence",
+       "url": "https://gothamist.com/news/nypd-accelerating-placement-of-200-new-officers-on-subways-amid-fears-of-violence",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NYPD to deploy 200 more cops on subways in wake of Jacky Liang death",
+       "url": "https://nypost.com/2026/12/16/us-news/nypd-to-deploy-200-more-cops-on-subways-in-wake-of-jacky-liang-death/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "NYPD to surge 200 more cops into NYC subways next week as outcry over Jacky Liang murder continues",
+       "url": "https://www.amny.com/news/nypd-surge-cops-subways-jacky-liang-murder/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "NYPD to Deploy 200 Additional Officers to Subway, Addressing Fears After Jacky Liang’s Killing",
+       "url": "https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NYPD adding 200 officers to subway system",
+       "url": "https://thehill.com/homenews/state-watch/6285933-nypd-expedites-subway-officers/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing",
+       "url": "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Feds launch crackdown on violent crime in NYC subways, targeting repeat offenders",
+       "url": "https://gothamist.com/news/feds-launch-crackdown-on-violent-crime-in-nyc-subways-targeting-repeat-offenders",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Feds target violent NYC subway crime as police chief warns 'the status quo is intolerable'",
+       "url": "https://www.foxnews.com/us/feds-target-violent-nyc-subway-crime-police-chief-warns-status-quo-intolerable",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death",
+       "url": "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Prosecutors Bring Federal Charges in Two New York Subway Attacks",
+       "url": "https://www.wsj.com/us-news/prosecutors-bring-federal-charges-in-two-new-york-subway-attacks-8014c4a6",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "NYPD unions call for more cops in the subway, blame Mamdani: ‘Putting a Band-Aid on it’",
+       "url": "https://nypost.com/2026/12/16/us-news/nypd-unions-call-for-more-cops-in-the-subway-blame-mamdani-putting-a-band-aid-on-it/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "These Were the 8 People Killed in the NYC Subway This Year",
+       "url": "https://www.nytimes.com/2026/12/16/nyregion/subway-8-men-killed.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Dropping the hammer: Feds charge two alleged NYC subway attackers, vow to ‘step in’ to battle transit crime after Jacky Liang murder",
+       "url": "https://www.amny.com/news/feds-charge-nyc-subway-attackers-transit-crime/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Feds unveil charges against two maniacs accused of random NYC subway attacks",
+       "url": "https://nypost.com/2026/12/16/us-news/feds-unveil-charges-against-two-maniacs-accused-of-random-nyc-subway-attacks/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC subways",
+     "headline": "NYPD moves 200 more officers onto subways after Jacky Liang's killing",
+     "lede": "New York is rushing 200 extra officers into its subway system after the killing of a chef on a Brooklyn platform set off fresh alarm about safety underground.",
+     "why_it_matters": "Subway safety has become a major political fight in New York, with police unions and City Hall disagreeing over whether more officers are the answer. The combined city and federal response signals how seriously officials are treating the rise in violence.",
+     "what_next": "The 200 officers are scheduled to begin patrolling the subway system next week.",
+     "image_subject": "New York City Subway",
+     "body": [
+      "The NYPD is bringing the 200 officers in next week, ahead of their original February start, and they'll join the 100 deployed in late November. Police leaders say they're responding to calls from the public, elected officials and police themselves for a bigger presence on trains and platforms. At the same time, federal prosecutors have charged two men in separate subway attacks, including a Rockefeller Center hammer assault and a Bronx shooting, under an effort called **Operation Safe Passage**.",
+      "Subway violence has been climbing. The number of people killed on the system this year has doubled from last year, and police unions say City Hall isn't adding enough officers to keep up. Federal involvement marks a shift, with the FBI set to help police and watch the system as the crackdown targets repeat offenders."
+     ],
+     "key_numbers": [
+      "**200**: additional officers heading into the subway next week",
+      "**2,500+**: officers now assigned to the NYPD Transit Bureau",
+      "**Doubled**: rise in subway deaths this year compared with last year"
+     ],
+     "sources": [
+      "Gothamist",
+      "New York Post",
+      "amNY",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Fox News",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/MTA_NYC_Subway_1_train_leaving_125th_St.jpg/960px-MTA_NYC_Subway_1_train_leaving_125th_St.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:MTA_NYC_Subway_1_train_leaving_125th_St.jpg",
+      "author": "Mtattrain",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City Subway",
+      "file": "MTA_NYC_Subway_1_train_leaving_125th_St.jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City_Subway"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "THE CITY",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Mamdani unveils ‘Best in Class’ education plan calling for merging undersized public schools, using unscreened enrollment for specialized programs",
+       "url": "https://www.amny.com/news/mamdani-unveils-best-in-class-education-plan-calling-for-merging-undersized-public-schools-using-unscreened-enrollment-for-specialized-programs/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Mamdani and schools chancellor announce their vision for improving NY public schools",
+       "url": "https://gothamist.com/news/mamdani-and-schools-chancellor-announce-their-vision-for-improving-ny-public-schools",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Here’s Mamdani’s Education Plan for NYC Public Schools",
+       "url": "https://www.nytimes.com/2026/12/16/nyregion/public-schools-education-plan-nyc-mamdani.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Mamdani unveils $60M education plan that adds 256 more programs, merges under-enrolled schools",
+       "url": "https://nypost.com/2026/12/16/us-news/mamdani-unveils-60m-schools-plan-that-will-add-256-more-programs-merge-schools/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Mayor, Chancellor to Unveil Blueprint for NYC Schools",
+       "url": "https://www.nytimes.com/2026/12/16/nyregion/nyc-school-blueprint-mamdani.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Mamdani’s New Education Plan Includes Hundreds of Speciality Elementary, Middle Schools",
+       "url": "https://www.thecityreporter.nyc/2026/12/16/nyc-public-schools-algebra-stem-kamar-samuels-segregation/",
+       "source": "THE CITY",
+       "bias": "Center"
+      },
+      {
+       "title": "Nikole Hannah-Jones slams Mamdani's education blueprint as a 'separate but equal plan'",
+       "url": "https://gothamist.com/news/nikole-hannah-jones-slams-mamdanis-education-blueprint-as-a-separate-but-equal-plan",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "NYC schools",
+     "headline": "Mamdani unveils $60M plan to merge schools and add 256 programs",
+     "lede": "New York City's mayor has rolled out a sweeping education plan that would merge undersized public schools while adding hundreds of new specialized programs.",
+     "why_it_matters": "Enrollment decline is forcing a hard question for city schools: how to fund and staff programs when there are fewer students. The plan's mix of mergers and new programs shows how the city plans to respond.",
+     "what_next": null,
+     "image_subject": "Zohran Mamdani",
+     "body": [
+      "The plan, called \"Best in Class,\" would create 256 specialized programs that don't require admissions screening, and would transform hundreds of elementary and middle schools with focuses such as STEM or the arts. It also calls for more eighth graders to take algebra and for more schools to use reading curriculums built around whole books. Schools Chancellor Kamar Samuels joined Mayor Zohran Mamdani in announcing it.",
+      "Enrollment is the driving concern: public school enrollment has fallen nearly 180,000 over the past decade, including 23,000 in the most recent school year alone. Critics say the three-page release lacks detail, and author Nikole Hannah-Jones called the blueprint a \"separate but equal plan.\""
+     ],
+     "key_numbers": [
+      "**256**: new specialized programs that don't require admissions screening",
+      "**$60M**: cost of the education plan",
+      "**180,000**: drop in public school enrollment over the past 10 years",
+      "**23,000**: drop in public school enrollment in the latest school year"
+     ],
+     "sources": [
+      "amNY",
+      "Gothamist",
+      "New York Times",
+      "New York Post",
+      "THE CITY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/960px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1303,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "author": "Dmitryshein",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Zohran Mamdani",
+      "file": "Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Zohran_Mamdani"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "THE CITY",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
+       "url": "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: source",
+       "url": "https://nypost.com/2026/12/16/business/nyc-lawmakers-blindsided-by-amazon-ultimatum-on-controversial-delivery-bill/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "How Mamdani’s Amazon Delivery Bill Could Reverberate Across America",
+       "url": "https://www.wsj.com/business/retail/new-york-amazon-delivery-bill-america-5c0af75b",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "What to Know About the Mamdani-Backed Anti-Amazon Bill",
+       "url": "https://www.thecityreporter.nyc/2026/12/16/amazon-delivery-protection-act-nyc-mamdani-what-to-know/",
+       "source": "THE CITY",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Amazon",
+     "headline": "Amazon warns NYC delivery bill could cost 5,000 jobs before Thursday vote",
+     "lede": "Amazon has warned that a New York City delivery bill backed by Mayor Zohran Mamdani could cost 5,000 jobs, just days before the City Council votes on it.",
+     "why_it_matters": "The fight over who is responsible for contracted gig-style drivers could set a precedent for how other cities regulate big delivery companies. It's a test of how far local rules can reach into a national retailer's operations.",
+     "what_next": "The New York City Council is set to vote on the bill on Thursday.",
+     "image_subject": "Amazon (company)",
+     "body": [
+      "The bill would reshape how Amazon and similar companies manage drivers, most of whom are third-party contractors, and Amazon is the law's clear target even though it covers any delivery business that subcontracts its last-mile fleet. Amazon has also said the measure could add a per-order fee. City lawmakers reportedly had no warning of the company's ultimatum, which landed the same week the council is set to act.",
+      "**Last-mile delivery** is the final leg of getting a package to your door, and it's where much of the labor is. Because the drivers often work for contractors rather than the retailer itself, the bill would tie the company more closely to the people in its blue vests. Supporters and critics alike see it as a potential template for other cities."
+     ],
+     "key_numbers": [
+      "**5,000**: jobs Amazon says could be lost"
+     ],
+     "sources": [
+      "Fox News",
+      "New York Post",
+      "Wall Street Journal",
+      "THE CITY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Amazon_Tower_I_topped_out%2C_June_2015.jpg/960px-Amazon_Tower_I_topped_out%2C_June_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1440,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg",
+      "author": "SounderBruce",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Amazon (company)",
+      "file": "Amazon_Tower_I_topped_out,_June_2015.jpg",
+      "article": "https://en.wikipedia.org/wiki/Amazon_(company)"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "New York Post",
+      "New York Times",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "NYC Landlords Move to Revive Lawsuit Challenging Mamdani’s Rent Freeze",
+       "url": "https://www.nytimes.com/2026/12/16/nyregion/rent-stabilized-freeze-nyc-apartments.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NYC landlords against rent freeze appeal court ruling that dismissed their case in bid to revive legal battle",
+       "url": "https://www.amny.com/law/landlords-appeal-court-upheld-rent-freeze/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "NYC landlord battles to save his building from same construction failures that led to deadly Flatbush collapse",
+       "url": "https://nypost.com/2026/12/16/us-news/nyc-landlord-battles-to-save-his-building-from-same-construction-failures-that-led-to-deadly-flatbush-collapse/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC rent",
+     "headline": "NYC landlords ask appeals court to revive suit against rent freeze",
+     "lede": "New York City landlords are asking a higher court to revive their lawsuit challenging the rent freeze on nearly a million apartments.",
+     "why_it_matters": "The case will help decide whether a rent freeze affecting roughly a million homes stands. It is a closely watched test of how far city rent rules can go.",
+     "what_next": "The First Department will now consider the landlords' appeal and decide whether the case goes forward.",
+     "image_subject": "New York City Rent Guidelines Board",
+     "body": [
+      "The landlords are represented by Randy Mastro, who served as First Deputy Mayor under Eric Adams, and their **appeal** was filed with the First Department on Wednesday.",
+      "The Rent Guidelines Board set the freeze in June, and it covers rent-stabilized apartments across the city. A November ruling had already upheld the freeze, which is why the landlords are now asking a higher court to step in."
+     ],
+     "key_numbers": [
+      "**Nearly 1 million**: stabilized apartments covered by the freeze"
+     ],
+     "sources": [
+      "New York Times",
+      "amNY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City",
+      "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "A federal Border Patrol agent has been charged with murder in the January killing of Alex Pretti during Minnesota's immigration crackdown, though state officials must still show he acted beyond the scope of his duties.",
+    "A House ethics panel found that Rep. Henry Cuellar likely broke rules by accepting more than $600,000 in foreign gifts and recommended the full House censure him and impose a financial penalty, even though he was pardoned of related bribery charges.",
+    "The Supreme Court agreed to decide whether states can ban high-capacity gun magazines, in a case challenging New Jersey's bans, and is separately weighing bans on AR-15-style rifles.",
+    "The National Park Service lifted restrictions, effective immediately, so lawfully permitted visitors can bring guns into visitor centers and public park facilities, though shooting in parks remains banned unless specifically authorized."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 8,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Immigration officer who fatally shot Alex Pretti acted 'outside the scope of his duties': Attorney",
+       "url": "https://thehill.com/homenews/state-watch/6284473-minnesota-renee-good-alex-pretti-shootings-dhs-force-attorney/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration",
+       "url": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
+       "url": "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/minnesota-waiting-see-immigration-officer-charged-alex-prettis-death/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The Challenges Minnesota Prosecutors Face Convicting a Federal Agent of Murder",
+       "url": "https://www.wsj.com/us-news/law/the-challenges-minnesota-prosecutors-face-convicting-a-federal-agent-of-murder-315afb68",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "The Extensive Efforts to Protect Immigration Agents Who Shoot Someone",
+       "url": "https://www.wsj.com/us-news/ice-shootings-federal-immigration-agents-d2a13b41",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+       "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Morning news brief",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Frey: Murder charges in Alex Pretti shooting 'not enough'",
+       "url": "https://thehill.com/homenews/state-watch/6284093-alex-pretti-shooting-minnesota-charges-ice-shooting-jacob-frey/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+       "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Comey prosecution faces fresh legal hurdles: Join the live discussion",
+       "url": "https://thehill.com/newsletters/the-gavel/the-gavel-live-briefing/6284913-james-comey-prosecution-fresh-challenges-minnesota-alex-pretti-shooting-case-live-discussion/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Immigration",
+     "headline": "Border Patrol agent charged with murder in Alex Pretti killing",
+     "lede": "A federal agent has been charged with murder in the killing of Alex Pretti during Minnesota's immigration crackdown in January, a first for a federal agent in this case.",
+     "why_it_matters": "The case tests whether state prosecutors can hold federal immigration agents criminally accountable, a question that could shape how future shootings are handled. It also marks a new front in the fight between Democrats and the Trump administration over immigration enforcement.",
+     "what_next": "A nationwide arrest warrant has been issued for Jesus Ochoa, and Minnesota authorities are waiting to see whether he turns himself in.",
+     "image_subject": "Alex Pretti",
+     "body": [
+      "Minnesota authorities are now waiting to see whether the officer, identified in a nationwide arrest warrant as Jesus Ochoa, turns himself in. State officials will have to show he acted **beyond the scope of his duties**, which is the central legal hurdle for prosecutors. A civil rights attorney representing the family of Renee Good, who was also killed by an immigration officer, has argued that the shooting falls outside those duties and can therefore be prosecuted at the state level.",
+      "Federal agents are generally shielded from local prosecution when acting within their jobs, and critics say a federal campaign often makes local investigations harder by keeping investigators away from scenes and moving witnesses. Minneapolis Mayor Jacob Frey called the charges **\"not enough\"** and criticized the federal government for not pursuing charges itself."
+     ],
+     "key_numbers": [
+      "**6**: fatal shootings by immigration agents examined in a New York Times review"
+     ],
+     "sources": [
+      "NPR",
+      "The Hill",
+      "New York Times",
+      "Washington Times",
+      "Wall Street Journal",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Ethics panel finds Cuellar violated House rules in accepting foreign payments",
+       "url": "https://thehill.com/homenews/house/6285907-cuellar-violations-foreign-gifts/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Ethics Committee finds Henry Cuellar violated House conduct for accepting $600,000 from foreign entities",
+       "url": "https://www.washingtonexaminer.com/news/house/4836470/ethics-committee-finds-henry-cuellar-violated-house-conduct-for-accepting-600000-from-foreign-entities/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Ethics Committee finds Henry Cuellar likely violated House conduct for accepting $600,000 from foreign entities",
+       "url": "https://www.washingtonexaminer.com/policy/finance/4836470/ethics-committee-finds-henry-cuellar-violated-house-conduct-for-accepting-600000-from-foreign-entities/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Rep. Cuellar violated rules with $600K in gifts, House ethics panel says",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/henry-cuellar-violated-rules-600k-gifts-house-ethics-panel-says/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
+       "url": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump-pardoned Dem Rep. Henry Cuellar faces censure, $600K-plus fine over foreign payments to wife",
+       "url": "https://nypost.com/2026/12/16/us-news/trump-pardoned-dem-rep-henry-cuellar-faces-censure-600k-plus-fine-over-foreign-payments-to-wife/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Congress",
+     "headline": "House ethics panel says Rep. Cuellar broke rules on foreign payments",
+     "lede": "A House ethics panel has found that Rep. Henry Cuellar, a Texas Democrat, likely violated House rules by accepting more than $600,000 in gifts from foreign entities.",
+     "why_it_matters": "The case shows that a presidential pardon does not end congressional accountability. It also tests how the House polices foreign money flowing to members' families.",
+     "what_next": "The recommended censure would go to a full House vote.",
+     "image_subject": "Henry Cuellar",
+     "body": [
+      "The bipartisan committee charged Cuellar with four violations: three tied to accepting foreign gifts and one tied to **financial disclosure** infractions. It has recommended that the full House censure him, a move that would formally rebuke him, and the panel also recommended a financial penalty.",
+      "Cuellar's case drew attention because President Trump had pardoned him of bribery charges tied to the same matter. The payments involved his wife's business ventures, and the ethics process is separate from criminal law, so the House can act even after a pardon."
+     ],
+     "key_numbers": [
+      "**$600,000**: approximate value of foreign gifts at issue",
+      "**Four**: violations charged, three on foreign gifts and one on disclosures"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times",
+      "New York Times",
+      "New York Post",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Henry_Cuellar%2C_official_portrait.jpg/960px-Henry_Cuellar%2C_official_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1443,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Henry_Cuellar,_official_portrait.jpg",
+      "author": "Eric Connolly; U.S. House Office of Photography",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Henry Cuellar",
+      "file": "Henry_Cuellar,_official_portrait.jpg",
+      "article": "https://en.wikipedia.org/wiki/Henry_Cuellar"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "New York Times",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
+       "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Supreme Court to Hear Another Major Gun-Rights Case",
+       "url": "https://www.wsj.com/us-news/law/supreme-court-to-hear-another-major-gun-rights-case-76cce71e",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Supreme Court to consider whether bans on high-capacity gun magazines are constitutional",
+       "url": "https://www.washingtonexaminer.com/news/supreme-court/4835828/justices-consider-constitutionality-bans-high-capacity-magazines/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Supreme Court agrees to decide whether Second Amendment covers high-capacity magazines",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/supreme-court-agrees-decide-whether-second-amendment-covers-high/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "US Supreme Court will review state ban on high-capacity gun magazines",
+       "url": "https://www.bbc.co.uk/news/articles/cvze77gjn204o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Gun rights",
+     "headline": "Supreme Court agrees to decide on high-capacity gun magazine bans",
+     "lede": "The Supreme Court has agreed to decide whether states can ban high-capacity gun magazines.",
+     "why_it_matters": "The court's decision could set nationwide limits on how states regulate guns and ammunition capacity. It adds to a growing list of major Second Amendment cases.",
+     "what_next": null,
+     "image_subject": "Supreme Court of the United States",
+     "body": [
+      "The justices took up the case on Wednesday, an appeal in Davenport v. Association of New Jersey Rifle and Pistol Clubs. It challenges New Jersey's ban on \"assault weapons\" and its ban on high-capacity magazines, and asks whether those laws violate the Second Amendment. The court is also separately weighing whether state and local bans on **AR-15-style rifles** conflict with the Second Amendment.",
+      "The Second Amendment protects the right to bear arms, and the court has taken on several major gun cases in recent years. These rulings could shape how far states can go in regulating firearms. Assault-style rifles are owned by millions of Americans, so the outcome could affect a large number of gun owners."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "New York Post",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Visitors may now bring guns to national parks",
+       "url": "https://thehill.com/homenews/administration/6285791-national-park-guns-policy-change/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Visitors may now bring guns to national parks",
+       "url": "https://thehill.com/policy/energy-environment/6285791-national-park-guns-policy-change/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "National Park Service Allows Visitors to Bring Guns Into Public Facilities",
+       "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump administration change allows guns inside US national parks facilities",
+       "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Visitors to US national parks can now carry guns in public buildings: officials",
+       "url": "https://nypost.com/2026/12/16/us-news/visitors-to-us-national-parks-can-now-carry-guns-in-public-buildings-officials/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "NPS lets guns into park service facilities",
+       "url": "https://thehill.com/newsletters/energy-environment/6286369-nps-lets-guns-into-park-service-facilities/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "National parks",
+     "headline": "Visitors can now bring guns into national park visitor centers",
+     "lede": "The National Park Service has lifted restrictions that kept firearms out of visitor centers and other public park facilities.",
+     "why_it_matters": "The change reshapes one of the most visited public spaces in the country, bringing a long-running debate over guns into places many families see as nature-focused. It also shows how federal rules can shift without new laws passing.",
+     "what_next": null,
+     "image_subject": "National Park Service",
+     "body": [
+      "The change took effect immediately and covers visitors who are legally allowed to carry a gun. They can enter areas generally open to the public, such as lobbies and exhibit halls, but not employee offices or other restricted spaces. How the rules apply in practice depends on federal, state and local laws. Visitors still cannot use or discharge a firearm in a park unless a law specifically authorises it.",
+      "The move is part of a broader set of federal regulations announced under the Trump administration. Because park facilities are federal property, the new policy changes what lawful gun owners can bring into those buildings without changing the rules for shooting inside park boundaries."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "New York Times",
+      "BBC News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "New York's attorney general is probing whether Nvidia's board knew about CEO Jensen Huang's affair with a woman linked to Chinese intelligence, weeks after he returned as CEO.",
+    "Police in California recovered an estimated $200 million in stolen Nvidia AI chips found inside tractor-trailers, and two people were arrested.",
+    "U.S. prosecutors subpoenaed JPMorgan Chase, Bank of America and Wells Fargo over alleged political debanking, but found no legal violations.",
+    "Iran has widened its attacks on shipping around the Strait of Hormuz, hitting cargo vessels beyond tankers."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "NY AG Tish James launches Nvidia investigation over Jensen Huang affairs",
+       "url": "https://nypost.com/2026/12/16/us-news/ny-ag-tish-james-launches-investigation-in-nvidia-over-jensen-huang-affairs/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "New York’s Attorney General Opens Investigation Into Nvidia",
+       "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "New York attorney general opens probe into Nvidia scandal",
+       "url": "https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Letitia James opens New York investigation into Nvidia and Jensen Huang scandal",
+       "url": "https://www.washingtonexaminer.com/news/justice/4836202/letitia-james-new-york-investigation-nvidia-jensen-huang-scandal/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
+       "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Jensen Huang admits to more affairs with foreign women in classified hearing",
+       "url": "https://www.washingtonexaminer.com/policy/national-security/4835738/jensen-huang-admits-more-affairs-foreign-women-classified-hearing/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Nvidia executive takes on duties of employee Huang had affair with",
+       "url": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Another Jensen Huang Bombshell",
+       "url": "https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+       "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "New York opens probe into Nvidia's board over CEO Jensen Huang's affairs",
+     "lede": "New York's attorney general is investigating whether Nvidia's board knew about CEO Jensen Huang's affair with a woman linked to Chinese intelligence.",
+     "why_it_matters": "The case puts a spotlight on how major tech companies vet top executives whose personal lives could create security exposure. It also raises questions about what corporate boards are expected to know.",
+     "what_next": "The attorney general's inquiry and the congressional probe will continue, though the articles do not say when either will conclude.",
+     "image_subject": "Nvidia",
+     "body": [
+      "Attorney General Letitia James's office subpoenaed Nvidia last month to find out what its directors and executives knew about the relationship with Alice Huang, an executive at Singapore-based data center company Megaspeed. Separately, Huang reportedly told House Intelligence Committee lawmakers in a closed-door hearing that he had more affairs with foreign women than he had first disclosed. Nvidia has temporarily moved duties away from Kimberly Powell, an employee Huang had an affair with, who is now on leave.",
+      "**Lawmakers are probing blackmail risks**, which is why the testimony has drawn so much attention. The development comes only weeks after Huang was reinstated as Nvidia's chief executive, so the scrutiny lands on a leader who has just returned to the job."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Fox News",
+      "Financial Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "CNBC",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
+       "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+       "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Illegal migrants steal $200M in Nvidia chips in California in another massive security breach for $3T tech giant: cops",
+       "url": "https://nypost.com/2026/12/16/us-news/california-cops-bust-two-illegal-nationals-in-200m-nvidia-chip-heist/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Police recover nearly $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
+       "url": "https://nypost.com/2026/12/16/us-news/police-recover-nearly-200m-in-stolen-nvidia-chips-after-pursuing-a-fleeing-tractor-trailer/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "California authorities recover $200M in stolen Nvidia chips",
+       "url": "https://thehill.com/policy/technology/6285971-california-recovers-stolen-nvidia-chips/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Over $200 million in stolen Nvidia chips recovered from trailers in California",
+       "url": "https://www.washingtonexaminer.com/news/crime/4835992/200-million-stolen-nvidia-chips-recovered-trailer-california-technology-hub-near-los-angeles/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "New details emerge about illegal Indians’ $200M Nvidia chip heist in California that sparked national security fears",
+       "url": "https://nypost.com/2026/12/16/us-news/new-details-emerge-about-illegal-indians-200m-nvidia-chip-heist/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "California police recover $200 million in stolen Nvidia chips",
+     "lede": "Police in California say they have recovered an estimated $200 million in stolen Nvidia AI chips, found inside tractor-trailers.",
+     "why_it_matters": "Nvidia's chips power much of the AI industry, so a theft of this size highlights the security risks around high-value hardware. It also adds to scrutiny of how the company's products reach buyers.",
+     "what_next": null,
+     "image_subject": "Nvidia",
+     "body": [
+      "The trouble started when Ontario police responded to a report of a stolen tractor-trailer, and officers located it as it fled. A second trailer was later recovered, and two people were arrested in the Inland Empire. Police called the heist the work of a **sophisticated criminal syndicate**, while one New York Post report cites a criminal complaint valuing property taken and destroyed at nearly $42 million.",
+      "Nvidia's AI chips are central to the current tech boom, so the theft has drawn attention to how such valuable hardware is moved and guarded. The company is already facing **questions from Congress** about how it distributes and sells its AI chips."
+     ],
+     "key_numbers": [
+      "**$200M**: estimated value of the recovered chips",
+      "**2**: tractor-trailers the chips were stored in",
+      "**2**: people arrested in connection with the heist"
+     ],
+     "sources": [
+      "New York Times",
+      "CNBC",
+      "New York Post",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Pirro outlines probe of major banks over political debanking",
+       "url": "https://thehill.com/business/6284294-watch-live-jeanine-pirro-doj-political-debanking-investigation/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
+       "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "US ‘debanking’ probe alleges political bias but finds no legal violations",
+       "url": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
+       "url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+       "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Debanking",
+     "headline": "Probe finds no laws broken in alleged political debanking by big banks",
+     "lede": "U.S. prosecutors accused several major banks of closing customers' accounts over political and religious beliefs, but found no legal violations.",
+     "why_it_matters": "The allegations raise the question of whether banks can close accounts over customers' political or religious beliefs. Because prosecutors found no legal violations, the findings stop short of a legal finding against the banks.",
+     "what_next": "Pirro is scheduled to speak Wednesday about the investigation.",
+     "image_subject": "JPMorgan Chase",
+     "body": [
+      "Prosecutors subpoenaed **JPMorgan Chase, Bank of America and Wells Fargo** for records on the closed accounts and the explanations given. Newly released records suggest JPMorgan shut Donald Trump's accounts in 2021 following the Jan. 6 riot. CNBC also named Capital One as a bank Pirro accused of debanking Trump and other customers.",
+      "The probe is led by Jeanine Pirro, the U.S. attorney for the District of Columbia, and centres on whether customers were cut off for **political or religious reasons**. Trump officials have signalled an end to probes into JPMorgan and other big banks."
+     ],
+     "key_numbers": [
+      "**3**: major banks subpoenaed for account records",
+      "**2021**: year JPMorgan closed Trump's accounts, according to records"
+     ],
+     "sources": [
+      "The Hill",
+      "Wall Street Journal",
+      "Financial Times",
+      "New York Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/270parkave_from_empirestate_03_14_2025_%28cropped%29.jpg/960px-270parkave_from_empirestate_03_14_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 2098,
+      "file_page": "https://commons.wikimedia.org/wiki/File:270parkave_from_empirestate_03_14_2025_(cropped).jpg",
+      "author": "Jfendi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "JPMorgan Chase",
+      "file": "270parkave_from_empirestate_03_14_2025_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/JPMorgan_Chase"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "Financial Times",
+      "Fox News",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+       "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+       "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+       "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
+       "url": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Iran",
+     "headline": "Iran widens attacks on shipping as its oil income nears an end",
+     "lede": "Iran has expanded its strikes beyond tankers, hitting a range of cargo vessels around the Strait of Hormuz even as U.S.-backed oil flows continue.",
+     "why_it_matters": "The conflict is now squeezing global shipping lanes and Iran's domestic economy at the same time. How long Tehran can hold out will shape the region's energy supply and the pressure on both sides.",
+     "what_next": "Iran's economic pain is expected to peak in spring, when the blockade deadline and its frozen overseas funds will determine how long it can stay afloat.",
+     "image_subject": "Strait of Hormuz",
+     "body": [
+      "The attacks have hit ships carrying everything from gas to livestock, leaving a trail of damage and injuries, and the latest week ranks among the heaviest for attacks since the U.S. and Israel launched the current war. Iran is also grappling with severe energy shortfalls at home, with its gas output strong but its power supply badly short, as the conflict adds to years of **policy missteps and underinvestment**.",
+      "Iran's oil revenue is expected to run out in December, but **billions of dollars held abroad by trustees** could keep the government afloat. Experts expect economic pain to peak in the spring, which is why U.S. officials are watching a blockade deadline closely."
+     ],
+     "key_numbers": [
+      "**December**: month Iran's oil income is expected to run out"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "Financial Times",
+      "New York Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/960px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 770,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "author": "MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Strait of Hormuz",
+      "file": "Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "article": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "UK inflation held steady at 3.6% in November, coming in softer than expected.",
+    "Senate Democrats want to repeal roughly $1 trillion in Republican health care cuts as U.S. healthcare spending keeps growing.",
+    "Indonesia's central bank raised rates for the fifth time this year as the rupiah stays Asia's worst-performing currency.",
+    "At the G20, Xi Jinping defended China's trade model as critics pressed on its cheap exports, and the core complaints remain unresolved."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "What is happening to UK prices?",
+       "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "November inflation data adds to case for a BoE December hold",
+       "url": "https://www.ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Inflation unexpectedly held steady at 3.6% in November",
+       "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Global inflation and interest rates tracker",
+       "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "U.K. Inflation Holds Steady as BOE Officials Decide on Key Rate",
+       "url": "https://www.wsj.com/world/uk/u-k-inflation-holds-steady-raising-chances-of-boe-rate-hold-c09e11b3",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "UK inflation rate remains at 3.6%",
+       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "UK inflation",
+     "headline": "UK inflation holds at 3.6% as price pressures ease",
+     "lede": "UK inflation held steady at 3.6% in November, coming in softer than expected.",
+     "why_it_matters": "Inflation is a key gauge for the Bank of England when it sets interest rates, which feed into mortgages, loans and savings. A cooler reading gives policymakers more room to weigh their options.",
+     "what_next": "The Bank of England will decide on interest rates this week.",
+     "image_subject": "Bank of England",
+     "body": [
+      "Higher prices for **food and clothing** were offset by lower costs for petrol and diesel, the Office for National Statistics said. Fuel savings helped keep the overall rate flat despite those rises.",
+      "The reading adds to a series of indicators suggesting price pressures are weaker than feared. Officials at the **Bank of England** meet this week to decide on borrowing costs, and the November figures land just ahead of that meeting."
+     ],
+     "key_numbers": [
+      "**3.6%**: annual inflation rate in November, unchanged from the previous reading"
+     ],
+     "sources": [
+      "Financial Times",
+      "Wall Street Journal",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bank-of-England.jpg/960px-Bank-of-England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 751,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Bank-of-England.jpg",
+      "author": "acediscovery",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Bank of England",
+      "file": "Bank-of-England.jpg",
+      "article": "https://en.wikipedia.org/wiki/Bank_of_England"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The U.S.’s total healthcare spending—by the government, individuals and businesses—grew to around $16,667 per American, new data shows",
+       "url": "https://www.wsj.com/health/healthcare/see-the-relentless-rise-of-americas-healthcare-spending-6d9839f2",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "'Ill-served': Dems push $1T spending hike amid inflation, rising rates — warn against debate over how to pay",
+       "url": "https://www.foxnews.com/politics/ill-served-dems-push-1t-spending-hike-amid-inflation-rising-rates-warn-against-debate-over-how-pay",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Healthcare",
+     "headline": "Democrats eye $1T rollback of GOP health cuts as spending climbs",
+     "lede": "Senate Democrats want to repeal roughly $1 trillion in Republican health care cuts just as U.S. healthcare spending keeps growing.",
+     "why_it_matters": "Per-person healthcare spending keeps rising, and the fight over Medicaid changes puts the question of how care gets paid for at the center of the debate.",
+     "what_next": null,
+     "image_subject": "Ron Wyden",
+     "body": [
+      "The push, laid out in a memo from Sen. Ron Wyden, targets **Trump's Medicaid changes**. The backdrop is spending: total U.S. healthcare outlays from government, individuals and businesses grew to about $16,667 for every American.",
+      "Fox News casts the plan as a **$1 trillion spending hike** arriving amid inflation and rising rates, and warns against letting the debate turn to how it would be paid for. Democrats are pushing to undo the cuts, which is the part of the story the two framings disagree on."
+     ],
+     "key_numbers": [
+      "**$16,667**: total U.S. healthcare spending per American",
+      "**$1 trillion**: roughly the amount of Republican health care cuts Senate Democrats plan to repeal"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ron_Wyden_117th_Congress.jpeg/960px-Ron_Wyden_117th_Congress.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Ron_Wyden_117th_Congress.jpeg",
+      "author": "U.S. Senate Photographic Studio",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Ron Wyden",
+      "file": "Ron_Wyden_117th_Congress.jpeg",
+      "article": "https://en.wikipedia.org/wiki/Ron_Wyden"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Financial Times",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "China Fends Off Another Push to Curb Its Cheap Exports",
+       "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The world should tell China to strengthen its currency",
+       "url": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "China trade",
+     "headline": "Xi Defends China's Trade Model at G20 as Critics Push Back",
+     "lede": "At the G20 summit, President Xi Jinping waved off fresh criticism of China's cheap exports and cast his country as a champion of free trade.",
+     "why_it_matters": "How China's trade model is handled shapes global trade relations and the terms on which its trading partners compete. The disagreement points to a wider fight over whether global trade rules are being applied evenly.",
+     "what_next": null,
+     "image_subject": "Xi Jinping",
+     "body": [
+      "Another push to curb China's low-priced exports has put the country's economic model under scrutiny, with critics arguing it tilts global trade. The Financial Times contends the summit was a **missed opportunity** to tackle the rising distortions that model causes, and that the world should press Beijing to **strengthen its currency**. Pressure over China's trade practices has been a recurring theme, and the latest round left the core complaints unresolved."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg/960px-Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped%2Bangle).jpg",
+      "author": "Simon Dawson / No 10 Downing Street",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Xi Jinping",
+      "file": "Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped+angle).jpg",
+      "article": "https://en.wikipedia.org/wiki/Xi_Jinping"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Indonesia raises interest rates for fifth time this year",
+       "url": "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Sweden’s Riksbank Holds Key Rate, Keeps 2027 Hike in Play",
+       "url": "https://www.wsj.com/economy/central-banking/swedens-riksbank-holds-key-rate-keeps-2027-hike-in-play-936c189d",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah",
+       "url": "https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Indonesia",
+     "headline": "Indonesia Raises Rates Again as Rupiah Stays Weak",
+     "lede": "Indonesia's central bank raised interest rates for the fifth time this year, as the rupiah remains Asia's worst-performing currency.",
+     "why_it_matters": "The episode shows how U.S. rate policy can ripple outward, shaping currencies and central bank decisions far from Washington.",
+     "what_next": null,
+     "image_subject": "Bank Indonesia",
+     "body": [
+      "Much of the strain is coming from outside Indonesia's borders. Tighter U.S. monetary policy, with Federal Reserve rates sitting higher, has put the **strong dollar** in a commanding position against the rupiah, which was already on the back foot before this latest move. For Indonesia, the result is a currency under pressure and borrowing costs that keep climbing."
+     ],
+     "key_numbers": [
+      "**5**: rate hikes by Bank Indonesia this year"
+     ],
+     "sources": [
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1d/Jakarta_Indonesia_Central-Bank-of-Indonesia-02.jpg/960px-Jakarta_Indonesia_Central-Bank-of-Indonesia-02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1344,
+      "file_page": "https://en.wikipedia.org/wiki/File:Jakarta_Indonesia_Central-Bank-of-Indonesia-02.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "subject": "Bank Indonesia",
+      "file": "Jakarta_Indonesia_Central-Bank-of-Indonesia-02.jpg",
+      "article": "https://en.wikipedia.org/wiki/Bank_Indonesia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "World leaders wrapped up two days of G20 talks at Trump's Florida golf resort, where he touted $625 billion in new trade deals while tariff tensions with allies stayed front and center.",
+    "Ukraine's election debate is heating up, with Kyiv saying a vote could follow a three-month ceasefire and Zelensky signaling he would step down if that would end the fighting.",
+    "At least two Nepalese UN peacekeepers were killed when Israeli artillery hit a UN facility in southern Syria, and Israel says it was a mistake and has ordered an investigation.",
+    "Cuba says it is releasing more than 700 prisoners, including political detainees, just ahead of Christmas, as US pressure on the island grows."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 9,
+     "outlets": [
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Top Oversight Democrat claims Trump 'is profiting' from G20 summit",
+       "url": "https://thehill.com/homenews/administration/6286412-trump-profiting-g20-summit/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "G20 takeaways: AI anxiety, Putin's virtual return, Trump-branded diplomacy, rekindled Xi bromance",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/g20-takeaways-trump-branded-diplomacy-rekindled-xi-bromance-putins/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Donald Trump’s tawdry G20 summit",
+       "url": "https://www.ft.com/content/cd85648d-6aa1-474f-8ea3-7fdfdc9a8b89",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Five takeaways from the G20 summit: Russia, AI, tariffs, and more",
+       "url": "https://www.washingtonexaminer.com/news/world/4835767/g20-summit-takeaways-russia-ai-tariffs/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "At the G20 Summit",
+       "url": "https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+       "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
+       "url": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Takeaways from Trump-Xi meeting at G20",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump-hosted G20 summit wraps up",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "G20 summit",
+     "headline": "Trump hosts G20 in Florida, touting trade deals and sparring over tariffs",
+     "lede": "World leaders gathered at President Trump's Florida golf resort for two days of talks on trade, AI, energy and security, ending with a Trump-Xi dinner.",
+     "why_it_matters": "The summit shows how the U.S. is using its own events and deals to set the agenda on trade, AI and security, while allies push back over tariffs. Questions about the forum's future and its direction are now on the table.",
+     "what_next": "The United Kingdom takes on the task of revitalising the G20 forum.",
+     "image_subject": "Trump National Doral Miami",
+     "body": [
+      "The summit's showcase moments drew mixed reactions. Trump touted **$625 billion in new trade deals**, tying U.S. market access to tariffs, AI and Ukraine, while Rep. Robert Garcia, the top Democrat on the House Oversight Committee, accused him of profiting by requiring guests to stay at his private property. Russia's Vladimir Putin also made a virtual appearance, and Trump's meeting with Xi Jinping drew the most attention.",
+      "The G20 brings together the world's largest economies, but commentators say it has been weakened and that Europe played a smaller role than usual. Tensions over tariffs between Washington and its allies were on display throughout the talks, and the United Kingdom now inherits the task of reviving the forum."
+     ],
+     "key_numbers": [
+      "**$625 billion**: value of new G20 trade deals Trump touted",
+      "**Two days**: length of the summit at Trump's Doral resort"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Times",
+      "Financial Times",
+      "Washington Examiner",
+      "New York Times",
+      "Fox News",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/DoralGolfResortNovember2010.jpg/960px-DoralGolfResortNovember2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 578,
+      "file_page": "https://commons.wikimedia.org/wiki/File:DoralGolfResortNovember2010.jpg",
+      "author": "Cfmyers",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Trump National Doral Miami",
+      "file": "DoralGolfResortNovember2010.jpg",
+      "article": "https://en.wikipedia.org/wiki/Trump_National_Doral_Miami"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "CNBC",
+      "Fox News",
+      "The Hill",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+       "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Zelensky says he'd be willing to step down if it would end war",
+       "url": "https://thehill.com/policy/international/6284038-volodymyr-zelensky-russia-ukraine-war-elections-step-down/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/french-president-emmanuel-macron-rebukes-trump-ukraine-remarks/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+       "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Ukraine war",
+     "headline": "Ukraine's election debate heats up as Trump and Kyiv clash",
+     "lede": "Trump's push for Ukrainian elections during the war is drawing sharp pushback from Kyiv and Paris.",
+     "why_it_matters": "Election timing is now tangled up with peace talks, with Washington, Kyiv and European capitals publicly disagreeing about how a deal could come together.",
+     "what_next": null,
+     "image_subject": "Volodymyr Zelenskyy",
+     "body": [
+      "Kyiv's Kira Rudik says Ukraine could hold elections after a **three-month ceasefire**, and she dared \"dictator Putin\" to go first. Macron called Trump's suggestion that Ukraine is unwilling to negotiate \"incorrect and inappropriate.\" Trump, after the G20 in Florida, said Putin wants a deal and Zelenskyy likely doesn't, admitting it's a gut feeling.",
+      "The war has dragged on for nearly five years, and critics are pressing Zelensky to hold a vote. He signaled he would **step down** if that would end the fighting, but questioned whether the criticism is really about his leadership."
+     ],
+     "key_numbers": [
+      "**Nearly five years**: length of the war",
+      "**Three months**: ceasefire Ukraine says would come before any election"
+     ],
+     "sources": [
+      "Fox News",
+      "The Hill",
+      "Washington Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1244,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+      "author": "Press Service of the President of Ukraine",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Volodymyr Zelenskyy",
+      "file": "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+       "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+       "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "At least 2 U.N. peacekeepers killed by apparent friendly fire from Israeli artillery",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/least-two-un-peacekeepers-killed-israels-friendly-fire/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Peacekeepers",
+     "headline": "Israeli artillery fire kills UN peacekeepers in southern Syria",
+     "lede": "At least two Nepalese UN peacekeepers were killed when Israeli artillery fire hit a UN facility in southern Syria, and Israel says the strike was a mistake.",
+     "why_it_matters": "When a country's own forces fire on UN peacekeepers, it raises questions about how safe UN personnel are when operating near the border. It also puts a spotlight on how militaries coordinate fire near UN positions.",
+     "what_next": "An investigation has been ordered into how the shell struck the UN facility.",
+     "image_subject": "Mount Hermon",
+     "body": [
+      "Israel's new prime minister, Gadi Eisenkot, has **expressed regret** and ordered an investigation, while the military says the shell was fired inadvertently. Reports differ on the toll: some put it at four peacekeepers, while others say two.",
+      "The outpost sits near Mount Hermon in the Golan Heights, where the peacekeepers were part of a UN force stationed in the area."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News",
+      "New York Times",
+      "Fox News",
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hermonsnow.jpg/960px-Hermonsnow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Hermonsnow.jpg",
+      "author": "Almog",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Mount Hermon",
+      "file": "Hermonsnow.jpg",
+      "article": "https://en.wikipedia.org/wiki/Mount_Hermon"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US to send hundreds more troops to Guantanamo Bay for military exercises",
+       "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4835803/us-troops-guantanamo-bay-military-exercise/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+       "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Cuba",
+     "headline": "Cuba pardons over 700 prisoners as US pressure mounts",
+     "lede": "Cuba says it is releasing more than 700 prisoners, including political detainees, just ahead of Christmas.",
+     "why_it_matters": "The timing puts Cuba's prisoner policy and its relationship with Washington under a sharper spotlight heading into the holidays. Pressure from the US is now visible on both the diplomatic and military fronts.",
+     "what_next": "Only a handful of releases have been independently confirmed so far, so the full scale of the clemency remains to be seen.",
+     "image_subject": "Guantanamo Bay detention camp",
+     "body": [
+      "The Pentagon is also moving hundreds of troops to Guantanamo Bay's military base for training exercises over the next few weeks. The shift comes as Washington tightens the squeeze on Havana, with the Trump administration blocking oil shipments and levying tariffs on the island.",
+      "**Opposition media** has so far reported only a handful of releases, though some of those freed are political prisoners. The clemency comes amid rising US political and military pressure on the island, which the articles describe as a backdrop to the move."
+     ],
+     "key_numbers": [
+      "**700+**: prisoners Cuba says it is pardoning"
+     ],
+     "sources": [
+      "NPR",
+      "Washington Examiner",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/NativityChristmasLights2.jpg/960px-NativityChristmasLights2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 686,
+      "file_page": "https://commons.wikimedia.org/wiki/File:NativityChristmasLights2.jpg",
+      "author": "File:NativityChristmasLights.jpg: derivative work: Crumpled Fire",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Christmas",
+      "file": "NativityChristmasLights2.jpg",
+      "article": "https://en.wikipedia.org/wiki/Christmas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "Meta has begun rolling out new teen safety features on Instagram and Facebook, including a scroll-break reminder after 15 minutes of continuous use.",
+    "House Democrats unveiled an AI Bill of Rights focused on civil liberties and children online, with new taxes alongside regulations in the plan.",
+    "Apple is tying its most advanced Siri features to paid iCloud+ subscriptions, while OpenAI's Skydive lets people control their computer by voice.",
+    "Treasury Secretary Bessent says an AI slowdown could be healthy, while a new CNBC survey finds most voters give Trump's handling of AI low marks."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "New York Times",
+      "The Hill",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
+       "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Meta begins scroll-break prompts for teens, with additional settlement-forced changes coming in 2027",
+       "url": "https://www.washingtontimes.com/news/2026/dec/16/meta-begins-scroll-break-prompts-teens-additional-settlement-forced/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Meta launches changes for teens in US following $18bn settlement",
+       "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Meta rolls out new safety features as part of state settlement",
+       "url": "https://thehill.com/policy/technology/6286173-meta-rolls-out-safety-features/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Social media",
+     "headline": "Meta Rolls Out Teen Screen-Break Reminders Under State Settlement",
+     "lede": "On Wednesday, Meta began rolling out new safety features for U.S. teens on Instagram and Facebook, the first changes under a landmark settlement with the states.",
+     "why_it_matters": "The rollout shows how a state settlement can directly shape the features teens use on Instagram and Facebook. It is a concrete example of regulators pushing platform design changes through legal agreements.",
+     "what_next": "More of the changes required by the settlement are due to arrive in 2027.",
+     "image_subject": "Meta Platforms",
+     "body": [
+      "Teens will now get a **scroll-break reminder** after 15 minutes of continuous use, and parents can partly control what shows up in their teen's feed. These are the first changes under that agreement, which covers nearly every state.",
+      "The deal, valued at $18bn, was reached last summer. Meta is also required to make further changes, which are set to arrive in 2027."
+     ],
+     "key_numbers": [
+      "**15 minutes**: continuous use before a scroll-break reminder appears",
+      "**$18bn**: value of the settlement with U.S. states",
+      "**2027**: year further settlement-required changes are due"
+     ],
+     "sources": [
+      "New York Times",
+      "Washington Times",
+      "BBC News",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/960px-Meta_HQ_2023.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 519,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+      "author": "InvadingInvader",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Meta Platforms",
+      "file": "Meta_HQ_2023.png",
+      "article": "https://en.wikipedia.org/wiki/Meta_Platforms"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "CNBC",
+      "City & State NY",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Jeffries lays out 'AI Bill of Rights' as Democrats jockey over technology's jurisdiction",
+       "url": "https://thehill.com/policy/technology/6285210-democrats-unveil-ai-bill-rights/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+       "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Hochul plans to soften anti-deepfake bill",
+       "url": "https://www.cityandstateny.com/policy/2026/12/hochul-plans-soften-anti-deepfake-bill/417853/",
+       "source": "City & State NY",
+       "bias": "Center"
+      },
+      {
+       "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
+       "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "House Democrats Target AI With New Taxes and Regulations",
+       "url": "https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI regulation",
+     "headline": "Democrats unveil AI Bill of Rights as jurisdiction fight looms",
+     "lede": "House Democrats have laid out their plan to regulate artificial intelligence once they take control of Congress next year.",
+     "why_it_matters": "Which congressional panels end up overseeing AI will shape how the technology is regulated. Democrats' agenda signals a push for new rules once they control both chambers.",
+     "what_next": "Democrats are set to take majorities in the House and Senate in January, when they plan to make AI regulation a priority.",
+     "image_subject": "Hakeem Jeffries",
+     "body": [
+      "The plan was unveiled by House Minority Leader Hakeem Jeffries, the likely next Speaker, and it stresses **protecting civil liberties and children online**. A separate proposal in Congress would create an FDA-like agency to oversee the AI industry. Lawmakers have not yet settled which committees will have authority over the technology.",
+      "Democrats have said AI regulation will be a priority once they hold majorities in both the House and Senate in January. The Wall Street Journal describes the push as including **new taxes** alongside new regulations."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg/960px-Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1333,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
+      "author": "Office of Representative Hakeem Jeffries",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Hakeem Jeffries",
+      "file": "Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Hakeem_Jeffries"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
+       "url": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+       "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Three Things I Learned Living With AI Devices",
+       "url": "https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Consumer AI",
+     "headline": "Voice-controlled AI tools arrive as Apple ties Siri upgrades to paid plans",
+     "lede": "Consumer AI is getting more capable and more expensive at the same time.",
+     "why_it_matters": "AI is moving from demos into everyday gadgets and subscriptions, so what it costs and how it handles privacy are becoming part of the everyday conversation.",
+     "what_next": null,
+     "image_subject": "Siri",
+     "body": [
+      "**OpenAI's Skydive** lets people control their computer by voice, and early users have praised it, though privacy and token requirements have raised questions. Apple, meanwhile, is tying access to its most advanced Siri features to **paid iCloud+ subscriptions**, a new way to make money from AI through services it already runs.",
+      "Reviewers have been living with a batch of new AI devices, including Meta's Muse Charm and Google's Intelligent Eyewear, and testing Apple's revamped Health app. That is a useful test of how these tools hold up in everyday life."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times",
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pink_lady_and_cross_section.jpg/960px-Pink_lady_and_cross_section.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 326,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Pink_lady_and_cross_section.jpg",
+      "author": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8",
+      "license": "GFDL 1.2",
+      "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "subject": "Apple",
+      "file": "Pink_lady_and_cross_section.jpg",
+      "article": "https://en.wikipedia.org/wiki/Apple"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Treasury Secretary Bessent says AI slowdown ‘could be healthy’— warns Trump will veto any ‘knee-jerk’ tech regulation",
+       "url": "https://nypost.com/2026/12/16/us-news/treasury-secretary-bessent-says-ai-slowdown-could-be-healthy-warns-trump-will-veto-any-knee-jerk-tech-regulation/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+       "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI",
+     "headline": "Bessent Sees Possible Upside in AI Slowdown as Voters Grade Trump Low",
+     "lede": "Treasury Secretary Bessent says a slowdown in AI could be healthy, while a new CNBC survey finds most voters give Trump's handling of the technology low marks.",
+     "why_it_matters": "AI policy is being framed as both a national security issue and a question of economic strength. Public unease about the technology's impact on jobs and finances suggests it is becoming a political concern as well.",
+     "what_next": null,
+     "image_subject": "Scott Bessent",
+     "body": [
+      "Bessent stressed that staying ahead in AI is critical to America's **economic and national security competition** with China, and warned that Trump will veto any knee-jerk tech regulation. Meanwhile, the CNBC survey found that even Americans who use AI regularly are worried about what the technology means for their futures, a worry that reflects broader economic anxieties partly tied to inflation."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Official_portrait_of_Treasury_Secretary_Scott_Bessent_%28borderless%29_%28cropped%29.jpg/960px-Official_portrait_of_Treasury_Secretary_Scott_Bessent_%28borderless%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1209,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Treasury_Secretary_Scott_Bessent_(borderless)_(cropped).jpg",
+      "author": "U.S. Department of the Treasury",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Scott Bessent",
+      "file": "Official_portrait_of_Treasury_Secretary_Scott_Bessent_(borderless)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Scott_Bessent"
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "The US Energy Department has conditionally offered a loan of up to $4.3 billion to Fervo Energy for what is expected to be the world's largest enhanced geothermal plant in Utah.",
+    "The UK is on track for its warmest year on record, with 2026 expected to beat the average annual temperature record for a second year running.",
+    "A New York Post piece claims your favorite movie pick can reveal something about your personality, though the articles provided include no study details to judge that claim.",
+    "Red rust forming in space has sparked a End Times theory that Jesus is on the moon, which is presented as a theory rather than a fact."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "Financial Times",
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "US extends $5bn loan to geothermal group with ties to energy secretary",
+       "url": "https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Energy Department backs world’s largest enhanced geothermal project with $4 billion loan",
+       "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4835830/energy-department-largest-geothermal-project-utah/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
+       "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Geothermal",
+     "headline": "Energy Department backs Utah geothermal project with multibillion-dollar loan",
+     "lede": "The US Energy Department says it will lend up to $4.3 billion to Fervo Energy to build what is expected to be the world's largest enhanced geothermal plant, in Utah.",
+     "why_it_matters": "It's a major federal bet on enhanced geothermal, a technology aiming to tap underground heat at a very large scale. The link between the company and the energy secretary is part of the story.",
+     "what_next": null,
+     "image_subject": "Fervo Energy",
+     "body": [
+      "The commitment is **conditional**, so the money isn't locked in yet. The Financial Times reports the loan at $5 billion instead. The deal also draws attention because Fervo has ties to Energy Secretary Chris Wright, whose former company was an early backer of the startup.",
+      "The loan was announced Wednesday by the Office of Energy Dominance Financing, formerly the Loan Programs Office. Fervo went public in May, but its shares have **struggled on Wall Street** since, even with that early support."
+     ],
+     "key_numbers": [
+      "**$4.3 billion**: maximum conditional loan commitment for the Utah project"
+     ],
+     "sources": [
+      "Financial Times",
+      "Washington Examiner",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "2026 will be warmest year ever for UK, Met Office says",
+       "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "UK weather",
+     "headline": "UK on track for warmest year on record, Met Office says",
+     "lede": "The UK is heading for its hottest year on record, with 2026 expected to beat the average annual temperature record for a second year running.",
+     "why_it_matters": "Two record-breaking years in a row suggests temperatures are staying high rather than spiking once. That is the kind of pattern that matters for planning and for how people think about the UK's climate.",
+     "what_next": null,
+     "image_subject": "Met Office",
+     "body": [
+      "The record being targeted is the UK's **average annual temperature**, so the forecast concerns the yearly average rather than any single hot spell."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Choose your favorite film from this list — and science will reveal what it says about you",
+       "url": "https://nypost.com/2026/12/16/science/what-your-favorite-films-reveal-about-your-personality-study/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Psychology",
+     "headline": "Your favorite movie pick might say more about you than you think",
+     "lede": "A New York Post piece claims that which film you choose from a list can reveal something about your personality.",
+     "why_it_matters": "Consumer quizzes that promise insight from everyday habits are popular, but whether a movie pick genuinely reveals personality depends on evidence that this coverage doesn't show.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The article frames movie choice as a personality signal, suggesting a person's pick from a set of films reflects their traits. The only source here is a single outlet, and the piece's own framing is that science is behind the claim, so the reader should keep that in mind.",
+      "The idea sits in a long tradition of pop-psychology quizzes that link everyday tastes to character. The articles supplied do not provide study details, sample sizes or the specific findings, so the strength of the claim can't be judged from this coverage alone."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Eerie red rust forming in space sparks biblical End Times theory: ‘Jesus is on the moon’",
+       "url": "https://nypost.com/2026/12/16/science/moon-rusting-sparks-biblical-end-times-prophecy/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Space",
+     "headline": "Red rust in space fuels End Times theory",
+     "lede": "Eerie red rust forming in space has sparked a biblical End Times theory that Jesus is on the moon.",
+     "why_it_matters": "It shows how striking images from space can quickly take on religious meaning in the public imagination.",
+     "what_next": null,
+     "image_subject": "Moon",
+     "body": [
+      "The theory ties the rust to End Times prophecy, and the claim that Jesus is on the moon is presented as a theory rather than an established fact."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/960px-FullMoon2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 912,
+      "file_page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "author": "Gregory H. Revera",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Moon",
+      "file": "FullMoon2010.jpg",
+      "article": "https://en.wikipedia.org/wiki/Moon"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "A new Binghamton University breath test may detect a key lung cancer mutation in early-stage patients, possibly easing the wait before a biopsy.",
+    "The NHS says stocks of several blood types, including O negative, B negative and Ro, are critically low, and it is asking eligible donors to book appointments.",
+    "A New York City doctor is accused of prescribing risky drugs to dozens of pregnant women in an unauthorized study, without telling them about the risks.",
+    "BBC News has published advice on handling social anxiety at Christmas gatherings."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Simple breath test could catch America’s deadliest cancer without a painful biopsy",
+       "url": "https://www.foxnews.com/health/simple-breath-test-catch-americas-deadliest-cancer-without-painful-biopsy",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Breath test might be able to catch America’s deadliest cancer without painful biopsy: study",
+       "url": "https://nypost.com/2026/12/16/health/breath-test-might-be-able-to-catch-americas-deadliest-cancer-without-painful-biopsy-study/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Lung cancer",
+     "headline": "Breath test may spot lung cancer mutation without a painful biopsy",
+     "lede": "A new Binghamton University breath test can detect a key mutation in early-stage lung cancer patients, potentially easing the wait before a biopsy.",
+     "why_it_matters": "Lung cancer is America's deadliest cancer, and doctors stress that early detection is critical. A less invasive first test could help patients get answers sooner.",
+     "what_next": null,
+     "image_subject": "Binghamton University",
+     "body": [
+      "Right now, patients with a suspected lung cancer often face a painful biopsy, and this research suggests a simple breath sample could help fill the gap in the meantime. Lung cancer is **America's deadliest cancer**, and doctors stress that catching it early is critical to stopping its progression and saving lives. That is the wait the test aims to ease."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+       "url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Health",
+     "headline": "NHS warns blood stocks are critically low for several types",
+     "lede": "The NHS says stocks of several blood types have fallen to a critically low level, and surgeries could be cancelled if supplies don't recover.",
+     "why_it_matters": "When blood stocks run low, planned operations can be postponed, which adds pressure on hospitals and patients waiting for treatment. A steady supply depends on regular donations from the public.",
+     "what_next": null,
+     "image_subject": "National Health Service",
+     "body": [
+      "Officials say O negative, B negative and Ro blood types are in short supply, and they're asking donors to book appointments so hospitals can rebuild stock. The message is aimed at people who are eligible to give, with the emphasis on booking a slot ahead of time.",
+      "**Blood stocks** are managed day to day, so a shortfall in a few key types can quickly affect hospital planning. Shortages of the most widely needed types are the ones that tend to matter most for emergency and planned care."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "'I panic at parties': How to cope with social anxiety at Christmas",
+       "url": "https://www.bbc.co.uk/news/articles/c6d71p8139wwo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Mental health",
+     "headline": "How people with social anxiety can cope with Christmas gatherings",
+     "lede": "Christmas can be an exciting time of year, but for people with social anxiety, the festive season can be hard to get through.",
+     "why_it_matters": "Holiday season is packed with social events, so the pressure can be intense for people who find those situations stressful. Practical coping advice can make the season more manageable.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "BBC News has put together advice on handling the social side of the holidays, from parties to family get-togethers. The piece focuses on how people who feel anxious in social settings can manage the pressure that often comes with Christmas."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/NativityChristmasLights2.jpg/960px-NativityChristmasLights2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 686,
+      "file_page": "https://commons.wikimedia.org/wiki/File:NativityChristmasLights2.jpg",
+      "author": "File:NativityChristmasLights.jpg: derivative work: Crumpled Fire",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Christmas",
+      "file": "NativityChristmasLights2.jpg",
+      "article": "https://en.wikipedia.org/wiki/Christmas"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "NYC doctor accused of treating dozens of pregnant women as ‘guinea pigs’ by prescribing them risky drugs in unauthorized study",
+       "url": "https://nypost.com/2026/12/16/us-news/nyc-doctor-accused-of-treating-dozens-of-pregnant-women-as-guinea-pigs-in-unauthorized-study/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Medical ethics",
+     "headline": "NYC doctor accused of treating pregnant women as 'guinea pigs'",
+     "lede": "A New York City doctor is accused of prescribing risky drugs to dozens of pregnant women in an unauthorized study.",
+     "why_it_matters": "The allegations raise questions about how research involving pregnant patients is approved and how participants are informed of risks. The claims are allegations, not established findings.",
+     "what_next": null,
+     "image_subject": "New York City",
+     "body": [
+      "The women affected were **primarily minorities, non-English speakers and people with histories of mental illness**. None of them were told about the drugs' possible risks to them or their fetuses."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City",
+      "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City"
+     }
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-16",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-16",
+      "close": 6974.08,
+      "change": 80.62,
+      "change_pct": 1.17,
+      "week": {
+       "from": "2026-12-09",
+       "change": -283.99,
+       "change_pct": -3.91,
+       "spark": [
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58,
+        6893.46,
+        6974.08
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 128.58,
+       "change_pct": 1.88,
+       "spark": [
+        6845.5,
+        6858.47,
+        6966.28,
+        6940.01,
+        6950.23,
+        6976.44,
+        6964.82,
+        6843.22,
+        6890.07,
+        6816.63,
+        6781.48,
+        6716.09,
+        6556.37,
+        6528.52,
+        6782.81,
+        7022.95,
+        7137.9,
+        7135.95,
+        7365.12,
+        7444.25,
+        7432.97,
+        7563.63,
+        7584.31,
+        7394.3,
+        7500.58,
+        7354.02,
+        7537.43,
+        7515.34,
+        7443.28,
+        7413.18,
+        7600.5,
+        7753.11,
+        7745.06,
+        7652.86,
+        7686.14,
+        7673.52,
+        7585.73,
+        7764.64,
+        7670.84,
+        7818.93,
+        7805.45,
+        7712.57,
+        7722.6,
+        7568.92,
+        7520.93,
+        7340.53,
+        7201.09,
+        7401.26,
+        7258.07,
+        6974.08
+       ]
+      },
+      "spark": [
+       7323.63,
+       7175.83,
+       6910.39,
+       7237.17,
+       7201.09,
+       7182.78,
+       7297.49,
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07,
+       7222.54,
+       7257.08,
+       7258.07,
+       7046.57,
+       7066.17,
+       6984.58,
+       6893.46,
+       6974.08
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-16",
+      "close": 23448.5,
+      "change": 342.07,
+      "change_pct": 1.48,
+      "week": {
+       "from": "2026-12-09",
+       "change": -614.881,
+       "change_pct": -2.56,
+       "spark": [
+        24063.381,
+        23334.34,
+        23587.961,
+        23308.75,
+        23106.43,
+        23448.5
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 206.51,
+       "change_pct": 0.89,
+       "spark": [
+        23241.99,
+        23235.631,
+        23671.35,
+        23515.391,
+        23601.359,
+        23592.109,
+        23238.67,
+        22578.381,
+        22863.68,
+        22516.689,
+        22697.1,
+        22479.529,
+        21761.891,
+        21590.631,
+        22634.99,
+        24016.02,
+        24657.57,
+        24673.24,
+        25838.939,
+        26402.34,
+        26270.359,
+        26917.471,
+        26830.961,
+        25809.66,
+        26517.93,
+        25297.619,
+        26121.16,
+        25873.18,
+        25508.07,
+        24932.08,
+        25913.9,
+        26605.359,
+        26644.91,
+        25980.189,
+        26370.891,
+        26421.41,
+        25981.57,
+        27244.279,
+        26797.539,
+        27599.789,
+        27204.381,
+        26424.82,
+        26477.811,
+        25372.01,
+        25065.869,
+        24328.381,
+        23733.539,
+        24689.01,
+        24063.381,
+        23448.5
+       ]
+      },
+      "spark": [
+       24429.881,
+       23879.199,
+       22617.73,
+       24089.561,
+       23733.539,
+       23585.801,
+       24129.5,
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779,
+       23826.039,
+       24026.109,
+       24063.381,
+       23334.34,
+       23587.961,
+       23308.75,
+       23106.43,
+       23448.5
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-16",
+      "close": 47916.422,
+      "change": 202.91,
+      "change_pct": 0.43,
+      "week": {
+       "from": "2026-12-09",
+       "change": -2818.75,
+       "change_pct": -5.56,
+       "spark": [
+        50735.172,
+        49148.59,
+        48993.879,
+        48499.551,
+        47713.512,
+        47916.422
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -146.867,
+       "change_pct": -0.31,
+       "spark": [
+        48063.289,
+        48382.391,
+        49504.07,
+        49359.328,
+        49412.398,
+        49407.66,
+        50135.871,
+        49533.191,
+        49174.5,
+        48501.27,
+        47706.512,
+        46993.262,
+        46124.059,
+        46341.512,
+        47909.922,
+        48463.719,
+        49490.031,
+        48861.809,
+        49910.59,
+        49693.199,
+        50009.352,
+        50668.969,
+        51561.93,
+        50848.75,
+        51564.699,
+        51876.109,
+        53055.91,
+        52498.641,
+        51839.262,
+        52210.078,
+        53178.41,
+        53975.98,
+        53459.781,
+        53417.16,
+        53185.898,
+        52786.07,
+        52093.109,
+        51863.691,
+        51349.922,
+        51521.281,
+        51670.102,
+        52495.879,
+        52377.57,
+        51786.719,
+        52231.891,
+        50759.422,
+        50018.699,
+        51257.32,
+        50735.172,
+        47916.422
+       ]
+      },
+      "spark": [
+       50198.172,
+       49097.059,
+       48147.328,
+       49595.309,
+       50018.699,
+       50182.949,
+       50774.941,
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789,
+       50420.609,
+       50738.801,
+       50735.172,
+       49148.59,
+       48993.879,
+       48499.551,
+       47713.512,
+       47916.422
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-16",
+      "close": 4.895,
+      "change": 0.056,
+      "change_pct": 1.16,
+      "change_bp": 6,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-09",
+       "change": -0.042,
+       "change_pct": -0.85,
+       "change_bp": -4,
+       "spark": [
+        4.937,
+        4.929,
+        4.883,
+        4.859,
+        4.839,
+        4.895
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.732,
+       "change_pct": 17.58,
+       "change_bp": 73,
+       "spark": [
+        4.163,
+        4.187,
+        4.171,
+        4.231,
+        4.213,
+        4.275,
+        4.198,
+        4.052,
+        4.033,
+        4.056,
+        4.136,
+        4.202,
+        4.392,
+        4.311,
+        4.291,
+        4.282,
+        4.294,
+        4.418,
+        4.356,
+        4.481,
+        4.572,
+        4.455,
+        4.477,
+        4.463,
+        4.451,
+        4.372,
+        4.479,
+        4.609,
+        4.598,
+        4.641,
+        4.686,
+        4.699,
+        4.724,
+        4.704,
+        4.758,
+        4.806,
+        4.996,
+        4.968,
+        5.255,
+        5.269,
+        5.217,
+        5.117,
+        4.993,
+        4.952,
+        4.983,
+        5.103,
+        4.904,
+        5.076,
+        4.937,
+        4.895
+       ]
+      },
+      "spark": [
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-16",
+      "close": 5.298,
+      "change": 0.055,
+      "change_pct": 1.05,
+      "change_bp": 5,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-09",
+       "change": -0.014,
+       "change_pct": -0.26,
+       "change_bp": -1,
+       "spark": [
+        5.312,
+        5.303,
+        5.267,
+        5.242,
+        5.243,
+        5.298
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.458,
+       "change_pct": 9.46,
+       "change_bp": 46,
+       "spark": [
+        4.84,
+        4.864,
+        4.819,
+        4.84,
+        4.805,
+        4.909,
+        4.848,
+        4.683,
+        4.689,
+        4.702,
+        4.771,
+        4.852,
+        4.941,
+        4.891,
+        4.887,
+        4.891,
+        4.902,
+        4.987,
+        4.943,
+        5.047,
+        5.116,
+        4.985,
+        4.978,
+        4.951,
+        4.901,
+        4.864,
+        4.993,
+        5.098,
+        5.118,
+        5.125,
+        5.231,
+        5.243,
+        5.309,
+        5.231,
+        5.249,
+        5.264,
+        5.364,
+        5.303,
+        5.594,
+        5.641,
+        5.563,
+        5.425,
+        5.305,
+        5.324,
+        5.35,
+        5.458,
+        5.292,
+        5.425,
+        5.312,
+        5.298
+       ]
+      },
+      "spark": [
+       5.412,
+       5.401,
+       5.303,
+       5.294,
+       5.292,
+       5.235,
+       5.325,
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378,
+       5.366,
+       5.367,
+       5.312,
+       5.303,
+       5.267,
+       5.242,
+       5.243,
+       5.298
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-16",
+      "close": 5039.69,
+      "change": 29.65,
+      "change_pct": 0.59,
+      "week": {
+       "from": "2026-12-09",
+       "change": -221.19,
+       "change_pct": -4.2,
+       "spark": [
+        5260.88,
+        5351.09,
+        5064.32,
+        5131.24,
+        5010.04,
+        5039.69
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 825.52,
+       "change_pct": 19.59,
+       "spark": [
+        4214.17,
+        4552.37,
+        4797.55,
+        4952.53,
+        5221.25,
+        5163.57,
+        5522.27,
+        5969.64,
+        5093.54,
+        5609.95,
+        5925.03,
+        5642.21,
+        5478.7,
+        5872.34,
+        6091.39,
+        6417.93,
+        6690.9,
+        7498.0,
+        7493.18,
+        7847.71,
+        8788.38,
+        8096.93,
+        8726.6,
+        8203.84,
+        8476.48,
+        7656.31,
+        6856.83,
+        6797.7,
+        5663.24,
+        6598.26,
+        6579.04,
+        6852.58,
+        6912.37,
+        6579.48,
+        7033.92,
+        6715.41,
+        6889.74,
+        6941.39,
+        6008.81,
+        5735.66,
+        6012.44,
+        5683.8,
+        5375.36,
+        5067.44,
+        4697.51,
+        5348.86,
+        5260.88,
+        5039.69
+       ]
+      },
+      "spark": [
+       5137.89,
+       4869.96,
+       4708.54,
+       5006.03,
+       4697.51,
+       4711.21,
+       4915.68,
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55,
+       5223.94,
+       5328.41,
+       5260.88,
+       5351.09,
+       5064.32,
+       5131.24,
+       5010.04,
+       5039.69
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-16",
+      "close": 58033.109,
+      "change": -165.102,
+      "change_pct": -0.28,
+      "week": {
+       "from": "2026-12-09",
+       "change": -1321.879,
+       "change_pct": -2.23,
+       "spark": [
+        59354.988,
+        59814.039,
+        57564.609,
+        58683.559,
+        58198.211,
+        58033.109
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 7693.629,
+       "change_pct": 15.28,
+       "spark": [
+        50339.48,
+        52518.078,
+        54341.23,
+        52774.641,
+        53358.711,
+        54293.359,
+        57639.84,
+        57467.828,
+        58850.27,
+        55620.84,
+        53819.609,
+        51515.488,
+        51885.852,
+        53413.68,
+        56502.77,
+        58824.891,
+        60537.359,
+        62713.648,
+        61409.289,
+        63339.07,
+        66329.5,
+        66588.117,
+        66020.039,
+        71250.062,
+        69360.883,
+        69744.07,
+        68557.727,
+        64141.121,
+        64931.191,
+        63754.898,
+        66970.219,
+        67460.727,
+        65856.43,
+        66215.344,
+        65269.328,
+        63484.102,
+        66364.203,
+        68309.461,
+        69030.922,
+        64916.699,
+        62189.648,
+        63081.859,
+        60459.578,
+        58860.43,
+        57011.621,
+        60632.73,
+        59354.988,
+        58033.109
+       ]
+      },
+      "spark": [
+       59024.281,
+       59444.211,
+       56436.648,
+       58644.629,
+       57011.621,
+       57499.16,
+       58711.109,
+       60070.75,
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73,
+       59623.359,
+       60012.328,
+       59354.988,
+       59814.039,
+       57564.609,
+       58683.559,
+       58198.211,
+       58033.109
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-16",
+      "close": 3622.139,
+      "change": -5.425,
+      "change_pct": -0.15,
+      "week": {
+       "from": "2026-12-09",
+       "change": -12.932,
+       "change_pct": -0.36,
+       "spark": [
+        3635.071,
+        3652.708,
+        3629.098,
+        3632.585,
+        3627.564,
+        3622.139
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -346.701,
+       "change_pct": -8.74,
+       "spark": [
+        3968.84,
+        4023.417,
+        4165.287,
+        4114.0,
+        4132.605,
+        4015.746,
+        4123.09,
+        4117.409,
+        4122.676,
+        4123.138,
+        4049.907,
+        3881.28,
+        3891.861,
+        3994.998,
+        4027.209,
+        4106.258,
+        4107.514,
+        4225.021,
+        4131.528,
+        4152.568,
+        4057.74,
+        3959.338,
+        4096.472,
+        4106.251,
+        4094.397,
+        3990.235,
+        3967.126,
+        3864.367,
+        3813.315,
+        3822.285,
+        3934.093,
+        3990.304,
+        3889.445,
+        3979.888,
+        3940.551,
+        3864.279,
+        3952.128,
+        3842.195,
+        3767.227,
+        3713.028,
+        3681.469,
+        3686.173,
+        3680.643,
+        3587.832,
+        3476.47,
+        3667.755,
+        3635.071,
+        3622.139
+       ]
+      },
+      "spark": [
+       3577.617,
+       3533.793,
+       3538.948,
+       3548.369,
+       3476.47,
+       3476.882,
+       3606.487,
+       3674.492,
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689,
+       3600.621,
+       3639.595,
+       3635.071,
+       3652.708,
+       3629.098,
+       3632.585,
+       3627.564,
+       3622.139
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-16",
+      "close": 21956.811,
+      "change": -169.549,
+      "change_pct": -0.77,
+      "week": {
+       "from": "2026-12-09",
+       "change": -486.479,
+       "change_pct": -2.17,
+       "spark": [
+        22443.289,
+        22424.43,
+        22227.41,
+        22332.369,
+        22126.359,
+        21956.811
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3673.729,
+       "change_pct": -14.33,
+       "spark": [
+        25630.539,
+        26347.24,
+        26608.48,
+        26563.9,
+        26765.52,
+        26775.57,
+        27027.16,
+        26705.939,
+        26381.02,
+        25321.34,
+        25716.76,
+        25500.58,
+        24856.43,
+        25116.529,
+        25872.32,
+        26487.48,
+        25679.779,
+        26213.779,
+        26388.439,
+        25651.119,
+        25006.16,
+        25253.4,
+        24249.289,
+        23924.811,
+        22671.859,
+        23616.32,
+        24213.721,
+        25143.051,
+        25207.18,
+        26009.4,
+        25937.49,
+        25453.23,
+        25517.33,
+        25566.99,
+        25413.119,
+        24917.6,
+        25042.711,
+        24642.51,
+        24280.561,
+        24345.221,
+        23651.869,
+        23094.83,
+        23919.5,
+        24315.92,
+        23294.75,
+        21966.01,
+        22663.35,
+        22443.289,
+        21956.811
+       ]
+      },
+      "spark": [
+       22841.619,
+       22410.801,
+       22383.74,
+       22219.65,
+       21966.01,
+       22226.881,
+       22694.77,
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52,
+       22351.859,
+       22552.779,
+       22443.289,
+       22424.43,
+       22227.41,
+       22332.369,
+       22126.359,
+       21956.811
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-16",
+      "close": 5948.72,
+      "change": -59.58,
+      "change_pct": -0.99,
+      "week": {
+       "from": "2026-12-09",
+       "change": -261.58,
+       "change_pct": -4.21,
+       "spark": [
+        6210.3,
+        6120.96,
+        6075.43,
+        6075.15,
+        6008.3,
+        5948.72
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 152.5,
+       "change_pct": 2.63,
+       "spark": [
+        5796.22,
+        5923.57,
+        6005.05,
+        5882.88,
+        5933.2,
+        5970.47,
+        6035.64,
+        6103.37,
+        6173.32,
+        5870.92,
+        5794.68,
+        5736.85,
+        5649.33,
+        5732.71,
+        5926.11,
+        6057.71,
+        5883.48,
+        5763.61,
+        5895.45,
+        5851.16,
+        6070.54,
+        6053.57,
+        6009.95,
+        6300.07,
+        6214.7,
+        6282.5,
+        6204.91,
+        6265.58,
+        6316.99,
+        6248.84,
+        6476.98,
+        6533.99,
+        6444.46,
+        6470.74,
+        6362.15,
+        6311.56,
+        6266.5,
+        6299.82,
+        6269.02,
+        6180.29,
+        6190.37,
+        6207.52,
+        6167.81,
+        6265.71,
+        6393.39,
+        6154.39,
+        5894.46,
+        6210.59,
+        6210.3,
+        5948.72
+       ]
+      },
+      "spark": [
+       6113.86,
+       5941.95,
+       6074.47,
+       6003.76,
+       5894.46,
+       6014.74,
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54,
+       6188.39,
+       6173.87,
+       6210.3,
+       6120.96,
+       6075.43,
+       6075.15,
+       6008.3,
+       5948.72
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-16",
+      "close": 343.82,
+      "change": 3.56,
+      "change_pct": 1.05,
+      "week": {
+       "from": "2026-12-09",
+       "change": -14.15,
+       "change_pct": -3.95,
+       "spark": [
+        357.97,
+        347.49,
+        348.38,
+        344.55,
+        340.26,
+        343.82
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 8.55,
+       "change_pct": 2.55,
+       "spark": [
+        335.27,
+        336.31,
+        342.4,
+        341.85,
+        342.03,
+        342.48,
+        342.64,
+        337.07,
+        339.21,
+        335.73,
+        333.51,
+        330.57,
+        323.18,
+        320.81,
+        333.7,
+        345.24,
+        351.22,
+        350.21,
+        361.86,
+        364.71,
+        364.19,
+        371.66,
+        373.38,
+        364.3,
+        369.99,
+        362.22,
+        371.67,
+        369.78,
+        366.25,
+        365.18,
+        373.84,
+        381.63,
+        382.13,
+        377.07,
+        378.15,
+        377.6,
+        372.84,
+        381.27,
+        375.26,
+        382.54,
+        381.32,
+        377.09,
+        377.92,
+        371.21,
+        369.55,
+        360.19,
+        353.84,
+        364.51,
+        357.97,
+        343.82
+       ]
+      },
+      "spark": [
+       359.48,
+       352.41,
+       340.02,
+       355.27,
+       353.84,
+       353.2,
+       359.4,
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9,
+       356.1,
+       357.76,
+       357.97,
+       347.49,
+       348.38,
+       344.55,
+       340.26,
+       343.82
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-16",
+      "close": 639.83,
+      "change": 6.81,
+      "change_pct": 1.08,
+      "week": {
+       "from": "2026-12-09",
+       "change": -26.25,
+       "change_pct": -3.94,
+       "spark": [
+        666.08,
+        646.73,
+        648.43,
+        641.02,
+        633.02,
+        639.83
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 12.7,
+       "change_pct": 2.03,
+       "spark": [
+        627.13,
+        628.3,
+        638.31,
+        636.09,
+        637.09,
+        639.68,
+        638.23,
+        627.99,
+        632.21,
+        625.72,
+        622.72,
+        616.89,
+        602.38,
+        597.55,
+        621.34,
+        643.45,
+        653.9,
+        654.24,
+        674.66,
+        682.41,
+        681.57,
+        693.91,
+        696.06,
+        678.23,
+        688.11,
+        670.26,
+        690.62,
+        688.5,
+        682.21,
+        679.31,
+        696.4,
+        710.65,
+        710.27,
+        701.83,
+        704.89,
+        704.07,
+        696.2,
+        712.78,
+        702.46,
+        716.2,
+        715.2,
+        706.8,
+        707.52,
+        693.54,
+        689.5,
+        673.19,
+        660.71,
+        679.17,
+        666.08,
+        639.83
+       ]
+      },
+      "spark": [
+       671.31,
+       658.01,
+       635.54,
+       663.91,
+       660.71,
+       658.87,
+       669.79,
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37,
+       662.89,
+       665.88,
+       666.08,
+       646.73,
+       648.43,
+       641.02,
+       633.02,
+       639.83
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-16",
+      "close": 76.91,
+      "change": 0.32,
+      "change_pct": 0.42,
+      "week": {
+       "from": "2026-12-09",
+       "change": -3.78,
+       "change_pct": -4.68,
+       "spark": [
+        80.69,
+        78.13,
+        78.26,
+        77.42,
+        76.59,
+        76.91
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1.47,
+       "change_pct": 1.95,
+       "spark": [
+        75.44,
+        76.54,
+        77.83,
+        78.64,
+        79.86,
+        80.11,
+        82.15,
+        82.23,
+        83.42,
+        79.56,
+        79.12,
+        78.61,
+        75.95,
+        77.11,
+        81.23,
+        82.65,
+        82.59,
+        81.23,
+        85.62,
+        85.08,
+        84.17,
+        85.99,
+        86.25,
+        85.34,
+        86.77,
+        84.48,
+        86.17,
+        83.78,
+        83.07,
+        83.79,
+        85.02,
+        86.83,
+        87.87,
+        87.2,
+        87.32,
+        88.08,
+        85.69,
+        87.49,
+        85.52,
+        85.8,
+        84.54,
+        83.74,
+        83.3,
+        82.25,
+        82.66,
+        80.11,
+        77.94,
+        81.06,
+        80.69,
+        76.91
+       ]
+      },
+      "spark": [
+       79.24,
+       77.93,
+       75.38,
+       78.25,
+       77.94,
+       78.02,
+       79.52,
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53,
+       80.06,
+       80.28,
+       80.69,
+       78.13,
+       78.26,
+       77.42,
+       76.59,
+       76.91
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-16",
+      "close": 144.14,
+      "change": 1.23,
+      "change_pct": 0.86,
+      "week": {
+       "from": "2026-12-09",
+       "change": -6.36,
+       "change_pct": -4.23,
+       "spark": [
+        150.5,
+        146.0,
+        146.11,
+        144.65,
+        142.91,
+        144.14
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 3.08,
+       "change_pct": 2.18,
+       "spark": [
+        141.06,
+        142.1,
+        144.59,
+        144.93,
+        145.84,
+        146.15,
+        147.67,
+        146.29,
+        147.7,
+        144.04,
+        143.22,
+        142.02,
+        137.9,
+        138.32,
+        144.58,
+        148.62,
+        150.1,
+        148.94,
+        155.06,
+        155.4,
+        154.63,
+        157.87,
+        158.54,
+        155.61,
+        157.66,
+        153.95,
+        157.81,
+        155.81,
+        154.29,
+        154.45,
+        157.61,
+        160.97,
+        161.83,
+        160.1,
+        160.55,
+        160.92,
+        158.03,
+        161.24,
+        158.45,
+        160.7,
+        159.76,
+        157.8,
+        157.69,
+        155.16,
+        154.94,
+        150.65,
+        147.56,
+        152.45,
+        150.5,
+        144.14
+       ]
+      },
+      "spark": [
+       149.93,
+       147.17,
+       142.08,
+       148.21,
+       147.56,
+       147.54,
+       150.18,
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86,
+       149.58,
+       150.14,
+       150.5,
+       146.0,
+       146.11,
+       144.65,
+       142.91,
+       144.14
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-16",
+      "close": 71.38,
+      "change": -0.17,
+      "change_pct": -0.24,
+      "week": {
+       "from": "2026-12-09",
+       "change": 0.25,
+       "change_pct": 0.35,
+       "spark": [
+        71.13,
+        71.25,
+        71.34,
+        71.51,
+        71.55,
+        71.38
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -2.69,
+       "change_pct": -3.63,
+       "spark": [
+        74.07,
+        74.04,
+        74.29,
+        74.2,
+        74.34,
+        73.91,
+        74.25,
+        74.87,
+        74.93,
+        74.56,
+        74.22,
+        73.98,
+        73.26,
+        73.64,
+        73.72,
+        73.88,
+        73.86,
+        73.39,
+        73.55,
+        73.18,
+        72.85,
+        73.42,
+        73.16,
+        73.33,
+        73.34,
+        73.67,
+        73.14,
+        72.5,
+        72.68,
+        72.46,
+        72.15,
+        72.15,
+        72.16,
+        72.37,
+        72.24,
+        71.89,
+        71.15,
+        71.41,
+        70.23,
+        70.02,
+        70.33,
+        70.75,
+        71.31,
+        71.2,
+        71.13,
+        70.71,
+        71.36,
+        70.64,
+        71.13,
+        71.38
+       ]
+      },
+      "spark": [
+       70.87,
+       70.91,
+       71.33,
+       71.36,
+       71.36,
+       71.6,
+       71.38,
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91,
+       70.93,
+       70.88,
+       71.13,
+       71.25,
+       71.34,
+       71.51,
+       71.55,
+       71.38
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-16",
+      "close": 3638.8,
+      "change": -99.3,
+      "change_pct": -2.66,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-12-09",
+       "change": -163.0,
+       "change_pct": -4.29,
+       "spark": [
+        3801.8,
+        3745.8,
+        3743.7,
+        3689.6,
+        3738.1,
+        3638.8
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -702.3,
+       "change_pct": -16.18,
+       "spark": [
+        4341.1,
+        4329.6,
+        4500.9,
+        4595.4,
+        5082.5,
+        4652.6,
+        5079.4,
+        4905.9,
+        5176.3,
+        5123.7,
+        5242.1,
+        5008.2,
+        4402.0,
+        4647.6,
+        4777.2,
+        4823.6,
+        4753.0,
+        4561.5,
+        4694.3,
+        4706.7,
+        4535.3,
+        4499.3,
+        4505.0,
+        4114.0,
+        4245.9,
+        4096.3,
+        4167.5,
+        4005.7,
+        4015.9,
+        4077.0,
+        4090.5,
+        4419.7,
+        4473.7,
+        4697.8,
+        4481.5,
+        4439.0,
+        4332.8,
+        4376.4,
+        4179.7,
+        4187.1,
+        4177.3,
+        4142.6,
+        4074.6,
+        3940.4,
+        4030.2,
+        3864.2,
+        3561.9,
+        3679.5,
+        3801.8,
+        3638.8
+       ]
+      },
+      "spark": [
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1,
+       3638.8
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-16",
+      "close": 86.18,
+      "change": 3.01,
+      "change_pct": 3.62,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-09",
+       "change": -3.52,
+       "change_pct": -3.92,
+       "spark": [
+        89.7,
+        90.18,
+        84.77,
+        84.78,
+        83.17,
+        86.18
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 25.33,
+       "change_pct": 41.63,
+       "spark": [
+        60.85,
+        60.75,
+        63.34,
+        64.13,
+        65.59,
+        66.3,
+        69.04,
+        67.42,
+        70.77,
+        81.4,
+        87.8,
+        103.42,
+        104.49,
+        118.35,
+        94.75,
+        94.93,
+        101.91,
+        118.03,
+        101.27,
+        105.63,
+        105.02,
+        93.71,
+        95.03,
+        90.38,
+        79.85,
+        71.99,
+        71.99,
+        83.3,
+        89.22,
+        88.36,
+        83.77,
+        87.72,
+        90.87,
+        92.17,
+        90.49,
+        97.92,
+        108.75,
+        99.25,
+        102.59,
+        100.58,
+        105.69,
+        108.79,
+        113.88,
+        103.6,
+        91.49,
+        93.14,
+        91.4,
+        95.33,
+        89.7,
+        86.18
+       ]
+      },
+      "spark": [
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-16",
+      "close": 78.34,
+      "change": 2.26,
+      "change_pct": 2.97,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-09",
+       "change": -3.67,
+       "change_pct": -4.48,
+       "spark": [
+        82.01,
+        81.91,
+        77.2,
+        77.52,
+        76.08,
+        78.34
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 20.92,
+       "change_pct": 36.43,
+       "spark": [
+        57.42,
+        57.32,
+        59.12,
+        59.44,
+        60.63,
+        62.14,
+        64.36,
+        62.33,
+        65.63,
+        74.56,
+        83.45,
+        96.21,
+        92.35,
+        101.38,
+        94.41,
+        91.29,
+        92.96,
+        106.88,
+        95.08,
+        101.02,
+        98.26,
+        88.9,
+        93.04,
+        87.71,
+        76.6,
+        69.23,
+        68.55,
+        78.14,
+        83.23,
+        82.61,
+        80.34,
+        82.13,
+        84.5,
+        85.01,
+        85.76,
+        93.03,
+        105.83,
+        94.59,
+        89.38,
+        89.44,
+        94.14,
+        101.79,
+        99.9,
+        96.09,
+        86.04,
+        86.01,
+        82.05,
+        86.99,
+        82.01,
+        78.34
+       ]
+      },
+      "spark": [
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-16",
+      "close": 3.897,
+      "change": 0.045,
+      "change_pct": 1.17,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-12-09",
+       "change": 0.249,
+       "change_pct": 6.83,
+       "spark": [
+        3.648,
+        3.974,
+        3.971,
+        3.939,
+        3.852,
+        3.897
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.211,
+       "change_pct": 5.72,
+       "spark": [
+        3.686,
+        3.618,
+        3.169,
+        3.103,
+        6.8,
+        3.237,
+        3.138,
+        3.031,
+        2.915,
+        3.054,
+        3.02,
+        3.033,
+        2.943,
+        2.884,
+        2.724,
+        2.61,
+        2.722,
+        2.647,
+        2.73,
+        2.864,
+        3.004,
+        3.285,
+        3.336,
+        3.087,
+        3.233,
+        3.231,
+        3.245,
+        2.897,
+        2.86,
+        2.767,
+        2.781,
+        2.794,
+        2.69,
+        2.782,
+        2.935,
+        2.916,
+        2.919,
+        2.965,
+        3.011,
+        3.114,
+        3.283,
+        2.963,
+        2.697,
+        2.895,
+        3.296,
+        3.208,
+        3.323,
+        3.552,
+        3.648,
+        3.897
+       ]
+      },
+      "spark": [
+       3.372,
+       3.268,
+       3.411,
+       3.184,
+       3.323,
+       3.269,
+       3.491,
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584,
+       3.477,
+       3.607,
+       3.648,
+       3.974,
+       3.971,
+       3.939,
+       3.852,
+       3.897
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-16",
+      "close": 5.222,
+      "change": -0.021,
+      "change_pct": -0.4,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-12-09",
+       "change": -0.356,
+       "change_pct": -6.38,
+       "spark": [
+        5.578,
+        5.475,
+        5.389,
+        5.235,
+        5.244,
+        5.222
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.408,
+       "change_pct": -7.24,
+       "spark": [
+        5.63,
+        5.64,
+        5.856,
+        5.788,
+        5.984,
+        5.801,
+        5.945,
+        5.633,
+        5.923,
+        5.773,
+        5.904,
+        5.727,
+        5.423,
+        5.588,
+        5.76,
+        6.072,
+        6.12,
+        5.878,
+        6.136,
+        6.635,
+        6.291,
+        6.396,
+        6.511,
+        6.259,
+        6.374,
+        6.141,
+        6.178,
+        6.233,
+        6.299,
+        6.339,
+        6.514,
+        6.595,
+        6.604,
+        6.599,
+        6.594,
+        6.739,
+        6.369,
+        6.76,
+        6.543,
+        6.595,
+        6.678,
+        6.567,
+        6.622,
+        6.378,
+        6.22,
+        5.976,
+        5.363,
+        5.589,
+        5.578,
+        5.222
+       ]
+      },
+      "spark": [
+       5.66,
+       5.625,
+       5.477,
+       5.627,
+       5.363,
+       5.332,
+       5.517,
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.578,
+       5.469,
+       5.503,
+       5.578,
+       5.475,
+       5.389,
+       5.235,
+       5.244,
+       5.222
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-17",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 42,
+    "lo": 32,
+    "rain": 0,
+    "wind": 9,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-18",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 44,
+    "lo": 32,
+    "rain": 1,
+    "wind": 11,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
