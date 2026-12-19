@@ -1,0 +1,4874 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-19T05:18:50+00:00",
+ "model": "haiku",
+ "item_count": 715,
+ "event_count": 479,
+ "usage": {
+  "input_tokens": 96,
+  "output_tokens": 81796,
+  "cache_creation_input_tokens": 84926,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 63216,
+  "cost_usd": 0.0579,
+  "calls": 48,
+  "total_tokens": 166818
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "What was Master Sergeant Gannon Ken Van Dyke convicted of after betting on Polymarket about the Maduro operation?",
+     "options": [
+      "Insider trading",
+      "Conspiracy to commit treason",
+      "Wire fraud",
+      "Bribery"
+     ],
+     "answer": 2,
+     "why": "A federal jury in Manhattan found him guilty of wire fraud but acquitted him on four other counts, including unlawful use of confidential information.",
+     "story": 1
+    },
+    {
+     "q": "What did Congress do with President Trump's veto of the Epstein Files Transparency Act II?",
+     "options": [
+      "Let the veto expire without a vote",
+      "Overrode the veto with nearly unanimous votes",
+      "Sent the bill back for rewriting",
+      "Sustained the veto"
+     ],
+     "answer": 1,
+     "why": "Lawmakers in both the House and Senate voted nearly unanimously to override the veto, forcing the release of more Justice Department Epstein files.",
+     "story": 2
+    },
+    {
+     "q": "What did Senate Banking Chair Tim Scott call Commerce Secretary Howard Lutnick's blame-shifting during the hearing?",
+     "options": [
+      "A clear confession",
+      "Hogwash",
+      "Unacceptable overreach",
+      "Standard procedure"
+     ],
+     "answer": 1,
+     "why": "Scott, a Republican, called the blame-shifting \"hogwash\" and said he wants more hearings.",
+     "story": 3
+    },
+    {
+     "q": "What sum of mystery cash led the House Ethics Committee to refer Rep. Cory Mills to the Justice Department?",
+     "options": [
+      "$45,000",
+      "$450,000",
+      "$45 million",
+      "$4.5 million"
+     ],
+     "answer": 1,
+     "why": "The committee referred Mills over $450,000 in cash from a mystery source, and voted on Dec. 2 to make the referral.",
+     "story": 4
+    },
+    {
+     "q": "What vote count sent the $1.4 trillion farm bill to Trump's desk?",
+     "options": [
+      "52 to 48",
+      "88 to 9",
+      "100 to 0",
+      "70 to 27"
+     ],
+     "answer": 1,
+     "why": "The Senate passed the 1,370-page bill 88 to 9, the first long-term farm bill in nearly a decade.",
+     "story": 5
+    },
+    {
+     "q": "What trade deficit with the U.S. did Trump cite as part of the pressure on South Korea?",
+     "options": [
+      "$19 billion",
+      "$900 billion",
+      "$90 billion",
+      "$9 billion"
+     ],
+     "answer": 2,
+     "why": "Seoul's $90 billion trade deficit with the U.S. is part of the pressure Trump applied, alongside his threat to pull troops.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+       "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Soldier Who Bet on Maduro Capture Convicted of Wire Fraud",
+       "url": "https://www.wsj.com/us-news/law/soldier-who-bet-on-maduro-capture-convicted-of-wire-fraud-cc28e22a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
+       "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+       "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
+       "url": "https://www.washingtonexaminer.com/news/crime/4840342/jury-convicts-us-soldier-polymarket-insider-trading-maduro-raid/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Green Beret convicted of insider trading after winning over $400K on Polymarket on Maduro’s capture",
+       "url": "https://nypost.com/2026/12/18/us-news/green-beret-convicted-of-insider-trading-after-winning-over-400k-on-polymarket-on-maduros-capture/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+       "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Prediction markets",
+     "headline": "Soldier convicted of wire fraud over $400K Maduro-raid bets",
+     "lede": "A U.S. Special Forces soldier was found guilty of wire fraud for betting on Nicolás Maduro's ouster, though a jury cleared him of most of the other charges against him.",
+     "why_it_matters": "The verdict is an early courtroom test of whether trading on prediction markets using insider knowledge can be prosecuted. It signals that such bets may draw criminal charges even when only some counts stick.",
+     "what_next": null,
+     "image_subject": "Nicolás Maduro",
+     "body": [
+      "Gannon Ken Van Dyke, a Master Sergeant in the Army's Special Forces, placed his bets on Polymarket, a prediction market, on the operation that captured Venezuelan leader Nicolás Maduro. Prosecutors said he used confidential information; Van Dyke argued he relied only on public information and not on classified briefings. The federal jury in Manhattan convicted him on the wire fraud count and acquitted him on four others, including the charge of unlawfully using confidential information to bet on the capture. Van Dyke maintained his innocence throughout the trial.",
+      "The case is believed to be the first of its kind to go to trial over prediction market trades, which makes the split verdict a notable early test for how these markets are policed. Prediction markets let users wager on real-world events, and the question at the center of this case was whether trading on knowledge gained through military service crossed into illegal territory. The jury's mixed result leaves that question only partly answered."
+     ],
+     "key_numbers": [
+      "**$400,000**: approximate winnings from the Polymarket bets",
+      "**1**: count of charges Van Dyke was convicted on",
+      "**4**: count of charges Van Dyke was acquitted on"
+     ],
+     "sources": [
+      "New York Times",
+      "BBC News",
+      "CNBC",
+      "Wall Street Journal",
+      "The Hill",
+      "Fox News",
+      "Washington Examiner",
+      "New York Post",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1302,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_official_portrait_(cropped_2).png",
+      "author": "Presidency of Bolivarian Republic of Venezuela",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Nicolás Maduro",
+      "file": "Nicolás_Maduro_official_portrait_(cropped_2).png",
+      "article": "https://en.wikipedia.org/wiki/Nicolás_Maduro"
+     }
+    },
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "Christian Science Monitor",
+      "Fox News",
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "The Memo: Trump's Epstein veto exposes the limits of his grip on Republicans",
+       "url": "https://thehill.com/homenews/analysis/6289619-trump-rejects-epstein-disclosure-law/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump’s Epstein veto incurs steep political cost, deepens suspicions",
+       "url": "https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
+       "url": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump claims Republicans called to apologize for overriding Epstein veto",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4840108/trump-republicans-apologized-epstein-veto/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Oklahoma attorney general sues Blanche over Epstein files' release",
+       "url": "https://thehill.com/homenews/state-watch/6292203-oklahoma-sues-blanche-epstein-files/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Oklahoma’s GOP attorney general sues DOJ over Epstein files",
+       "url": "https://www.washingtonexaminer.com/news/justice/4840441/oklahoma-gop-attorney-general-sues-doj-epstein-files/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "With Epstein files act in place, door opens for greater flow of information",
+       "url": "https://www.csmonitor.com/USA/Politics/2026/1218/epstein-files-trump-veto-congress",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+       "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Tulsi Gabbard backs override of Trump's Epstein veto",
+       "url": "https://thehill.com/homenews/administration/6290102-tulsi-gabbard-backs-override-of-trumps-epstein-veto/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Republicans override Trump's Epstein veto: Could more breaks follow?",
+       "url": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6290083-gop-override-donald-trump-epstein-files-veto-whats-next-live-discussion/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "DeSantis flamed after weighing in on Trump’s Epstein files veto",
+       "url": "https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files",
+       "url": "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Burchett claims Epstein bill he voted for may be 'unconstitutional'",
+       "url": "https://thehill.com/homenews/house/6291551-tim-burchett-jeffrey-epstein-files-trump-veto/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Morning news brief",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+       "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Whole Hog Politics: Is the Epstein veto override game, set and match for Trump’s GOP leadership?",
+       "url": "https://thehill.com/newsletters/whole-hog-politics/6289337-republicans-challenge-trump-power/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Epstein files",
+     "headline": "Congress overrides Trump's Epstein veto by historic margins",
+     "lede": "Congress has overridden President Trump's veto of a second Epstein files law, and the lopsided votes have left the White House facing a fight over what gets released.",
+     "why_it_matters": "The override shows Congress asserting itself against a president in his own party, and it could open the Epstein records to public scrutiny. It also raises questions about Republican unity ahead of the 2028 race.",
+     "what_next": "The Trump administration has threatened a legal fight, and Oklahoma's lawsuit is already testing how the new law will be enforced.",
+     "image_subject": "Jeffrey Epstein",
+     "body": [
+      "Lawmakers in both the House and Senate voted nearly unanimously to override the veto of the Epstein Files Transparency Act II, a measure that forces the release of more Justice Department files on the financier. The law also lets state attorneys general, Epstein's victims and others sue to obtain records. Oklahoma Attorney General Gentner Drummond, a Republican, became the first to use the new law, suing Attorney General Todd Blanche for records on crimes against Oklahomans linked to Epstein. Former Director of National Intelligence Tulsi Gabbard publicly backed the override, and Florida Governor Ron DeSantis said his state released its Palm Beach Epstein records years ago.",
+      "The Trump administration has threatened a legal fight over the law, and legal experts warn that could delay any new revelations. Trump has said several lawmakers apologized to him for voting against the veto, a claim the articles present as his own account. The episode has also raised questions about how far Republicans will keep distancing themselves from the president."
+     ],
+     "key_numbers": [
+      "**Nearly unanimous**: votes in both chambers to override the veto",
+      "**Historic**: override margins larger than any other modern veto"
+     ],
+     "sources": [
+      "The Hill",
+      "New York Times",
+      "Washington Examiner",
+      "Christian Science Monitor",
+      "BBC News",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/960px-White_House_north_and_south_sides.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1099,
+      "file_page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+      "author": "(top)Cezary p(bottom)MattWade",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "White House",
+      "file": "White_House_north_and_south_sides.jpg",
+      "article": "https://en.wikipedia.org/wiki/White_House"
+     }
+    },
+    {
+     "score": 9,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "The Costs of Lutnick’s Blame-Game Defense",
+       "url": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Lutnick's blame game threatens to engulf Trump administration",
+       "url": "https://thehill.com/homenews/administration/6290147-lutnick-blames-besent-greer-nvidia/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Commerce Secretary Lutnick faced tough questions in Senate over Nvidia chips",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6084106/commerce-secretary-lutnick-faced-tough-questions-in-senate-over-nvidia-chips",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "GOP senators express irritation with Lutnick blame-shifting on Nvidia chips",
+       "url": "https://thehill.com/homenews/senate/6289524-gop-senators-criticize-commerce-secretary/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+       "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
+       "url": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump brokers ‘unity’ meeting between Lutnick, Bessent after fiery disagreements over Nvidia scandal",
+       "url": "https://nypost.com/2026/12/18/us-news/trump-brokers-unity-meeting-between-lutnick-bessent-after-fiery-disagreements-over-nvidia-scandal/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+       "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+       "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Mulvaney says Lutnick did ‘a halfway decent job’ at Senate hearing",
+       "url": "https://thehill.com/homenews/administration/6290109-mick-mulvaney-howard-lutnick-senate-hearing-nvidia-chip-exports-china/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Scott blasts Lutnick’s ‘hogwash’ blame-shifting, calls for more hearings",
+       "url": "https://thehill.com/homenews/senate/6290556-tim-scott-howard-lutnick-testimony-chip-scandal-blame-shifting/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
+       "url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Export controls",
+     "headline": "Lutnick blames colleagues over Nvidia chip smuggling, drawing GOP fire",
+     "lede": "Commerce Secretary Howard Lutnick deflected blame during a Senate hearing over Nvidia AI chips reaching China, and his standing with congressional Republicans sank further.",
+     "why_it_matters": "The dispute shows how tensions inside the Trump administration can spill into public view when a major tech export issue is on the line. It also tests how much oversight Congress can apply to the agencies responsible for keeping advanced chips out of rival hands.",
+     "what_next": "Senate Republicans plan to bring Treasury Secretary Scott Bessent, U.S. Trade Representative Jamieson Greer and possibly other officials before the Senate.",
+     "image_subject": "Howard Lutnick",
+     "body": [
+      "The fallout is spreading beyond the hearing room. Senate Banking Chair Tim Scott, a Republican, called the blame-shifting \"hogwash\" and wants more hearings. Trump then brokered a **unity meeting** between Lutnick and Bessent. White House economic adviser Kevin Hassett said Lutnick \"spoke truthfully for himself,\" while former chief of staff Mick Mulvaney judged him to have done \"a halfway decent job.\"",
+      "The bigger issue is how advanced Nvidia chips reached China, with senators asking whether they got to China's military. Lawmakers also pressed Lutnick on Commerce's oversight of export controls and on conflicts of interest, and possible indictments came up. Yet Trump said Lutnick defended himself well, and prediction-market odds of Lutnick leaving Commerce fell."
+     ],
+     "key_numbers": [
+      "**8**: times Lutnick said \"fake news\" while senators grilled him"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "NPR",
+      "Financial Times",
+      "Fox News",
+      "New York Post",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/960px-Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1242,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Howard Lutnick",
+      "file": "Howard_Lutnick_2025.jpg",
+      "article": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Ethics panel refers Cory Mills to DOJ over mystery cash, finds 'significant misconduct'",
+       "url": "https://thehill.com/homenews/house/6290800-house-ethics-cory-mills-justice-referral/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cory Mills cites luxury watch dealings to explain cash transactions flagged in ethics report",
+       "url": "https://www.washingtonexaminer.com/news/house/4839318/cory-mills-luxury-watch-dealings-cash-transactions-flagged/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "House Panel Says GOP Lawmaker Received $450,000 in Mystery Cash",
+       "url": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Powerful House committee refers GOP lawmaker to DOJ over alleged campaign finance violations",
+       "url": "https://www.foxnews.com/politics/powerful-house-committee-refers-gop-lawmaker-doj-over-alleged-campaign-finance-violations",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "House Ethics Committee refers GOP Rep. Cory Mills to the DOJ for possible criminal prosecution",
+       "url": "https://nypost.com/2026/12/18/us-news/house-ethics-committee-refers-gop-rep-cory-mills-to-the-doj-for-possible-criminal-prosecution/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution over campaign finance shenanigans",
+       "url": "https://nypost.com/2026/12/18/us-news/house-ethics-panel-refers-gop-rep-andy-ogles-for-possible-prosecution-over-campaign-finance-shenanigans/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Congress",
+     "headline": "Ethics panel refers Rep. Cory Mills to DOJ over mystery cash",
+     "lede": "The House Ethics Committee has referred Florida Republican Rep. Cory Mills to the Justice Department over $450,000 in cash from a mystery source.",
+     "why_it_matters": "The referral moves a congressional ethics probe into criminal territory, putting a lawmaker's finances in federal hands. It is a reminder that ethics investigations can lead beyond Capitol Hill.",
+     "what_next": null,
+     "image_subject": "Cory Mills",
+     "body": [
+      "The 101-page report also flagged what the panel called other **significant misconduct**, covering finances, travel and his conduct with women. The lawmaker has publicly offered his explanation: a hobby of collecting luxury watches and a stockpile of cash saved during the COVID-19 pandemic.",
+      "The committee voted on Dec. 2 to refer the matter to the Justice Department for possible criminal prosecution. He lost his 7th District primary race in August, so his time in Congress is coming to an end. The deposits came while he was still in office, and the probe behind the referral was wide-ranging."
+     ],
+     "key_numbers": [
+      "**$450,000**: in cash deposits from a mystery source",
+      "**101**: pages in the ethics committee's report"
+     ],
+     "sources": [
+      "The Hill",
+      "NPR",
+      "Washington Examiner",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Representative_Cory_Mills_Cropped_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1445,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Representative_Cory_Mills_Cropped_Portrait.jpg",
+      "author": "Library of Congress",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Cory Mills",
+      "file": "Representative_Cory_Mills_Cropped_Portrait.jpg",
+      "article": "https://en.wikipedia.org/wiki/Cory_Mills"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Farm bill heads to Trump’s desk after bipartisan Senate vote",
+       "url": "https://www.washingtonexaminer.com/news/senate/4839017/farm-bill-passes-senate-trump-2026/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump takes victory lap on farm bill passage: 'Great news for our Farmers!'",
+       "url": "https://thehill.com/homenews/administration/6291335-trump-celebrates-farm-bill-passage/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
+       "url": "https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Senate passes Farm Bill delaying Trump’s SNAP cost shift to states, saving New York $2.3B",
+       "url": "https://nypost.com/2026/12/18/us-news/senate-passes-farm-bill-delaying-trumps-snap-cost-shift-to-states-saving-new-york-2-3b/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "A look at the new farm bill, which the Congressional Budget Office has estimated would support $1.4 trillion in spending on programs through 2036",
+       "url": "https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Congress Clears First Long-Term Farm Bill in Nearly a Decade",
+       "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Farm bill",
+     "headline": "Senate passes $1.4 trillion farm bill, sending it to Trump's desk",
+     "lede": "Congress has passed the first long-term farm bill in nearly a decade, and it also delays cuts to food stamps.",
+     "why_it_matters": "The bill sets the rules for farm programs and food assistance for years to come. The SNAP delay also gives states more time before they take on new costs.",
+     "what_next": "Trump has said he will sign the bill into law.",
+     "image_subject": "United States Senate",
+     "body": [
+      "The Senate's 88-to-9 vote sent the **sprawling 1,370-page bill** to the president's desk. It's a five-year reauthorization that sets farm policy and the rules for the SNAP program, with higher price guarantees for farmers. Trump celebrated on Truth Social and promised to sign it soon. The bill also gives ethanol a major boost, adds new rules on imported beef, and lets SNAP recipients buy hot rotisserie chickens with their benefits.",
+      "The delay targets a provision in Trump's **One Big Beautiful Bill Act** that moves SNAP costs onto states. The Congressional Budget Office projects the spending through 2036, which runs beyond the bill's five-year term."
+     ],
+     "key_numbers": [
+      "**88-9**: Senate vote count",
+      "**1,370 pages**: length of the bill",
+      "**2036**: year through which the Congressional Budget Office projects spending"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "The Hill",
+      "New York Post",
+      "Wall Street Journal",
+      "New York Times",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png/960px-Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 625,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+      "author": "Cesare Maccari",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Senate",
+      "file": "Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+      "article": "https://en.wikipedia.org/wiki/Senate"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump threatens to pull US troops from South Korea, vows to meet Kim Jong Un: ‘We should be paid’",
+       "url": "https://nypost.com/2026/12/18/us-news/trump-threatens-to-pull-us-troops-from-south-korea-vows-to-meet-kim-jong-un/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+       "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+       "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump says he will meet with North Korea’s Kim Jong Un in 2027",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4840058/trump-to-meet-kim-jong-un-2027/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "South Korea",
+     "headline": "Trump Threatens South Korea Troop Pullout as He Eyes Kim Summit",
+     "lede": "President Donald Trump threatened to pull U.S. troops from South Korea over trade and defense costs, even as he said he plans to meet North Korean leader Kim Jong Un next year.",
+     "why_it_matters": "Trump is tying the presence of U.S. troops to trade and defense spending, and he is signaling direct contact with North Korea's leader. Both bear on security on the Korean Peninsula.",
+     "what_next": null,
+     "image_subject": "Donald Trump",
+     "body": [
+      "The remarks came at a Friday press conference at Mar-a-Lago with South Korean President Lee Jae Myung, where Trump made his case in blunt terms. \"It is very tough because we give them free military, essentially free,\" he said of South Korea, adding, \"We should be paid.\" Seoul's **$90 billion trade deficit** with the U.S. is part of the pressure, along with a push for South Korea to spend more on its own defense. On North Korea, Trump described his relationship with Kim Jong Un, the North's supreme leader, as \"very good.\""
+     ],
+     "key_numbers": [
+      "**$90 billion**: South Korea's trade deficit with the U.S."
+     ],
+     "sources": [
+      "New York Post",
+      "Fox News",
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, though he still faces a state murder trial.",
+    "Hundreds gathered in Brooklyn to remember chef Jacky Liang, who was fatally beaten on a subway platform last month.",
+    "A burst water main opened a massive sinkhole in Sunset Park on Friday, forcing evacuations and snarling subway service.",
+    "Over 900 NYC public schools that enrolled fewer students than expected face budget trims, capped at $188,000 or 5% of each school's budget, whichever is less."
+   ],
+   "quiz": [
+    {
+     "q": "How long a prison sentence was Luigi Mangione given for killing UnitedHealthcare CEO Brian Thompson?",
+     "options": [
+      "Less than 5 years",
+      "More than 35 years",
+      "Life in prison",
+      "About 10 years"
+     ],
+     "answer": 1,
+     "why": "Mangione was sentenced to more than 35 years in prison, even though prosecutors had sought a life sentence, and he still faces a state murder trial.",
+     "story": 1
+    },
+    {
+     "q": "Who was Jacky Liang, and how did he die?",
+     "options": [
+      "A 42-year-old teacher who was shot outside a school",
+      "A 42-year-old lawmaker who was struck by a car on a bridge",
+      "A 60-year-old mayor who collapsed during a speech",
+      "A 42-year-old chef who was fatally beaten on a subway platform"
+     ],
+     "answer": 3,
+     "why": "Jacky Liang, a 42-year-old chef, was fatally beaten on a subway platform in late November, and hundreds attended his funeral in Brooklyn.",
+     "story": 2
+    },
+    {
+     "q": "What caused the giant sinkhole in Brooklyn's Sunset Park?",
+     "options": [
+      "A collapsed subway tunnel during construction",
+      "A flooded sewer line after heavy rain",
+      "A burst water main that is 136 years old",
+      "A broken gas pipeline near a school"
+     ],
+     "answer": 2,
+     "why": "A burst water main, 136 years old, tore open a roughly 15-by-30-foot sinkhole at Fourth Avenue and 49th Street, forcing evacuations.",
+     "story": 3
+    },
+    {
+     "q": "What is the cap on the budget cut schools face for under-enrollment?",
+     "options": [
+      "$188,000 or 5% of the school's budget, whichever is less",
+      "$188,000 flat, regardless of school size",
+      "5% of the citywide education budget",
+      "$50,000 or 10% of the school's budget, whichever is more"
+     ],
+     "answer": 0,
+     "why": "City officials capped the clawback at $188,000 or 5% of a school's budget, whichever is less, with the money shifted to schools whose enrollment grew.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Fox News",
+      "Gothamist",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Luigi Mangione faces federal sentencing in the fatal shooting of UnitedHealthcare CEO and more top headlines",
+       "url": "https://www.foxnews.com/us/luigi-mangione-faces-federal-sentencing-fatal-shooting-unitedhealthcare-ceo-more-top-headlines",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Judge could sentence Luigi Mangione to life in prison for killing UnitedHealthcare CEO",
+       "url": "https://gothamist.com/news/judge-could-sentence-luigi-mangione-to-life-in-prison-for-killing-unitedhealthcare-ceo",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Luigi Mangione to receive federal sentence in UnitedHealthcare CEO death",
+       "url": "https://thehill.com/homenews/state-watch/6290308-luigi-mangione-to-receive-federal-sentence-in-unitedhealthcare-ceo-death/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+       "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Luigi Mangione Sentenced to More Than 35 Years in Federal Case Over CEO Killing",
+       "url": "https://www.wsj.com/us-news/luigi-mangione-sentenced-to-more-than-35-years-in-federal-case-over-ceo-killing-739d2d93",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Luigi Mangione Sentenced in CEO Killing",
+       "url": "https://www.wsj.com/us-news/luigi-mangione-sentenced-in-ceo-killing-6966a479",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
+       "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Luigi Mangione sentenced to 35 years in prison for execution of UnitedHealthcare CEO Brian Thompson",
+       "url": "https://nypost.com/2026/12/18/us-news/luigi-mangione-sentenced-for-nyc-execution-of-unitedhealthcare-ceo-brian-thompson/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+       "url": "https://www.bbc.co.uk/news/articles/cqd010ej0977o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Brian Thompson’s tearful family pays tribute to ‘generous’ and cheerful CEO murdered by Luigi Mangione",
+       "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-tearful-family-pays-tribute-to-generous-and-cheerful-ceo-murdered-by-luigi-mangione/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Mom of Luigi Mangione victim Brian Thompson speaks out ahead sentencing, reveals her heartbreaking last text to son",
+       "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-speaks-out-ahead-of-luigi-mangione-sentencing-reveals-sons-heartbreaking-last-text/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Mom of Luigi Mangione’s victim Brian Thompson reveals loving gift she got from him — after his death: ‘It was freaky’",
+       "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mother-got-loving-gift-from-him-days-after-he-was-killed-by-luigi-mangione/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Mom of Luigi Mangione’s victim reveals what it was like coming face-to-face with ‘creep’ killer",
+       "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Ahead of Luigi Mangione Sentence, Brian Thompson Family Writes to Court",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-family-mangione.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Brian Thompson’s kin deliver gut-wrenching statements — as Luigi Mangione’s destroyed dad holds head in hands",
+       "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-kin-deliver-gut-wrenching-statements-as-luigi-mangiones-destroyed-dad-holds-head-in-hands/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Luigi Mangione’s family makes first court appearance at sentencing — finally facing slain CEO Brian Thompson’s widow",
+       "url": "https://nypost.com/2026/12/18/us-news/luigi-mangiones-family-makes-first-court-appearance-at-sentencing-finally-facing-slain-ceo-brian-thompsons-widow/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "MICHAEL RUIZ: Luigi Mangione's bid for mercy invites scrutiny over his life before killing",
+       "url": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-bid-mercy-invites-scrutiny-life-before-killing",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Live Updates: Mangione to Be Sentenced for Stalking in C.E.O. Killing",
+       "url": "https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Brian Thompson’s family reveals anguish at vilification of victim: Luigi Mangione ‘did not murder a symbol’",
+       "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-family-reveals-anguish-at-vilification-of-victim-luigi-mangione-did-not-murder-a-symbol/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Luigi Mangione in ‘sorry’ state as he tearfully begs to dodge life sentence",
+       "url": "https://nypost.com/2026/12/18/us-news/luigi-mangione-in-sorry-state-as-he-tearfully-begs-to-dodge-life-sentence/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Brian Thompson’s son, in gut-wrenching letter before Luigi Mangione sentencing, describes hearing classmates ‘call the killer a savior’",
+       "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-son-pens-letter-about-hearing-classmates-call-dads-killer-luigi-mangione-a-savior/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "AP deletes post about Mangione that said killing Thompson galvanized anger toward health care industry",
+       "url": "https://www.foxnews.com/media/ap-deletes-post-about-mangione-said-killing-thompson-galvanized-anger-toward-health-care-industry",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Luigi Mangione to learn fate for NYC assassination of UnitedHealthcare CEO Brian Thompson",
+       "url": "https://nypost.com/2026/12/18/us-news/luigi-mangione-to-learn-fate-for-nyc-killing-of-unitedhealthcare-ceo-brian-thompson/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Luigi Mangione super fans lose their minds over prison sentence",
+       "url": "https://nypost.com/2026/12/18/us-news/luigi-mangione-super-fans-lose-their-minds-over-prison-sentence/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Luigi Mangione ‘is more than his worst act,’ deserves freedom one day, defense says — lauding killer’s ‘humble’ wealthy family",
+       "url": "https://nypost.com/2026/12/18/us-news/luigi-mangione-is-more-than-his-worst-act-deserves-to-be-free-one-day-defense-says-lauding-killers-humble-wealthy-family/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Who Was Brian Thompson, the UnitedHealthcare CEO Fatally Shot by Luigi Mangione?",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-unitedhealthcare-ceo-mangione.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Mangione to Be Sentenced in Storied Courtroom 110",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/mangione-to-be-sentenced-in-storied-courtroom-110.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Mangione case",
+     "headline": "Luigi Mangione sentenced for UnitedHealthcare CEO killing, still faces state murder trial",
+     "lede": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+     "why_it_matters": "The case has become a lightning rod for frustration with the US healthcare system, which is why it has drawn such intense public attention. It also shows how a single criminal case can carry broader political weight.",
+     "what_next": "Mangione is scheduled to face a murder trial in state court in February.",
+     "image_subject": "Luigi Mangione",
+     "body": [
+      "At the hearing, the victim's family gave **tearful victim impact statements**, and Mangione offered a detailed apology. Prosecutors had sought a life sentence after he pleaded guilty to a federal stalking charge.",
+      "Mangione, an Ivy League graduate, is still facing a state murder case. The Manhattan shooting in December 2024 has become a **flashpoint for public anger** over the US healthcare system."
+     ],
+     "key_numbers": [
+      "**Life**: sentence prosecutors had requested",
+      "**December 4, 2024**: date of the Manhattan shooting"
+     ],
+     "sources": [
+      "Gothamist",
+      "The Hill",
+      "New York Times",
+      "BBC News",
+      "Wall Street Journal",
+      "Financial Times",
+      "New York Post",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 963,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Suspect_in_Brian_Thompson_killing_at_hotel_01.png",
+      "author": "no human authorship, CCTV at HI New York City Hostel",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Luigi Mangione",
+      "file": "Suspect_in_Brian_Thompson_killing_at_hotel_01.png",
+      "article": "https://en.wikipedia.org/wiki/Luigi_Mangione"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "BBC News",
+      "Gothamist",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Jacky Liang Funeral to Draw Crowds, Including Mamdani and Hochul",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-subway-attack.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jacky Liang Funeral to Draw Crowds, Including Mamdani and Hochul",
+       "url": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral/jacky-liang-funeral-subway-attack",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+       "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "‘We are Jacky’: Family and friends of murdered chef Jacky Liang pay final respects in Brooklyn as hundreds show up in support",
+       "url": "https://www.amny.com/news/funeral-murdered-chef-jacky-liang-brooklyn/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Jacky Liang’s family demands ‘action’ in powerful eulogies — as Mamdani, Hochul offer platitudes: ‘Do more than mourn the dead’",
+       "url": "https://nypost.com/2026/12/18/us-news/jacky-liangs-family-demands-action-in-powerful-eulogies/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "NYC mourns: Funeral services begin for Chinese chef beaten on Brooklyn subway platform",
+       "url": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Live Updates: Mamdani and Hochul to Speak at Liang Jiecai’s Funeral",
+       "url": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jacky Liang’s Immigrant Story Resonates for Funeral Mourners",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Jacky Liang remembered as devoted, hardworking family man during tearful goodbye: ‘You can rest now’",
+       "url": "https://nypost.com/2026/12/18/us-news/jacky-liang-remembered-as-devoted-hardworking-family-man-during-tearful-goodbye/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC",
+     "headline": "Hundreds Gather in Brooklyn to Remember Chef Jacky Liang",
+     "lede": "Hundreds of mourners, along with family and local officials, filled a Brooklyn funeral home to honor Jacky Liang, the 42-year-old chef who was fatally beaten on a subway platform last month.",
+     "why_it_matters": "Liang's death has become a broader conversation about safety on public transit and how communities respond to violence against immigrants. The funeral showed how far that grief and anger have spread.",
+     "what_next": null,
+     "image_subject": "Brooklyn",
+     "body": [
+      "Speakers at the service, including Liang's cousin Jimmy Wu, urged lawmakers to act so no other family goes through this. Many attendees said they saw themselves in Liang, a Chinese immigrant remembered as polite and hardworking, and the crowd was as diverse as the city. Mayor Zohran Mamdani and Governor Kathy Hochul were expected to speak.",
+      "The attack, which took place aboard a D train in late November, shocked New York, and video of two youths stomping Liang on a platform drew wide attention. His death has sparked outrage and grief across the country, with many saying that condolences alone are not enough."
+     ],
+     "key_numbers": [
+      "**42**: Liang's age at the time of his death",
+      "**Nov. 25**: date of the fatal attack on a D train"
+     ],
+     "sources": [
+      "New York Times",
+      "NPR",
+      "BBC News",
+      "amNY",
+      "New York Post",
+      "Gothamist"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Brooklyn_skyline.jpg/960px-Brooklyn_skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_skyline.jpg",
+      "author": "Sashimi-b",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Brooklyn",
+      "file": "Brooklyn_skyline.jpg",
+      "article": "https://en.wikipedia.org/wiki/Brooklyn"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "Fox News",
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Massive sinkhole opens in Brooklyn after water main break — as buildings evacuated following ‘shifting’ report",
+       "url": "https://nypost.com/2026/12/18/us-news/massive-nyc-sinkhole-opens-in-brooklyn-after-water-main-break/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Massive sinkhole opens in Sunset Park after water main break, disrupting subway service",
+       "url": "https://www.brooklynpaper.com/sunset-park-sinkhole-water-main-break/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "136-year-old water main break in Brooklyn opens giant sinkhole, shifts building",
+       "url": "https://www.foxnews.com/us/136-year-old-water-main-break-brooklyn-opens-giant-sinkhole-shifts-building",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Brooklyn sinkhole slows subway lines and forces water shutoffs",
+       "url": "https://gothamist.com/news/brooklyn-sinkhole-slows-subway-lines-and-forces-water-shutoffs",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Brooklyn",
+     "headline": "Water main break opens giant sinkhole in Sunset Park, forcing evacuations",
+     "lede": "A burst water main tore open a massive sinkhole in Brooklyn's Sunset Park on Friday morning, forcing evacuations and snarling subway service.",
+     "why_it_matters": "The incident shows how aging underground infrastructure can disrupt a whole neighborhood, from homes and streets to transit, with little warning.",
+     "what_next": null,
+     "image_subject": "Sunset Park, Brooklyn",
+     "body": [
+      "The hole measured roughly 15 by 30 feet and opened at Fourth Avenue and 49th Street, flooding nearby streets and closing roads. Firefighters evacuated two buildings, and one building was shifted off center, displacing around 30 people. Officials first reported the sinkhole at 6:48 a.m., about three hours after the break began.",
+      "The break involved a water main that is 136 years old. Water shutoffs were needed in the area, and the R and D subway lines were running slowly."
+     ],
+     "key_numbers": [
+      "**15 by 30 feet**: size of the sinkhole",
+      "**About 30**: people displaced after a building was thrown off center",
+      "**136 years**: age of the water main that burst"
+     ],
+     "sources": [
+      "New York Post",
+      "amNY",
+      "New York Times",
+      "Fox News",
+      "Gothamist"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Sunset_Park%2C_Brooklyn_looking_south_from_51st_St.JPG/960px-Sunset_Park%2C_Brooklyn_looking_south_from_51st_St.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Sunset_Park,_Brooklyn_looking_south_from_51st_St.JPG",
+      "author": "MusikAnimal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Sunset Park, Brooklyn",
+      "file": "Sunset_Park,_Brooklyn_looking_south_from_51st_St.JPG",
+      "article": "https://en.wikipedia.org/wiki/Sunset_Park,_Brooklyn"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Gothamist",
+      "New York Post",
+      "THE CITY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "NYC Cutting Budgets at Most Public Schools Due To Lower Enrollment Than Expected",
+       "url": "https://www.thecityreporter.nyc/2026/12/18/school-enrollment-declines-budget-cuts-mamdani-city-hall-doe/",
+       "source": "THE CITY",
+       "bias": "Center"
+      },
+      {
+       "title": "Hundreds of NYC schools to see budget cuts tied to enrollment, Mamdani administration says",
+       "url": "https://gothamist.com/news/hundreds-of-nyc-schools-to-see-budget-cuts-tied-to-enrollment-mamdani-administration-says",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Mamdani slashes budgets at more than half of NYC schools as enrollment plunges",
+       "url": "https://nypost.com/2026/12/18/us-news/mamdani-slashes-budgets-at-more-than-half-of-nyc-schools-as-enrolment-plunges/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC schools",
+     "headline": "NYC trims budgets at hundreds of schools as enrollment falls short",
+     "lede": "Over 900 New York City public schools that enrolled fewer students than expected this fall are facing budget trims in the coming weeks.",
+     "why_it_matters": "Shrinking enrollment is putting pressure on school budgets, and the cuts could force painful trade-offs in what schools can offer students.",
+     "what_next": "Budgets at the affected schools will be trimmed in the coming weeks.",
+     "image_subject": "New York City Department of Education",
+     "body": [
+      "City officials told principals on Friday that the clawback is capped at **$188,000 or 5%** of a school's budget, whichever is less. The money isn't wiped out entirely. It will be shifted to schools whose enrollment increased.",
+      "Mayor Mamdani and Chancellor Samuels have said addressing the city's enrollment decline is a **top priority**. School budgets are tied to enrollment, so schools that draw fewer students than projected lose funding."
+     ],
+     "key_numbers": [
+      "**$188,000**: cap on a school's budget clawback, or 5% of its budget, whichever is less",
+      "**5%**: share of a school's budget that caps the clawback, if lower than $188,000"
+     ],
+     "sources": [
+      "The City",
+      "Gothamist",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/NYC_DOE_Logo.png/960px-NYC_DOE_Logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 594,
+      "file_page": "https://commons.wikimedia.org/wiki/File:NYC_DOE_Logo.png",
+      "author": "New York City Department of Education",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "New York City Department of Education",
+      "file": "NYC_DOE_Logo.png",
+      "article": "https://en.wikipedia.org/wiki/New_York_City_Department_of_Education"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "Nvidia's scandal over CEO Jensen Huang is drawing the Trump administration and Congress into the fight, and Huang faces more questioning from House and Senate authorities.",
+    "Senate Democrats are preparing to take control next month, and Chuck Schumer laid out three promises for the first 100 days: lower costs, an end to the chaos, and a crackdown on corruption.",
+    "JD Vance's populist challenge has sparked a fierce GOP debate over conservatism, and Donald Trump Jr. jumped in to defend him.",
+    "Gavin Newsom and Ro Khanna are publicly sparring as both weigh 2028 presidential bids, and Kamala Harris says she is actively thinking about another run.",
+    "Schatz faces campaign finance violation allegations tied to a ProPublica report, which Schumer defended him against."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "CNBC",
+      "NPR",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
+       "url": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The Nvidia scandal is coming for the Trump administration",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+       "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+       "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+       "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Johnson: Huang's additional affairs 'alarming,' 'of great concern'",
+       "url": "https://thehill.com/homenews/house/6290067-mike-johnson-nvidia-jensen-huang-extramarital-affairs-criticism/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Nvidia Scandal Pulls Congress and the Trump Administration Into the Spotlight",
+     "lede": "Nvidia's scandal over CEO Jensen Huang is dragging the Trump administration and a long-quiet Congress into the fight.",
+     "why_it_matters": "The scandal reaches into national security, business and politics at once. It also tests how hard a Congress that has mostly stayed out of the way will push on a White House it has largely left alone.",
+     "what_next": "Huang is set to face more questioning from House and Senate authorities.",
+     "image_subject": "Jensen Huang",
+     "body": [
+      "Nvidia's board sent a **letter to Senator Cory Booker** explaining why it brought Jensen Huang back so quickly, and it detailed some of his interactions with Trump administration officials. Lutnick also faced tough questions in Congress, and Huang is set to face more questioning from House and Senate authorities.",
+      "Huang's campaign against chip **export controls** is not new. Fresh accounts show he pushed back on national security concerns under the Biden administration too. Congress, which spent two years largely deferring to President Trump, is now showing a rare appetite for aggressive oversight."
+     ],
+     "key_numbers": [
+      "**12%**: rise in Nvidia shares on Thursday, their biggest daily gain since Huang's return as CEO was announced in November"
+     ],
+     "sources": [
+      "New York Times",
+      "NPR",
+      "CNBC",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Jensen Huang",
+      "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Jensen_Huang"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
+       "url": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Don Jr. blasts ‘neocon right’ as he defends Vance’s economic populism",
+       "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4839217/don-jr-neocon-right-vance-economic-populism/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump Jr. defends Vance's populist turn at Turning Point's AmFest",
+       "url": "https://thehill.com/homenews/administration/6290104-donald-trump-jr-jd-vance-populism-turning-point-usa/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "GOP politics",
+     "headline": "Trump Jr. defends Vance's populism as GOP fight over conservatism heats up",
+     "lede": "Vice President JD Vance's populist challenge to conservative orthodoxy has set off a fierce fight over what it means to be a Republican, and Donald Trump Jr. has jumped in to defend him.",
+     "why_it_matters": "The debate over whether the GOP's future lies with populist economics or traditional conservative policy will shape the party's identity and the 2028 race. How it resolves will define what Republicans stand for once Trump leaves office.",
+     "what_next": null,
+     "image_subject": "JD Vance",
+     "body": [
+      "The defense came at Turning Point USA's annual AmFest gathering, where Trump Jr. told attendees that someone can be thrilled the southern border is secured yet still **terrified about health insurance costs**. He went after Vance's critics, calling them the \"neocon right.\"",
+      "Vance has long been seen as the leading MAGA heir for 2028, and he has stuck with the populist message that first resonated with Trump's coalition in 2016. With Trump heading toward the exit, the argument is really about what the party looks like after him."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Washington Examiner",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg/960px-March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1198,
+      "file_page": "https://commons.wikimedia.org/wiki/File:March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg",
+      "author": "Emily J. Higgins",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "JD Vance",
+      "file": "March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg",
+      "article": "https://en.wikipedia.org/wiki/JD_Vance"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "New York Post",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Watch live: Schumer, Senate Dems lay out priorities for next Congress",
+       "url": "https://thehill.com/homenews/6290989-watch-live-chuck-schumer-senate-democrats-priorities-120th-congress/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Schumer, Senate Dems lay out priorities for next Congress",
+       "url": "https://thehill.com/the-120/6290989-watch-live-chuck-schumer-senate-democrats-priorities-120th-congress/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Schumer backs incoming Senate deputy Brian Schatz following corruption allegations",
+       "url": "https://www.washingtonexaminer.com/news/senate/4840301/schumer-backs-brian-schatz-corruption-allegations/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Chuck Schumer outlines priorities for Senate Dems in 2027 — but leaves out two big base demands",
+       "url": "https://nypost.com/2026/12/18/us-news/chuck-schumer-outlines-nine-priorities-for-senate-dems-in-2027-but-leaves-out-two-big-base-demands/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Senate Dems",
+     "headline": "Schumer Sets Out Senate Democrats' Plan as Majority Nears",
+     "lede": "Senate Democrats are preparing to take control of the upper chamber next month, and Chuck Schumer is laying out what they plan to do with it.",
+     "why_it_matters": "Taking the Senate majority would shift which party sets the chamber's agenda. Early tests of its priorities and leadership picks will show how that power gets used.",
+     "what_next": "Schumer is set to take over as majority leader when Democrats take control of the chamber next month.",
+     "image_subject": "Chuck Schumer",
+     "body": [
+      "Schumer's pitch hinges on **three promises** he says Americans will see by day 100 of the new Congress: lower costs, an end to the chaos, and a crackdown on corruption. Schatz, who is set to become majority whip in January, is at the center of the corruption debate, and Schumer defended his \"close friend\" against campaign finance violation allegations.",
+      "The allegations trace to a **ProPublica report** saying Schatz's campaign was illegally bankrolled years ago. The New York Post points out the agenda skips two big demands from the party's base."
+     ],
+     "key_numbers": [
+      "**Day 100**: deadline Schumer set for showing action on costs, chaos and corruption"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/960px-Chuck_Schumer_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
+      "author": "U.S. Senate Photographic Studio/Jeff McEvoy",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Chuck Schumer",
+      "file": "Chuck_Schumer_official_photo.jpg",
+      "article": "https://en.wikipedia.org/wiki/Chuck_Schumer"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Khanna, Newsom trade jabs over potential 2028 runs",
+       "url": "https://thehill.com/homenews/campaign/6291480-newsom-khanna-democrat-2028-presidential-spat/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Newsom and Khanna exchange online blows ahead of 2028 race",
+       "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4839678/gavin-newsom-ro-khanna-exchange-online-blows-amid-2028-race-shadow-campaigns/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Harris’s 2028 ambitions cloud Newsom’s presidential plans",
+       "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4838632/kamala-harris-2028-ambitions-cloud-newsom-presidential-plans/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "California Rep. Ro Khanna is pressing his case to become the progressive movement’s standard-bearer, but he faces steep odds in what’s expected to be a crowded field",
+       "url": "https://www.wsj.com/politics/elections/ro-khanna-sets-out-long-shot-case-to-be-the-lefts-candidate-in-2028-4d4ea939",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "2028 race",
+     "headline": "Newsom and Khanna trade jabs as California Democrats eye 2028",
+     "lede": "Two California Democrats widely expected to run for president in 2028 are now sparring publicly over who has taken on more responsibility.",
+     "why_it_matters": "The early jockeying shows how Democrats are competing for the party's direction well before the 2028 primaries, with California figures at the center of the contest.",
+     "what_next": "Khanna is expected to announce his decision on a presidential bid next month.",
+     "image_subject": "Gavin Newsom",
+     "body": [
+      "The spat started when Gov. Gavin Newsom told Bloomberg that Rep. Ro Khanna has been **\"running for five years.\"** Both men have been openly weighing White House bids without formally announcing, and the exchange has moved online, with each side pushing back on the other's record and ambitions.",
+      "Former Vice President Kamala Harris has also said she is **\"actively thinking\"** about another run, which could complicate Newsom's carefully paced plans. Khanna is pitching himself as the standard-bearer for the progressive movement, though the field is expected to be crowded and his odds are considered steep. He is expected to announce his decision next month."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/960px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1281,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Governor_of_California_Gavin_Newsom_(cropped_3x4).jpg",
+      "author": "Charles Ommanney – Office of the Governor of California",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Gavin Newsom",
+      "file": "Governor_of_California_Gavin_Newsom_(cropped_3x4).jpg",
+      "article": "https://en.wikipedia.org/wiki/Gavin_Newsom"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "The U.S. added 47 foreign firms, including an Indonesian unit of Megaspeed, to its trade blacklist, which blocks them from doing business with U.S. firms.",
+    "Japan approved a record defence budget, naming China as its \"greatest strategic challenge\" and drawing a sharp response from Beijing.",
+    "Anthropic's shares jumped 12%, pushing its market value above $2 trillion for the first time and capping a three-day tech rebound.",
+    "Darden Restaurants' sales rose in its fiscal second quarter, led by Olive Garden, with same-store sales up 3%."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "CNBC",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+       "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
+       "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony",
+       "url": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+       "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Chips",
+     "headline": "U.S. adds 47 foreign firms to trade blacklist, including Megaspeed unit",
+     "lede": "The Trump administration added dozens of foreign companies to its trade blacklist, including an Indonesian unit of Singapore-based cloud firm Megaspeed.",
+     "why_it_matters": "The move signals that Washington is tightening oversight of advanced chip and A.I. exports, an area where enforcement has drawn political scrutiny. It also shows how chip diversion cases can ripple out to companies across several countries.",
+     "what_next": null,
+     "image_subject": "Megaspeed",
+     "body": [
+      "The Commerce Department's entity list now includes Megaspeed International Indonesia along with 46 other firms, a total of 47 targets. Measures like this block companies from doing business with U.S. firms, and the list was expanded on a Friday. Several of the added companies are tied to chip and cloud computing businesses.",
+      "**Megaspeed** has been at the center of the Nvidia scandal, which involves advanced chips reportedly diverted to China. The Commerce Department has faced criticism for not policing A.I. exports more closely, and Commerce Secretary Howard Lutnick has been under pressure over chip smuggling, especially after his Senate testimony."
+     ],
+     "key_numbers": [
+      "**47**: targets added to the Commerce Department's entity list"
+     ],
+     "sources": [
+      "CNBC",
+      "The Hill",
+      "Wall Street Journal",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+       "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Japan approves sweeping defence overhaul to combat rising threats",
+       "url": "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+       "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Japan",
+     "headline": "Japan approves record defence budget as China tensions climb",
+     "lede": "Japan's government has approved a sweeping defence overhaul, with Prime Minister Sanae Takaichi pushing security spending sharply higher.",
+     "why_it_matters": "The move signals a fundamental shift in how Japan, a close US ally, sees its security role in a region where China's military reach keeps growing. It also raises the stakes in an already tense relationship between Tokyo and Beijing.",
+     "what_next": null,
+     "image_subject": "Sanae Takaichi",
+     "body": [
+      "The plan names China as Japan's **\"greatest strategic challenge\"**, a framing that has drawn a sharp response from Beijing, which accuses Tokyo of threatening regional peace. Takaichi's government says the increase is needed because the security environment has grown more dangerous.",
+      "Japan has long kept its military spending well below many of its peers, but the new budget marks a significant break from that approach. Japan's defence posture is a major issue across East Asia, where Beijing's growing military strength has pushed neighbours to rethink their own security plans."
+     ],
+     "key_numbers": [
+      "**54%**: planned increase in government spending",
+      "**$410 billion**: record military spending total"
+     ],
+     "sources": [
+      "BBC News",
+      "Financial Times",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Official_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_%28HD%29.jpg/960px-Official_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_%28HD%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1241,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg",
+      "author": "Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabinet Public A",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Sanae Takaichi",
+      "file": "Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg",
+      "article": "https://en.wikipedia.org/wiki/Sanae_Takaichi"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "CNBC",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+       "url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+       "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+       "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI stocks",
+     "headline": "Anthropic Tops $2 Trillion as Tech Rebound Takes Hold",
+     "lede": "Anthropic's shares jumped 12%, pushing the AI lab's market value above $2 trillion for the first time.",
+     "why_it_matters": "The rally shows how quickly sentiment can swing for AI companies, with investors returning to a sector that had been hit hard by fears about the technology.",
+     "what_next": "Anthropic is set to join the Nasdaq-100.",
+     "image_subject": "Anthropic",
+     "body": [
+      "The gain capped a **three-day rebound** for a tech sector battered by AI fears, as investors snapped up discounted stocks. Anthropic is also set to join the Nasdaq-100, a move that could draw more buyers to the shares.",
+      "Anthropic's **record IPO** in November got off to a rocky start on the Nasdaq. The stock still faces headwinds, including expiring lock-ups and hedge fund selling, which could weigh on shares even as index inclusion approaches."
+     ],
+     "key_numbers": [
+      "**$155.07**: price per share reached during the rally",
+      "**12%**: single-day gain in the share price"
+     ],
+     "sources": [
+      "New York Post",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/960px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 989,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "author": "HaeB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Anthropic",
+      "file": "Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "article": "https://en.wikipedia.org/wiki/Anthropic"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
+       "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Darden Restaurants Sales Gain on Olive Garden Strength",
+       "url": "https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Restaurants",
+     "headline": "Darden Restaurants' sales rise as Olive Garden leads brand growth",
+     "lede": "Darden Restaurants' sales climbed in its fiscal second quarter, with Olive Garden doing much of the heavy lifting.",
+     "why_it_matters": "Growth spread across most of Darden's portfolio suggests the company's brands are contributing together rather than relying on a single chain. The result gives a snapshot of how its restaurants are performing this year.",
+     "what_next": null,
+     "image_subject": "Darden Restaurants",
+     "body": [
+      "The gains weren't limited to one chain, since sales rose across most of Darden's restaurant brands. Same-store sales, which measure sales at restaurants open for comparison periods, grew 3% for the quarter."
+     ],
+     "key_numbers": [
+      "**3%**: same-store sales growth in Darden's fiscal second quarter"
+     ],
+     "sources": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Darden_headquarters_01.jpg/960px-Darden_headquarters_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 506,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Darden_headquarters_01.jpg",
+      "author": "Dclemens1971",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Darden Restaurants",
+      "file": "Darden_headquarters_01.jpg",
+      "article": "https://en.wikipedia.org/wiki/Darden_Restaurants"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "Consumer sentiment rose to 56.4 in December, a second straight monthly gain that closes out a rough year for household confidence.",
+    "Average 30-year mortgage rates eased to 7.15 percent, but affordability remains historically low for buyers.",
+    "Chicago and its suburbs are bucking the national trend, with home prices still climbing due to limited supply and weak new construction.",
+    "The Congressional Budget Office sees AI build-out as a driver of growth, while New York Fed President Williams sees it as a source of rising prices.",
+    "One investor is buying again after Thursday's rally because the market remains oversold."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "U.S. Consumer Mood Recovering From Tough 2026",
+       "url": "https://www.wsj.com/economy/consumers/u-s-consumer-mood-recovering-from-tough-2026-d960749c",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "U.K. Consumer Confidence Stalls Amid Holiday Season",
+       "url": "https://www.wsj.com/economy/consumers/u-k-consumer-confidence-stalls-amid-holiday-season-8c897e00",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Consumer sentiment rises for second consecutive month despite sticky inflation",
+       "url": "https://thehill.com/business/6290752-university-michigan-consumer-sentiment-rises/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Consumer mood",
+     "headline": "U.S. Consumer Mood Rebounds for a Second Month Despite Sticky Inflation",
+     "lede": "American shoppers grew more upbeat in December, with consumer sentiment climbing to 56.4 from 51.5 for a second straight monthly gain.",
+     "why_it_matters": "Shoppers' mood offers a read on how willing households are to spend heading into 2027. Sticky inflation means a better mood doesn't fully ease price pressure on everyday budgets.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The rebound closes out a bruising year for household confidence, even as economic anxieties persist and **sticky inflation** keeps prices top of mind. The December reading also came in stronger than earlier estimates, suggesting the improvement held up as the year wrapped.",
+      "Looking further back, the index had slipped to 48 in October, a slight dip from 48.1 in September. The latest two monthly gains are the first real momentum after that soft stretch, though the level still reflects caution among shoppers."
+     ],
+     "key_numbers": [
+      "**56.4**: December consumer sentiment reading, up from 51.5 in November",
+      "**48**: October consumer sentiment reading, a slight dip from 48.1 in September"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Buyers facing 'historically low' housing affordability",
+       "url": "https://thehill.com/newsletters/business-economy/6292036-buyers-facing-historically-low-housing-affordability/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "While the highest mortgage rates in three years are cooling prices nationwide, Chicago and its suburbs are defying the trend",
+       "url": "https://www.wsj.com/economy/housing/why-the-hottest-market-for-home-sellers-right-now-is-chicago-37c99185",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Housing",
+     "headline": "Mortgage rates ease a bit, but buyers still face historically low affordability",
+     "lede": "Mortgage rates dipped slightly this week, yet the housing market is stuck heading into 2027.",
+     "why_it_matters": "High borrowing costs are squeezing would-be buyers, and the split between cooling national prices and rising local ones shows how uneven the housing picture is.",
+     "what_next": null,
+     "image_subject": "Chicago",
+     "body": [
+      "The average 30-year mortgage rate fell to 7.15 percent for the week ending Thursday, down from 7.23 percent the week before. Even so, the drop hasn't unstuck the market, and affordability remains **historically low** for buyers. Chicago and its suburbs are bucking the national trend, with prices still climbing.",
+      "Prices are rising in the area because there aren't many homes for sale, new construction is weak, and many owners are reluctant to give up their low rates. That combination is keeping costs high even as nationwide prices cool under the highest mortgage rates in three years."
+     ],
+     "key_numbers": [
+      "**7.15%**: average 30-year mortgage rate for the week ending Thursday",
+      "**7.23%**: average 30-year mortgage rate the week before",
+      "**3 years**: high point for mortgage rates nationwide"
+     ],
+     "sources": [
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chicago_River_ferry_b.jpg/960px-Chicago_River_ferry_b.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 679,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg",
+      "author": "File:Chicago River ferry.jpg: John Picken derivative work: Georgfotoart",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Chicago",
+      "file": "Chicago_River_ferry_b.jpg",
+      "article": "https://en.wikipedia.org/wiki/Chicago"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The Congressional Budget Office boosted its previous U.S. economic forecasts",
+       "url": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+       "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI economy",
+     "headline": "AI is boosting growth and pushing up prices, officials say",
+     "lede": "AI is at the center of two new economic takes, and they point in different directions.",
+     "why_it_matters": "The same AI spending is being read as lifting growth and pushing prices up, a combination that shapes how policymakers think about interest rates.",
+     "what_next": null,
+     "image_subject": "Congressional Budget Office",
+     "body": [
+      "The Congressional Budget Office sees the **AI build-out** as a driver of growth, alongside consumer spending. New York Fed President Williams sees the same kind of demand as a source of rising prices. Both views treat AI as a major force in the economy, but they weigh its effects differently."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
+       "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Markets",
+     "headline": "Still-Oversold Market Draws Fresh Buying Even After Big Thursday Rally",
+     "lede": "Even after a sharp rally on Thursday, one investor says they're buying again because the market remains oversold.",
+     "why_it_matters": "A single investor's approach offers one view of how some traders are responding to a volatile stretch in the market. It is a personal perspective, not a broader measure of market direction.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The buying started on **Tuesday**, when the market first tipped into oversold territory, and the investor has since returned to add more money."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Prime Minister Andy Burnham wants to replace the House of Lords with an elected Senate of the Nations and Regions, a proposal critics say raises funding questions.",
+    "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction, arguing prosecutors withheld key evidence.",
+    "Germany's states voted 12 to 4 to begin examining whether the far-right AfD could be banned, though the vote settles nothing yet.",
+    "Avengers and Dune opened in US cinemas on the same day, and their box-office clash has fans calling it 'Dunesday.'"
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "Financial Times",
+      "NPR",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "British Prime Minister proposes abolishing the unelected House of Lords",
+       "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Why does Burnham want to scrap the House of Lords?",
+       "url": "https://www.ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Considering the huge issues facing modern Britain, one might have assumed that Andy Burnham would have wanted to protect the sense of continuity that the House of Lords represents, Andrew Roberts writes.",
+       "url": "https://www.wsj.com/world/uk/in-defense-of-the-house-of-lords-6c0f82af",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Andy Burnham says ‘Britain can’t be a museum state’ as he defends idea to abolish House of Lords",
+       "url": "https://www.washingtonexaminer.com/news/world/4839133/andy-burnham-defends-idea-abolish-house-of-lords/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Burnham’s backward-looking plan for Britain",
+       "url": "https://www.ft.com/content/4d6cc14b-3eec-4c1e-98d9-62803029e600",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Burnham’s Plan to Abolish the House of Lords Has Run Into a Problem: King Charles",
+       "url": "https://www.wsj.com/world/uk/burnhams-plan-to-abolish-the-house-of-lords-has-run-into-a-problem-king-charles-084577f8",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Burnham defends plan to scrap House of Lords",
+       "url": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Burnham has a plan — but can he pay for it?",
+       "url": "https://www.ft.com/content/3d725a0a-d45a-47e2-9c94-12a4058461e1",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Burnham’s 10-year plan presumes the state knows best",
+       "url": "https://www.ft.com/content/c6983414-0644-4fad-87ef-e5644279a7f6",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "What’s in Burnham’s 10-year plan?",
+       "url": "https://www.ft.com/content/872b6dca-254b-4419-82b8-5507304642a2",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "UK politics",
+     "headline": "Burnham wants to scrap the House of Lords for an elected senate",
+     "lede": "Prime Minister Andy Burnham wants to scrap the 700-year-old House of Lords and replace it with an elected Senate of the Nations and Regions.",
+     "why_it_matters": "The plan would reshape the UK's constitution, and the debate is centred on whether it can be paid for and delivered. How parliament is built is a question that reaches well beyond one government.",
+     "what_next": null,
+     "image_subject": "House of Lords",
+     "body": [
+      "Defending the idea on Friday, Burnham said Britain \"can't be a museum state\" and called the new chamber a \"**halfway house**\" before a fully elected upper house. The proposal has also drawn in King Charles, in a rare foray by the monarch into politics.",
+      "Critics question how it would be paid for, with opponents framing it as ten years of tax rises, and some argue it looks aimed at Labour's next general election more than at delivery within two years. Historian and peer Andrew Roberts, writing in the Wall Street Journal, calls abolition \"**constitutionally reckless**.\""
+     ],
+     "key_numbers": [
+      "**700 years**: age of the House of Lords",
+      "**2030**: target date for the proposed senate",
+      "**10 years**: length of Burnham's plan, which critics say would mean tax rises"
+     ],
+     "sources": [
+      "NPR",
+      "Financial Times",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/House_of_Lords_debates_situation_in_Ukraine_%2851902242817%29.jpg/960px-House_of_Lords_debates_situation_in_Ukraine_%2851902242817%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:House_of_Lords_debates_situation_in_Ukraine_(51902242817).jpg",
+      "author": "ukhouseoflords",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "House of Lords",
+      "file": "House_of_Lords_debates_situation_in_Ukraine_(51902242817).jpg",
+      "article": "https://en.wikipedia.org/wiki/House_of_Lords"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Fox News"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+       "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
+       "url": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+       "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Theranos",
+     "headline": "Elizabeth Holmes asks judge to overturn Theranos fraud conviction",
+     "lede": "Former Theranos chief Elizabeth Holmes is asking a federal judge to overturn her fraud conviction, arguing prosecutors suppressed evidence central to her defence.",
+     "why_it_matters": "The case puts a spotlight on how prosecutors handle evidence in fraud trials, and whether withheld material can be grounds to reopen a conviction.",
+     "what_next": null,
+     "image_subject": "Elizabeth Holmes",
+     "body": [
+      "Her team says those hidden materials include **28 million Theranos files** with patient data, and argues they could have changed the outcome of her trial. She is also asking to be released from prison.",
+      "Holmes was convicted of fraud linked to Theranos, the company she once led, and is serving a prison sentence of more than 10 years. Her latest move is an attempt to reverse that verdict through the courts."
+     ],
+     "key_numbers": [
+      "**28 million**: Theranos files, including patient data, that Holmes' team says were withheld",
+      "**More than 10 years**: length of the prison sentence Holmes is currently serving"
+     ],
+     "sources": [
+      "BBC News",
+      "Fox News",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1281,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_2014_(cropped_2).jpg",
+      "author": "Photo by Max Morse for TechCrunch TechCrunch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Elizabeth Holmes",
+      "file": "Elizabeth_Holmes_2014_(cropped_2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+       "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
+       "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Denis Villeneuve Narrates a Scene From ‘Dune: Part Three’",
+       "url": "https://www.nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Box office",
+     "headline": "Dunesday: Avengers and Dune Open Together in US Theaters",
+     "lede": "Two of the year's biggest films opened in US cinemas on the same day, and fans have dubbed the clash 'Dunesday.'",
+     "why_it_matters": "The release shows how two major franchises landing on the same day can create the kind of cultural buzz that the 2023 Barbenheimer pairing did.",
+     "what_next": null,
+     "image_subject": "Dune: Part Three",
+     "body": [
+      "Dune's director, Denis Villeneuve, has even stepped up himself to narrate a sequence from **Dune: Part Three** that features Robert Pattinson and Zendaya. Meanwhile, the two films are squaring off at the box office in a head-to-head showdown that the New York Times says has rivaled the fever of 2023's **Barbenheimer**, and will likely out-earn it."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Dunas_de_Maspalomas.jpg/960px-Dunas_de_Maspalomas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 528,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Dunas_de_Maspalomas.jpg",
+      "author": "Himarerme",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Dune",
+      "file": "Dunas_de_Maspalomas.jpg",
+      "article": "https://en.wikipedia.org/wiki/Dune"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "German states weigh ban on far-right AfD",
+       "url": "https://www.ft.com/content/dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+       "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "German states back commission to assess possible AfD ban",
+       "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Germany",
+     "headline": "German states move to examine a ban on far-right AfD",
+     "lede": "Germany's states have voted to begin weighing whether the far-right Alternative for Germany party could be banned.",
+     "why_it_matters": "Whether a party with this much electoral support can be banned under Germany's constitution is a question with implications for the country's political landscape.",
+     "what_next": "A commission will assess whether a ban on the AfD would be possible under the constitution.",
+     "image_subject": "Alternative for Germany",
+     "body": [
+      "Twelve of Germany's 16 states backed setting up a **commission** to assess whether a ban would be possible under the constitution. The Bundesrat, the federal council of state representatives, voted to formally examine the legal merits of a ban under the country's 1949 Constitution.",
+      "The party has jolted German politics with its **electoral success**, but the vote does not settle the matter. It was not clear whether the move would lead to a ban on the AfD."
+     ],
+     "key_numbers": [
+      "**12 of 16**: German states backing the examination"
+     ],
+     "sources": [
+      "Financial Times",
+      "New York Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "Senators are making a last-ditch push to pass three chip export control bills before Congress wraps up, after a defense bill that was meant to carry them stalled.",
+    "Lawmakers are looking into how advanced Nvidia chips ended up in China, and Senators Warner and Cotton are seeking seven years of intelligence records to trace their path.",
+    "Howard Lutnick isn't saying what chips the U.S. plans to send China, as the fight over AI chip exports continues.",
+    "A Chinese AI researcher's claimed discovery has raised concerns about encryption, though the claim is highly theoretical.",
+    "Kevin McCarthy warns that restricting AI could hand China the lead in technology, while the Financial Times frames AI as an ideological contest."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Senate makes last-ditch effort on chip bills",
+       "url": "https://thehill.com/newsletters/technology/6292199-senate-makes-last-ditch-effort-on-chip-bills/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+       "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Chips",
+     "headline": "Senate makes last-ditch push on chip export bills, and lawmakers probe Nvidia chip diversion",
+     "lede": "Senators are making a final attempt to pass three chip export control measures after a defense bill stalled and held up legislation meant to clear Congress.",
+     "why_it_matters": "The fight over which advanced chips reach China is tied to national security and to how tightly the U.S. can control its most sought-after technology. How Congress handles these rules will shape the market for AI hardware.",
+     "what_next": null,
+     "image_subject": "Nvidia",
+     "body": [
+      "Lawmakers are looking into how advanced Nvidia chips ended up in China. Senators Mark Warner and Tom Cotton are seeking seven years of intelligence records to trace the chips' path, a request that comes as the defense bill that was supposed to carry the measures has stalled.",
+      "The push follows what has been described as a national security scandal involving Nvidia. The stalled defense bill had been the expected vehicle for the export control package, so the Senate is now working against the clock to get the measures through before Congress wraps up."
+     ],
+     "key_numbers": [
+      "**Seven years**: span of intelligence records senators are requesting",
+      "**Three**: chip export control measures in the Senate's final push"
+     ],
+     "sources": [
+      "The Hill",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Financial Times",
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Kevin McCarthy warns Democrat-led Congress that restricting AI development hands China the next century",
+       "url": "https://www.foxnews.com/politics/kevin-mccarthy-warns-democrat-led-congress-restricting-ai-development-hands-china-next-century",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
+       "url": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI policy",
+     "headline": "Kevin McCarthy Warns AI Rules Could Hand China the Lead",
+     "lede": "Kevin McCarthy is warning that restricting AI development could hand China the edge in the race to dominate the next century of technology.",
+     "why_it_matters": "The argument over AI rules is pulling together competition with China and the question of whether countries can cooperate on the technology. How that balance is struck could shape both policy and international relations.",
+     "what_next": null,
+     "image_subject": "Kevin McCarthy (California politician)",
+     "body": [
+      "Meanwhile, the Financial Times frames AI as an ideological contest over the technology, one it says threatens international co-operation. Its headline argues the world should hope for a **‘Goldilocks’ AI scare**, a phrase that points to a debate about how worried to be, not just whether to act. Between them, the two pieces show how the same technology can be framed as a race to win or a risk to manage."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Kevin_McCarthy%2C_official_portrait%2C_speaker.jpg/960px-Kevin_McCarthy%2C_official_portrait%2C_speaker.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy,_official_portrait,_speaker.jpg",
+      "author": "US House Photography",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Kevin McCarthy",
+      "file": "Kevin_McCarthy,_official_portrait,_speaker.jpg",
+      "article": "https://en.wikipedia.org/wiki/Kevin_McCarthy"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports",
+       "url": "https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "What Howard Lutnick Won’t Say About Sending Chips to China",
+       "url": "https://www.nytimes.com/2026/12/18/magazine/howard-lutnick-chips-china.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI chips",
+     "headline": "China Holds Leverage as Washington Wrestles Over AI Chip Exports",
+     "lede": "Howard Lutnick isn't saying what the U.S. plans to send China in chips, as Beijing appears to have the upper hand in the fight over AI chip exports.",
+     "why_it_matters": "AI chips sit at the intersection of trade and national security, so how the U.S. manages exports affects both the tech race and relations with China. How well current export controls work remains an open question.",
+     "what_next": null,
+     "image_subject": "Howard Lutnick",
+     "body": [
+      "The core of the fight is **export controls**, the rules that determine which AI chips can be sold to China. Those rules are meant to weigh commercial interests against national security, and the Wall Street Journal argues that China currently holds the stronger hand, leaving Washington over a barrel. Whether those controls are working is the question the New York Times raises."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/960px-Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1242,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Howard Lutnick",
+      "file": "Howard_Lutnick_2025.jpg",
+      "article": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "New York Post",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Chinese AI researcher banned from ChatGPT after he claimed discovery that could break the internet",
+       "url": "https://nypost.com/2026/12/18/business/chinese-ai-researcher-loses-chatgpt-account-after-claiming-breakthrough-that-could-hack-internets-safeguards/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough",
+       "url": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Cybersecurity",
+     "headline": "Chinese researcher's claimed AI breakthrough raises encryption fears",
+     "lede": "A Chinese AI researcher's claimed discovery has set off alarms about the codes that keep everyday digital life locked down.",
+     "why_it_matters": "Encryption is the lock on much of the digital world, so any credible route to breaking it would affect banks, crypto and personal data alike. For now, the articles describe the finding as theoretical.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The claim is **highly theoretical**, but it points to a surprising possibility: ordinary computers, not just the quantum machines of the future, could one day break the algorithms protecting bitcoin and the internet. Those protections secure everything from bank accounts and crypto to private texts and Wi-Fi networks, so even a theoretical crack gets noticed quickly."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "The EPA has loosened its limits on truck pollution, easing measures meant to cut poisonous gases tied to asthma and other health problems.",
+    "Ancient DNA from 900-year-old melon seeds suggests those melons tasted nothing like today's store-bought fruit.",
+    "A city park is recruiting volunteer \"goat checkers\" to watch over 10 goats released to help shape its landscape.",
+    "The Ursid meteor shower is visible this week, and the BBC has a guide on how, when and where to watch it."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "E.P.A. Weakens Limits on Pollution From Trucks",
+       "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Pollution",
+     "headline": "EPA Weakens Limits on Truck Pollution",
+     "lede": "The Environmental Protection Agency has loosened its limits on pollution from trucks.",
+     "why_it_matters": "Truck exhaust is a source of gases linked to asthma and other health problems, so changes to the rules that limit it affect public health. Weaker limits mean less pressure on the trucks that produce those emissions.",
+     "what_next": null,
+     "image_subject": "United States Environmental Protection Agency",
+     "body": [
+      "The new rule eases the measures meant to cut **poisonous gases** from trucks, emissions tied to asthma and other health problems."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Ancient DNA reveals that 900-year-old melons tasted nothing like today’s store-bought fruit",
+       "url": "https://nypost.com/2026/12/18/science/ancient-dna-reveals-that-900-year-old-melons-tasted-nothing-like-todays-store-bought-fruit/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Food history",
+     "headline": "Ancient DNA shows 900-year-old melons tasted nothing like store-bought fruit",
+     "lede": "Ancient DNA from 900-year-old melon seeds is shedding new light on how melons were grown and eaten centuries ago.",
+     "why_it_matters": "The findings offer a direct window into how people grew and ate melons long before modern farming. They show that the fruit we buy today is far from the same as what earlier generations knew.",
+     "what_next": null,
+     "image_subject": "Melon",
+     "body": [
+      "The biggest surprise is **taste**: these ancient melons apparently bore little resemblance to the store-bought fruit sold on supermarket shelves today."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cantaloupe_and_canary_melon.jpg/960px-Cantaloupe_and_canary_melon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 639,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Cantaloupe_and_canary_melon.jpg",
+      "author": "Atomicbre at English Wikipedia",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "subject": "Melon",
+      "file": "Cantaloupe_and_canary_melon.jpg",
+      "article": "https://en.wikipedia.org/wiki/Melon"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Volunteer 'goat checkers' wanted in city park",
+       "url": "https://www.bbc.co.uk/news/articles/cje399959w01o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Volunteering",
+     "headline": "Volunteer 'goat checkers' wanted to monitor 10 park goats",
+     "lede": "A city park is recruiting volunteer \"goat checkers\" to keep an eye on 10 goats released onto its grounds.",
+     "why_it_matters": "It shows how parks can use grazing animals for land management, with members of the public helping to keep watch.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The goats are being let loose to help shape the park's landscape, and **volunteers** will do the watching while they work."
+     ],
+     "key_numbers": [
+      "**10**: goats being released into the park"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Ursid meteor shower to light up the night sky this week",
+       "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Space",
+     "headline": "Ursid meteor shower to light up the night sky this week",
+     "lede": "Stargazers have a meteor show to look forward to this week.",
+     "why_it_matters": "It's a free chance to get outside and look up at the night sky without any special equipment needed.",
+     "what_next": null,
+     "image_subject": "Ursids",
+     "body": [
+      "The **Ursid meteor shower** is set to be visible this week, and the BBC has put together a guide to how, when and where to watch it."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Radiant_for_Ursids_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1145,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Radiant_for_Ursids_2018.jpg",
+      "author": "Deryni",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Ursids",
+      "file": "Radiant_for_Ursids_2018.jpg",
+      "article": "https://en.wikipedia.org/wiki/Ursids"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "The CDC is bringing back workers the administration tried to lay off last year, as part of a settlement in a federal lawsuit.",
+    "The FDA has formally proposed its first major overhaul of the U.S. clinical trial system since 1987, aimed at speeding up domestic drug development.",
+    "A newborn nearly died and was left with a life-threatening brain injury after the mother skipped a routine birth shot, following an influencer's advice.",
+    "A physician is urging eight habits, from protein targets to strength training, to help close the gap between lifespan and healthspan."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Top doctor shares 8 secrets to living longer that most patients never hear at a routine visit",
+       "url": "https://www.foxnews.com/health/top-doctor-shares-8-secrets-living-longer-patients-never-hear-routine-visit",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Doctor reveals 8 longevity secrets that patients don’t hear at routine checkups",
+       "url": "https://nypost.com/2026/12/18/health/longevity-doctor-reveals-8-secrets-patients-dont-get-from-annual-visits-to-live-longer/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Health",
+     "headline": "Doctor shares eight habits he says could help close the lifespan-healthspan gap",
+     "lede": "A physician is pushing eight habits he says most patients never hear about at a routine checkup.",
+     "why_it_matters": "Healthspan, the years lived in good health, is increasingly the focus of longevity advice, not just how long people live. Habits that support strength and nutrition are presented as ways to narrow that gap.",
+     "what_next": null,
+     "image_subject": "Mark Hyman",
+     "body": [
+      "Dr. Mark Hyman's list of eight ranges from **protein targets** to strength training, with each habit meant to help people stay healthy as they age.",
+      "The push targets the gap between lifespan and healthspan, meaning the years a person lives versus the years spent in good health. Hyman puts that gap at 12 years. The World Health Organization puts U.S. healthy life expectancy at 63.9 years."
+     ],
+     "key_numbers": [
+      "**63.9 years**: WHO estimate of U.S. healthy life expectancy",
+      "**12 years**: gap between lifespan and healthspan"
+     ],
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "CDC bringing back hundreds of employees",
+       "url": "https://thehill.com/newsletters/healthcare/6292287-cdc-bringing-back-hundreds-of-employees/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "CDC to reinstate about 250 previously laid-off employees",
+       "url": "https://thehill.com/policy/healthcare/6291809-cdc-reinstates-laid-off-staff/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "CDC",
+     "headline": "CDC to reinstate workers laid off in last year's mass cuts",
+     "lede": "The Centers for Disease Control and Prevention is bringing back workers the Trump administration tried to lay off during last year's mass layoffs.",
+     "why_it_matters": "The settlement shows how court fights over government layoffs can directly reshape staffing at federal health agencies. It also highlights how much of the federal workforce fight is still being decided in the courts.",
+     "what_next": null,
+     "image_subject": "Centers for Disease Control and Prevention",
+     "body": [
+      "The reinstated employees have been on **paid leave** while the case played out in court. The move is part of a settlement reached Monday between the administration and plaintiffs in a federal lawsuit challenging the executive order behind the layoffs. The case centered on the legality of those layoffs. Reports differ on the headcount: one puts it at several hundred, another at about 250."
+     ],
+     "key_numbers": [
+      "**About 250**: workers being reinstated, though some reports say several hundred"
+     ],
+     "sources": [
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Newborn nearly dies after parents take influencer’s lethal advice",
+       "url": "https://nypost.com/2026/12/18/health/newborn-nearly-dies-after-parents-take-influencers-lethal-advice/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Newborn health",
+     "headline": "Newborn nearly dies after parents follow influencer's advice on birth shot",
+     "lede": "A newborn nearly died after parents followed an influencer's advice to skip a routine shot given at birth, and the baby was left with a life-threatening brain injury.",
+     "why_it_matters": "The case shows how a choice about routine newborn care can have serious consequences for a baby. It also highlights the weight of medical decisions made after taking advice from social media.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The case centers on a **single parental decision**: the mother opted out of a routine newborn shot, and the infant's injury followed."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "FDA to make biggest clinical trial overhaul since 1987",
+       "url": "https://www.washingtonexaminer.com/policy/healthcare/4839884/fda-biggest-clinical-trial-overhaul-since-1987-private-sector-research-partners/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Clinical trials",
+     "headline": "FDA proposes its biggest clinical trial overhaul since 1987",
+     "lede": "The FDA has formally proposed the first major overhaul of the U.S. clinical trial system since 1987, aimed at speeding up domestic development of innovative medications.",
+     "why_it_matters": "Clinical trials are how new drugs are tested in the U.S., so changes to their rules can shape how quickly innovative medications move from development toward patients.",
+     "what_next": null,
+     "image_subject": "Food and Drug Administration",
+     "body": [
+      "The announcement came Friday from the Trump administration, with Health and Human Services Secretary **Robert F. Kennedy Jr.** among those involved. It marks the biggest update to the rules for new drug clinical trials in nearly 40 years."
+     ],
+     "key_numbers": [
+      "**Nearly 40 years**: time since the last major overhaul of clinical trial rules"
+     ],
+     "sources": [
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Seal_of_the_U.S._Food_and_Drug_Administration.png/960px-Seal_of_the_U.S._Food_and_Drug_Administration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 960,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_U.S._Food_and_Drug_Administration.png",
+      "author": "The Institute of Heraldry",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Food and Drug Administration",
+      "file": "Seal_of_the_U.S._Food_and_Drug_Administration.png",
+      "article": "https://en.wikipedia.org/wiki/Food_and_Drug_Administration"
+     }
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-18",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-18",
+      "close": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
+      "week": {
+       "from": "2026-12-11",
+       "change": 235.16,
+       "change_pct": 3.33,
+       "spark": [
+        7066.17,
+        6984.58,
+        6893.46,
+        6974.08,
+        7196.6,
+        7301.33
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 455.83,
+       "change_pct": 6.66,
+       "spark": [
+        6845.5,
+        6944.82,
+        6963.74,
+        6875.62,
+        6978.03,
+        6882.72,
+        6941.47,
+        6861.89,
+        6908.86,
+        6830.71,
+        6672.62,
+        6606.49,
+        6477.16,
+        6582.69,
+        6816.89,
+        7126.06,
+        7165.08,
+        7230.12,
+        7398.93,
+        7408.5,
+        7473.47,
+        7599.96,
+        7405.73,
+        7554.29,
+        7365.46,
+        7499.36,
+        7482.71,
+        7572.4,
+        7498.96,
+        7316.15,
+        7723.55,
+        7748.5,
+        7707.98,
+        7675.7,
+        7666.6,
+        7591.7,
+        7637.76,
+        7704.13,
+        7666.45,
+        7765.36,
+        7744.06,
+        7663.43,
+        7720.39,
+        7353.73,
+        7592.4,
+        7175.83,
+        7297.49,
+        7297.07,
+        7066.17,
+        7301.33
+       ]
+      },
+      "spark": [
+       6910.39,
+       7237.17,
+       7201.09,
+       7182.78,
+       7297.49,
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07,
+       7222.54,
+       7257.08,
+       7258.07,
+       7046.57,
+       7066.17,
+       6984.58,
+       6893.46,
+       6974.08,
+       7196.6,
+       7301.33
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-18",
+      "close": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92,
+      "week": {
+       "from": "2026-12-11",
+       "change": 1300.219,
+       "change_pct": 5.51,
+       "spark": [
+        23587.961,
+        23308.75,
+        23106.43,
+        23448.5,
+        24420.18,
+        24888.18
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1646.189,
+       "change_pct": 7.08,
+       "spark": [
+        23241.99,
+        23547.17,
+        23709.869,
+        23224.82,
+        23857.449,
+        22904.58,
+        23066.471,
+        22682.73,
+        22878.381,
+        22748.99,
+        22311.98,
+        22090.689,
+        21408.08,
+        21879.18,
+        22902.891,
+        24468.48,
+        24836.6,
+        25114.439,
+        26247.08,
+        26225.141,
+        26343.971,
+        27086.811,
+        25929.66,
+        26683.939,
+        25587.039,
+        26213.721,
+        25870.65,
+        26269.23,
+        25690.9,
+        24442.939,
+        26363.439,
+        26588.49,
+        26331.09,
+        26130.199,
+        26217.83,
+        26081.721,
+        26418.301,
+        26939.369,
+        26871.6,
+        27193.34,
+        26713.029,
+        26008.859,
+        26184.721,
+        24315.0,
+        25366.09,
+        23879.199,
+        24129.5,
+        24186.779,
+        23587.961,
+        24888.18
+       ]
+      },
+      "spark": [
+       22617.73,
+       24089.561,
+       23733.539,
+       23585.801,
+       24129.5,
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779,
+       23826.039,
+       24026.109,
+       24063.381,
+       23334.34,
+       23587.961,
+       23308.75,
+       23106.43,
+       23448.5,
+       24420.18,
+       24888.18
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-18",
+      "close": 49574.629,
+      "change": 600.84,
+      "change_pct": 1.23,
+      "week": {
+       "from": "2026-12-11",
+       "change": 580.75,
+       "change_pct": 1.19,
+       "spark": [
+        48993.879,
+        48499.551,
+        47713.512,
+        47916.422,
+        48973.789,
+        49574.629
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1511.34,
+       "change_pct": 3.14,
+       "spark": [
+        48063.289,
+        49462.078,
+        49191.988,
+        49077.23,
+        49015.602,
+        49501.301,
+        50121.398,
+        49395.16,
+        49499.199,
+        47954.738,
+        46677.852,
+        46021.43,
+        45960.109,
+        46504.672,
+        47916.57,
+        49447.43,
+        49230.711,
+        49499.27,
+        49609.16,
+        49526.172,
+        50579.699,
+        51078.879,
+        50786.012,
+        51671.031,
+        51666.84,
+        52319.199,
+        52348.391,
+        52658.641,
+        52218.578,
+        51594.141,
+        54349.121,
+        53770.27,
+        53463.051,
+        53463.879,
+        53061.949,
+        52064.102,
+        51778.039,
+        51349.98,
+        50926.559,
+        51231.641,
+        52177.691,
+        52867.98,
+        52342.559,
+        51523.059,
+        52297.09,
+        49097.059,
+        50774.941,
+        50760.789,
+        48993.879,
+        49574.629
+       ]
+      },
+      "spark": [
+       48147.328,
+       49595.309,
+       50018.699,
+       50182.949,
+       50774.941,
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789,
+       50420.609,
+       50738.801,
+       50735.172,
+       49148.59,
+       48993.879,
+       48499.551,
+       47713.512,
+       47916.422,
+       48973.789,
+       49574.629
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-18",
+      "close": 4.979,
+      "change": 0.008,
+      "change_pct": 0.16,
+      "change_bp": 1,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-11",
+       "change": 0.096,
+       "change_pct": 1.97,
+       "change_bp": 10,
+       "spark": [
+        4.883,
+        4.859,
+        4.839,
+        4.895,
+        4.971,
+        4.979
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.816,
+       "change_pct": 19.6,
+       "change_bp": 82,
+       "spark": [
+        4.163,
+        4.179,
+        4.171,
+        4.253,
+        4.251,
+        4.275,
+        4.172,
+        4.075,
+        4.017,
+        4.146,
+        4.273,
+        4.281,
+        4.416,
+        4.313,
+        4.317,
+        4.246,
+        4.31,
+        4.378,
+        4.364,
+        4.595,
+        4.558,
+        4.475,
+        4.552,
+        4.469,
+        4.493,
+        4.418,
+        4.569,
+        4.545,
+        4.657,
+        4.622,
+        4.617,
+        4.682,
+        4.653,
+        4.664,
+        4.796,
+        4.944,
+        4.947,
+        5.162,
+        5.237,
+        5.231,
+        5.089,
+        4.953,
+        4.989,
+        4.837,
+        5.103,
+        5.052,
+        4.936,
+        5.022,
+        4.883,
+        4.979
+       ]
+      },
+      "spark": [
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-18",
+      "close": 5.372,
+      "change": 0.008,
+      "change_pct": 0.15,
+      "change_bp": 1,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-11",
+       "change": 0.105,
+       "change_pct": 1.99,
+       "change_bp": 11,
+       "spark": [
+        5.267,
+        5.242,
+        5.243,
+        5.298,
+        5.364,
+        5.372
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.532,
+       "change_pct": 10.99,
+       "change_bp": 53,
+       "spark": [
+        4.84,
+        4.866,
+        4.828,
+        4.871,
+        4.86,
+        4.915,
+        4.814,
+        4.704,
+        4.669,
+        4.752,
+        4.885,
+        4.852,
+        4.936,
+        4.89,
+        4.914,
+        4.885,
+        4.916,
+        4.966,
+        4.947,
+        5.128,
+        5.064,
+        4.991,
+        5.024,
+        4.971,
+        4.94,
+        4.902,
+        5.065,
+        5.083,
+        5.147,
+        5.143,
+        5.174,
+        5.247,
+        5.194,
+        5.186,
+        5.267,
+        5.361,
+        5.296,
+        5.461,
+        5.603,
+        5.606,
+        5.429,
+        5.287,
+        5.329,
+        5.251,
+        5.433,
+        5.401,
+        5.325,
+        5.378,
+        5.267,
+        5.372
+       ]
+      },
+      "spark": [
+       5.303,
+       5.294,
+       5.292,
+       5.235,
+       5.325,
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378,
+       5.366,
+       5.367,
+       5.312,
+       5.303,
+       5.267,
+       5.242,
+       5.243,
+       5.298,
+       5.364,
+       5.372
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-18",
+      "close": 5150.48,
+      "change": -3.18,
+      "change_pct": -0.06,
+      "week": {
+       "from": "2026-12-11",
+       "change": 86.16,
+       "change_pct": 1.7,
+       "spark": [
+        5064.32,
+        5131.24,
+        5010.04,
+        5039.69,
+        5153.66,
+        5150.48
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 936.31,
+       "change_pct": 22.22,
+       "spark": [
+        4214.17,
+        4457.52,
+        4624.79,
+        4904.66,
+        4949.59,
+        4949.67,
+        5298.04,
+        5677.25,
+        6307.27,
+        5584.87,
+        5487.24,
+        5781.2,
+        5438.87,
+        5377.3,
+        5858.87,
+        6191.92,
+        6475.63,
+        6936.99,
+        7643.15,
+        7271.66,
+        8228.7,
+        8639.41,
+        7763.95,
+        9063.84,
+        8930.3,
+        7648.09,
+        7291.91,
+        6820.6,
+        6690.62,
+        6595.45,
+        6258.77,
+        6977.94,
+        6696.96,
+        6820.02,
+        6995.39,
+        6684.37,
+        7007.72,
+        6838.04,
+        6625.93,
+        5668.05,
+        5550.3,
+        5730.74,
+        5059.69,
+        5290.53,
+        4869.96,
+        4915.68,
+        5241.55,
+        5064.32,
+        5150.48
+       ]
+      },
+      "spark": [
+       4708.54,
+       5006.03,
+       4697.51,
+       4711.21,
+       4915.68,
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55,
+       5223.94,
+       5328.41,
+       5260.88,
+       5351.09,
+       5064.32,
+       5131.24,
+       5010.04,
+       5039.69,
+       5153.66,
+       5150.48
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-18",
+      "close": 60482.352,
+      "change": 716.391,
+      "change_pct": 1.2,
+      "week": {
+       "from": "2026-12-11",
+       "change": 2917.742,
+       "change_pct": 5.07,
+       "spark": [
+        57564.609,
+        58683.559,
+        58198.211,
+        58033.109,
+        59765.961,
+        60482.352
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 10142.871,
+       "change_pct": 20.15,
+       "spark": [
+        50339.48,
+        51117.262,
+        53936.172,
+        53846.871,
+        53322.852,
+        54253.68,
+        56806.41,
+        57321.09,
+        56279.051,
+        54248.391,
+        53700.391,
+        53749.621,
+        53739.68,
+        56308.422,
+        58134.238,
+        59585.859,
+        59284.922,
+        62742.57,
+        60550.59,
+        64996.09,
+        66734.242,
+        65416.629,
+        69404.5,
+        69788.383,
+        70062.32,
+        68256.961,
+        67743.5,
+        66115.602,
+        61434.191,
+        66300.438,
+        68308.594,
+        66216.789,
+        66131.977,
+        64214.48,
+        65270.949,
+        64136.25,
+        65481.27,
+        70683.977,
+        67744.289,
+        64621.238,
+        63954.191,
+        61077.898,
+        60819.359,
+        59444.211,
+        58711.109,
+        59944.73,
+        57564.609,
+        60482.352
+       ]
+      },
+      "spark": [
+       56436.648,
+       58644.629,
+       57011.621,
+       57499.16,
+       58711.109,
+       60070.75,
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73,
+       59623.359,
+       60012.328,
+       59354.988,
+       59814.039,
+       57564.609,
+       58683.559,
+       58198.211,
+       58033.109,
+       59765.961,
+       60482.352
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-18",
+      "close": 3619.74,
+      "change": 3.698,
+      "change_pct": 0.1,
+      "week": {
+       "from": "2026-12-11",
+       "change": -9.358,
+       "change_pct": -0.26,
+       "spark": [
+        3629.098,
+        3632.585,
+        3627.564,
+        3622.139,
+        3616.042,
+        3619.74
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -349.1,
+       "change_pct": -8.8,
+       "spark": [
+        3968.84,
+        4085.772,
+        4126.093,
+        4116.94,
+        4151.238,
+        4102.202,
+        4131.985,
+        4146.631,
+        4108.567,
+        4129.103,
+        4006.552,
+        3889.083,
+        3919.285,
+        3986.225,
+        4051.425,
+        4079.9,
+        4160.174,
+        4242.572,
+        4162.185,
+        4093.727,
+        4083.974,
+        3993.226,
+        4108.076,
+        4120.281,
+        4028.904,
+        4036.588,
+        3882.413,
+        3876.777,
+        3804.693,
+        3900.352,
+        3926.965,
+        3903.721,
+        3956.571,
+        3942.088,
+        3934.404,
+        3875.604,
+        3888.374,
+        3813.791,
+        3716.284,
+        3690.475,
+        3599.017,
+        3649.177,
+        3634.353,
+        3533.793,
+        3606.487,
+        3618.689,
+        3629.098,
+        3619.74
+       ]
+      },
+      "spark": [
+       3538.948,
+       3548.369,
+       3476.47,
+       3476.882,
+       3606.487,
+       3674.492,
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689,
+       3600.621,
+       3639.595,
+       3635.071,
+       3652.708,
+       3629.098,
+       3632.585,
+       3627.564,
+       3622.139,
+       3616.042,
+       3619.74
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-18",
+      "close": 22006.641,
+      "change": 133.971,
+      "change_pct": 0.61,
+      "week": {
+       "from": "2026-12-11",
+       "change": -220.77,
+       "change_pct": -0.99,
+       "spark": [
+        22227.41,
+        22332.369,
+        22126.359,
+        21956.811,
+        21872.67,
+        22006.641
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3623.898,
+       "change_pct": -14.14,
+       "spark": [
+        25630.539,
+        26458.949,
+        26999.811,
+        26585.061,
+        27826.91,
+        26847.32,
+        27266.381,
+        27081.91,
+        26059.85,
+        25408.461,
+        25834.02,
+        24382.471,
+        24750.789,
+        25752.4,
+        26394.26,
+        25915.199,
+        25776.529,
+        26393.711,
+        25962.73,
+        25606.029,
+        25398.18,
+        24657.061,
+        24842.67,
+        23336.279,
+        22881.02,
+        24199.461,
+        24681.1,
+        24892.66,
+        25807.92,
+        25915.82,
+        25440.17,
+        25495.07,
+        25652.971,
+        25311.211,
+        25274.961,
+        24713.779,
+        24834.119,
+        24613.27,
+        23785.789,
+        24062.721,
+        23093.369,
+        23294.42,
+        24481.859,
+        23637.6,
+        22410.801,
+        22694.77,
+        22272.52,
+        22227.41,
+        22006.641
+       ]
+      },
+      "spark": [
+       22383.74,
+       22219.65,
+       21966.01,
+       22226.881,
+       22694.77,
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52,
+       22351.859,
+       22552.779,
+       22443.289,
+       22424.43,
+       22227.41,
+       22332.369,
+       22126.359,
+       21956.811,
+       21872.67,
+       22006.641
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-18",
+      "close": 6120.59,
+      "change": 69.31,
+      "change_pct": 1.15,
+      "week": {
+       "from": "2026-12-11",
+       "change": 45.16,
+       "change_pct": 0.74,
+       "spark": [
+        6075.43,
+        6075.15,
+        6008.3,
+        5948.72,
+        6051.28,
+        6120.59
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 324.37,
+       "change_pct": 5.6,
+       "spark": [
+        5796.22,
+        5997.47,
+        6029.45,
+        5948.2,
+        5947.81,
+        5998.4,
+        5985.23,
+        6131.31,
+        6138.41,
+        5719.9,
+        5716.61,
+        5501.28,
+        5505.8,
+        5633.22,
+        5984.51,
+        5930.25,
+        5836.1,
+        6027.13,
+        5861.07,
+        5960.32,
+        6050.54,
+        6062.07,
+        6187.63,
+        6293.13,
+        6221.55,
+        6412.68,
+        6269.97,
+        6230.87,
+        6280.94,
+        6358.01,
+        6523.86,
+        6539.59,
+        6462.22,
+        6485.67,
+        6392.93,
+        6325.13,
+        6236.2,
+        6302.82,
+        6238.5,
+        6173.37,
+        6204.23,
+        6068.22,
+        6131.31,
+        6170.49,
+        6386.86,
+        5941.95,
+        6089.2,
+        6201.54,
+        6075.43,
+        6120.59
+       ]
+      },
+      "spark": [
+       6074.47,
+       6003.76,
+       5894.46,
+       6014.74,
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54,
+       6188.39,
+       6173.87,
+       6210.3,
+       6120.96,
+       6075.43,
+       6075.15,
+       6008.3,
+       5948.72,
+       6051.28,
+       6120.59
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-18",
+      "close": 359.8,
+      "change": 5.09,
+      "change_pct": 1.43,
+      "week": {
+       "from": "2026-12-11",
+       "change": 11.42,
+       "change_pct": 3.28,
+       "spark": [
+        348.38,
+        344.55,
+        340.26,
+        343.82,
+        354.71,
+        359.8
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 24.53,
+       "change_pct": 7.32,
+       "spark": [
+        335.27,
+        341.21,
+        342.34,
+        339.08,
+        343.08,
+        338.25,
+        341.47,
+        338.19,
+        340.49,
+        336.0,
+        327.92,
+        325.44,
+        319.55,
+        323.76,
+        335.05,
+        350.53,
+        352.05,
+        355.29,
+        362.87,
+        362.74,
+        366.79,
+        373.4,
+        364.47,
+        372.53,
+        363.7,
+        370.04,
+        368.25,
+        372.42,
+        368.87,
+        360.42,
+        379.65,
+        381.83,
+        379.99,
+        378.23,
+        376.88,
+        373.24,
+        375.34,
+        378.08,
+        375.18,
+        379.56,
+        378.42,
+        374.9,
+        378.24,
+        360.52,
+        372.62,
+        352.41,
+        359.4,
+        359.9,
+        348.38,
+        359.8
+       ]
+      },
+      "spark": [
+       340.02,
+       355.27,
+       353.84,
+       353.2,
+       359.4,
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9,
+       356.1,
+       357.76,
+       357.97,
+       347.49,
+       348.38,
+       344.55,
+       340.26,
+       343.82,
+       354.71,
+       359.8
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-18",
+      "close": 670.7,
+      "change": 9.75,
+      "change_pct": 1.48,
+      "week": {
+       "from": "2026-12-11",
+       "change": 22.27,
+       "change_pct": 3.43,
+       "spark": [
+        648.43,
+        641.02,
+        633.02,
+        639.83,
+        660.95,
+        670.7
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 43.57,
+       "change_pct": 6.95,
+       "spark": [
+        627.13,
+        636.21,
+        638.03,
+        630.29,
+        639.6,
+        630.91,
+        636.35,
+        629.53,
+        633.95,
+        626.81,
+        612.5,
+        606.75,
+        594.92,
+        602.99,
+        624.6,
+        652.78,
+        656.42,
+        662.52,
+        678.04,
+        679.44,
+        685.55,
+        697.3,
+        679.68,
+        693.83,
+        676.34,
+        686.81,
+        685.26,
+        693.8,
+        687.03,
+        670.63,
+        707.6,
+        710.17,
+        706.91,
+        704.2,
+        703.41,
+        696.65,
+        701.03,
+        706.99,
+        702.35,
+        711.28,
+        709.43,
+        702.3,
+        707.32,
+        673.97,
+        696.0,
+        658.01,
+        669.79,
+        669.37,
+        648.43,
+        670.7
+       ]
+      },
+      "spark": [
+       635.54,
+       663.91,
+       660.71,
+       658.87,
+       669.79,
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37,
+       662.89,
+       665.88,
+       666.08,
+       646.73,
+       648.43,
+       641.02,
+       633.02,
+       639.83,
+       660.95,
+       670.7
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-18",
+      "close": 76.92,
+      "change": -1.61,
+      "change_pct": -2.05,
+      "week": {
+       "from": "2026-12-11",
+       "change": -1.34,
+       "change_pct": -1.71,
+       "spark": [
+        78.26,
+        77.42,
+        76.59,
+        76.91,
+        78.53,
+        76.92
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1.48,
+       "change_pct": 1.96,
+       "spark": [
+        75.44,
+        77.62,
+        78.13,
+        78.6,
+        80.74,
+        80.25,
+        82.99,
+        82.38,
+        83.96,
+        78.72,
+        77.47,
+        77.15,
+        75.2,
+        77.48,
+        81.27,
+        83.75,
+        82.49,
+        82.97,
+        85.43,
+        83.11,
+        84.46,
+        86.31,
+        83.74,
+        86.98,
+        84.41,
+        85.49,
+        84.44,
+        84.99,
+        84.46,
+        82.39,
+        86.51,
+        87.54,
+        86.97,
+        87.82,
+        87.16,
+        86.28,
+        86.5,
+        85.59,
+        84.46,
+        84.1,
+        83.84,
+        82.73,
+        83.65,
+        80.8,
+        82.66,
+        77.93,
+        79.52,
+        80.53,
+        78.26,
+        76.92
+       ]
+      },
+      "spark": [
+       75.38,
+       78.25,
+       77.94,
+       78.02,
+       79.52,
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53,
+       80.06,
+       80.28,
+       80.69,
+       78.13,
+       78.26,
+       77.42,
+       76.59,
+       76.91,
+       78.53,
+       76.92
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-18",
+      "close": 148.24,
+      "change": 0.2,
+      "change_pct": 0.14,
+      "week": {
+       "from": "2026-12-11",
+       "change": 2.13,
+       "change_pct": 1.46,
+       "spark": [
+        146.11,
+        144.65,
+        142.91,
+        144.14,
+        148.04,
+        148.24
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 7.18,
+       "change_pct": 5.09,
+       "spark": [
+        141.06,
+        144.14,
+        144.7,
+        144.12,
+        146.8,
+        145.13,
+        147.98,
+        146.68,
+        148.4,
+        143.57,
+        140.55,
+        139.55,
+        136.44,
+        139.37,
+        144.98,
+        150.84,
+        150.34,
+        151.44,
+        155.18,
+        153.52,
+        155.57,
+        158.6,
+        154.48,
+        158.72,
+        154.33,
+        156.95,
+        155.81,
+        157.29,
+        156.02,
+        152.22,
+        160.17,
+        161.53,
+        160.7,
+        160.87,
+        160.11,
+        158.53,
+        159.22,
+        159.05,
+        157.8,
+        158.73,
+        158.31,
+        156.52,
+        157.97,
+        151.38,
+        155.75,
+        147.17,
+        150.18,
+        150.86,
+        146.11,
+        148.24
+       ]
+      },
+      "spark": [
+       142.08,
+       148.21,
+       147.56,
+       147.54,
+       150.18,
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86,
+       149.58,
+       150.14,
+       150.5,
+       146.0,
+       146.11,
+       144.65,
+       142.91,
+       144.14,
+       148.04,
+       148.24
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-18",
+      "close": 70.87,
+      "change": 0.08,
+      "change_pct": 0.11,
+      "week": {
+       "from": "2026-12-11",
+       "change": -0.47,
+       "change_pct": -0.66,
+       "spark": [
+        71.34,
+        71.51,
+        71.55,
+        71.38,
+        70.79,
+        70.87
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3.2,
+       "change_pct": -4.32,
+       "spark": [
+        74.07,
+        74.18,
+        74.28,
+        74.14,
+        74.25,
+        73.9,
+        74.32,
+        74.82,
+        75.02,
+        74.34,
+        73.62,
+        73.76,
+        73.11,
+        73.58,
+        73.64,
+        74.06,
+        73.86,
+        73.36,
+        73.55,
+        72.74,
+        73.0,
+        73.18,
+        72.81,
+        73.3,
+        73.22,
+        73.41,
+        72.7,
+        72.82,
+        72.4,
+        72.38,
+        72.46,
+        72.28,
+        72.56,
+        72.58,
+        71.83,
+        71.27,
+        71.47,
+        70.45,
+        70.09,
+        70.22,
+        70.81,
+        71.36,
+        71.38,
+        71.65,
+        70.65,
+        70.91,
+        71.38,
+        70.91,
+        71.34,
+        70.87
+       ]
+      },
+      "spark": [
+       71.33,
+       71.36,
+       71.36,
+       71.6,
+       71.38,
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91,
+       70.93,
+       70.88,
+       71.13,
+       71.25,
+       71.34,
+       71.51,
+       71.55,
+       71.38,
+       70.79,
+       70.87
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-18",
+      "close": 3677.9,
+      "change": -56.7,
+      "change_pct": -1.52,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-12-11",
+       "change": -65.8,
+       "change_pct": -1.76,
+       "spark": [
+        3743.7,
+        3689.6,
+        3738.1,
+        3638.8,
+        3734.6,
+        3677.9
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -663.2,
+       "change_pct": -15.28,
+       "spark": [
+        4341.1,
+        4496.1,
+        4599.1,
+        4837.5,
+        5303.6,
+        4950.8,
+        5098.5,
+        4997.4,
+        5194.2,
+        5078.7,
+        5125.8,
+        4605.7,
+        4376.3,
+        4679.7,
+        4787.4,
+        4879.6,
+        4740.9,
+        4644.5,
+        4730.7,
+        4561.9,
+        4523.2,
+        4506.3,
+        4363.4,
+        4351.6,
+        4149.4,
+        4038.5,
+        4082.4,
+        4051.8,
+        4151.9,
+        4036.3,
+        4305.2,
+        4467.5,
+        4545.3,
+        4653.3,
+        4414.6,
+        4407.3,
+        4399.7,
+        4298.0,
+        4202.3,
+        4157.0,
+        4170.1,
+        4060.4,
+        4031.4,
+        4113.5,
+        3885.3,
+        3685.5,
+        3639.6,
+        3783.3,
+        3743.7,
+        3677.9
+       ]
+      },
+      "spark": [
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1,
+       3638.8,
+       3734.6,
+       3677.9
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-18",
+      "close": 90.02,
+      "change": 0.36,
+      "change_pct": 0.4,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-11",
+       "change": 5.25,
+       "change_pct": 6.19,
+       "spark": [
+        84.77,
+        84.78,
+        83.17,
+        86.18,
+        89.66,
+        90.02
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 29.17,
+       "change_pct": 47.94,
+       "spark": [
+        60.85,
+        60.7,
+        65.47,
+        65.24,
+        68.4,
+        69.46,
+        69.4,
+        71.66,
+        70.75,
+        85.41,
+        100.46,
+        108.65,
+        108.01,
+        109.03,
+        95.2,
+        90.38,
+        105.33,
+        108.17,
+        101.29,
+        109.26,
+        103.54,
+        94.98,
+        94.25,
+        83.17,
+        77.08,
+        72.92,
+        78.02,
+        84.95,
+        94.07,
+        90.74,
+        79.45,
+        88.98,
+        91.62,
+        87.84,
+        95.63,
+        107.63,
+        104.82,
+        106.6,
+        102.31,
+        104.28,
+        105.92,
+        113.17,
+        114.88,
+        98.29,
+        95.82,
+        91.98,
+        95.44,
+        91.63,
+        84.77,
+        90.02
+       ]
+      },
+      "spark": [
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-18",
+      "close": 81.25,
+      "change": -0.26,
+      "change_pct": -0.32,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-11",
+       "change": 4.05,
+       "change_pct": 5.25,
+       "spark": [
+        77.2,
+        77.52,
+        76.08,
+        78.34,
+        81.51,
+        81.25
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 23.83,
+       "change_pct": 41.5,
+       "spark": [
+        57.42,
+        57.13,
+        61.15,
+        60.62,
+        63.21,
+        65.14,
+        64.63,
+        66.43,
+        65.21,
+        81.01,
+        95.73,
+        96.14,
+        94.48,
+        111.54,
+        96.57,
+        83.85,
+        94.4,
+        101.94,
+        95.42,
+        105.42,
+        96.6,
+        92.16,
+        91.3,
+        80.75,
+        73.21,
+        69.5,
+        73.52,
+        79.6,
+        86.83,
+        84.46,
+        75.22,
+        83.27,
+        85.83,
+        82.23,
+        91.01,
+        102.48,
+        101.91,
+        94.61,
+        92.87,
+        91.49,
+        97.97,
+        99.47,
+        102.0,
+        90.52,
+        88.74,
+        83.21,
+        83.08,
+        83.15,
+        77.2,
+        81.25
+       ]
+      },
+      "spark": [
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51,
+       81.25
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-18",
+      "close": 3.571,
+      "change": -0.036,
+      "change_pct": -1.0,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-12-11",
+       "change": -0.4,
+       "change_pct": -10.07,
+       "spark": [
+        3.971,
+        3.939,
+        3.852,
+        3.897,
+        3.607,
+        3.571
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.115,
+       "change_pct": -3.12,
+       "spark": [
+        3.686,
+        3.35,
+        3.419,
+        4.875,
+        7.46,
+        3.465,
+        3.159,
+        2.996,
+        2.827,
+        3.003,
+        3.233,
+        3.166,
+        2.999,
+        2.8,
+        2.648,
+        2.674,
+        2.523,
+        2.78,
+        2.757,
+        2.96,
+        2.907,
+        3.179,
+        3.147,
+        3.147,
+        3.147,
+        3.275,
+        3.212,
+        2.924,
+        2.925,
+        2.725,
+        2.688,
+        2.804,
+        2.814,
+        2.842,
+        2.956,
+        2.834,
+        2.901,
+        3.297,
+        2.967,
+        3.168,
+        3.236,
+        2.796,
+        2.952,
+        2.947,
+        3.34,
+        3.268,
+        3.491,
+        3.584,
+        3.971,
+        3.571
+       ]
+      },
+      "spark": [
+       3.411,
+       3.184,
+       3.323,
+       3.269,
+       3.491,
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584,
+       3.477,
+       3.607,
+       3.648,
+       3.974,
+       3.971,
+       3.939,
+       3.852,
+       3.897,
+       3.607,
+       3.571
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-18",
+      "close": 5.383,
+      "change": -0.029,
+      "change_pct": -0.53,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-12-11",
+       "change": -0.006,
+       "change_pct": -0.11,
+       "spark": [
+        5.389,
+        5.235,
+        5.244,
+        5.222,
+        5.411,
+        5.383
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.247,
+       "change_pct": -4.39,
+       "spark": [
+        5.63,
+        6.01,
+        5.97,
+        5.729,
+        5.892,
+        5.826,
+        5.949,
+        5.73,
+        5.947,
+        5.753,
+        5.825,
+        5.433,
+        5.446,
+        5.563,
+        5.871,
+        6.103,
+        6.023,
+        5.932,
+        6.249,
+        6.252,
+        6.342,
+        6.524,
+        6.33,
+        6.483,
+        6.141,
+        6.193,
+        6.055,
+        6.293,
+        6.451,
+        6.273,
+        6.703,
+        6.597,
+        6.488,
+        6.595,
+        6.501,
+        6.467,
+        6.587,
+        6.719,
+        6.482,
+        6.519,
+        6.511,
+        6.363,
+        6.581,
+        6.249,
+        6.182,
+        5.625,
+        5.517,
+        5.578,
+        5.389,
+        5.383
+       ]
+      },
+      "spark": [
+       5.477,
+       5.627,
+       5.363,
+       5.332,
+       5.517,
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.578,
+       5.469,
+       5.503,
+       5.578,
+       5.475,
+       5.389,
+       5.235,
+       5.244,
+       5.222,
+       5.411,
+       5.383
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-19",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 40,
+    "lo": 31,
+    "rain": 0,
+    "wind": 8,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-20",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 42,
+    "lo": 31,
+    "rain": 5,
+    "wind": 13,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
