@@ -1,0 +1,4035 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-20T05:18:35+00:00",
+ "model": "haiku",
+ "item_count": 371,
+ "event_count": 285,
+ "usage": {
+  "input_tokens": 88,
+  "output_tokens": 71931,
+  "cache_creation_input_tokens": 70470,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 56326,
+  "cost_usd": 0.0501,
+  "calls": 44,
+  "total_tokens": 142489
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "Where did Vice President JD Vance's speech take place, and what did he do when hecklers interrupted him?",
+     "options": [
+      "In Washington; he read a prepared statement",
+      "In Phoenix; he invited hecklers onstage to debate him",
+      "In Phoenix; he asked security to remove them",
+      "In Dallas; he left the stage early"
+     ],
+     "answer": 1,
+     "why": "Vance spoke at Turning Point USA's AmericaFest in Phoenix and responded to hecklers by inviting them onstage to make their case.",
+     "story": 1
+    },
+    {
+     "q": "What is the State Department's stated reason for moving to deport Somali refugees who lack permanent residency?",
+     "options": [
+      "They have been convicted of violent crimes",
+      "They have failed to pay U.S. taxes",
+      "The U.S. no longer has a refugee program",
+      "Their continued presence has serious adverse foreign policy consequences"
+     ],
+     "answer": 3,
+     "why": "The State Department says the refugees' continued presence has \"serious adverse foreign policy consequences\" for the United States.",
+     "story": 2
+    },
+    {
+     "q": "What did Melania Trump demand after Rep. Thomas Massie's comments about the Epstein files?",
+     "options": [
+      "A congressional investigation of Massie",
+      "Massie's resignation from Congress",
+      "Release of the Epstein files",
+      "An apology from Massie"
+     ],
+     "answer": 3,
+     "why": "Melania Trump demanded an apology from Massie after he suggested the unreleased Epstein files contain something embarrassing about her, which she called lies.",
+     "story": 3
+    },
+    {
+     "q": "Why did China cancel the first screenings of Dune: Part Three?",
+     "options": [
+      "The film contained political messages about Taiwan",
+      "Its costume designer discussed a design inspired by the Dalai Lama",
+      "A dispute over box office revenue",
+      "The film was rated unsuitable for audiences"
+     ],
+     "answer": 1,
+     "why": "China canceled the screenings after costume designer Jacqueline West said Paul Atreides's robe was inspired by a design she saw the Dalai Lama wear.",
+     "story": 4
+    },
+    {
+     "q": "What is the reported death toll from the blasts at the Serbian explosives factory, and what do U.S. officials reportedly suspect?",
+     "options": [
+      "At least 16 killed; a domestic labor dispute",
+      "At least 60 killed; a gas leak",
+      "At least 16 killed; Russian operatives, possibly via the GRU",
+      "At least 16 killed; Chinese state-backed sabotage"
+     ],
+     "answer": 2,
+     "why": "The blasts killed at least 16 people, and U.S. officials reportedly suspect Russian operatives, possibly through the GRU, are behind them.",
+     "story": 5
+    },
+    {
+     "q": "Where are the three survivors of the U.S. strike on a suspected drug boat being moved?",
+     "options": [
+      "Mexico",
+      "Panama",
+      "Colombia",
+      "Cuba"
+     ],
+     "answer": 2,
+     "why": "The three survivors were transferred to a U.S. Coast Guard ship and are being moved to Colombia, which led the rescue effort.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 9,
+     "outlets": [
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Vance challenges AmericaFest heckler to take the stage: ‘Get your a-- on up here’",
+       "url": "https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "JD Vance challenges TPUSA heckler to on-stage debate: ‘Get your ass on up here’",
+       "url": "https://nypost.com/2026/12/19/us-news/jd-vance-heckled-repeatedly-at-tpusa-event-then-rips-disruptor-for-being-insulting-to-the-memory-of-charlie-kirk/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
+       "url": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4840761/vances-speech-tpusa-amfest-disrupt-boo-heckle/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+       "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "WATCH LIVE: Vance to speak at TPUSA’s ‘AmericaFest’ amid 2028 speculation",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4840687/watch-live-vance-speak-tpusa-americafest/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Tense moments at Turning Point USA's 'America Fest'",
+       "url": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Vance confronts hecklers at Turning Point USA conference",
+       "url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "JD Vance Booed at Conservative Gathering Marked by Signs of MAGA Frustration",
+       "url": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Vance",
+     "headline": "Vance Jeered at Turning Point Conference, Dares Hecklers to Debate Him",
+     "lede": "Vice President JD Vance was repeatedly interrupted by hecklers at Turning Point USA's AmericaFest conference in Phoenix, and he responded by inviting them onstage.",
+     "why_it_matters": "The event put a spotlight on tensions inside the conservative movement as it looks for its next leader after Trump. Vance's handling of the hecklers and his focus on the midterm losses offer an early look at how he might pitch himself to the party.",
+     "what_next": null,
+     "image_subject": "Turning Point USA",
+     "body": [
+      "Vance used the speech to talk about the midterms, the future of the Republican Party and the legacy of Charlie Kirk, the conservative activist. He spoke without a teleprompter and, at one point, told a heckler to come up and make the case, prompting chants of \"USA\" from the crowd. The gathering drew thousands of young conservatives, and many attendees are unsure what the party looks like beyond President Donald Trump.\n\nThe speech also landed amid heavy speculation about Vance's own ambitions. Rumors have been circulating that he is preparing a presidential bid in 2028, a question that hangs over every appearance he makes. Republicans took a hit in the recent midterm elections, and Vance framed his remarks around keeping faith in the movement after that setback."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "New York Post",
+      "Washington Examiner",
+      "New York Times",
+      "NPR",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg/960px-March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1198,
+      "file_page": "https://commons.wikimedia.org/wiki/File:March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg",
+      "author": "Emily J. Higgins",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "JD Vance",
+      "file": "March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg",
+      "article": "https://en.wikipedia.org/wiki/JD_Vance"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
+       "url": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Rubio clears way for deportation of all Somali refugees who have not become permanent US residents",
+       "url": "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+       "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US says thousands of Somali refugees could be deported",
+       "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "The Trump administration is moving to strip some Somali refugees of their legal status and target them for deportation, under an order issued Friday night by Secretary of State Marco Rubio",
+       "url": "https://www.wsj.com/politics/policy/rubio-targets-somali-refugees-for-deportation-c3495ca1",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Immigration",
+     "headline": "Rubio moves to deport Somali refugees who lack permanent US residency",
+     "lede": "Secretary of State Marco Rubio has ordered the start of removal proceedings against thousands of Somali refugees who have not become permanent U.S. residents.",
+     "why_it_matters": "The order uses a foreign policy justification to begin deportation proceedings against refugees who lack permanent residency. It affects thousands of people and fits a wider effort to tighten green card rules.",
+     "what_next": "The Department of Homeland Security can now begin removal proceedings against the affected refugees.",
+     "image_subject": "Marco Rubio",
+     "body": [
+      "The order lets the Department of Homeland Security start removal proceedings under the **Immigration and Nationality Act**. The State Department says the refugees' continued presence has \"serious adverse foreign policy consequences\" for the United States, and the order would strip them of their legal status.",
+      "The move comes amid a broader Trump administration crackdown on people seeking green cards. The order was issued late Friday, and spokesperson Dylan Johnson announced it. The State Department has called the refugees a \"**persistent terrorist threat**,\" according to BBC News, while NPR frames the order as labeling them a foreign policy threat."
+     ],
+     "key_numbers": [
+      "**4,400+**: Somali nationals targeted for deportation"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "NPR",
+      "BBC News",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/960px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1206,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg",
+      "author": "U.S. Department of State",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Marco Rubio",
+      "file": "Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Marco_Rubio"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Post",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
+       "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Melania Trump claps back after lawmaker accuses Epstein files of having ‘something embarrassing’ about her",
+       "url": "https://nypost.com/2026/12/19/us-news/melania-trump-claps-back-after-lawmaker-accuses-epstein-files-of-having-something-embarassing-about-her/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+       "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Epstein files",
+     "headline": "Melania Trump demands apology from Rep. Massie over Epstein files remark",
+     "lede": "First Lady Melania Trump is demanding an apology from Republican Rep. Thomas Massie after he suggested the unreleased Jeffrey Epstein files contain something embarrassing about her.",
+     "why_it_matters": "The fight shows how the Epstein files remain a flashpoint even within the Republican Party, with personal accusations now entering the debate. It also raises the stakes around who gets to decide what the public sees from government records.",
+     "what_next": null,
+     "image_subject": "Thomas Massie",
+     "body": [
+      "Massie made the claim in a podcast interview, saying he believed there was \"something really embarrassing to Melania\" in the Department of Justice's files on the convicted sex offender, and that President Trump was resisting their release for that reason. Melania Trump responded with a sharp statement calling the claims lies, challenging Massie to produce evidence for them, and accusing him of using her for political purposes.",
+      "The files relate to Jeffrey Epstein, the financier who died in federal custody while awaiting trial on sex trafficking charges. Massie, a Kentucky Republican, has been one of the most vocal critics of the administration's handling of their release, which makes his remarks about the first lady a notable escalation in a long-running dispute inside the GOP."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "New York Post",
+      "BBC News",
+      "Washington Examiner",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Massie_Thomas_119th_Congress_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Massie_Thomas_119th_Congress_(cropped_2).jpg",
+      "author": "House Creative Services",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Thomas Massie",
+      "file": "Massie_Thomas_119th_Congress_(cropped_2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Thomas_Massie"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "China pulls first screenings of ‘Dune: Part Three’",
+       "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama",
+       "url": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "China’s ‘Dune: Part Three’ screenings halted after Dalai Lama comments by costume designer",
+       "url": "https://www.washingtonexaminer.com/news/world/4840747/china-dune-part-three-screenings-halted-after-dalai-lama-comments/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Chinese premiere of Dune: Part Three cancelled",
+       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Movies",
+     "headline": "China halts Dune: Part Three screenings over Dalai Lama comments",
+     "lede": "China has canceled the first screenings of Dune: Part Three after the film's costume designer discussed the Dalai Lama.",
+     "why_it_matters": "The episode shows how a single remark about a costume can have consequences for a film's release in China, where the Dalai Lama is viewed as a separatist.",
+     "what_next": null,
+     "image_subject": "Dune: Part Three",
+     "body": [
+      "The controversy traces back to an interview earlier this month, in which costume designer Jacqueline West said a robe she created for Timothée Chalamet's character, Paul Atreides, was **inspired by a design I saw the Dalai Lama wear**. Cinemas in several Chinese cities have also pulled advance screenings.",
+      "The Dalai Lama is a Tibetan spiritual leader whom China views as a separatist, and the cancellations have been linked to the costume designer's interview. The film had been set to premiere in China next week, so the pullback hit a launch that was only days away."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times",
+      "New York Times",
+      "Washington Examiner",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/The_Dalai_Lama_in_2012.jpg/960px-The_Dalai_Lama_in_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1440,
+      "file_page": "https://commons.wikimedia.org/wiki/File:The_Dalai_Lama_in_2012.jpg",
+      "author": "Christopher Michel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Dalai Lama",
+      "file": "The_Dalai_Lama_in_2012.jpg",
+      "article": "https://en.wikipedia.org/wiki/Dalai_Lama"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+       "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+       "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Serbia seeks international help to investigate factory explosion",
+       "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Deadly factory blast tests Serbia’s fragile transition of power",
+       "url": "https://www.ft.com/content/2cd696cd-ea9e-4917-92fb-58f24a3dfa12",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Serbia",
+     "headline": "Serbian factory blasts raise espionage claims as a new government takes shape",
+     "lede": "A series of blasts at a Serbian explosives factory has killed at least 16 people and injured more than 1,700, and the disaster is now tangled up in espionage allegations.",
+     "why_it_matters": "The blasts have become a test of Serbia's political transition and of how the country handles a major security question involving Russia. How the investigation is handled could shape its relations with its partners.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Serbia is asking for **international help** to investigate, and says it is not ruling out any cause. Meanwhile, U.S. officials reportedly suspect Russian operatives are behind the blasts, possibly through Russia's intelligence service, the GRU.",
+      "The factory is one of Europe's largest TNT producers, so the disaster is landing on a country already in a delicate spot. A **student-led movement** must set up a government, work out its own role and investigate the disaster all at once. The Financial Times describes the transition of power as fragile, and this tragedy is putting that to the test."
+     ],
+     "key_numbers": [
+      "**16**: people killed, at least",
+      "**1,700+**: people injured"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "BBC News",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Three People Rescued After U.S. Strike on Suspected Drug Boat",
+       "url": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
+       "url": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
+       "url": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Three survive US strikes on alleged drug-smuggling boat near Colombia",
+       "url": "https://www.washingtonexaminer.com/news/world/4840785/three-survive-strikes-alleged-drug-smuggling-boat-colombia/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Drug boats",
+     "headline": "Three survive U.S. strike on suspected drug boat in Pacific",
+     "lede": "Three people survived a U.S. military strike on a suspected drug boat in the Eastern Pacific, and they're being moved to Colombia.",
+     "why_it_matters": "Any firsthand account from a survivor could shed light on a campaign that has been deadly. The survivors' experience may help the public understand how these strikes unfold at sea.",
+     "what_next": "The survivors are being transported to Colombia.",
+     "image_subject": "Eastern Pacific Ocean",
+     "body": [
+      "The strike, carried out on December 18, was executed by **Joint Task Force Western Hemisphere** under U.S. Southern Command, which described the target as a low-profile vessel operating along established narco-trafficking routes. Southern Command called the three people suspected narco-terrorists. They were transferred to a U.S. Coast Guard ship, and Colombia led the rescue effort.",
+      "The campaign of boat strikes has been deadly, and survivors are uncommon, so these three could offer **rare firsthand accounts** of what happened. Their testimony would add a view that has been largely absent from the strikes so far, and the rescue stands out for that reason alone."
+     ],
+     "key_numbers": [
+      "**3**: people who survived the strike and were taken aboard a Coast Guard ship"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "The Hill",
+      "Fox News",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "Luigi Mangione was sentenced to 35 years in federal prison for the killing of UnitedHealthcare CEO Brian Thompson, but still faces a state murder trial set for Feb. 9.",
+    "FBI Director Kash Patel says a federal operation called Operation Safe Passage will target violent offenders on New York City's subways, and he is urging other cities to seek federal help.",
+    "Governor Kathy Hochul vetoed two bills, one on surveillance pricing and one on balcony solar panels, rejecting them outright rather than sending back the significant changes she had proposed.",
+    "A draft federal assessment of the Trump administration's Penn Station overhaul warns that the rebuild could cause years of commuting disruption."
+   ],
+   "quiz": [
+    {
+     "q": "What sentence did Luigi Mangione receive in federal court for the killing of Brian Thompson?",
+     "options": [
+      "10 years in prison",
+      "25 years in prison",
+      "35 years in prison",
+      "Life without parole"
+     ],
+     "answer": 2,
+     "why": "He was sentenced in federal court to 35 years in prison, but he still faces a possible state murder trial next.",
+     "story": 1
+    },
+    {
+     "q": "What is the name of the federal operation FBI Director Kash Patel says will target violent offenders on New York City's subways?",
+     "options": [
+      "Operation Safe Passage",
+      "Operation Clear Track",
+      "Operation Metro Guard",
+      "Operation Subway Shield"
+     ],
+     "answer": 0,
+     "why": "Patel said Operation Safe Passage will target violent offenders on NYC subways, and he urged other major cities to request federal help.",
+     "story": 2
+    },
+    {
+     "q": "What did Governor Kathy Hochul do with the surveillance pricing bill?",
+     "options": [
+      "Sent the sponsors significant changes and then signed it",
+      "Signed it into law",
+      "Put it on hold until next year",
+      "Vetoed it outright"
+     ],
+     "answer": 3,
+     "why": "Rather than keep negotiating over significant changes, Hochul rejected the surveillance pricing bill entirely, along with the balcony solar bill.",
+     "story": 3
+    },
+    {
+     "q": "What is the status of the federal assessment warning that the Penn Station overhaul could snarl commutes for seven years?",
+     "options": [
+      "It is a final, approved plan",
+      "It has been withdrawn",
+      "It was written by New York state officials",
+      "It is a draft document, not a final plan"
+     ],
+     "answer": 3,
+     "why": "The seven-year warning comes from a draft federal assessment, not a final plan, and it treats the rebuild itself as the source of the disruption.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "What happens next for Luigi Mangione after federal sentencing for killing Brian Thompson",
+       "url": "https://nypost.com/2026/12/19/us-news/what-happens-next-for-luigi-mangione-after-federal-sentencing/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial",
+       "url": "https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "FBI sat on tip identifying Luigi Mangione as Brian Thompson’s assassin, new book claims",
+       "url": "https://nypost.com/2026/12/19/us-news/fbi-sat-on-tip-fingering-luigi-mangione-as-brian-thompsons-assassin-new-book-claims/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Brian Thompson seen laughing with sons in heart-wrenching video played at Luigi Mangione sentencing",
+       "url": "https://nypost.com/2026/12/19/us-news/brian-thompson-laughs-with-sons-in-video-played-at-luigi-mangione-sentencing/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "At Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
+       "url": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "MICHAEL RUIZ: Slain CEO's brother delivers rebuke that makes killer Luigi Mangione scrap his sentencing speech",
+       "url": "https://www.foxnews.com/us/michael-ruiz-slain-ceos-brother-delivers-rebuke-makes-killer-luigi-mangione-scrap-sentencing-speech",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Luigi Mangione",
+     "headline": "Mangione Gets 35 Years Federally, Faces State Murder Trial Next",
+     "lede": "Luigi Mangione was sentenced in federal court to 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson, but he still faces a possible state trial.",
+     "why_it_matters": "Because the state murder case is still pending, Mangione could face more prison time even after his federal sentence. The case also shows how two sets of prosecutors can pursue the same killing.",
+     "what_next": "Mangione is slated to go on trial in Manhattan Supreme Court on Feb. 9.",
+     "image_subject": "Luigi Mangione",
+     "body": [
+      "Several members of Thompson's family spoke publicly in the courtroom for the first time about their loss, and a video of him laughing with his sons was played. Fox News reported that Mangione scrapped his own sentencing speech after a **rebuke from Thompson's brother, Mark**.",
+      "The **28-year-old Ivy League graduate** is set for trial in Manhattan Supreme Court on Feb. 9 on the same fatal shooting. A new James Patterson and Vicky Ward book claims the FBI ignored a San Francisco police tip that identified him as the shooter."
+     ],
+     "key_numbers": [
+      "**35 years**: federal prison sentence",
+      "**Feb. 9**: date set for the state trial in Manhattan"
+     ],
+     "sources": [
+      "New York Post",
+      "New York Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 963,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Suspect_in_Brian_Thompson_killing_at_hotel_01.png",
+      "author": "no human authorship, CCTV at HI New York City Hostel",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Luigi Mangione",
+      "file": "Suspect_in_Brian_Thompson_killing_at_hotel_01.png",
+      "article": "https://en.wikipedia.org/wiki/Luigi_Mangione"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "FBI Director Kash Patel vows crackdown on violent NYC subway offenders, urges cities to call Trump for help",
+       "url": "https://www.foxnews.com/media/fbi-director-kash-patel-vows-crackdown-violent-nyc-subway-offenders-urges-cities-call-trump-help",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing",
+       "url": "https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "NYC subways",
+     "headline": "FBI Director Patel backs New York subway crackdown, urging cities to seek federal help",
+     "lede": "FBI Director Kash Patel says a federal operation called Operation Safe Passage will target violent offenders on New York City's subways, and he's urging other major cities to request federal help.",
+     "why_it_matters": "The subway operation tests how much federal agencies should step into local crime fights, a question that cities across the country are now weighing. How New York handles it could shape other cities' choices.",
+     "what_next": null,
+     "image_subject": "New York City Subway",
+     "body": [
+      "New York Commissioner Jessica Tisch has embraced federal involvement in two subway crime cases, a move that could look at odds with Mayor Zohran Mamdani's wishes. The articles suggest Mamdani has reasons to back her anyway, and his tacit support has drawn attention in the city's debate over how to handle subway crime.",
+      "The push comes as **federal involvement in local policing** becomes a live question for city leaders. Patel's message is that cities facing violent crime should call the Trump administration for help, putting the subway fight at the center of a wider argument over who should lead public safety efforts."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/MTA_NYC_Subway_1_train_leaving_125th_St.jpg/960px-MTA_NYC_Subway_1_train_leaving_125th_St.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:MTA_NYC_Subway_1_train_leaving_125th_St.jpg",
+      "author": "Mtattrain",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City Subway",
+      "file": "MTA_NYC_Subway_1_train_leaving_125th_St.jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City_Subway"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Gothamist",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Hochul Intends to Veto Ban on Surveillance Pricing in New York",
+       "url": "https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills",
+       "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "New York",
+     "headline": "Hochul vetoes surveillance pricing and balcony solar bills",
+     "lede": "New York Governor Kathy Hochul has vetoed two bills, one targeting surveillance pricing and another covering balcony solar panels.",
+     "why_it_matters": "The episode shows how a governor's end-of-session review can end bills that were still being negotiated. It also puts surveillance pricing and balcony solar on the list of policy fights in New York.",
+     "what_next": null,
+     "image_subject": "Kathy Hochul",
+     "body": [
+      "Earlier this week, Hochul sent the bill's sponsors **significant changes**. While they were still going back and forth with her office, she chose to reject the measure entirely instead.",
+      "The two decisions were part of a large pile on her desk. Nearly 200 bills needed her signature or veto by Saturday night, and the balcony solar and surveillance pricing bills were among them."
+     ],
+     "key_numbers": [
+      "**Nearly 200**: bills Hochul had to sign or veto by Saturday night"
+     ],
+     "sources": [
+      "New York Times",
+      "Gothamist"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kathy_Hochul_2026.jpg/960px-Kathy_Hochul_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1440,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul_2026.jpg",
+      "author": "Colleen Sturtevant",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Kathy Hochul",
+      "file": "Kathy_Hochul_2026.jpg",
+      "article": "https://en.wikipedia.org/wiki/Kathy_Hochul"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Gothamist"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump admin says its Penn Station overhaul could snarl subways and trains for years",
+       "url": "https://gothamist.com/news/trump-admin-says-its-penn-station-overhaul-could-snarl-subways-and-trains-for-years",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Penn Station",
+     "headline": "Penn Station overhaul could snarl commutes for seven years, feds warn",
+     "lede": "Commuters heading into Penn Station may be in for a long haul, as a draft federal assessment of the Trump administration's overhaul warns of years of disruption.",
+     "why_it_matters": "Major construction at a busy transit hub can change how people get to work for years, not just a few weeks. It also shows how big infrastructure projects can carry long periods of disruption before any benefits arrive.",
+     "what_next": null,
+     "image_subject": "Pennsylvania Station (New York City)",
+     "body": [
+      "The warning comes from a **draft document**, not a final plan, and it treats the rebuild itself as the source of the trouble. Penn Station has already been an ongoing transportation headache, so for the people who rely on it, the pain is expected to continue while the work is underway rather than stop once it begins."
+     ],
+     "key_numbers": [
+      "**7 years**: projected length of commuter disruption in the draft assessment"
+     ],
+     "sources": [
+      "Gothamist"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Moynihan_Train_Hall_interior%2C_Dec_27_2022.jpg/960px-Moynihan_Train_Hall_interior%2C_Dec_27_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Moynihan_Train_Hall_interior,_Dec_27_2022.jpg",
+      "author": "D. Benjamin Miller",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "New York Penn Station",
+      "file": "Moynihan_Train_Hall_interior,_Dec_27_2022.jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_Penn_Station"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "The Supreme Court and the Justice Department are clashing over how far their investigation into the 2022 Dobbs draft opinion leak can reach.",
+    "A federal judge ordered the Trump administration to restore more than $7 billion in canceled energy grants for blue states, ruling the cuts were unlawfully targeted by political affiliation.",
+    "Congress overrode Trump's veto, making the Epstein Files Transparency Act law, and Oklahoma became the first state to sue the Justice Department over its Epstein files.",
+    "The Senate confirmed Trump's 64th district judge in a 51-47 vote, while Sen. Cory Booker is stalling his nominee to the 5th Circuit.",
+    "The incoming Democratic Senate majority has signaled it will confirm few if any of Trump's nominees in his last two years."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+       "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+       "url": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
+       "url": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
+       "url": "https://www.foxnews.com/us/federal-judge-rebukes-doj-prosecutors-handling-comey-grand-jury-decision",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Supreme Court",
+     "headline": "Supreme Court pushes back on Justice Department's Dobbs leak probe",
+     "lede": "The Supreme Court is clashing with the Justice Department over how far its investigation into a leak can reach.",
+     "why_it_matters": "The standoff puts the Supreme Court and the Justice Department at odds over how far a federal leak investigation can go inside the nation's highest court.",
+     "what_next": null,
+     "image_subject": "Supreme Court of the United States",
+     "body": [
+      "The New York Times reported that the court's October memo to prosecutors pressed them to narrow their questions, and that the court then hired **Beth Wilkinson** as its own outside lawyer. The dispute centers on how much of the court's internal operations the inquiry can examine.",
+      "The leak involved a **draft opinion** from 2022 that overturned Roe v. Wade. Investigators are trying to identify who leaked it, while the court is working to limit the scope of that search."
+     ],
+     "key_numbers": [
+      "**October**: month the court sent its memo to prosecutors"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+       "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Judge accuses Trump administration of ‘playing politics’ in order to reinstate blue state grants",
+       "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4840571/judge-trump-playing-politics-blue-state-grant/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Energy grants",
+     "headline": "Judge Orders Trump Administration to Restore Blue-State Energy Grants",
+     "lede": "A federal judge has ordered the Trump administration to restore billions of dollars in energy grants that the Energy Department had canceled for blue states.",
+     "why_it_matters": "The ruling puts a limit on federal officials choosing where to send money based on how a state voted. It shows courts stepping in when funding decisions are challenged as political.",
+     "what_next": null,
+     "image_subject": "University of California",
+     "body": [
+      "The most prominent piece is the **University of California**, which lost $1.3 billion in green energy grants. Judge Rita Lin of the Northern District of California said in a Friday ruling that officials had unlawfully targeted recipients based on their political affiliations. The Energy Department said in court filings that the funding went to states that did not vote for President Trump.",
+      "Taken together, the canceled grants were worth more than $7 billion. The central dispute is whether the cuts were driven by politics, and the judge addressed that question directly in her ruling."
+     ],
+     "key_numbers": [
+      "**$1.3 billion**: green energy grants to the University of California that were canceled",
+      "**$7 billion+**: combined value of the canceled grants"
+     ],
+     "sources": [
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "President Trump has engineered a conservative shift in the federal judiciary by appointing more than 300 judges to life tenures. This month has been the last hurrah.",
+       "url": "https://www.wsj.com/politics/policy/the-mad-dash-to-confirm-judges-before-trumps-window-closes-a767c533",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Booker’s stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
+       "url": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Senate confirms final Trump district court judge of 119th Congress",
+       "url": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Judiciary",
+     "headline": "Senate Confirms Trump's 64th District Judge as Lame-Duck Fight Heats Up",
+     "lede": "The Senate has confirmed the final Trump district court judge of this Congress, even as a Democratic senator digs in against another of his nominees.",
+     "why_it_matters": "Judges serve for life, so these confirmations can shape federal courts for decades. The timing fight now will determine how many more nominees get through before the Senate majority changes hands.",
+     "what_next": "Booker's delay could keep the Senate working until Christmas or beyond.",
+     "image_subject": "Donald Trump",
+     "body": [
+      "The vote came during a rare Saturday night session, with the Senate backing the Eastern District of North Carolina nominee **51 to 47**. Meanwhile, Sen. Cory Booker (D-N.J.) is taking a hard line against Trump's nominee to the 5th Circuit Court of Appeals, trying to stretch out Senate votes on what's left of the president's lame-duck agenda.",
+      "Trump has appointed **more than 300 judges** to lifetime posts, a shift that has tilted the federal courts toward conservatives. The incoming **Democratic Senate majority** has signaled it will confirm few if any nominees in the president's last two years."
+     ],
+     "key_numbers": [
+      "**64th**: Trump-appointed district court judge confirmed by the GOP-controlled Senate this Congress",
+      "**51-47**: vote to confirm the final district judge",
+      "**300+**: lifetime judges appointed by Trump"
+     ],
+     "sources": [
+      "Wall Street Journal",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "NPR",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Oklahoma AG sues DOJ to release additional Epstein documents",
+       "url": "https://thehill.com/regulation/court-battles/6292579-oklahoma-sues-doj-epstein-files/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump, DOJ eye constitutional battle over Epstein law",
+       "url": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+       "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Epstein files",
+     "headline": "Congress overrides Trump's veto, making Epstein files law",
+     "lede": "Congress has overridden President Trump's veto of the Epstein Files Transparency Act, and Oklahoma has become the first state to sue the Justice Department over its Epstein files.",
+     "why_it_matters": "The clash puts the limits of Congress's power to force disclosure from the executive branch on the table. Whatever courts decide could shape how future transparency laws are written and enforced.",
+     "what_next": "A constitutional fight over the law is possible, and Oklahoma's lawsuit asks a federal court to compel the release of more files.",
+     "image_subject": "Jeffrey Epstein",
+     "body": [
+      "The House and Senate both voted to override the veto on Thursday, turning the Epstein Files Transparency Act II into law. Trump and the **Justice Department** now argue that parts of the law, including one provision, may be unconstitutional, and they are eyeing a possible court fight over it.",
+      "The law was passed to push the Justice Department to release more documents on Jeffrey Epstein, a convicted sex offender. Oklahoma Attorney General Gentner Drummond filed the suit on Friday in federal court, asking the department to hand over its files. Separately, Commerce Secretary Howard Lutnick faced a rough hearing over Nvidia."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "Marvel's Kevin Feige reportedly wants to reboot the Marvel Cinematic Universe, as Avengers: Doomsday becomes a test of Disney's strategy.",
+    "Amazon is extending its Super Saturday Christmas sale through Sunday, promising that orders placed now will arrive by Christmas.",
+    "Avengers: Doomsday is on pace for a record North American box office haul despite poor reviews, opening alongside Dune: Part Three.",
+    "Wealthy SpaceX employees are buying California coastal properties, pushing prices higher, often through deals that skip the open market."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
+       "url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+       "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Marvel",
+     "headline": "Marvel's Kevin Feige Eyes a Reboot as Avengers: Doomsday Tests Disney's Strategy",
+     "lede": "Marvel's most commercially successful producer, Kevin Feige, wants to blow up the Marvel Cinematic Universe and start over, just as Avengers: Doomsday puts Disney's strategy under the microscope.",
+     "why_it_matters": "Franchises are central to how Disney makes money, so whether Marvel can be refreshed bears directly on the company's broader strategy.",
+     "what_next": null,
+     "image_subject": "Marvel Cinematic Universe",
+     "body": [
+      "The reboot is pitched as a cure for **Marvel fatigue**, the sense that the franchise has run out of steam. Meanwhile, Wall Street analysts see Avengers: Doomsday as a test of CEO Josh D'Amaro's 'One Disney' strategy. They say the Disney flywheel and rising engagement can fuel revenue tied to popular franchises, but that content remains the engine, so the films themselves still do the heavy lifting."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kevin_Feige_by_Gage_Skidmore.jpg/960px-Kevin_Feige_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1203,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kevin_Feige_by_Gage_Skidmore.jpg",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Kevin Feige",
+      "file": "Kevin_Feige_by_Gage_Skidmore.jpg",
+      "article": "https://en.wikipedia.org/wiki/Kevin_Feige"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Amazon just launched a sale on last-minute gifts, and everything arrives by Christmas",
+       "url": "https://www.foxnews.com/deals/amazon-super-saturday-sunday-deals",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Holiday shopping",
+     "headline": "Amazon stretches Christmas sales into Sunday with last-minute deals",
+     "lede": "Amazon is keeping its Super Saturday Christmas sale going through Sunday, giving procrastinating shoppers one more shot at holiday deals.",
+     "why_it_matters": "For shoppers still hunting for gifts, the extended sale and delivery promise offer a late option for the holiday rush.",
+     "what_next": null,
+     "image_subject": "Amazon (company)",
+     "body": [
+      "The pitch is timing: **everything arrives by Christmas**, so gifts ordered this late can still make it under the tree. That promise is the detail that matters most for anyone still shopping this close to the big day."
+     ],
+     "key_numbers": [
+      "**35%**: discount on the Kindle Paperwhite",
+      "**$89**: price of AirPods in the sale"
+     ],
+     "sources": [
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Amazon_Tower_I_topped_out%2C_June_2015.jpg/960px-Amazon_Tower_I_topped_out%2C_June_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1440,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg",
+      "author": "SounderBruce",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Amazon (company)",
+      "file": "Amazon_Tower_I_topped_out,_June_2015.jpg",
+      "article": "https://en.wikipedia.org/wiki/Amazon_(company)"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+       "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+       "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Box office",
+     "headline": "Avengers: Doomsday and Dune: Part Three open together to massive crowds",
+     "lede": "Marvel's \"Avengers: Doomsday\" is on pace for a record North American box office haul despite poor reviews, while \"Dune: Part Three\" is headed for a blockbuster debut of its own.",
+     "why_it_matters": "If Avengers: Doomsday reaches its projected total despite weak reviews, it would show that big franchises can draw huge crowds regardless of critical reception. The same-day release also tests how well two major blockbusters can share the audience.",
+     "what_next": null,
+     "image_subject": "Avengers: Doomsday",
+     "body": [
+      "Screenings for both films were selling out, turning the simultaneous release into an event fans have dubbed \"**Dunesday**.\" Two blockbusters from very different corners of pop culture landed on the same day, giving moviegoers a rare chance to choose between a superhero epic and a sci-fi saga."
+     ],
+     "key_numbers": [
+      "**$380 million**: projected North American collection for Avengers: Doomsday",
+      "**$80 million**: expected debut for Dune: Part Three"
+     ],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Wealthy SpaceX employees gobbling up California coastal properties and jacking up prices: ‘They’re totally just changing the market’",
+       "url": "https://nypost.com/2026/12/19/us-news/rich-spacex-employees-are-reshaping-las-coastal-home-market/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Real estate",
+     "headline": "Wealthy SpaceX Employees Buy Up California Coast, Pushing Prices Higher",
+     "lede": "Wealthy SpaceX employees are snapping up California coastal properties, and the buying is pushing prices higher.",
+     "why_it_matters": "When a concentrated group of high earners buys into one area, it can reshape local prices and who gets to live there. The fact that many deals are happening privately makes the trend harder to see from the outside.",
+     "what_next": null,
+     "image_subject": "SpaceX",
+     "body": [
+      "Much of this buying is happening **behind closed doors**, with deals increasingly skipping the open market altogether. One person quoted in the story says the newcomers are totally just changing the market. The core complaint is that these purchases are pushing prices up along the coast, which is the heart of the trend the piece describes."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/USA_-_Texas_-_Boca_Chica_-_Starbase_%2851285307187%29.jpg/960px-USA_-_Texas_-_Boca_Chica_-_Starbase_%2851285307187%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:USA_-_Texas_-_Boca_Chica_-_Starbase_(51285307187).jpg",
+      "author": "Alexander Hatley from Spring, Texas, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "SpaceX",
+      "file": "USA_-_Texas_-_Boca_Chica_-_Starbase_(51285307187).jpg",
+      "article": "https://en.wikipedia.org/wiki/SpaceX"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Buy now, pay later loans being used more and more for groceries",
+       "url": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Buy now, pay later",
+     "headline": "Grocery shoppers are increasingly splitting their bills with buy now, pay later",
+     "lede": "More U.S. shoppers are paying for groceries in installments, using buy now, pay later loans as food prices stay high.",
+     "why_it_matters": "It shows how rising food costs are pushing more households to finance basic purchases over time, rather than paying in full up front.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Buy now, pay later loans let a shopper split a single purchase into a series of smaller payments, and that model is now showing up at the checkout for everyday food. The trend lines up with the pressure of **higher grocery prices**, which leave households looking for ways to spread out what they spend each week."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Thousands rallied in Tel Aviv against Israel's new government, and the protest turned violent with at least 20 arrests.",
+    "France arrested 662 protesters as 70,000 officers were deployed during cost-of-living rallies.",
+    "Romania's president accuses Russia of drone strikes on three commercial ships in the Black Sea, in Romanian waters.",
+    "Tom Homan says ICE arrests will keep climbing into 2027, and Democrats vow to fight the deportation campaign once they control Congress."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+       "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+       "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Police officers injured as Israel anti-government protests turn violent",
+       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Israel",
+     "headline": "Tel Aviv protest against Israel's new government turns violent",
+     "lede": "Thousands rallied in Tel Aviv on Saturday against Israel's new government, and the protest quickly turned violent.",
+     "why_it_matters": "The clashes show opposition to Israel's new government spilling onto the streets, with protesters and police facing off in a major city.",
+     "what_next": null,
+     "image_subject": "Benjamin Netanyahu",
+     "body": [
+      "The protest was called by former prime minister **Benjamin Netanyahu**, and police say some of his supporters blocked the Ayalon Highway. Officers met the crowd with water cannons and tear gas as stone throwing and sound grenades broke out in the melee. Police said at least 20 people were arrested."
+     ],
+     "key_numbers": [
+      "**At least 20**: people arrested in the melee"
+     ],
+     "sources": [
+      "Fox News",
+      "New York Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1314,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023_(cropped)(b).jpg",
+      "author": "Avi Ohayon",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Benjamin Netanyahu",
+      "file": "Benjamin_Netanyahu,_February_2023_(cropped)(b).jpg",
+      "article": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
+       "url": "https://thehill.com/homenews/administration/6293007-tom-homan-tpusa-ice-more-arrests/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Border czar Tom Homan issues profane defense of Trump for his immigration crackdown: ‘Bite me’",
+       "url": "https://nypost.com/2026/12/19/us-news/border-czar-tom-homan-issues-stern-defense-of-trump-for-his-immigration-crackdown/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Immigration",
+     "headline": "Homan vows ICE arrests will keep climbing into 2027",
+     "lede": "White House border czar Tom Homan says ICE will only step up arrests in the new year, even as Democrats prepare to push back.",
+     "why_it_matters": "The administration's push to expand arrests is set to meet a Democratic effort to challenge it once the party controls Congress.",
+     "what_next": null,
+     "image_subject": "Tom Homan",
+     "body": [
+      "Homan made the comments Saturday in Phoenix at the annual conference of conservative youth group **Turning Point USA**. There, he defended President Trump's crackdown and told critics off, using language that was far from polite.",
+      "On the other side, Democrats say they will fight the administration's **deportation campaign** once they take control of Congress."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Thomas_Homan_-_55022648283_%28cropped%29.jpg/960px-Thomas_Homan_-_55022648283_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Thomas_Homan_-_55022648283_(cropped).jpg",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Tom Homan",
+      "file": "Thomas_Homan_-_55022648283_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Tom_Homan"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Christian Science Monitor",
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+       "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Small crowds defy bans on cost-of-living protests as France deploys 70,000 police",
+       "url": "https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "France",
+     "headline": "France arrests 662 protesters as 70,000 officers police cost-of-living rallies",
+     "lede": "France made hundreds of arrests on the last Saturday before Christmas as it deployed 70,000 officers to manage cost-of-living protests.",
+     "why_it_matters": "The clash between rising living costs and public order measures shows how tense the mood remains in France heading into the new year. It also highlights how governments respond when protests threaten to disrupt major public events.",
+     "what_next": null,
+     "image_subject": "Paris",
+     "body": [
+      "Around 5,500 people gathered in Paris, but many of the demonstrations were smaller than organizers had hoped, with crowds defying bans on protests in several places. The government imposed restrictions over fears of violence and looting, and **police presence** was heavy across the country.",
+      "Cost-of-living anger has been simmering in France for some time, and the government's decision to ban gatherings signaled how seriously officials took the risk of unrest during the busy holiday shopping period."
+     ],
+     "key_numbers": [
+      "**662**: protesters arrested",
+      "**70,000**: police officers deployed",
+      "**5,500**: people gathering in Paris"
+     ],
+     "sources": [
+      "Fox News",
+      "Christian Science Monitor"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/960px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 600,
+      "file_page": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+      "author": "Yann Caradec from Paris, France",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Paris",
+      "file": "La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_août_2014_(2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Paris"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+       "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Black Sea",
+     "headline": "Romania Accuses Russia of Attacking Three Ships in Black Sea",
+     "lede": "Romania's president says Russia is behind drone strikes on three commercial vessels in the Black Sea, which he calls part of a wider war on Europe.",
+     "why_it_matters": "A Nato member publicly accusing Russia of attacks on its waters puts the dispute squarely on the alliance's doorstep. It adds to a broader European worry about Russian pressure on countries supporting Ukraine.",
+     "what_next": null,
+     "image_subject": "Black Sea",
+     "body": [
+      "Romania is a **Nato member**, and the ships were hit in its waters, putting the alleged attacks on alliance territory. Concern has been growing across Europe over Russian moves against countries that back Ukraine, and Romania's accusation lands in the middle of that unease."
+     ],
+     "key_numbers": [
+      "**3**: commercial vessels targeted in the Black Sea"
+     ],
+     "sources": [
+      "Fox News",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/960px-Black_Sea_Nasa_May_25_2004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Black_Sea_Nasa_May_25_2004.jpg",
+      "author": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Black Sea",
+      "file": "Black_Sea_Nasa_May_25_2004.jpg",
+      "article": "https://en.wikipedia.org/wiki/Black_Sea"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "The FAA's top leadership wants AI to take over some high-altitude air traffic control duties now done by human controllers, though the effort is in early stages with no clear timeline.",
+    "Millions of people are letting AI bots make phone calls on their behalf, and a BBC reporter tried it firsthand.",
+    "A Wall Street Journal writer handed their own portfolio to an AI team for several weeks, and many of the trades went badly.",
+    "A Financial Times column argues that Anthropic's value depends on things nobody can know, so analysts reach their views by different routes."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "New York Post",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "FAA officials push for AI to take some air traffic control duties: report",
+       "url": "https://nypost.com/2026/12/19/us-news/faa-officials-push-for-ai-to-take-some-air-traffic-control-duties-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "FAA officials advocate for AI to take over some air traffic control duties: Report",
+       "url": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "We’re Finally Seeing a Desire for National AI Regulation",
+       "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Air travel",
+     "headline": "FAA leaders push to hand some air traffic control duties to AI",
+     "lede": "The Federal Aviation Administration's top leadership wants artificial intelligence to take over some jobs now done by human air traffic controllers.",
+     "why_it_matters": "Air traffic control is central to aviation safety, so any move to hand its duties to AI would mark a significant shift in how flights are managed.",
+     "what_next": "The articles don't say when any change would arrive, only that implementation could take years.",
+     "image_subject": "Federal Aviation Administration",
+     "body": [
+      "FAA Administrator **Bryan Bedford** is leading the push to expand AI's role in the skies, aiming at directing high-altitude flights. The effort is still in its initial stages, and no clear timeline is in sight.",
+      "Human air traffic controllers currently handle these duties, so the proposal would move that work from people to AI systems. The change could take years to implement."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Anthropic analysts take many paths to non-enlightenment",
+       "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Anthropic",
+     "headline": "Anthropic's value hangs on things nobody can know",
+     "lede": "A Financial Times piece argues that the value of Anthropic, the maker of the Claude chatbot, depends on things no one can know, and that analysts keep arriving at their views by many different routes.",
+     "why_it_matters": "It shows how much of a fast-moving AI company's worth rests on outcomes that cannot yet be known, which matters for anyone trying to judge the sector.",
+     "what_next": null,
+     "image_subject": "Anthropic",
+     "body": [
+      "The column's central point is that analysts reach their conclusions about the company by different paths, yet none of those paths can fully settle what the business is worth. The uncertainty comes from factors that cannot be known in advance, so every estimate carries a large unknown at its core."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/960px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 989,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "author": "HaeB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Anthropic",
+      "file": "Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "article": "https://en.wikipedia.org/wiki/Anthropic"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "I asked an AI bot to make my phone calls. Here's what happened",
+       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI",
+     "headline": "AI bots are now making phone calls for millions, with a warning",
+     "lede": "Millions of people are letting AI bots make phone calls on their behalf, and one BBC reporter tried it for themselves.",
+     "why_it_matters": "As AI tools take on everyday tasks like phone calls, the line between a person and a bot speaking for them gets blurrier. The warning attached to this trend suggests the convenience comes with trade-offs worth weighing.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Before handing your phone over, the warning attached to this trend deserves a close look. The piece puts the technology to a firsthand test rather than just describing it from a distance, so readers get a sense of how these calls feel from the inside."
+     ],
+     "key_numbers": [
+      "**Millions**: of people using AI bots to make phone calls on their behalf"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+       "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI investing",
+     "headline": "AI Agents Ran My Portfolio, and Many Trades Flopped",
+     "lede": "A Wall Street Journal writer handed their investment portfolio to an artificial-intelligence team for several weeks, and many of the trades went badly.",
+     "why_it_matters": "It is a firsthand test of how well AI agents can handle real money, and this early account is not encouraging for them.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The AI team made the trading decisions in the writer's **own portfolio** over the period. The articles do not give further detail on the trades or the results."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "Holiday costs are pushing many families to rethink Christmas traditions, with more people choosing handmade gifts and decorations.",
+    "The National Retail Federation estimated November and December holiday spending would reach $1.013 trillion, up 4.2% from 2025.",
+    "Wales' longest drought in two decades has ended after parts of the country spent 148 days under drought status.",
+    "Sydney will host Prince William's Earthshot Prize in 2027, a choice the Prince of Wales says reflects the city's place on the frontline of planetary challenges.",
+    "A BBC piece explores how birdsong can bring comfort during hard times, drawing on the science of bird song."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 2,
+     "outlets": [
+      "BBC News",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Real or artificial? Why the cost of Christmas trees is making Americans rethink their holiday traditions",
+       "url": "https://www.washingtonexaminer.com/policy/economy/4832562/real-artificial-christmas-trees-cost-make-americans-rethink-holiday-traditions/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The growing appeal of a handmade Christmas",
+       "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Holidays",
+     "headline": "Pricey holidays push families to rethink Christmas traditions",
+     "lede": "Rising holiday costs are pushing families to rethink their Christmas traditions, and more people are turning to handmade gifts and decorations.",
+     "why_it_matters": "Cost pressure is reaching even long-standing traditions, with families weighing whether to buy or make the decorations and gifts they once took for granted. The shift shows how holiday habits are being reshaped by what things cost.",
+     "what_next": null,
+     "image_subject": "Christmas tree",
+     "body": [
+      "The National Retail Federation estimated in October that November and December holiday spending would reach $1.013 trillion, up 4.2% from 2025. Even the tree itself carries a price tag, and for some families that has turned a seasonal fixture into a **budget question**. Real or artificial, more households are now weighing the price before they buy, and the total tab for the season is expected to climb."
+     ],
+     "key_numbers": [
+      "**$1.013 trillion**: estimated US holiday spending for November and December",
+      "**4.2%**: estimated increase in holiday spending over 2025"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/A1_Christmas_Tree_photo.jpg/960px-A1_Christmas_Tree_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1507,
+      "file_page": "https://commons.wikimedia.org/wiki/File:A1_Christmas_Tree_photo.jpg",
+      "author": "William Warby",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Christmas tree",
+      "file": "A1_Christmas_Tree_photo.jpg",
+      "article": "https://en.wikipedia.org/wiki/Christmas_tree"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Discovering birdsong's secret language during my painful year",
+       "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Birdsong",
+     "headline": "How birdsong can bring comfort during a hard year",
+     "lede": "Birdsong can offer people real comfort, and BBC's Victoria Gill looks at the science behind why.",
+     "why_it_matters": "Simple, everyday experiences like hearing birds can help people cope with difficult times. The piece offers a gentle reminder that small things in the natural world can make a real difference to how we feel.",
+     "what_next": null,
+     "image_subject": "Bird vocalization",
+     "body": [
+      "This is a personal reflection. Gill looks back on a **painful year** and the role birdsong played in getting her through it. She draws on the science of how birds sing to explain why listening to birdsong can be so comforting, and what that might mean for anyone going through a rough stretch of their own."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Wales' longest drought in 20 years comes to an end",
+       "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Wales",
+     "headline": "Wales' longest drought in 20 years comes to an end",
+     "lede": "Wales' longest drought in two decades has finally come to an end.",
+     "why_it_matters": "A drought this long affected parts of the country for a significant stretch of time. Its end marks a notable change after one of the longest dry spells in twenty years.",
+     "what_next": null,
+     "image_subject": "Wales",
+     "body": [
+      "Parts of the country had been under **drought status** for a total of 148 days before the dry spell lifted."
+     ],
+     "key_numbers": [
+      "**148 days**: total time parts of Wales were under drought status"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+       "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Environment",
+     "headline": "Sydney to Host Prince William's Earthshot Prize in 2027",
+     "lede": "Sydney is set to welcome Prince William's environmental Earthshot Prize in 2027, a pick that the Prince of Wales says reflects the city's place in the planet's toughest battles.",
+     "why_it_matters": "Bringing the Earthshot Prize to Sydney puts a major environmental event in the spotlight in a region the Prince of Wales describes as facing many of the planet's biggest challenges.",
+     "what_next": null,
+     "image_subject": "Earthshot Prize",
+     "body": [
+      "The Prince of Wales said the region **\"is on the frontline of so many of the challenges our planet faces.\"**"
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "California regulators have approved a ban on fabricating quartz countertops after a recent rise in silicosis cases.",
+    "Experts are urging parents to think twice before buying the new wave of AI companion toys for kids.",
+    "A wife says doctors could have saved her husband by performing urgent bowel surgery, and she is publicly blaming the doctors who decided against it.",
+    "Actress Jenny McCarthy says a wellness treatment popular with celebrities left her so sick she believes she almost died."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "California bans quartz countertop fabrication",
+       "url": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Workplace health",
+     "headline": "California Bans Quartz Countertop Fabrication",
+     "lede": "California regulators have approved a ban on fabricating quartz countertops after a recent rise in silicosis cases.",
+     "why_it_matters": "The decision shows regulators treating a workplace lung hazard tied to quartz countertop work as serious enough to ban the process outright.",
+     "what_next": null,
+     "image_subject": "Silicosis",
+     "body": [
+      "The health concern centers on **silicosis**, a lung disease workers develop by breathing in the dust released when quartz is cut or polished. Fabrication is the stage that produces that dust, so the people doing the cutting and polishing are the ones exposed to it day after day."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Coupe_de_poumon_atteint_de_silicose.jpg/960px-Coupe_de_poumon_atteint_de_silicose.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1383,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Coupe_de_poumon_atteint_de_silicose.jpg",
+      "author": "Gabacho1ro",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Silicosis",
+      "file": "Coupe_de_poumon_atteint_de_silicose.jpg",
+      "article": "https://en.wikipedia.org/wiki/Silicosis"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "AI toys and why child development experts are concerned about them",
+       "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI toys",
+     "headline": "Experts urge parents to think twice about AI companion toys",
+     "lede": "A slew of new AI companion toys has hit the market, and some experts are urging parents to think twice before buying them for their kids.",
+     "why_it_matters": "A wave of new AI companion toys is reaching shelves, so parents are being asked to weigh questions about child development before they buy.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The concern comes from **child development experts**, who are asking families to weigh how these toys fit into kids' growth before bringing one home."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Doctors could have saved my husband's life - but they let him die",
+       "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Medical care",
+     "headline": "Wife says doctors could have saved husband but chose not to operate",
+     "lede": "A wife says her husband's life could have been saved, and she is publicly blaming the doctors who decided against urgent surgery.",
+     "why_it_matters": "The story raises hard questions about how urgent surgical decisions are made and explained to patients' families.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The account is deeply personal and comes from the wife herself, who says her husband needed **urgent bowel surgery** and that it was not carried out. Her claim centres on that single clinical decision and the outcome that followed."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’",
+       "url": "https://nypost.com/2026/12/19/health/jenny-mccarthy-says-she-almost-died-after-wellness-treatment/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Wellness",
+     "headline": "Jenny McCarthy says a wellness treatment left her with severe diarrhea",
+     "lede": "Actress Jenny McCarthy says a wellness treatment that many celebrities adore left her so sick she believes she almost died.",
+     "why_it_matters": "Celebrity-endorsed wellness treatments are popular, and this account is a reminder that a trend loved by many can still cause serious reactions.",
+     "what_next": null,
+     "image_subject": "Jenny McCarthy",
+     "body": [
+      "McCarthy is a longtime fan of the treatment, which many other celebs favor for its **purported anti-aging properties**. She says the experience taught her the hard way what not to do."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Jenny_McCarthy_2012.jpg/960px-Jenny_McCarthy_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1123,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jenny_McCarthy_2012.jpg",
+      "author": "MingleMediaTVNetwork",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Jenny McCarthy",
+      "file": "Jenny_McCarthy_2012.jpg",
+      "article": "https://en.wikipedia.org/wiki/Jenny_McCarthy"
+     }
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-19",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-18",
+      "close": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
+      "week": {
+       "from": "2026-12-11",
+       "change": 235.16,
+       "change_pct": 3.33,
+       "spark": [
+        7066.17,
+        6984.58,
+        6893.46,
+        6974.08,
+        7196.6,
+        7301.33
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 455.83,
+       "change_pct": 6.66,
+       "spark": [
+        6845.5,
+        6944.82,
+        6963.74,
+        6875.62,
+        6978.03,
+        6882.72,
+        6941.47,
+        6861.89,
+        6908.86,
+        6830.71,
+        6672.62,
+        6606.49,
+        6477.16,
+        6582.69,
+        6816.89,
+        7126.06,
+        7165.08,
+        7230.12,
+        7398.93,
+        7408.5,
+        7473.47,
+        7599.96,
+        7405.73,
+        7554.29,
+        7365.46,
+        7499.36,
+        7482.71,
+        7572.4,
+        7498.96,
+        7316.15,
+        7723.55,
+        7748.5,
+        7707.98,
+        7675.7,
+        7666.6,
+        7591.7,
+        7637.76,
+        7704.13,
+        7666.45,
+        7765.36,
+        7744.06,
+        7663.43,
+        7720.39,
+        7353.73,
+        7592.4,
+        7175.83,
+        7297.49,
+        7297.07,
+        7066.17,
+        7301.33
+       ]
+      },
+      "spark": [
+       6910.39,
+       7237.17,
+       7201.09,
+       7182.78,
+       7297.49,
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07,
+       7222.54,
+       7257.08,
+       7258.07,
+       7046.57,
+       7066.17,
+       6984.58,
+       6893.46,
+       6974.08,
+       7196.6,
+       7301.33
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-18",
+      "close": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92,
+      "week": {
+       "from": "2026-12-11",
+       "change": 1300.219,
+       "change_pct": 5.51,
+       "spark": [
+        23587.961,
+        23308.75,
+        23106.43,
+        23448.5,
+        24420.18,
+        24888.18
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1646.189,
+       "change_pct": 7.08,
+       "spark": [
+        23241.99,
+        23547.17,
+        23709.869,
+        23224.82,
+        23857.449,
+        22904.58,
+        23066.471,
+        22682.73,
+        22878.381,
+        22748.99,
+        22311.98,
+        22090.689,
+        21408.08,
+        21879.18,
+        22902.891,
+        24468.48,
+        24836.6,
+        25114.439,
+        26247.08,
+        26225.141,
+        26343.971,
+        27086.811,
+        25929.66,
+        26683.939,
+        25587.039,
+        26213.721,
+        25870.65,
+        26269.23,
+        25690.9,
+        24442.939,
+        26363.439,
+        26588.49,
+        26331.09,
+        26130.199,
+        26217.83,
+        26081.721,
+        26418.301,
+        26939.369,
+        26871.6,
+        27193.34,
+        26713.029,
+        26008.859,
+        26184.721,
+        24315.0,
+        25366.09,
+        23879.199,
+        24129.5,
+        24186.779,
+        23587.961,
+        24888.18
+       ]
+      },
+      "spark": [
+       22617.73,
+       24089.561,
+       23733.539,
+       23585.801,
+       24129.5,
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779,
+       23826.039,
+       24026.109,
+       24063.381,
+       23334.34,
+       23587.961,
+       23308.75,
+       23106.43,
+       23448.5,
+       24420.18,
+       24888.18
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-18",
+      "close": 49574.629,
+      "change": 600.84,
+      "change_pct": 1.23,
+      "week": {
+       "from": "2026-12-11",
+       "change": 580.75,
+       "change_pct": 1.19,
+       "spark": [
+        48993.879,
+        48499.551,
+        47713.512,
+        47916.422,
+        48973.789,
+        49574.629
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1511.34,
+       "change_pct": 3.14,
+       "spark": [
+        48063.289,
+        49462.078,
+        49191.988,
+        49077.23,
+        49015.602,
+        49501.301,
+        50121.398,
+        49395.16,
+        49499.199,
+        47954.738,
+        46677.852,
+        46021.43,
+        45960.109,
+        46504.672,
+        47916.57,
+        49447.43,
+        49230.711,
+        49499.27,
+        49609.16,
+        49526.172,
+        50579.699,
+        51078.879,
+        50786.012,
+        51671.031,
+        51666.84,
+        52319.199,
+        52348.391,
+        52658.641,
+        52218.578,
+        51594.141,
+        54349.121,
+        53770.27,
+        53463.051,
+        53463.879,
+        53061.949,
+        52064.102,
+        51778.039,
+        51349.98,
+        50926.559,
+        51231.641,
+        52177.691,
+        52867.98,
+        52342.559,
+        51523.059,
+        52297.09,
+        49097.059,
+        50774.941,
+        50760.789,
+        48993.879,
+        49574.629
+       ]
+      },
+      "spark": [
+       48147.328,
+       49595.309,
+       50018.699,
+       50182.949,
+       50774.941,
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789,
+       50420.609,
+       50738.801,
+       50735.172,
+       49148.59,
+       48993.879,
+       48499.551,
+       47713.512,
+       47916.422,
+       48973.789,
+       49574.629
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-18",
+      "close": 4.979,
+      "change": 0.008,
+      "change_pct": 0.16,
+      "change_bp": 1,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-11",
+       "change": 0.096,
+       "change_pct": 1.97,
+       "change_bp": 10,
+       "spark": [
+        4.883,
+        4.859,
+        4.839,
+        4.895,
+        4.971,
+        4.979
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.816,
+       "change_pct": 19.6,
+       "change_bp": 82,
+       "spark": [
+        4.163,
+        4.179,
+        4.171,
+        4.253,
+        4.251,
+        4.275,
+        4.172,
+        4.075,
+        4.017,
+        4.146,
+        4.273,
+        4.281,
+        4.416,
+        4.313,
+        4.317,
+        4.246,
+        4.31,
+        4.378,
+        4.364,
+        4.595,
+        4.558,
+        4.475,
+        4.552,
+        4.469,
+        4.493,
+        4.418,
+        4.569,
+        4.545,
+        4.657,
+        4.622,
+        4.617,
+        4.682,
+        4.653,
+        4.664,
+        4.796,
+        4.944,
+        4.947,
+        5.162,
+        5.237,
+        5.231,
+        5.089,
+        4.953,
+        4.989,
+        4.837,
+        5.103,
+        5.052,
+        4.936,
+        5.022,
+        4.883,
+        4.979
+       ]
+      },
+      "spark": [
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-18",
+      "close": 5.372,
+      "change": 0.008,
+      "change_pct": 0.15,
+      "change_bp": 1,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-11",
+       "change": 0.105,
+       "change_pct": 1.99,
+       "change_bp": 11,
+       "spark": [
+        5.267,
+        5.242,
+        5.243,
+        5.298,
+        5.364,
+        5.372
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.532,
+       "change_pct": 10.99,
+       "change_bp": 53,
+       "spark": [
+        4.84,
+        4.866,
+        4.828,
+        4.871,
+        4.86,
+        4.915,
+        4.814,
+        4.704,
+        4.669,
+        4.752,
+        4.885,
+        4.852,
+        4.936,
+        4.89,
+        4.914,
+        4.885,
+        4.916,
+        4.966,
+        4.947,
+        5.128,
+        5.064,
+        4.991,
+        5.024,
+        4.971,
+        4.94,
+        4.902,
+        5.065,
+        5.083,
+        5.147,
+        5.143,
+        5.174,
+        5.247,
+        5.194,
+        5.186,
+        5.267,
+        5.361,
+        5.296,
+        5.461,
+        5.603,
+        5.606,
+        5.429,
+        5.287,
+        5.329,
+        5.251,
+        5.433,
+        5.401,
+        5.325,
+        5.378,
+        5.267,
+        5.372
+       ]
+      },
+      "spark": [
+       5.303,
+       5.294,
+       5.292,
+       5.235,
+       5.325,
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378,
+       5.366,
+       5.367,
+       5.312,
+       5.303,
+       5.267,
+       5.242,
+       5.243,
+       5.298,
+       5.364,
+       5.372
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-18",
+      "close": 5150.48,
+      "change": -3.18,
+      "change_pct": -0.06,
+      "week": {
+       "from": "2026-12-11",
+       "change": 86.16,
+       "change_pct": 1.7,
+       "spark": [
+        5064.32,
+        5131.24,
+        5010.04,
+        5039.69,
+        5153.66,
+        5150.48
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 936.31,
+       "change_pct": 22.22,
+       "spark": [
+        4214.17,
+        4457.52,
+        4624.79,
+        4904.66,
+        4949.59,
+        4949.67,
+        5298.04,
+        5677.25,
+        6307.27,
+        5584.87,
+        5487.24,
+        5781.2,
+        5438.87,
+        5377.3,
+        5858.87,
+        6191.92,
+        6475.63,
+        6936.99,
+        7643.15,
+        7271.66,
+        8228.7,
+        8639.41,
+        7763.95,
+        9063.84,
+        8930.3,
+        7648.09,
+        7291.91,
+        6820.6,
+        6690.62,
+        6595.45,
+        6258.77,
+        6977.94,
+        6696.96,
+        6820.02,
+        6995.39,
+        6684.37,
+        7007.72,
+        6838.04,
+        6625.93,
+        5668.05,
+        5550.3,
+        5730.74,
+        5059.69,
+        5290.53,
+        4869.96,
+        4915.68,
+        5241.55,
+        5064.32,
+        5150.48
+       ]
+      },
+      "spark": [
+       4708.54,
+       5006.03,
+       4697.51,
+       4711.21,
+       4915.68,
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55,
+       5223.94,
+       5328.41,
+       5260.88,
+       5351.09,
+       5064.32,
+       5131.24,
+       5010.04,
+       5039.69,
+       5153.66,
+       5150.48
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-18",
+      "close": 60482.352,
+      "change": 716.391,
+      "change_pct": 1.2,
+      "week": {
+       "from": "2026-12-11",
+       "change": 2917.742,
+       "change_pct": 5.07,
+       "spark": [
+        57564.609,
+        58683.559,
+        58198.211,
+        58033.109,
+        59765.961,
+        60482.352
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 10142.871,
+       "change_pct": 20.15,
+       "spark": [
+        50339.48,
+        51117.262,
+        53936.172,
+        53846.871,
+        53322.852,
+        54253.68,
+        56806.41,
+        57321.09,
+        56279.051,
+        54248.391,
+        53700.391,
+        53749.621,
+        53739.68,
+        56308.422,
+        58134.238,
+        59585.859,
+        59284.922,
+        62742.57,
+        60550.59,
+        64996.09,
+        66734.242,
+        65416.629,
+        69404.5,
+        69788.383,
+        70062.32,
+        68256.961,
+        67743.5,
+        66115.602,
+        61434.191,
+        66300.438,
+        68308.594,
+        66216.789,
+        66131.977,
+        64214.48,
+        65270.949,
+        64136.25,
+        65481.27,
+        70683.977,
+        67744.289,
+        64621.238,
+        63954.191,
+        61077.898,
+        60819.359,
+        59444.211,
+        58711.109,
+        59944.73,
+        57564.609,
+        60482.352
+       ]
+      },
+      "spark": [
+       56436.648,
+       58644.629,
+       57011.621,
+       57499.16,
+       58711.109,
+       60070.75,
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73,
+       59623.359,
+       60012.328,
+       59354.988,
+       59814.039,
+       57564.609,
+       58683.559,
+       58198.211,
+       58033.109,
+       59765.961,
+       60482.352
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-18",
+      "close": 3619.74,
+      "change": 3.698,
+      "change_pct": 0.1,
+      "week": {
+       "from": "2026-12-11",
+       "change": -9.358,
+       "change_pct": -0.26,
+       "spark": [
+        3629.098,
+        3632.585,
+        3627.564,
+        3622.139,
+        3616.042,
+        3619.74
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -349.1,
+       "change_pct": -8.8,
+       "spark": [
+        3968.84,
+        4085.772,
+        4126.093,
+        4116.94,
+        4151.238,
+        4102.202,
+        4131.985,
+        4146.631,
+        4108.567,
+        4129.103,
+        4006.552,
+        3889.083,
+        3919.285,
+        3986.225,
+        4051.425,
+        4079.9,
+        4160.174,
+        4242.572,
+        4162.185,
+        4093.727,
+        4083.974,
+        3993.226,
+        4108.076,
+        4120.281,
+        4028.904,
+        4036.588,
+        3882.413,
+        3876.777,
+        3804.693,
+        3900.352,
+        3926.965,
+        3903.721,
+        3956.571,
+        3942.088,
+        3934.404,
+        3875.604,
+        3888.374,
+        3813.791,
+        3716.284,
+        3690.475,
+        3599.017,
+        3649.177,
+        3634.353,
+        3533.793,
+        3606.487,
+        3618.689,
+        3629.098,
+        3619.74
+       ]
+      },
+      "spark": [
+       3538.948,
+       3548.369,
+       3476.47,
+       3476.882,
+       3606.487,
+       3674.492,
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689,
+       3600.621,
+       3639.595,
+       3635.071,
+       3652.708,
+       3629.098,
+       3632.585,
+       3627.564,
+       3622.139,
+       3616.042,
+       3619.74
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-18",
+      "close": 22006.641,
+      "change": 133.971,
+      "change_pct": 0.61,
+      "week": {
+       "from": "2026-12-11",
+       "change": -220.77,
+       "change_pct": -0.99,
+       "spark": [
+        22227.41,
+        22332.369,
+        22126.359,
+        21956.811,
+        21872.67,
+        22006.641
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3623.898,
+       "change_pct": -14.14,
+       "spark": [
+        25630.539,
+        26458.949,
+        26999.811,
+        26585.061,
+        27826.91,
+        26847.32,
+        27266.381,
+        27081.91,
+        26059.85,
+        25408.461,
+        25834.02,
+        24382.471,
+        24750.789,
+        25752.4,
+        26394.26,
+        25915.199,
+        25776.529,
+        26393.711,
+        25962.73,
+        25606.029,
+        25398.18,
+        24657.061,
+        24842.67,
+        23336.279,
+        22881.02,
+        24199.461,
+        24681.1,
+        24892.66,
+        25807.92,
+        25915.82,
+        25440.17,
+        25495.07,
+        25652.971,
+        25311.211,
+        25274.961,
+        24713.779,
+        24834.119,
+        24613.27,
+        23785.789,
+        24062.721,
+        23093.369,
+        23294.42,
+        24481.859,
+        23637.6,
+        22410.801,
+        22694.77,
+        22272.52,
+        22227.41,
+        22006.641
+       ]
+      },
+      "spark": [
+       22383.74,
+       22219.65,
+       21966.01,
+       22226.881,
+       22694.77,
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52,
+       22351.859,
+       22552.779,
+       22443.289,
+       22424.43,
+       22227.41,
+       22332.369,
+       22126.359,
+       21956.811,
+       21872.67,
+       22006.641
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-18",
+      "close": 6120.59,
+      "change": 69.31,
+      "change_pct": 1.15,
+      "week": {
+       "from": "2026-12-11",
+       "change": 45.16,
+       "change_pct": 0.74,
+       "spark": [
+        6075.43,
+        6075.15,
+        6008.3,
+        5948.72,
+        6051.28,
+        6120.59
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 324.37,
+       "change_pct": 5.6,
+       "spark": [
+        5796.22,
+        5997.47,
+        6029.45,
+        5948.2,
+        5947.81,
+        5998.4,
+        5985.23,
+        6131.31,
+        6138.41,
+        5719.9,
+        5716.61,
+        5501.28,
+        5505.8,
+        5633.22,
+        5984.51,
+        5930.25,
+        5836.1,
+        6027.13,
+        5861.07,
+        5960.32,
+        6050.54,
+        6062.07,
+        6187.63,
+        6293.13,
+        6221.55,
+        6412.68,
+        6269.97,
+        6230.87,
+        6280.94,
+        6358.01,
+        6523.86,
+        6539.59,
+        6462.22,
+        6485.67,
+        6392.93,
+        6325.13,
+        6236.2,
+        6302.82,
+        6238.5,
+        6173.37,
+        6204.23,
+        6068.22,
+        6131.31,
+        6170.49,
+        6386.86,
+        5941.95,
+        6089.2,
+        6201.54,
+        6075.43,
+        6120.59
+       ]
+      },
+      "spark": [
+       6074.47,
+       6003.76,
+       5894.46,
+       6014.74,
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54,
+       6188.39,
+       6173.87,
+       6210.3,
+       6120.96,
+       6075.43,
+       6075.15,
+       6008.3,
+       5948.72,
+       6051.28,
+       6120.59
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-18",
+      "close": 359.8,
+      "change": 5.09,
+      "change_pct": 1.43,
+      "week": {
+       "from": "2026-12-11",
+       "change": 11.42,
+       "change_pct": 3.28,
+       "spark": [
+        348.38,
+        344.55,
+        340.26,
+        343.82,
+        354.71,
+        359.8
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 24.53,
+       "change_pct": 7.32,
+       "spark": [
+        335.27,
+        341.21,
+        342.34,
+        339.08,
+        343.08,
+        338.25,
+        341.47,
+        338.19,
+        340.49,
+        336.0,
+        327.92,
+        325.44,
+        319.55,
+        323.76,
+        335.05,
+        350.53,
+        352.05,
+        355.29,
+        362.87,
+        362.74,
+        366.79,
+        373.4,
+        364.47,
+        372.53,
+        363.7,
+        370.04,
+        368.25,
+        372.42,
+        368.87,
+        360.42,
+        379.65,
+        381.83,
+        379.99,
+        378.23,
+        376.88,
+        373.24,
+        375.34,
+        378.08,
+        375.18,
+        379.56,
+        378.42,
+        374.9,
+        378.24,
+        360.52,
+        372.62,
+        352.41,
+        359.4,
+        359.9,
+        348.38,
+        359.8
+       ]
+      },
+      "spark": [
+       340.02,
+       355.27,
+       353.84,
+       353.2,
+       359.4,
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9,
+       356.1,
+       357.76,
+       357.97,
+       347.49,
+       348.38,
+       344.55,
+       340.26,
+       343.82,
+       354.71,
+       359.8
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-18",
+      "close": 670.7,
+      "change": 9.75,
+      "change_pct": 1.48,
+      "week": {
+       "from": "2026-12-11",
+       "change": 22.27,
+       "change_pct": 3.43,
+       "spark": [
+        648.43,
+        641.02,
+        633.02,
+        639.83,
+        660.95,
+        670.7
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 43.57,
+       "change_pct": 6.95,
+       "spark": [
+        627.13,
+        636.21,
+        638.03,
+        630.29,
+        639.6,
+        630.91,
+        636.35,
+        629.53,
+        633.95,
+        626.81,
+        612.5,
+        606.75,
+        594.92,
+        602.99,
+        624.6,
+        652.78,
+        656.42,
+        662.52,
+        678.04,
+        679.44,
+        685.55,
+        697.3,
+        679.68,
+        693.83,
+        676.34,
+        686.81,
+        685.26,
+        693.8,
+        687.03,
+        670.63,
+        707.6,
+        710.17,
+        706.91,
+        704.2,
+        703.41,
+        696.65,
+        701.03,
+        706.99,
+        702.35,
+        711.28,
+        709.43,
+        702.3,
+        707.32,
+        673.97,
+        696.0,
+        658.01,
+        669.79,
+        669.37,
+        648.43,
+        670.7
+       ]
+      },
+      "spark": [
+       635.54,
+       663.91,
+       660.71,
+       658.87,
+       669.79,
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37,
+       662.89,
+       665.88,
+       666.08,
+       646.73,
+       648.43,
+       641.02,
+       633.02,
+       639.83,
+       660.95,
+       670.7
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-18",
+      "close": 76.92,
+      "change": -1.61,
+      "change_pct": -2.05,
+      "week": {
+       "from": "2026-12-11",
+       "change": -1.34,
+       "change_pct": -1.71,
+       "spark": [
+        78.26,
+        77.42,
+        76.59,
+        76.91,
+        78.53,
+        76.92
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1.48,
+       "change_pct": 1.96,
+       "spark": [
+        75.44,
+        77.62,
+        78.13,
+        78.6,
+        80.74,
+        80.25,
+        82.99,
+        82.38,
+        83.96,
+        78.72,
+        77.47,
+        77.15,
+        75.2,
+        77.48,
+        81.27,
+        83.75,
+        82.49,
+        82.97,
+        85.43,
+        83.11,
+        84.46,
+        86.31,
+        83.74,
+        86.98,
+        84.41,
+        85.49,
+        84.44,
+        84.99,
+        84.46,
+        82.39,
+        86.51,
+        87.54,
+        86.97,
+        87.82,
+        87.16,
+        86.28,
+        86.5,
+        85.59,
+        84.46,
+        84.1,
+        83.84,
+        82.73,
+        83.65,
+        80.8,
+        82.66,
+        77.93,
+        79.52,
+        80.53,
+        78.26,
+        76.92
+       ]
+      },
+      "spark": [
+       75.38,
+       78.25,
+       77.94,
+       78.02,
+       79.52,
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53,
+       80.06,
+       80.28,
+       80.69,
+       78.13,
+       78.26,
+       77.42,
+       76.59,
+       76.91,
+       78.53,
+       76.92
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-18",
+      "close": 148.24,
+      "change": 0.2,
+      "change_pct": 0.14,
+      "week": {
+       "from": "2026-12-11",
+       "change": 2.13,
+       "change_pct": 1.46,
+       "spark": [
+        146.11,
+        144.65,
+        142.91,
+        144.14,
+        148.04,
+        148.24
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 7.18,
+       "change_pct": 5.09,
+       "spark": [
+        141.06,
+        144.14,
+        144.7,
+        144.12,
+        146.8,
+        145.13,
+        147.98,
+        146.68,
+        148.4,
+        143.57,
+        140.55,
+        139.55,
+        136.44,
+        139.37,
+        144.98,
+        150.84,
+        150.34,
+        151.44,
+        155.18,
+        153.52,
+        155.57,
+        158.6,
+        154.48,
+        158.72,
+        154.33,
+        156.95,
+        155.81,
+        157.29,
+        156.02,
+        152.22,
+        160.17,
+        161.53,
+        160.7,
+        160.87,
+        160.11,
+        158.53,
+        159.22,
+        159.05,
+        157.8,
+        158.73,
+        158.31,
+        156.52,
+        157.97,
+        151.38,
+        155.75,
+        147.17,
+        150.18,
+        150.86,
+        146.11,
+        148.24
+       ]
+      },
+      "spark": [
+       142.08,
+       148.21,
+       147.56,
+       147.54,
+       150.18,
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86,
+       149.58,
+       150.14,
+       150.5,
+       146.0,
+       146.11,
+       144.65,
+       142.91,
+       144.14,
+       148.04,
+       148.24
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-18",
+      "close": 70.87,
+      "change": 0.08,
+      "change_pct": 0.11,
+      "week": {
+       "from": "2026-12-11",
+       "change": -0.47,
+       "change_pct": -0.66,
+       "spark": [
+        71.34,
+        71.51,
+        71.55,
+        71.38,
+        70.79,
+        70.87
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3.2,
+       "change_pct": -4.32,
+       "spark": [
+        74.07,
+        74.18,
+        74.28,
+        74.14,
+        74.25,
+        73.9,
+        74.32,
+        74.82,
+        75.02,
+        74.34,
+        73.62,
+        73.76,
+        73.11,
+        73.58,
+        73.64,
+        74.06,
+        73.86,
+        73.36,
+        73.55,
+        72.74,
+        73.0,
+        73.18,
+        72.81,
+        73.3,
+        73.22,
+        73.41,
+        72.7,
+        72.82,
+        72.4,
+        72.38,
+        72.46,
+        72.28,
+        72.56,
+        72.58,
+        71.83,
+        71.27,
+        71.47,
+        70.45,
+        70.09,
+        70.22,
+        70.81,
+        71.36,
+        71.38,
+        71.65,
+        70.65,
+        70.91,
+        71.38,
+        70.91,
+        71.34,
+        70.87
+       ]
+      },
+      "spark": [
+       71.33,
+       71.36,
+       71.36,
+       71.6,
+       71.38,
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91,
+       70.93,
+       70.88,
+       71.13,
+       71.25,
+       71.34,
+       71.51,
+       71.55,
+       71.38,
+       70.79,
+       70.87
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-18",
+      "close": 3677.9,
+      "change": -56.7,
+      "change_pct": -1.52,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-12-11",
+       "change": -65.8,
+       "change_pct": -1.76,
+       "spark": [
+        3743.7,
+        3689.6,
+        3738.1,
+        3638.8,
+        3734.6,
+        3677.9
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -663.2,
+       "change_pct": -15.28,
+       "spark": [
+        4341.1,
+        4496.1,
+        4599.1,
+        4837.5,
+        5303.6,
+        4950.8,
+        5098.5,
+        4997.4,
+        5194.2,
+        5078.7,
+        5125.8,
+        4605.7,
+        4376.3,
+        4679.7,
+        4787.4,
+        4879.6,
+        4740.9,
+        4644.5,
+        4730.7,
+        4561.9,
+        4523.2,
+        4506.3,
+        4363.4,
+        4351.6,
+        4149.4,
+        4038.5,
+        4082.4,
+        4051.8,
+        4151.9,
+        4036.3,
+        4305.2,
+        4467.5,
+        4545.3,
+        4653.3,
+        4414.6,
+        4407.3,
+        4399.7,
+        4298.0,
+        4202.3,
+        4157.0,
+        4170.1,
+        4060.4,
+        4031.4,
+        4113.5,
+        3885.3,
+        3685.5,
+        3639.6,
+        3783.3,
+        3743.7,
+        3677.9
+       ]
+      },
+      "spark": [
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1,
+       3638.8,
+       3734.6,
+       3677.9
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-18",
+      "close": 87.8,
+      "change": -1.86,
+      "change_pct": -2.07,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-11",
+       "change": 3.03,
+       "change_pct": 3.57,
+       "spark": [
+        84.77,
+        84.78,
+        83.17,
+        86.18,
+        89.66,
+        87.8
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 26.95,
+       "change_pct": 44.29,
+       "spark": [
+        60.85,
+        60.7,
+        65.47,
+        65.24,
+        68.4,
+        69.46,
+        69.4,
+        71.66,
+        70.75,
+        85.41,
+        100.46,
+        108.65,
+        108.01,
+        109.03,
+        95.2,
+        90.38,
+        105.33,
+        108.17,
+        101.29,
+        109.26,
+        103.54,
+        94.98,
+        94.25,
+        83.17,
+        77.08,
+        72.92,
+        78.02,
+        84.95,
+        94.07,
+        90.74,
+        79.45,
+        88.98,
+        91.62,
+        87.84,
+        95.63,
+        107.63,
+        104.82,
+        106.6,
+        102.31,
+        104.28,
+        105.92,
+        113.17,
+        114.88,
+        98.29,
+        95.82,
+        91.98,
+        95.44,
+        91.63,
+        84.77,
+        87.8
+       ]
+      },
+      "spark": [
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       87.8
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-18",
+      "close": 80.69,
+      "change": -0.82,
+      "change_pct": -1.01,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-11",
+       "change": 3.49,
+       "change_pct": 4.52,
+       "spark": [
+        77.2,
+        77.52,
+        76.08,
+        78.34,
+        81.51,
+        80.69
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 23.27,
+       "change_pct": 40.53,
+       "spark": [
+        57.42,
+        57.13,
+        61.15,
+        60.62,
+        63.21,
+        65.14,
+        64.63,
+        66.43,
+        65.21,
+        81.01,
+        95.73,
+        96.14,
+        94.48,
+        111.54,
+        96.57,
+        83.85,
+        94.4,
+        101.94,
+        95.42,
+        105.42,
+        96.6,
+        92.16,
+        91.3,
+        80.75,
+        73.21,
+        69.5,
+        73.52,
+        79.6,
+        86.83,
+        84.46,
+        75.22,
+        83.27,
+        85.83,
+        82.23,
+        91.01,
+        102.48,
+        101.91,
+        94.61,
+        92.87,
+        91.49,
+        97.97,
+        99.47,
+        102.0,
+        90.52,
+        88.74,
+        83.21,
+        83.08,
+        83.15,
+        77.2,
+        80.69
+       ]
+      },
+      "spark": [
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51,
+       80.69
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-18",
+      "close": 3.571,
+      "change": -0.036,
+      "change_pct": -1.0,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-12-11",
+       "change": -0.4,
+       "change_pct": -10.07,
+       "spark": [
+        3.971,
+        3.939,
+        3.852,
+        3.897,
+        3.607,
+        3.571
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.115,
+       "change_pct": -3.12,
+       "spark": [
+        3.686,
+        3.35,
+        3.419,
+        4.875,
+        7.46,
+        3.465,
+        3.159,
+        2.996,
+        2.827,
+        3.003,
+        3.233,
+        3.166,
+        2.999,
+        2.8,
+        2.648,
+        2.674,
+        2.523,
+        2.78,
+        2.757,
+        2.96,
+        2.907,
+        3.179,
+        3.147,
+        3.147,
+        3.147,
+        3.275,
+        3.212,
+        2.924,
+        2.925,
+        2.725,
+        2.688,
+        2.804,
+        2.814,
+        2.842,
+        2.956,
+        2.834,
+        2.901,
+        3.297,
+        2.967,
+        3.168,
+        3.236,
+        2.796,
+        2.952,
+        2.947,
+        3.34,
+        3.268,
+        3.491,
+        3.584,
+        3.971,
+        3.571
+       ]
+      },
+      "spark": [
+       3.411,
+       3.184,
+       3.323,
+       3.269,
+       3.491,
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584,
+       3.477,
+       3.607,
+       3.648,
+       3.974,
+       3.971,
+       3.939,
+       3.852,
+       3.897,
+       3.607,
+       3.571
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-18",
+      "close": 5.45,
+      "change": 0.038,
+      "change_pct": 0.71,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-12-11",
+       "change": 0.061,
+       "change_pct": 1.13,
+       "spark": [
+        5.389,
+        5.235,
+        5.244,
+        5.222,
+        5.411,
+        5.45
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.18,
+       "change_pct": -3.2,
+       "spark": [
+        5.63,
+        6.01,
+        5.97,
+        5.729,
+        5.892,
+        5.826,
+        5.949,
+        5.73,
+        5.947,
+        5.753,
+        5.825,
+        5.433,
+        5.446,
+        5.563,
+        5.871,
+        6.103,
+        6.023,
+        5.932,
+        6.249,
+        6.252,
+        6.342,
+        6.524,
+        6.33,
+        6.483,
+        6.141,
+        6.193,
+        6.055,
+        6.293,
+        6.451,
+        6.273,
+        6.703,
+        6.597,
+        6.488,
+        6.595,
+        6.501,
+        6.467,
+        6.587,
+        6.719,
+        6.482,
+        6.519,
+        6.511,
+        6.363,
+        6.581,
+        6.249,
+        6.182,
+        5.625,
+        5.517,
+        5.578,
+        5.389,
+        5.45
+       ]
+      },
+      "spark": [
+       5.477,
+       5.627,
+       5.363,
+       5.332,
+       5.517,
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.578,
+       5.469,
+       5.503,
+       5.578,
+       5.475,
+       5.389,
+       5.235,
+       5.244,
+       5.222,
+       5.411,
+       5.45
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-20",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 44,
+    "lo": 30,
+    "rain": 8,
+    "wind": 11,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-21",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 46,
+    "lo": 40,
+    "rain": 15,
+    "wind": 21,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
