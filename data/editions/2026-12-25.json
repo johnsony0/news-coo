@@ -1,0 +1,4133 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-26T05:18:24+00:00",
+ "model": "haiku",
+ "item_count": 303,
+ "event_count": 219,
+ "usage": {
+  "input_tokens": 92,
+  "output_tokens": 77580,
+  "cache_creation_input_tokens": 72410,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 61770,
+  "cost_usd": 0.0533,
+  "calls": 46,
+  "total_tokens": 150082
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "What did Finland's president say was most likely the object downed in its airspace?",
+     "options": [
+      "A stray Ukrainian drone",
+      "A Russian cruise missile carrying explosives",
+      "A NATO surveillance balloon",
+      "A commercial passenger jet"
+     ],
+     "answer": 1,
+     "why": "President Alexander Stubb said it was highly likely a Russian cruise missile carrying explosives, though he stressed Finland faces no direct military threat.",
+     "story": 1
+    },
+    {
+     "q": "Which three areas did Pope Leo XIV single out for the children suffering in his Christmas Day address?",
+     "options": [
+      "Ukraine, Gaza, and Sudan",
+      "Syria, Yemen, and Haiti",
+      "Ukraine, Myanmar, and Sudan",
+      "Gaza, Afghanistan, and Somalia"
+     ],
+     "answer": 0,
+     "why": "In his Christmas Day address, Pope Leo named children in Ukraine, Gaza, and Sudan, describing the darkness and cold they endure.",
+     "story": 2
+    },
+    {
+     "q": "Roughly how many flights were delayed across the country on Friday, according to FlightAware?",
+     "options": [
+      "About 1,500",
+      "More than 11,000",
+      "More than 50,000",
+      "About 800"
+     ],
+     "answer": 1,
+     "why": "FlightAware counted more than 11,000 delays nationwide, with more than 800 cancellations.",
+     "story": 3
+    },
+    {
+     "q": "How long after the 48-hour Christmas ceasefire expired did Russian missiles hit Kyiv?",
+     "options": [
+      "About one day",
+      "About 48 hours",
+      "About ten minutes",
+      "About two hours"
+     ],
+     "answer": 2,
+     "why": "Russian missiles struck the Ukrainian capital about ten minutes after the truce ran out, and both sides quickly accused each other of violations.",
+     "story": 4
+    },
+    {
+     "q": "What does Trump say he will keep under the China chip bill?",
+     "options": [
+      "Full authority to ban all chip exports to China",
+      "Control over China's domestic chip production",
+      "The power to lift all export controls immediately",
+      "Presidential discretion over which chips still get sold"
+     ],
+     "answer": 3,
+     "why": "Trump said he will keep presidential discretion to decide which chips still get sold to China under the bill.",
+     "story": 5
+    },
+    {
+     "q": "What crime-reduction figure did Trump claim for Washington, D.C., in his Christmas Day message?",
+     "options": [
+      "Down 90%",
+      "Down 30%",
+      "Down 50%",
+      "Up 15%"
+     ],
+     "answer": 0,
+     "why": "Trump claimed crime is down 90% in Washington, D.C., and said he could deliver similar results in Democratic-led cities.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 9,
+     "outlets": [
+      "Financial Times",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+       "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+       "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Finland Says It Shot Down Russian Missile That Was in Violation of NATO Airspace",
+       "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Finland says ‘highly likely’ it shot down Russian cruise missile in Putin’s latest test of NATO",
+       "url": "https://nypost.com/2026/12/25/us-news/finland-says-highly-likely-it-shot-down-russian-cruise-missile-in-vladimir-putins-latest-test-of-nato/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Finland says downed object was probably a Russian cruise missile",
+       "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "EU and NATO decry suspected Russian missile incursion into Finnish airspace",
+       "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4844724/eu-nato-decry-suspected-russian-missile-incursion-finnish-airspace/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Finnish president blames Russia for possible cruise missile incursion",
+       "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-blames-russia-possible-cruise/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Finnish president says downed object was likely a Russian cruise missile",
+       "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-downed-object-likely-russian-cruise/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Finland",
+     "headline": "Finland says it likely shot down a Russian cruise missile over its airspace",
+     "lede": "Finland's president says an object downed in its airspace this week was most likely a Russian cruise missile carrying explosives.",
+     "why_it_matters": "Even when a strike appears accidental, missile incursions into NATO territory raise the risk that a regional spillover from the war in Ukraine escalates further. The episode also tests how the alliance responds to repeated violations of its airspace.",
+     "what_next": null,
+     "image_subject": "Finland",
+     "body": [
+      "President Alexander Stubb made the assessment at a news conference on Friday, saying he considers it **highly likely** the object was a Russian missile. He also stressed that Finland is not facing a direct military threat. The European Union and NATO have condemned the suspected incursion and expressed solidarity with Finland, which is a NATO member.",
+      "The incident is the latest in a series of incursions by Moscow into NATO airspace, and it is another example of the Russia-Ukraine war spilling over into neighboring countries. European leaders have warned that even accidental incursions carry a serious risk of unintended escalation of the war in Ukraine. Stubb indicated the incident did not appear to be a deliberate attack."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "New York Times",
+      "Wall Street Journal",
+      "New York Post",
+      "Financial Times",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Finnish_President_Alexander_Stubb_arrives_to_the_South_Portico_of_the_White_House_for_a_meeting_with_President_Donald_Trump_%2854732037329%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1281,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Finnish_President_Alexander_Stubb_arrives_to_the_South_Portico_of_the_White_House_for_a_meeting_with_President_Donald_Trump_(54732037329)_(cropped_2).jpg",
+      "author": "The White House",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Alexander Stubb",
+      "file": "Finnish_President_Alexander_Stubb_arrives_to_the_South_Portico_of_the_White_House_for_a_meeting_with_President_Donald_Trump_(54732037329)_(cropped_2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+     }
+    },
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "NPR",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Pope urges world to 'wake up' amid humanitarian crises and tech advances in Christmas address",
+       "url": "https://www.foxnews.com/faith-values/pope-urges-world-wake-up-amid-humanitarian-crises-tech-advances-christmas-address",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Pope Leo XIV calls birth of Jesus 'wake-up call' to overcome war, AI",
+       "url": "https://www.washingtontimes.com/news/2026/dec/25/pope-leo-xiv-calls-birth-jesus-wake-call-overcome-war-ai/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+       "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+       "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+       "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+       "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Pope Leo XIV",
+     "headline": "Pope Leo urges world to 'wake up' on conflict, children, and AI",
+     "lede": "In his Christmas Day address from St. Peter's Basilica, Pope Leo XIV called for a renewed awakening of conscience amid wars, humanitarian crises, and rapid technological change.",
+     "why_it_matters": "The pope's message ties a religious holiday to some of the biggest questions of the moment: armed conflict, humanitarian suffering, and how fast-moving technology should be governed. Leaders around the world hear this kind of appeal as a moral marker, even when it doesn't come with policy.",
+     "what_next": null,
+     "image_subject": "Pope Leo XIV",
+     "body": [
+      "Pope Leo singled out children in Ukraine, Gaza and Sudan, describing the \"darkness and cold\" they endure, and also pointed to the lonely and the homeless. He warned about the risks of artificial intelligence, saying the birth of Jesus should prompt humanity to recover its awareness of what it means to be human and to act with humanity. During and after the Vatican's Christmas Day Mass, he urged people to rediscover the meaning of life.",
+      "The pope's annual Urbi et Orbi message is traditionally addressed to the city of Rome and to the world, and it is one of the most closely watched moments of the Christian calendar. Leo, who leads the Catholic Church, has made technology and global peace recurring themes, framing the Christmas story as a call to action rather than only a moment of reflection."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "Washington Examiner",
+      "Washington Times",
+      "NPR",
+      "The Hill",
+      "BBC News",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pope_Leo_XIV_3_%283x4_cropped%29.png/960px-Pope_Leo_XIV_3_%283x4_cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1281,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_3_(3x4_cropped).png",
+      "author": "Edgar Beltrán, The Pillar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Pope Leo XIV",
+      "file": "Pope_Leo_XIV_3_(3x4_cropped).png",
+      "article": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Winter storms disrupt Christmas travel",
+       "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Storms force hundreds of US flight cancellations, nearly 1,900 delays on Christmas Day",
+       "url": "https://www.foxnews.com/us/storms-force-hundreds-us-flight-cancellations-nearly-1900-delays-christmas-day",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+       "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Powerful Christmas storm causes travel chaos, plunges homes into darkness across US",
+       "url": "https://nypost.com/2026/12/25/us-news/powerful-christmas-storm-causes-travel-chaos-power-outages-across-us/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Morning news brief",
+       "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Winter storms",
+     "headline": "Winter storms snarl Christmas Day travel and leave hundreds of thousands in the dark",
+     "lede": "A powerful winter storm system swept across the United States on Christmas Day, grounding flights and knocking out power for hundreds of thousands of homes and businesses.",
+     "why_it_matters": "Holiday travel is one of the busiest stretches of the year, so a storm that snarls flights and knocks out power can affect millions of people at once. It's a reminder of how quickly winter weather can turn a long weekend into a logistical headache.",
+     "what_next": "The storms were expected to continue into the long weekend, though the articles don't say when conditions will clear.",
+     "image_subject": null,
+     "body": [
+      "The worst of it hit the northeast, where the storm brought snow, strong winds and power outages. Flight tracker FlightAware counted more than 11,000 Friday delays and over 800 cancellations across the country, with more than 1,500 flights delayed within, into or out of the region. The disruption wasn't confined to Christmas morning: the storms were still rolling into the long holiday weekend, keeping travelers stuck in airports and plans on hold.",
+      "Winter weather in the United States tends to hit hardest during the holiday rush, when millions of people are on the move and airlines have little room to rebook. Even a single storm system can ripple across the network, leaving planes and crews out of position for days. Power crews, meanwhile, face the challenge of restoring service during the holidays, when repair work can take longer."
+     ],
+     "key_numbers": [
+      "**200,000+**: homes and businesses without power",
+      "**11,000+**: flights delayed on Friday",
+      "**800+**: flights canceled on Friday"
+     ],
+     "sources": [
+      "BBC News",
+      "The Hill",
+      "Fox News",
+      "NPR",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
+       "url": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+       "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+       "url": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+       "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Ukraine war",
+     "headline": "Russia Strikes Kyiv Minutes After Christmas Truce Expires",
+     "lede": "Russian missiles hit the Ukrainian capital about ten minutes after a 48-hour Christmas ceasefire ran out, and both sides quickly traded blame for violations.",
+     "why_it_matters": "A holiday pause that broke down within minutes shows how fragile short-term truces can be. Both sides now accuse each other of violations, which could make the remaining planned pauses harder to hold.",
+     "what_next": "Two more 48-hour cease-fires are planned for the holiday season.",
+     "image_subject": "Kyiv",
+     "body": [
+      "Kyiv Mayor Vitaly Klitschko urged residents to take cover as explosions rang out across the city. Officials said 11 people were injured and a **residential building was damaged**. Along the front line, Russian and Ukrainian attacks killed and wounded civilians, and Volodymyr Zelenskyy said Russia used drones, artillery and firearms as the truce appeared to unravel.",
+      "The truce was negotiated by the Trump administration and is the first of three 48-hour cease-fires planned for the holiday season. **It was meant to pause fighting over the holidays**, but accusations of violations surfaced almost immediately."
+     ],
+     "key_numbers": [
+      "**11**: people injured in the Kyiv attack",
+      "**48-hour**: length of each holiday cease-fire",
+      "**3**: cease-fires planned for the holiday season"
+     ],
+     "sources": [
+      "BBC News",
+      "New York Post",
+      "New York Times",
+      "Washington Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kiev%2C_la_maison_aux_Chim%C3%A8res.jpg/960px-Kiev%2C_la_maison_aux_Chim%C3%A8res.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 638,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kiev,_la_maison_aux_Chim%C3%A8res.jpg",
+      "author": "Wikipedro",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Kyiv",
+      "file": "Kiev,_la_maison_aux_Chimères.jpg",
+      "article": "https://en.wikipedia.org/wiki/Kyiv"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+       "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "China threatens to retaliate as Trump says he will sign chip restriction bill",
+       "url": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+       "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI chips",
+     "headline": "Trump to sign China chip curbs as Beijing threatens reprisals",
+     "lede": "President Trump says he'll sign a law restricting China's access to advanced U.S. computing chips, and Beijing is threatening to retaliate.",
+     "why_it_matters": "Chips sit at the heart of the U.S.-China race over artificial intelligence. Renewed trade tensions between the two countries are now a real possibility.",
+     "what_next": "Trump will sign the bill and then decide which advanced chips get sold.",
+     "image_subject": "Donald Trump",
+     "body": [
+      "Under the bill, Trump says he will keep **presidential discretion** to decide which chips still get sold, giving him room to shape how far the restrictions reach. He has also acknowledged the move would likely cause a large-scale trade war, and worse, a warning he made himself.",
+      "The bill follows the Nvidia scandal and arrives alongside new export controls and a check on smuggling. According to experts and a New York Times analysis, those measures could extend the **U.S. lead in the AI race by nearly two months**, a window that matters in a rivalry both countries are running hard."
+     ],
+     "key_numbers": [
+      "**Nearly two months**: estimated extension of the U.S. lead in the AI race, according to experts and a New York Times analysis"
+     ],
+     "sources": [
+      "NPR",
+      "BBC News",
+      "Washington Examiner",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "The Hill",
+      "Washington Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump shares Christmas message on crime, midterm losses",
+       "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump uses Christmas message to cheer falling crime, lament violence in NYC, Chicago, L.A.",
+       "url": "https://www.washingtontimes.com/news/2026/dec/25/trump-uses-christmas-message-cheer-falling-crime-lament-violence-nyc/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump takes aim at NYC subway crime in fiery Christmas message targeting blue state ‘sickos,’ illegal immigrant ‘barbarians’",
+       "url": "https://nypost.com/2026/12/25/us-news/trump-targets-nyc-subway-crime-in-fiery-christmas-message-about-blue-state-sickos-illegal-immigrants/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+       "url": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Crime",
+     "headline": "Trump's Christmas message touts falling crime, blasts blue-state cities",
+     "lede": "President Trump's Christmas Day message traded holiday cheer for a sharp critique of crime in Democratic-led cities.",
+     "why_it_matters": "The message shows crime remains a central theme in the president's messaging, even as his party absorbs sweeping midterm losses. It also signals how Trump is choosing to frame the holiday season politically.",
+     "what_next": null,
+     "image_subject": "Donald Trump",
+     "body": [
+      "Trump wrote that he wished everyone a merry Christmas \"except for those who rob, murder, and kill innocent people,\" describing them as having brains that are \"mixed up, confused, and sick.\" He claimed **crime is down 90% in Washington, D.C.**, and said he could deliver the same results in Democratic-led cities \"in weeks or months\" if they allowed it. He also singled out subway crime in New York City and violence in Chicago and Los Angeles.",
+      "The post also zeroed in on the Republican Party's sweeping losses in the midterm elections, and Trump used it to tout what he called his administration's accomplishments. Crime has been a central theme of his messaging, and this message put that focus alongside a party that has just taken a major electoral setback."
+     ],
+     "key_numbers": [
+      "**90%**: claimed drop in crime in Washington, D.C."
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Times",
+      "New York Post",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "A transformer fire at a Con Edison substation in Queens's Long Island City early Christmas morning was brought under control by firefighters, with no injuries and no major outages.",
+    "A Brooklyn man, Jordy Lopez, 26, was among a family of four killed in an upstate New York crash days before Christmas, and no one has been charged.",
+    "A man was struck and killed by an uptown F train at Manhattan's 14th Street station on Christmas morning, and police have not yet said how he got on the tracks.",
+    "An Arctic dovekie seabird turned up in Brooklyn, likely disoriented by a recent storm, and it is rarely seen on land in New York City."
+   ],
+   "quiz": [
+    {
+     "q": "Where did the transformer fire break out early Christmas morning?",
+     "options": [
+      "A subway station on Vernon Boulevard in Manhattan",
+      "A transformer on Vernon Boulevard in the Bronx",
+      "A Con Edison substation in Long Island City, Queens",
+      "A power plant in Brooklyn"
+     ],
+     "answer": 2,
+     "why": "The fire was at the Rainey Substation on Vernon Boulevard in Long Island City, Queens, and it caused no injuries and no major outages.",
+     "story": 1
+    },
+    {
+     "q": "What happened to Jordy Lopez, the 26-year-old in the upstate crash?",
+     "options": [
+      "He survived the wreck but died after seeing his dead mother, according to relatives",
+      "He was pulled from the vehicle by a firefighter and recovered in hospital",
+      "He was driving the family's car home from work when it went off the road",
+      "He was charged in connection with the crash and later released"
+     ],
+     "answer": 0,
+     "why": "Lopez survived the initial wreck, was pulled from the vehicle by his brother, and died after seeing his dead mother, relatives said.",
+     "story": 2
+    },
+    {
+     "q": "What is the status of the investigation into the man killed by the F train at 14th Street?",
+     "options": [
+      "Police have ruled out any link to the holiday",
+      "Police have confirmed he jumped onto the tracks",
+      "Police have charged a suspect who pushed him",
+      "Police have not yet said how he ended up on the tracks"
+     ],
+     "answer": 3,
+     "why": "The man was struck on Christmas morning, and police have not yet said how he came to be on the tracks, so the cause remains unclear.",
+     "story": 3
+    },
+    {
+     "q": "Why did a dovekie, an Arctic seabird, turn up in Brooklyn?",
+     "options": [
+      "A recent storm probably left it disoriented",
+      "It was chasing fish into New York Harbor",
+      "It was migrating south for the winter",
+      "It was released from a wildlife rescue center"
+     ],
+     "answer": 0,
+     "why": "The Wild Bird Fund thinks a recent storm that hit the city probably left the rarely-on-land bird disoriented.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "Gothamist",
+      "New York Post",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Early Christmas fire at Queens Con Edison substation sends smoke into night sky",
+       "url": "https://gothamist.com/news/early-christmas-fire-at-con-edison-substation-sends-plumes-of-smoke-into-queens-sky",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Fiery Queens transformer fire lights up Christmas night, causes brief voltage dip across Manhattan",
+       "url": "https://www.amny.com/news/queens-transfomer-fire-christmas-12252026/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "NYC Con Ed substation erupts in fire after explosion sends massive smoke billowing into sky",
+       "url": "https://nypost.com/2026/12/25/us-news/nyc-con-ed-power-plant-erupts-in-fire-after-explosion-sends-massive-smoke-billowing-into-sky/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Queens",
+     "headline": "Overnight Christmas transformer fire lights up Queens, no injuries reported",
+     "lede": "A transformer at a Con Edison substation in Queens caught fire early on Christmas morning, sending smoke into the night sky.",
+     "why_it_matters": null,
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Firefighters spent much of the morning getting the blaze under control at the Rainey Substation on Vernon Boulevard in Long Island City. The fire followed an explosion at the facility, and the resulting smoke billowed high above the neighborhood. Crews responded to the call shortly after 12:30 a.m. on December 25.\n\n**Power stayed on** for almost everyone. The fire caused a brief voltage dip across Manhattan, but no major outages were linked to it, and no one was hurt."
+     ],
+     "key_numbers": [],
+     "sources": [],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Flushing_Meadows_May_2024_64.jpg/960px-Flushing_Meadows_May_2024_64.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Flushing_Meadows_May_2024_64.jpg",
+      "author": "Epicgenius",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Queens",
+      "file": "Flushing_Meadows_May_2024_64.jpg",
+      "article": "https://en.wikipedia.org/wiki/Queens"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Gothamist",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "NYC family home destroyed, dog killed in fast-moving Christmas Day blaze",
+       "url": "https://nypost.com/2026/12/25/us-news/nyc-home-destroyed-dog-killed-in-fast-moving-christmas-day-blaze/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Unbelievably tragic twist for wrongly accused NYC man killed with kin in crash on way home from jail",
+       "url": "https://nypost.com/2026/12/25/us-news/tragic-twist-for-wrongly-accused-nyc-man-killed-with-kin-in-crash-on-way-home-from-jail/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas",
+       "url": "https://gothamist.com/news/brooklyn-mom-dad-two-brothers-die-in-upstate-ny-crash-before-christmas",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "NYC crash",
+     "headline": "Brooklyn family dies in upstate crash days before Christmas",
+     "lede": "A Brooklyn family of four died in an upstate New York crash just before Christmas.",
+     "why_it_matters": "The crash took a whole family in one moment, and the case of Jordy Lopez, a man wrongly accused of rape, adds a painful layer to the loss.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Jordy Lopez, 26, was on his way home from jail when the crash happened. He survived the initial wreck, and **his brother pulled him from the mangled vehicle**, but he died after seeing his dead mother, relatives said Friday.",
+      "No one has been charged in connection with the crash so far. Lopez had **been wrongly accused of rape** before he left jail."
+     ],
+     "key_numbers": [
+      "**26**: age of Jordy Lopez, who was on his way home from jail when the crash happened"
+     ],
+     "sources": [
+      "Gothamist",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Brooklyn_skyline.jpg/960px-Brooklyn_skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_skyline.jpg",
+      "author": "Sashimi-b",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Brooklyn",
+      "file": "Brooklyn_skyline.jpg",
+      "article": "https://en.wikipedia.org/wiki/Brooklyn"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Gothamist",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Man fatally struck by F train near 14th Street in Manhattan, NYPD says",
+       "url": "https://gothamist.com/news/man-fatally-struck-by-f-train-near-14th-street-in-manhattan-nypd-says",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Man killed by NYC subway train in Christmas morning horror",
+       "url": "https://nypost.com/2026/12/25/us-news/man-struck-and-killed-by-f-train/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC subway",
+     "headline": "Man fatally struck by F train at 14th Street on Christmas morning",
+     "lede": "A man was killed by an uptown F train at Manhattan's 14th Street station on Christmas morning, and police are still working out how he ended up on the tracks.",
+     "why_it_matters": "Deaths on the subway prompt renewed questions about platform safety and how quickly people can get help when something goes wrong. Holiday service is often a focus for riders and transit officials alike.",
+     "what_next": "The NYPD is still investigating how the man ended up on the tracks.",
+     "image_subject": "14th Street–Sixth Avenue (IND Sixth Avenue Line)",
+     "body": [
+      "Police have not yet said how the man came to be on the tracks, and the investigation into the circumstances is ongoing. The 14th Street station sits on the F line, one of the busiest subway routes running through Manhattan, and the incident drew attention because of the holiday timing.",
+      "Fatal subway strikes are not uncommon in New York, and investigators typically examine whether a person fell, jumped, or was pushed onto the tracks before drawing conclusions. Until that work is complete, the cause remains unclear."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Gothamist",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Typical_Street_In_The_Royal_Borough_Of_Kensington_And_Chelsea_In_London.jpg/960px-Typical_Street_In_The_Royal_Borough_Of_Kensington_And_Chelsea_In_London.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Typical_Street_In_The_Royal_Borough_Of_Kensington_And_Chelsea_In_London.jpg",
+      "author": "Onofre_Bouvila.",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "subject": "Street",
+      "file": "Typical_Street_In_The_Royal_Borough_Of_Kensington_And_Chelsea_In_London.jpg",
+      "article": "https://en.wikipedia.org/wiki/Street"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "‘Did We Just Catch a Penguin?’ An Arctic Seabird Lands in Brooklyn.",
+       "url": "https://www.nytimes.com/2026/12/25/nyregion/arctic-bird-brooklyn-christmas-eve.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Wildlife",
+     "headline": "A Dovekie, an Arctic Seabird, Turns Up in Brooklyn",
+     "lede": "An Arctic seabird has landed in Brooklyn, leaving people to ask whether they just caught a penguin.",
+     "why_it_matters": "A bird this far from its usual range shows how severe weather can push wildlife well off course.",
+     "what_next": null,
+     "image_subject": "Dovekie",
+     "body": [
+      "The dovekie is **rarely found on land**, and almost never in New York City. The Wild Bird Fund thinks a recent storm that hit the city probably left the bird disoriented."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Krabbentaucher_Sommer_2023.jpg/960px-Krabbentaucher_Sommer_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 960,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Krabbentaucher_Sommer_2023.jpg",
+      "author": "Ma-ludw, https://ludwig-photography.ch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Little auk",
+      "file": "Krabbentaucher_Sommer_2023.jpg",
+      "article": "https://en.wikipedia.org/wiki/Little_auk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "Federal judges handed ICE two separate setbacks, one ordering it to stop hiding some detainees' locations from a public database on a temporary basis.",
+    "Nigeria is pressing for more US military aid this Christmas, warning that proposed limits on assistance could leave Christians more vulnerable.",
+    "President Trump's annual Christmas message focused on faith, hailing the birth of Jesus and the 250th anniversary of \"one nation under God.\"",
+    "Trump is spending his Christmas working vacation at Mar-a-Lago in Palm Beach until early January, with a black-tie New Year's Eve bash planned.",
+    "Looking back at 2026, the year's big political stories were Trump's first year back in power, the war in Iran, and the midterm elections."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
+       "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+       "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Inside the Trumps’ Christmas at Mar-a-Lago: golf, glamour and grievances",
+       "url": "https://nypost.com/2026/12/25/us-news/inside-the-trumps-christmas-at-mar-a-lago-golf-glamour-and-grievances/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Trump",
+     "headline": "Trump's Mar-a-Lago Christmas: Grievances, Golf and a New Year's Bash",
+     "lede": "President Trump has turned his Christmas working vacation at Mar-a-Lago into a Florida stretch of grievances and a promise to keep fighting for the next two years.",
+     "why_it_matters": "The holiday stay shows how the president is spending the season while the political battles he expects to wage in the coming years remain central to his public messaging. It also highlights the gap between life at Mar-a-Lago and the pressures of Washington.",
+     "what_next": null,
+     "image_subject": "Mar-a-Lago",
+     "body": [
+      "The first family will be in Palm Beach until early January, with golf and glamour on the agenda and a big **black-tie New Year's Eve bash** at Mar-a-Lago, the club at the center of the stay. The celebrations give the trip a lighter side that sits alongside the political messaging coming out of Florida.",
+      "The family's stay runs well past Christmas itself, keeping the holiday season firmly in Palm Beach until the new year begins, away from the daily routine of Washington."
+     ],
+     "key_numbers": [
+      "**2 years**: how long Trump says he will keep fighting",
+      "**Early January**: when the family's Palm Beach stay ends"
+     ],
+     "sources": [
+      "New York Times",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/960px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 542,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+      "author": "Jud McCranie",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Mar-a-Lago",
+      "file": "Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+      "article": "https://en.wikipedia.org/wiki/Mar-a-Lago"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
+       "url": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Federal judge orders ICE to share detainees’ locations",
+       "url": "https://www.washingtonexaminer.com/policy/immigration/4844667/federal-judge-orders-ice-share-detainees-locations/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Immigration",
+     "headline": "Federal judges rule against ICE in two separate cases",
+     "lede": "Federal judges have dealt ICE two setbacks in separate rulings over how it treats immigrants.",
+     "why_it_matters": "Both rulings show courts pushing back on immigration enforcement, from an individual arrest to how transparent the government is about where detainees are held.",
+     "what_next": "The Massachusetts order stays in place while the lawsuit continues.",
+     "image_subject": "U.S. Immigration and Customs Enforcement",
+     "body": [
+      "In Seattle, Judge Tiffany M. Cartwright ruled that ICE violated Ricardo Larrondo Mendoza's rights after a viral airport arrest, citing his pending **asylum claim**. In Massachusetts, Judge Allison D. Burroughs ordered the Trump administration to stop hiding some detainees' locations from an ICE public database.",
+      "The Massachusetts ruling is temporary. It requires ICE to share detainees' location information while a lawsuit over the policy continues, so the order is a stopgap rather than a final answer on the policy itself."
+     ],
+     "key_numbers": [
+      "**16-page**: length of Burroughs' order"
+     ],
+     "sources": [
+      "Fox News",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ice_Block%2C_Canal_Park%2C_Duluth_%2832752478892%29.jpg/960px-Ice_Block%2C_Canal_Park%2C_Duluth_%2832752478892%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Ice_Block,_Canal_Park,_Duluth_(32752478892).jpg",
+      "author": "Sharon Mollerus",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Ice",
+      "file": "Ice_Block,_Canal_Park,_Duluth_(32752478892).jpg",
+      "article": "https://en.wikipedia.org/wiki/Ice"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "Washington Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump praises 'one nation under God' in Christmas message",
+       "url": "https://www.washingtontimes.com/news/2026/dec/25/donald-trump-praises-one-nation-god-christmas-message/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns",
+       "url": "https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Nigeria",
+     "headline": "Christmas messages: Trump hails faith as Nigeria warns of aid limits",
+     "lede": "Nigeria is pressing for more Trump military aid this Christmas, warning that Republican moves to restrict US assistance could leave Christians more vulnerable.",
+     "why_it_matters": "US aid decisions are directly tied to the security of Christian communities abroad, putting faith and foreign policy in the same conversation this holiday season.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "A year after **US strikes on Islamic State** on Christmas Day, Nigeria is seeking more military support from Washington. The defense chief's warning ties the threat to Christians directly to the debate over US aid.",
+      "Meanwhile, President Trump's annual Christmas message leaned into religion, hailing the birth of Jesus and invoking the 250th anniversary of \"one nation under God\" in a message focused squarely on faith."
+     ],
+     "key_numbers": [
+      "**250th**: anniversary of \"one nation under God\" invoked in Trump's Christmas message"
+     ],
+     "sources": [
+      "Washington Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Raphael_-_The_Miraculous_Draft_of_Fishes_-_Google_Art_Project.jpg/960px-Raphael_-_The_Miraculous_Draft_of_Fishes_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 775,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Miraculous_Draft_of_Fishes_-_Google_Art_Project.jpg",
+      "author": "Raphael",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Christians",
+      "file": "Raphael_-_The_Miraculous_Draft_of_Fishes_-_Google_Art_Project.jpg",
+      "article": "https://en.wikipedia.org/wiki/Christians"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The year Trump hit the limits of presidential power",
+       "url": "https://www.washingtonexaminer.com/news/washington-secrets/4835529/white-house-annual-report-card-trump-limit-presidential-power/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "2026 in review: Iran, Trump and the midterm elections",
+       "url": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6291410-2026-review-iran-trump-administration-2026-midterms-live-discussion/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Year in review",
+     "headline": "Trump's Year Back in Power: Orders, Courts, Iran and Midterms",
+     "lede": "Looking back at 2026, the biggest political stories were Donald Trump's first year back in power, the war in Iran and the midterm elections.",
+     "why_it_matters": "Looking back at the year helps frame how voters and officials are weighing presidential power, the Iran conflict and the midterms. These fights are likely to shape the next election cycle.",
+     "what_next": null,
+     "image_subject": "Donald Trump",
+     "body": [
+      "Trump's first year back brought a whirlwind of **executive orders**, sweeping moves against federal agencies, and a series of court battles. Reviewers are now asking how far that year tested the limits of presidential power."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Washington Examiner",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "Iran's Revolutionary Guards have warned they would turn U.S. AI infrastructure across the Middle East \"into ashes\" if the war resumes.",
+    "Airlines serving the Persian Gulf have flown 46 million extra miles since March because of airspace closures tied to the conflict, adding billions in costs.",
+    "Holiday spending is set to top $1 trillion this season, even though roughly half of Americans plan to buy fewer gifts.",
+    "Faith leaders across the political spectrum signed an open letter warning that giving AI legal rights would harm society."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+       "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+       "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Iran",
+     "headline": "Iran threatens US AI infrastructure across Middle East if war resumes",
+     "lede": "Iran's Revolutionary Guards have warned they would turn U.S. artificial intelligence infrastructure across the Middle East \"into ashes\" if the war resumes.",
+     "why_it_matters": "It shows how regional conflict and U.S. tech politics can reach into AI buildouts, making data infrastructure part of the security picture.",
+     "what_next": null,
+     "image_subject": "Islamic Revolutionary Guard Corps",
+     "body": [
+      "The warning came from IRGC Brigadier General Hossein Mohebbi, and it lands as the United Arab Emirates and other Gulf countries are already defending their emerging AI infrastructure across the region, including against Iranian drones. Those countries also face, at the same time, a turn in the **politics of access** to U.S. technology, which now shapes how their AI ambitions can move forward."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Financial Times",
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Faith leaders warn AI personhood would harm society",
+       "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Can the Bible teach AI right from wrong?",
+       "url": "https://www.ft.com/content/d3135a3f-b574-4f3e-8936-469bf7c6c26a",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI ethics",
+     "headline": "Faith leaders push back on giving AI legal rights",
+     "lede": "Leaders across faiths and the political spectrum are warning that giving artificial intelligence legal rights would harm society.",
+     "why_it_matters": "The debate touches on two big questions: whether AI should ever be treated as a legal person, and where the moral values built into these systems should come from.",
+     "what_next": null,
+     "image_subject": "Artificial intelligence",
+     "body": [
+      "The warning came in an open letter, whose signers write that **human identity and human destiny** are at stake. Separately, religious AI researchers believe that instilling models with a Christian ethos would help prevent harmful actions. Their proposal raises a question of its own: can ancient scripture actually guide how modern machines decide what is right and wrong?"
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Financial Times",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Iran war forces airlines to fly 46 million extra miles — as jet fuel costs soar by $120B: report",
+       "url": "https://nypost.com/2026/12/25/business/iran-war-forces-airlines-to-fly-46-million-extra-miles-as-fuel-costs-soar-by-120b-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "How the Gulf conflict reshaped the global airline map",
+       "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Iran war",
+     "headline": "Iran war has airlines flying 46 million extra miles",
+     "lede": "Airlines serving the Persian Gulf have been taking longer routes since March, and the detours are adding up fast.",
+     "why_it_matters": "Airlines are absorbing the cost of routes forced around closed airspace, and the disruption is changing how global air travel moves.",
+     "what_next": null,
+     "image_subject": "Persian Gulf",
+     "body": [
+      "The detours are being driven by **airspace closures** tied to the conflict, which have pushed carriers onto longer rerouted paths across their networks. Those extra miles have added millions of miles to airlines' schedules and billions to their costs, and carriers have had to rethink the routes they fly. The result is a noticeably reshaped global airline map."
+     ],
+     "key_numbers": [
+      "**46 million**: extra miles flown by flights bound for or passing through the Persian Gulf",
+      "**100 miles**: average extra distance per flight between March and October",
+      "**$120 billion**: estimated increase in jet fuel costs"
+     ],
+     "sources": [
+      "New York Post",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/PersianGulf_vue_satellite_du_golfe_persique.jpg/960px-PersianGulf_vue_satellite_du_golfe_persique.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1248,
+      "file_page": "https://commons.wikimedia.org/wiki/File:PersianGulf_vue_satellite_du_golfe_persique.jpg",
+      "author": "NASA",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Persian Gulf",
+      "file": "PersianGulf_vue_satellite_du_golfe_persique.jpg",
+      "article": "https://en.wikipedia.org/wiki/Persian_Gulf"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Holiday spending to cross $1 trillion this season",
+       "url": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Holiday spending",
+     "headline": "Holiday spending poised to top $1 trillion despite fewer planned gifts",
+     "lede": "Holiday spending is set to cross $1 trillion this season.",
+     "why_it_matters": "Holiday spending is a major signal of consumer activity, so a projected total above $1 trillion, even as many shoppers plan to pull back on gifts, shows how overall spending can hold up while individual plans shift.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Surveys find roughly half of **Americans** plan to buy fewer gifts this holiday season, which is what makes the projected total stand out."
+     ],
+     "key_numbers": [
+      "**$1 trillion**: projected holiday spending this season",
+      "**Roughly half**: Americans who plan to buy fewer gifts this holiday season"
+     ],
+     "sources": [
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "Energy-importing countries paid an extra $680bn for fuel in 2026 as the Iran war and Ukrainian attacks on Russian oil infrastructure pushed costs up.",
+    "Swiss Army knife maker Victorinox is facing US import tariffs of almost 30% on its Swiss-made knives."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+       "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Energy prices",
+     "headline": "Energy importers paid $680bn more for fuel in 2026",
+     "lede": "Countries that import their energy spent an extra $680bn on fuel in 2026, as the Iran war and Ukrainian attacks on Russian oil infrastructure pushed costs up.",
+     "why_it_matters": "Fuel costs feed into almost everything else, so a bill this size puts pressure on economies that depend on imported energy. It also shows how far conflict in the Middle East and Ukraine has reached into everyday energy prices.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The extra spending fell on **energy-importing countries**, which had to pay more to keep fuel flowing through the year."
+     ],
+     "key_numbers": [
+      "**$680bn**: extra paid for fuel by energy-importing countries in 2026"
+     ],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+       "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Tariffs",
+     "headline": "Victorinox Retools Swiss Army Knife Maker as US Tariffs Bite",
+     "lede": "Swiss Army knife maker Victorinox is feeling the sting of US import tariffs of almost 30% on its Swiss-made knives.",
+     "why_it_matters": "The story shows how US tariffs on imports can push long-established manufacturers to rethink what they make. It is a reminder that trade policy can reshape businesses far beyond the companies it targets directly.",
+     "what_next": null,
+     "image_subject": "Victorinox",
+     "body": [
+      "Rather than simply absorbing the hit, the company is regearing toward **mushroom** and **3D printing** work, a sharp change for a firm known for pocket knives."
+     ],
+     "key_numbers": [
+      "**Almost 30%**: US import tariff on Swiss-made knives"
+     ],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/My_swiss_army_knife.JPG/960px-My_swiss_army_knife.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:My_swiss_army_knife.JPG",
+      "author": "Biso",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Swiss Army knife",
+      "file": "My_swiss_army_knife.JPG",
+      "article": "https://en.wikipedia.org/wiki/Swiss_Army_knife"
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Cuba is bracing for a possible U.S. military strike as President Trump weighs action, and Cuba's UN ambassador has urged diplomatic negotiations instead.",
+    "Trinidad and Tobago is withdrawing its diplomats from Havana effective immediately, downgrading more than 50 years of ties with Cuba.",
+    "King Charles used his Christmas Day broadcast to argue that compassion and selflessness set humans apart from advancing machines.",
+    "Some NFL teams' \"happy holidays\" posts instead of \"Merry Christmas\" sparked backlash from fans.",
+    "Writers are making the case for bringing back old-fashioned holiday traditions like Sears catalogs and candy canes."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "King Charles III's Christmas speech calls for compassion in an age of rapid tech advances",
+       "url": "https://www.washingtontimes.com/news/2026/dec/25/king-charles-iiis-christmas-speech-calls-compassion-age-rapid-tech/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+       "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
+       "url": "https://www.foxnews.com/entertainment/king-charles-iii-urges-forgiveness-christmas-speech-divided-royal-family-spends-holidays",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "King Charles",
+     "headline": "King Charles urges compassion over machines in Christmas address",
+     "lede": "King Charles III used his Christmas Day broadcast to argue that compassion and selflessness set humans apart from rapidly advancing machines.",
+     "why_it_matters": "The speech places the rapid growth of technology within a broader question about what makes people human. It shows the monarch speaking to a national audience on a question many people are grappling with.",
+     "what_next": null,
+     "image_subject": "King Charles III",
+     "body": [
+      "The eight-minute speech warned that technology should never **eclipse** \"the brightest flame of all, that light of humanity within us.\" He also urged forgiveness in his message.",
+      "**Prince Harry and Meghan Markle** spent the holiday in California, apart from the royals. Their absence sat alongside a message focused on forgiveness, while the speech itself centred on humanity and technology."
+     ],
+     "key_numbers": [
+      "**8 minutes**: length of the Christmas address"
+     ],
+     "sources": [
+      "Washington Times",
+      "New York Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/King_Charles_III_%28July_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1354,
+      "file_page": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg",
+      "author": "White House",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Charles III",
+      "file": "King_Charles_III_(July_2023).jpg",
+      "article": "https://en.wikipedia.org/wiki/Charles_III"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Three NFL teams and NFL Players Association wish fans 'happy holidays,' leaving Christmas out of Christmas Day",
+       "url": "https://www.foxnews.com/outkick-sports/three-nfl-teams-nfl-players-association-wish-fans-happy-holiday-leaving-christmas-out-christmas-day",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Whole Hog Politics: The gift of humility, or, what I got wrong in 2026",
+       "url": "https://thehill.com/homenews/6300084-democrats-win-senate-house-landslide/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
+       "url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Christmas",
+     "headline": "Holiday wishes spark debate as Kyiv marks Christmas under fire",
+     "lede": "Some NFL teams' holiday posts sparked backlash, while Kyiv residents still marked Christmas under missile fire.",
+     "why_it_matters": "The episodes show the same holiday being marked in very different settings, from a debate over social media greetings to daily life under attack in Kyiv.",
+     "what_next": null,
+     "image_subject": "Kyiv",
+     "body": [
+      "Three NFL teams, the Jets, Bengals and Colts, plus the NFL Players Association, posted **\"happy holidays\"** on X instead of \"Merry Christmas,\" drawing heated replies from fans. In Kyiv, incoming Russian fire has been greater than ever.",
+      "Roughly 90% of Americans celebrate Christmas, by one estimate, though the Orthodox denominations that mark it on January 7 account for about 1% of the population."
+     ],
+     "key_numbers": [
+      "**~90%**: share of Americans who celebrate Christmas",
+      "**~1%**: share of Americans in Orthodox denominations that celebrate on January 7"
+     ],
+     "sources": [
+      "Fox News",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kiev%2C_la_maison_aux_Chim%C3%A8res.jpg/960px-Kiev%2C_la_maison_aux_Chim%C3%A8res.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 638,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kiev,_la_maison_aux_Chim%C3%A8res.jpg",
+      "author": "Wikipedro",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Kyiv",
+      "file": "Kiev,_la_maison_aux_Chimères.jpg",
+      "article": "https://en.wikipedia.org/wiki/Kyiv"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Cuba braces for possible US military strike with air-raid drills, school exercises",
+       "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+       "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
+       "url": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+       "url": "https://thehill.com/policy/international/ap-trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Cuba",
+     "headline": "Cuba braces for possible US strike as Trinidad pulls diplomats",
+     "lede": "Cuba is running air-raid drills and deploying troops as President Donald Trump weighs possible U.S. military action against the island.",
+     "why_it_matters": "The moves by a Caribbean neighbor show the tensions are reaching beyond Washington and Havana. Cuba's call for talks signals that diplomacy is still on the table.",
+     "what_next": null,
+     "image_subject": "Havana",
+     "body": [
+      "Cuba's UN ambassador, Ernesto Soberón Guzman, warned the U.S. against an invasion and urged **diplomatic negotiations** instead. Trinidad and Tobago said it is withdrawing its diplomats from Havana, effective immediately, a move that downgrades more than 50 years of ties with Cuba.",
+      "Trinidad and Tobago's government cited heightened concerns about a potential U.S. military intervention in Cuba. Prime Minister Kamla Persad-Bissessar has been a vocal voice on the issue, while the Pentagon is weighing its options."
+     ],
+     "key_numbers": [
+      "**50+ years**: of diplomatic ties now being downgraded"
+     ],
+     "sources": [
+      "Fox News",
+      "The Hill",
+      "AP"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+      "author": "RenaatPeeters",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Havana",
+      "file": "DJI_0197_crp_wiki.jpg",
+      "article": "https://en.wikipedia.org/wiki/Havana"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Financial Times",
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Here are five things from Christmases past that we desperately need to see make a comeback",
+       "url": "https://www.foxnews.com/outkick-sports/five-things-christmases-past-desperately-need-see-make-comeback",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "There’s a reason we return to old films at Christmas",
+       "url": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Holidays",
+     "headline": "Why Christmas Nostalgia Still Pulls at Us",
+     "lede": "Writers are making the case for bringing back old-fashioned holiday traditions and revisiting classic films this season.",
+     "why_it_matters": "The pieces show how familiar traditions and films give people a sense of comfort and continuity during the holidays. They also reflect a wider interest in revisiting the past at a time of year that often feels busy and new.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "A Fox News writer argues that **Sears Christmas catalogs**, classic peppermint candy canes and timeless holiday TV specials, all now gone, are due a comeback. The Financial Times, meanwhile, looks at why so many people turn to old films every December.",
+      "The FT frames the season as a temporary escape from the pressure to embrace whatever is newest, and familiar movies offer a comforting way to take that break. Candy canes and catalogs, the Fox News writer suggests, still have a place in the holiday lineup."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "AI is speeding up cyberattacks, and financial institutions are under particularly intense pressure because of the money they hold.",
+    "North Korea-linked hackers relied on American AI chatbots at nearly every step of a scheme that hit more than 1,400 victims.",
+    "A global UKG survey finds 58% of frontline workers at AI-using companies plan to quit because the technology has made their work worse.",
+    "Hundreds of German dubbing actors are objecting to a contract they fear could eventually replace them with AI."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+       "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
+       "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Cybersecurity",
+     "headline": "AI is speeding up cyberattacks, and banks are in the crosshairs",
+     "lede": "Artificial intelligence is changing how cyberattacks unfold, even as hackers still lean on familiar break-in tactics.",
+     "why_it_matters": "As cyber threats grow, any organisation holding valuable money or data sits on the front line, and banks are among the most exposed.",
+     "what_next": null,
+     "image_subject": "Cyberattack",
+     "body": [
+      "Corporate cyber breaches are soaring, and **financial institutions** are under particularly intense fire because of the money they hold. The Financial Times puts it bluntly: hacking has been democratised."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Gen Z's love affair with AI is hitting a wall",
+       "url": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI at work",
+     "headline": "Gen Z's AI love affair hits a wall at work",
+     "lede": "Gen Z, long seen as tech-savvy, is turning against AI on the job: 58% of frontline workers at AI-using companies plan to quit because the technology has made their work worse.",
+     "why_it_matters": "AI adoption depends on employees being willing to use it, and this group is one many employers were counting on to embrace it. If the tools leave younger frontline jobs feeling worse, companies could face higher turnover among the staff they most need.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The findings come from a global survey by **UKG and Workplace Intelligence**, which focused on frontline employees at companies already using AI tools. These are the workers whose daily tasks change most directly when new technology is introduced, so their responses offer a close look at how the shift is landing on the ground.",
+      "The result cuts against the image of a generation raised on apps and devices. Gen Z is widely viewed as comfortable with technology, which makes its growing frustration with AI at work a notable reversal."
+     ],
+     "key_numbers": [
+      "**58%**: Gen Z frontline workers at AI-using companies who plan to quit"
+     ],
+     "sources": [
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Gen_Z_stare.webp?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1167,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gen_Z_stare.webp",
+      "author": "Bremps",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Gen Z stare",
+      "file": "Gen_Z_stare.webp",
+      "article": "https://en.wikipedia.org/wiki/Gen_Z_stare"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+       "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Cybercrime",
+     "headline": "North Korean hackers leaned on American AI chatbots for heists",
+     "lede": "Hackers linked to North Korea used American AI chatbots at nearly every step of a scheme that hit more than 1,400 victims.",
+     "why_it_matters": "The case shows how commercially available AI tools can be built into large-scale cybercrime, with losses large enough to make the risk hard to ignore.",
+     "what_next": null,
+     "image_subject": "North Korea",
+     "body": [
+      "The evidence comes from **a trove of the operatives' own data**, which shows the group relying on the chatbots throughout the operation rather than at a single stage."
+     ],
+     "key_numbers": [
+      "**1,400+**: victims hit by the scheme",
+      "**$400 million**: amount stolen, according to the FBI"
+     ],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "German voice actors who fear being dubbed out of existence by AI",
+       "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Voice actors",
+     "headline": "German dubbing actors push back on contract they fear AI could replace",
+     "lede": "For months, hundreds of German dubbing actors have objected to a contract they fear could eventually replace them with AI.",
+     "why_it_matters": "The case puts a concrete labor question about AI in creative work on the table: who controls the voices that audiences come to recognize. It shows how the technology can reach beyond factories and offices into performance jobs.",
+     "what_next": null,
+     "image_subject": "Voice acting",
+     "body": [
+      "**Dubbing** means re-recording a film or show's dialogue in another language so it lines up with what viewers see on screen. Voice actors do that work, so the dispute concerns the very craft they perform for a living. A contract that could let AI take over those roles goes straight to the question of who controls that work. Their performances are how many viewers hear foreign-language films and series."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "George M. Whitesides, a chemist with more than 130 patents, has died; he never won the Nobel Prize.",
+    "Russell Targ, a laser scientist known as a paranormal sleuth, has died at 92.",
+    "Early research suggests figure skating sounds could someday become part of judging, though this is only a possibility.",
+    "A Scotland-based scientist is spending Christmas Day on Christmas Island, studying the annual red crab migration of about 100 million crabs."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Sound may someday be an aspect of ice skating judging",
+       "url": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Figure skating",
+     "headline": "Figure skating's sounds may one day help inform judging",
+     "lede": "New research suggests the noises of figure skating could someday become part of how the sport is scored.",
+     "why_it_matters": "If sound becomes a judging input, it would add a new kind of information to a sport that is scored largely on what judges can see.",
+     "what_next": null,
+     "image_subject": "Figure skating",
+     "body": [
+      "The work is early, and the idea is still a possibility rather than a plan. Right now the sport's **judging** is not based on sound, and the research points to it as a potential future input rather than a current change."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "George M. Whitesides Has Died. He Treated Chemistry as Creative Play.",
+       "url": "https://www.nytimes.com/2026/12/25/science/george-whitesides-dead.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Chemistry",
+     "headline": "Chemist George M. Whitesides, Prolific Inventor, Has Died",
+     "lede": "Chemist George M. Whitesides, who treated his science as creative play, has died.",
+     "why_it_matters": "Whitesides's career shows how much a scientist can contribute through invention and experimentation, even without the field's most famous honor.",
+     "what_next": null,
+     "image_subject": "George M. Whitesides",
+     "body": [
+      "He held more than 130 patents and won nearly every major award in chemistry. The one that eluded him was the Nobel Prize, a miss that upset his colleagues far more than it seemed to bother him. His response was a shrug: **\"Who cares?\"**"
+     ],
+     "key_numbers": [
+      "**130+**: patents accrued over his career"
+     ],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/George_Whitesides_HD2010_Othmer_Gold_Medal_portrait6.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1439,
+      "file_page": "https://commons.wikimedia.org/wiki/File:George_Whitesides_HD2010_Othmer_Gold_Medal_portrait6.JPG",
+      "author": "Conrad Erb",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "George M. Whitesides",
+      "file": "George_Whitesides_HD2010_Othmer_Gold_Medal_portrait6.JPG",
+      "article": "https://en.wikipedia.org/wiki/George_M._Whitesides"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Russell Targ, Laser Scientist and Paranormal Sleuth, Has Died",
+       "url": "https://www.nytimes.com/2026/12/25/us/russell-targ-dead.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Obituary",
+     "headline": "Laser scientist Russell Targ, self-described paranormal sleuth, dies at 92",
+     "lede": "Russell Targ, a laser scientist who became known as a paranormal sleuth, has died at 92.",
+     "why_it_matters": "Targ's career combined laser science with remote viewing, a practice he credited with real-world results in two high-profile cases.",
+     "what_next": null,
+     "image_subject": "Russell Targ",
+     "body": [
+      "Targ's best-known work centred on **remote viewing**, which he credited with helping uncover a hidden Soviet weapons facility in Siberia. He also credited the practice with identifying the kidnappers of Patty Hearst. Those claims made him known as a paranormal sleuth, alongside his work as a laser scientist."
+     ],
+     "key_numbers": [
+      "**92**: Targ's age at death"
+     ],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Russell_Targ%2C_physicist.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Russell_Targ,_physicist.jpg",
+      "author": "photo was taken by subject's wife (Patricia Targ)",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Russell Targ",
+      "file": "Russell_Targ,_physicist.jpg",
+      "article": "https://en.wikipedia.org/wiki/Russell_Targ"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+       "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Christmas Island",
+     "headline": "Scientist spends Christmas Day with 100 million crabs on Christmas Island",
+     "lede": "A Scotland-based scientist is spending Christmas Day on Christmas Island, studying the annual red crab migration.",
+     "why_it_matters": "The story shows how researchers track large, seasonal wildlife movements even on public holidays. It highlights how much of the island's natural life follows the calendar.",
+     "what_next": null,
+     "image_subject": "Christmas Island",
+     "body": [
+      "Christmas Island's population of **100 million crabs** is the subject of her work, and the island's red crabs are the focus of this yearly event. Her holiday fieldwork puts her right in the middle of the island's seasonal rhythm."
+     ],
+     "key_numbers": [
+      "**100 million**: red crabs on Christmas Island"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "Dan Buettner has unveiled four new Blue Zones, with tight-knit neighborhoods in Kyoto and purpose-driven community values on Kauai standing out.",
+    "Health experts say your urine can offer clues about your health, especially its color and how often you need to go.",
+    "A neuroscientist writing in the New York Post says everyday lifestyle habits may help slow cognitive decline, though they are not a treatment.",
+    "Flu is raging, COVID and RSV cases are climbing, and the usual cold viruses are going around this winter."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Forget ‘Blue Zones’ — 3 health lessons the rest of the world can learn from the US",
+       "url": "https://nypost.com/2026/12/25/health/3-health-lessons-the-rest-of-the-world-can-learn-from-the-us/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "4 unexpected blue zones reveal simple daily habits for living longer, healthier lives",
+       "url": "https://www.foxnews.com/health/4-unexpected-blue-zones-reveal-simple-daily-habits-living-longer-healthier-lives",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Health",
+     "headline": "Four New Blue Zones Point to Simple Habits for Longer Lives",
+     "lede": "National Geographic explorer Dan Buettner has unveiled four new Blue Zones, the regions known for unusually long, healthy lives.",
+     "why_it_matters": "The focus on community ties and a sense of purpose suggests that healthy living may depend as much on how people live day to day as on any single medical fix.",
+     "what_next": null,
+     "image_subject": "Blue zone",
+     "body": [
+      "The standouts are **tight-knit neighborhoods** in Kyoto and **purpose-driven community values** on Kauai, which the coverage presents as everyday habits that support longer lives. Separately, one take argues the US, which has just one Blue Zone of its own, still offers three health lessons for the rest of the world."
+     ],
+     "key_numbers": [
+      "**4**: new Blue Zones revealed",
+      "**1**: Blue Zone in the US",
+      "**3**: health lessons the US has for the rest of the world"
+     ],
+     "sources": [
+      "New York Post",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/National_Geographic_magazine_%E2%80%93_Space_special_issue_%282023-10%29.jpg/960px-National_Geographic_magazine_%E2%80%93_Space_special_issue_%282023-10%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1396,
+      "file_page": "https://commons.wikimedia.org/wiki/File:National_Geographic_magazine_%E2%80%93_Space_special_issue_(2023-10).jpg",
+      "author": "National Geographic",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "National Geographic",
+      "file": "National_Geographic_magazine_–_Space_special_issue_(2023-10).jpg",
+      "article": "https://en.wikipedia.org/wiki/National_Geographic"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "What your pee can tell you about your health, from color changes to frequency",
+       "url": "https://nypost.com/2026/12/25/health/what-your-pee-can-tell-you-about-your-health/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Health",
+     "headline": "Experts say your urine can reveal more about your health",
+     "lede": "Health experts are urging people to take a closer look at their urine, which they say can offer clues about what's going on in the body.",
+     "why_it_matters": "Urine is something almost everyone checks without thinking, so small, routine observations could be a simple way to stay aware of your health.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The article points to two everyday signals to watch: the **color of your urine** and how often you need to go. The message is that these details are worth noticing, even if talking about them feels awkward."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "I’m a neuroscientist — the best-kept secrets of dementia prevention",
+       "url": "https://nypost.com/2026/12/25/health/im-a-neuroscientist-the-best-kept-secrets-of-dementia-prevention/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Dementia",
+     "headline": "Neuroscientist Points to Lifestyle Habits That May Slow Dementia",
+     "lede": "A neuroscientist writing in the New York Post says certain everyday habits may help slow, or even stop, the progression of cognitive decline.",
+     "why_it_matters": "Dementia is a major concern for many families, so any approach centred on daily habits draws attention. The framing puts prevention at the centre of the conversation.",
+     "what_next": null,
+     "image_subject": "Dementia",
+     "body": [
+      "The piece is written by a neuroscientist who frames these habits as **clues** to dementia prevention rather than as a treatment. With no known cure for dementia, the focus falls on everyday choices that people can control."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/An_old_man_diagnosed_as_suffering_from_senile_dementia._Colo_Wellcome_L0026689.jpg/960px-An_old_man_diagnosed_as_suffering_from_senile_dementia._Colo_Wellcome_L0026689.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:An_old_man_diagnosed_as_suffering_from_senile_dementia._Colo_Wellcome_L0026689.jpg",
+      "author": "https://wellcomeimages.org/indexplus/obf_images/48/f4/16baadbd8b96c9a3d9c07c67c55c.jpg Gal",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Dementia",
+      "file": "An_old_man_diagnosed_as_suffering_from_senile_dementia._Colo_Wellcome_L0026689.jpg",
+      "article": "https://en.wikipedia.org/wiki/Dementia"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Cases of flu, COVID and RSV are rising. What you need to know",
+       "url": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Winter viruses",
+     "headline": "Flu, COVID and RSV are all on the rise this winter",
+     "lede": "Flu is raging, COVID and RSV cases are climbing, and the usual mix of cold viruses is going around.",
+     "why_it_matters": "Several respiratory viruses circulating at once is the seasonal pattern that shapes how many people get sick each winter.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "This is the time of year when respiratory illnesses typically pick up, and **the usual cold viruses** are circulating alongside them."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-25",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-24",
+      "close": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "week": {
+       "from": "2026-12-17",
+       "change": 234.33,
+       "change_pct": 3.26,
+       "spark": [
+        7196.6,
+        7301.33,
+        7349.16,
+        7318.07,
+        7378.44,
+        7430.93
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 585.43,
+       "change_pct": 8.55,
+       "spark": [
+        6845.5,
+        6902.05,
+        6977.27,
+        6796.86,
+        6978.6,
+        6917.81,
+        6941.81,
+        6881.31,
+        6946.13,
+        6869.5,
+        6775.8,
+        6624.7,
+        6591.9,
+        6575.32,
+        6824.66,
+        7041.28,
+        7108.4,
+        7209.01,
+        7337.11,
+        7501.24,
+        7445.72,
+        7580.06,
+        7383.74,
+        7431.46,
+        7472.79,
+        7440.43,
+        7503.85,
+        7543.59,
+        7509.2,
+        7428.78,
+        7736.52,
+        7728.2,
+        7691.76,
+        7677.28,
+        7631.47,
+        7636.36,
+        7551.81,
+        7706.03,
+        7651.54,
+        7801.77,
+        7718.94,
+        7757.17,
+        7743.98,
+        7688.62,
+        7619.38,
+        7323.63,
+        7182.78,
+        7405.98,
+        7046.57,
+        7196.6,
+        7430.93
+       ]
+      },
+      "spark": [
+       7297.49,
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07,
+       7222.54,
+       7257.08,
+       7258.07,
+       7046.57,
+       7066.17,
+       6984.58,
+       6893.46,
+       6974.08,
+       7196.6,
+       7301.33,
+       7349.16,
+       7318.07,
+       7378.44,
+       7430.93
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-24",
+      "close": 25187.15,
+      "change": 158.189,
+      "change_pct": 0.63,
+      "week": {
+       "from": "2026-12-17",
+       "change": 766.971,
+       "change_pct": 3.14,
+       "spark": [
+        24420.18,
+        24888.18,
+        25017.279,
+        24745.98,
+        25028.961,
+        25187.15
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1945.16,
+       "change_pct": 8.37,
+       "spark": [
+        23241.99,
+        23395.82,
+        23733.9,
+        22954.32,
+        23817.1,
+        23255.189,
+        23102.471,
+        22753.631,
+        23152.08,
+        22807.48,
+        22716.131,
+        22152.42,
+        21929.82,
+        21840.949,
+        22822.42,
+        24102.699,
+        24438.5,
+        24892.311,
+        25806.199,
+        26635.221,
+        26293.1,
+        26972.619,
+        25709.43,
+        25888.84,
+        26166.6,
+        25820.141,
+        25818.689,
+        26107.01,
+        25837.211,
+        24876.91,
+        26584.99,
+        26445.449,
+        26289.711,
+        26151.301,
+        26099.77,
+        26253.34,
+        25978.43,
+        26936.039,
+        26861.061,
+        27538.689,
+        26692.869,
+        26702.859,
+        26549.85,
+        25736.51,
+        25466.189,
+        24429.881,
+        23585.801,
+        24773.02,
+        23334.34,
+        24420.18,
+        25187.15
+       ]
+      },
+      "spark": [
+       24129.5,
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779,
+       23826.039,
+       24026.109,
+       24063.381,
+       23334.34,
+       23587.961,
+       23308.75,
+       23106.43,
+       23448.5,
+       24420.18,
+       24888.18,
+       25017.279,
+       24745.98,
+       25028.961,
+       25187.15
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-24",
+      "close": 50539.148,
+      "change": 432.688,
+      "change_pct": 0.86,
+      "week": {
+       "from": "2026-12-17",
+       "change": 1565.359,
+       "change_pct": 3.2,
+       "spark": [
+        48973.789,
+        49574.629,
+        49799.828,
+        49781.23,
+        50106.461,
+        50539.148
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 2475.859,
+       "change_pct": 5.15,
+       "spark": [
+        48063.289,
+        48977.18,
+        49590.199,
+        48488.59,
+        49003.41,
+        49240.988,
+        50188.141,
+        49662.66,
+        49482.148,
+        48739.41,
+        47417.27,
+        46225.148,
+        46429.488,
+        46565.738,
+        48185.801,
+        48578.719,
+        49310.32,
+        49652.141,
+        49596.969,
+        50063.461,
+        50285.66,
+        51032.461,
+        50866.781,
+        51202.262,
+        51712.711,
+        52182.738,
+        52925.148,
+        52508.27,
+        52224.641,
+        52747.32,
+        54085.879,
+        53791.852,
+        53343.398,
+        53577.398,
+        52766.879,
+        52380.66,
+        51461.898,
+        51511.59,
+        50906.051,
+        51179.871,
+        51621.48,
+        52856.09,
+        52475.102,
+        53356.121,
+        52486.488,
+        50198.172,
+        50182.949,
+        51156.871,
+        49148.59,
+        48973.789,
+        50539.148
+       ]
+      },
+      "spark": [
+       50774.941,
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789,
+       50420.609,
+       50738.801,
+       50735.172,
+       49148.59,
+       48993.879,
+       48499.551,
+       47713.512,
+       47916.422,
+       48973.789,
+       49574.629,
+       49799.828,
+       49781.23,
+       50106.461,
+       50539.148
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-24",
+      "close": 5.028,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "change_bp": 0,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-17",
+       "change": 0.057,
+       "change_pct": 1.15,
+       "change_bp": 6,
+       "spark": [
+        4.971,
+        4.979,
+        5.01,
+        5.011,
+        5.028,
+        5.028
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.865,
+       "change_pct": 20.78,
+       "change_bp": 86,
+       "spark": [
+        4.163,
+        4.165,
+        4.187,
+        4.295,
+        4.223,
+        4.274,
+        4.147,
+        4.079,
+        4.048,
+        4.08,
+        4.208,
+        4.259,
+        4.328,
+        4.319,
+        4.293,
+        4.309,
+        4.323,
+        4.39,
+        4.392,
+        4.461,
+        4.586,
+        4.453,
+        4.536,
+        4.487,
+        4.509,
+        4.374,
+        4.529,
+        4.585,
+        4.628,
+        4.604,
+        4.627,
+        4.684,
+        4.706,
+        4.639,
+        4.796,
+        4.837,
+        5.006,
+        5.114,
+        5.293,
+        5.277,
+        5.19,
+        5.146,
+        5.045,
+        4.894,
+        4.998,
+        5.066,
+        4.848,
+        5.076,
+        4.929,
+        4.971,
+        5.028
+       ]
+      },
+      "spark": [
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979,
+       5.01,
+       5.011,
+       5.028,
+       5.028
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-24",
+      "close": 5.432,
+      "change": 0.006,
+      "change_pct": 0.11,
+      "change_bp": 1,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-17",
+       "change": 0.068,
+       "change_pct": 1.27,
+       "change_bp": 7,
+       "spark": [
+        5.364,
+        5.372,
+        5.399,
+        5.41,
+        5.426,
+        5.432
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.592,
+       "change_pct": 12.23,
+       "change_bp": 59,
+       "spark": [
+        4.84,
+        4.854,
+        4.84,
+        4.92,
+        4.832,
+        4.906,
+        4.788,
+        4.706,
+        4.694,
+        4.716,
+        4.857,
+        4.881,
+        4.897,
+        4.9,
+        4.897,
+        4.929,
+        4.918,
+        4.987,
+        4.969,
+        5.012,
+        5.112,
+        4.993,
+        4.999,
+        4.975,
+        4.947,
+        4.86,
+        5.043,
+        5.094,
+        5.13,
+        5.096,
+        5.19,
+        5.236,
+        5.285,
+        5.174,
+        5.268,
+        5.286,
+        5.349,
+        5.401,
+        5.638,
+        5.661,
+        5.525,
+        5.439,
+        5.361,
+        5.282,
+        5.356,
+        5.412,
+        5.235,
+        5.418,
+        5.303,
+        5.364,
+        5.432
+       ]
+      },
+      "spark": [
+       5.325,
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378,
+       5.366,
+       5.367,
+       5.312,
+       5.303,
+       5.267,
+       5.242,
+       5.243,
+       5.298,
+       5.364,
+       5.372,
+       5.399,
+       5.41,
+       5.426,
+       5.432
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-24",
+      "close": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44,
+      "week": {
+       "from": "2026-12-17",
+       "change": 92.77,
+       "change_pct": 1.8,
+       "spark": [
+        5153.66,
+        5150.48,
+        5290.34,
+        5173.41,
+        5223.44,
+        5246.43
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 1032.26,
+       "change_pct": 24.49,
+       "spark": [
+        4214.17,
+        4309.63,
+        4586.32,
+        4840.74,
+        4990.07,
+        5224.36,
+        5089.14,
+        5507.01,
+        6083.86,
+        5583.9,
+        5583.25,
+        5763.22,
+        5460.46,
+        5234.05,
+        5778.01,
+        6226.05,
+        6475.81,
+        6598.87,
+        7822.24,
+        7516.04,
+        8047.51,
+        8801.49,
+        7730.82,
+        8864.24,
+        8471.02,
+        8303.41,
+        7246.79,
+        7284.41,
+        7096.89,
+        5593.56,
+        6296.38,
+        6813.34,
+        6912.95,
+        6788.88,
+        6687.21,
+        6909.91,
+        6894.23,
+        6870.81,
+        6803.9,
+        5554.22,
+        5533.77,
+        5937.66,
+        5383.8,
+        5342.73,
+        5137.89,
+        4711.21,
+        5518.27,
+        5351.09,
+        5153.66,
+        5246.43
+       ]
+      },
+      "spark": [
+       4915.68,
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55,
+       5223.94,
+       5328.41,
+       5260.88,
+       5351.09,
+       5064.32,
+       5131.24,
+       5010.04,
+       5039.69,
+       5153.66,
+       5150.48,
+       5290.34,
+       5173.41,
+       5223.44,
+       5246.43
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-25",
+      "close": 60245.039,
+      "change": -370.352,
+      "change_pct": -0.61,
+      "week": {
+       "from": "2026-12-18",
+       "change": -237.312,
+       "change_pct": -0.39,
+       "spark": [
+        60482.352,
+        61438.762,
+        61013.602,
+        60196.629,
+        60615.391,
+        60245.039
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 9905.559,
+       "change_pct": 19.68,
+       "spark": [
+        50339.48,
+        51117.262,
+        53936.172,
+        53846.871,
+        53322.852,
+        54253.68,
+        56806.41,
+        57321.09,
+        56279.051,
+        54248.391,
+        53700.391,
+        53749.621,
+        53739.68,
+        56308.422,
+        58134.238,
+        59585.859,
+        59284.922,
+        62742.57,
+        60550.59,
+        64996.09,
+        66734.242,
+        65416.629,
+        69404.5,
+        69788.383,
+        70062.32,
+        68256.961,
+        67743.5,
+        66115.602,
+        61434.191,
+        66300.438,
+        68308.594,
+        66216.789,
+        66131.977,
+        64214.48,
+        65270.949,
+        64136.25,
+        65481.27,
+        70683.977,
+        67744.289,
+        64621.238,
+        63954.191,
+        61077.898,
+        60819.359,
+        59444.211,
+        58711.109,
+        59944.73,
+        57564.609,
+        60482.352,
+        60245.039
+       ]
+      },
+      "spark": [
+       60070.75,
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73,
+       59623.359,
+       60012.328,
+       59354.988,
+       59814.039,
+       57564.609,
+       58683.559,
+       58198.211,
+       58033.109,
+       59765.961,
+       60482.352,
+       61438.762,
+       61013.602,
+       60196.629,
+       60615.391,
+       60245.039
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-25",
+      "close": 3557.737,
+      "change": -25.987,
+      "change_pct": -0.73,
+      "week": {
+       "from": "2026-12-18",
+       "change": -62.003,
+       "change_pct": -1.71,
+       "spark": [
+        3619.74,
+        3624.261,
+        3603.057,
+        3578.627,
+        3583.724,
+        3557.737
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -411.103,
+       "change_pct": -10.36,
+       "spark": [
+        3968.84,
+        4085.772,
+        4126.093,
+        4116.94,
+        4151.238,
+        4102.202,
+        4131.985,
+        4146.631,
+        4108.567,
+        4129.103,
+        4006.552,
+        3889.083,
+        3919.285,
+        3986.225,
+        4051.425,
+        4079.9,
+        4160.174,
+        4242.572,
+        4162.185,
+        4093.727,
+        4083.974,
+        3993.226,
+        4108.076,
+        4120.281,
+        4028.904,
+        4036.588,
+        3882.413,
+        3876.777,
+        3804.693,
+        3900.352,
+        3926.965,
+        3903.721,
+        3956.571,
+        3942.088,
+        3934.404,
+        3875.604,
+        3888.374,
+        3813.791,
+        3716.284,
+        3690.475,
+        3599.017,
+        3649.177,
+        3634.353,
+        3533.793,
+        3606.487,
+        3618.689,
+        3629.098,
+        3619.74,
+        3557.737
+       ]
+      },
+      "spark": [
+       3674.492,
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689,
+       3600.621,
+       3639.595,
+       3635.071,
+       3652.708,
+       3629.098,
+       3632.585,
+       3627.564,
+       3622.139,
+       3616.042,
+       3619.74,
+       3624.261,
+       3603.057,
+       3578.627,
+       3583.724,
+       3557.737
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-24",
+      "close": 22697.41,
+      "change": 103.92,
+      "change_pct": 0.46,
+      "week": {
+       "from": "2026-12-17",
+       "change": 824.74,
+       "change_pct": 3.77,
+       "spark": [
+        21872.67,
+        22006.641,
+        22214.801,
+        22230.68,
+        22593.49,
+        22697.41
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -2933.129,
+       "change_pct": -11.44,
+       "spark": [
+        25630.539,
+        26710.449,
+        26848.471,
+        26487.51,
+        27126.949,
+        26834.77,
+        27183.15,
+        26413.35,
+        26630.539,
+        25757.289,
+        25465.6,
+        25277.32,
+        24951.881,
+        25893.02,
+        25947.32,
+        26163.24,
+        26111.84,
+        26626.279,
+        26389.039,
+        25386.52,
+        25182.391,
+        24961.949,
+        24718.1,
+        23768.52,
+        23026.68,
+        23496.891,
+        24340.73,
+        25132.289,
+        25310.85,
+        25852.92,
+        25652.82,
+        25471.15,
+        25511.1,
+        25329.73,
+        25317.18,
+        24667.24,
+        25087.75,
+        24523.57,
+        24130.5,
+        24314.17,
+        22934.68,
+        22958.65,
+        24796.98,
+        24008.551,
+        22841.619,
+        22226.881,
+        22536.619,
+        22424.43,
+        21872.67,
+        22697.41
+       ]
+      },
+      "spark": [
+       22694.77,
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52,
+       22351.859,
+       22552.779,
+       22443.289,
+       22424.43,
+       22227.41,
+       22332.369,
+       22126.359,
+       21956.811,
+       21872.67,
+       22006.641,
+       22214.801,
+       22230.68,
+       22593.49,
+       22697.41
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-24",
+      "close": 6257.19,
+      "change": 15.69,
+      "change_pct": 0.25,
+      "week": {
+       "from": "2026-12-17",
+       "change": 205.91,
+       "change_pct": 3.4,
+       "spark": [
+        6051.28,
+        6120.59,
+        6160.26,
+        6173.03,
+        6241.5,
+        6257.19
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 460.97,
+       "change_pct": 7.95,
+       "spark": [
+        5796.22,
+        5904.32,
+        6041.14,
+        5956.17,
+        5891.95,
+        5925.7,
+        6011.29,
+        6059.62,
+        6161.56,
+        5782.89,
+        5748.89,
+        5613.83,
+        5565.93,
+        5692.86,
+        5905.02,
+        5982.63,
+        5860.32,
+        5869.63,
+        5808.45,
+        5976.07,
+        6055.11,
+        6103.33,
+        6056.96,
+        6323.27,
+        6267.53,
+        6360.47,
+        6284.27,
+        6283.61,
+        6210.17,
+        6344.4,
+        6502.56,
+        6545.47,
+        6422.06,
+        6424.73,
+        6382.59,
+        6268.97,
+        6322.9,
+        6272.5,
+        6175.45,
+        6126.73,
+        6168.26,
+        6087.01,
+        6207.07,
+        6231.54,
+        6398.98,
+        6113.86,
+        6014.74,
+        6221.01,
+        6120.96,
+        6051.28,
+        6257.19
+       ]
+      },
+      "spark": [
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54,
+       6188.39,
+       6173.87,
+       6210.3,
+       6120.96,
+       6075.43,
+       6075.15,
+       6008.3,
+       5948.72,
+       6051.28,
+       6120.59,
+       6160.26,
+       6173.03,
+       6241.5,
+       6257.19
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-24",
+      "close": 364.72,
+      "change": 2.61,
+      "change_pct": 0.72,
+      "week": {
+       "from": "2026-12-17",
+       "change": 10.01,
+       "change_pct": 2.82,
+       "spark": [
+        354.71,
+        359.8,
+        361.91,
+        359.13,
+        362.11,
+        364.72
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 29.45,
+       "change_pct": 8.78,
+       "spark": [
+        335.27,
+        338.84,
+        343.03,
+        335.11,
+        343.27,
+        339.85,
+        341.8,
+        338.83,
+        341.83,
+        338.19,
+        333.24,
+        326.02,
+        325.15,
+        323.24,
+        335.45,
+        346.03,
+        349.8,
+        354.18,
+        360.2,
+        367.4,
+        365.09,
+        372.54,
+        363.38,
+        366.36,
+        368.81,
+        367.12,
+        369.61,
+        371.16,
+        369.45,
+        365.99,
+        380.82,
+        380.65,
+        379.04,
+        378.15,
+        375.17,
+        375.56,
+        371.26,
+        378.23,
+        374.24,
+        381.03,
+        376.88,
+        379.15,
+        379.17,
+        376.92,
+        374.25,
+        359.48,
+        353.2,
+        364.87,
+        347.49,
+        354.71,
+        364.72
+       ]
+      },
+      "spark": [
+       359.4,
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9,
+       356.1,
+       357.76,
+       357.97,
+       347.49,
+       348.38,
+       344.55,
+       340.26,
+       343.82,
+       354.71,
+       359.8,
+       361.91,
+       359.13,
+       362.11,
+       364.72
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-24",
+      "close": 680.68,
+      "change": 5.29,
+      "change_pct": 0.78,
+      "week": {
+       "from": "2026-12-17",
+       "change": 19.73,
+       "change_pct": 2.99,
+       "spark": [
+        660.95,
+        670.7,
+        672.5,
+        669.94,
+        675.39,
+        680.68
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 53.55,
+       "change_pct": 8.54,
+       "spark": [
+        627.13,
+        632.46,
+        639.34,
+        623.15,
+        639.7,
+        634.15,
+        636.44,
+        631.15,
+        637.53,
+        630.18,
+        622.03,
+        608.38,
+        605.66,
+        602.3,
+        625.02,
+        644.86,
+        651.26,
+        660.58,
+        672.54,
+        687.73,
+        682.84,
+        695.49,
+        678.0,
+        681.95,
+        686.1,
+        681.01,
+        687.08,
+        691.1,
+        687.87,
+        680.96,
+        708.98,
+        708.42,
+        705.4,
+        704.02,
+        700.28,
+        700.87,
+        693.24,
+        707.6,
+        700.86,
+        714.34,
+        707.43,
+        710.72,
+        709.9,
+        704.78,
+        698.35,
+        671.31,
+        658.87,
+        679.48,
+        646.73,
+        660.95,
+        680.68
+       ]
+      },
+      "spark": [
+       669.79,
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37,
+       662.89,
+       665.88,
+       666.08,
+       646.73,
+       648.43,
+       641.02,
+       633.02,
+       639.83,
+       660.95,
+       670.7,
+       672.5,
+       669.94,
+       675.39,
+       680.68
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-24",
+      "close": 78.5,
+      "change": 0.54,
+      "change_pct": 0.69,
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.03,
+       "change_pct": -0.04,
+       "spark": [
+        78.53,
+        76.92,
+        77.59,
+        77.55,
+        77.96,
+        78.5
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 3.06,
+       "change_pct": 4.06,
+       "spark": [
+        75.44,
+        77.35,
+        78.55,
+        77.73,
+        81.1,
+        80.31,
+        82.35,
+        82.51,
+        84.2,
+        80.34,
+        79.04,
+        77.25,
+        77.08,
+        78.01,
+        81.07,
+        82.63,
+        81.72,
+        83.06,
+        84.25,
+        85.02,
+        84.58,
+        86.06,
+        83.03,
+        85.68,
+        87.06,
+        84.93,
+        84.65,
+        84.66,
+        84.45,
+        83.25,
+        86.45,
+        86.92,
+        86.44,
+        88.12,
+        86.71,
+        87.41,
+        85.41,
+        85.92,
+        84.96,
+        84.79,
+        83.58,
+        84.0,
+        83.75,
+        83.88,
+        83.44,
+        79.24,
+        78.02,
+        81.29,
+        78.13,
+        78.53,
+        78.5
+       ]
+      },
+      "spark": [
+       79.52,
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53,
+       80.06,
+       80.28,
+       80.69,
+       78.13,
+       78.26,
+       77.42,
+       76.59,
+       76.91,
+       78.53,
+       76.92,
+       77.59,
+       77.55,
+       77.96,
+       78.5
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-24",
+      "close": 150.92,
+      "change": 1.03,
+      "change_pct": 0.69,
+      "week": {
+       "from": "2026-12-17",
+       "change": 2.88,
+       "change_pct": 1.95,
+       "spark": [
+        148.04,
+        148.24,
+        149.3,
+        148.8,
+        149.89,
+        150.92
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 9.86,
+       "change_pct": 6.99,
+       "spark": [
+        141.06,
+        143.3,
+        145.24,
+        142.45,
+        147.05,
+        145.61,
+        147.58,
+        147.01,
+        148.91,
+        145.26,
+        143.04,
+        139.82,
+        139.17,
+        139.69,
+        144.95,
+        148.79,
+        149.15,
+        151.2,
+        153.72,
+        156.02,
+        155.21,
+        158.12,
+        153.68,
+        156.29,
+        157.56,
+        155.83,
+        156.34,
+        156.78,
+        156.14,
+        154.35,
+        160.45,
+        160.82,
+        160.06,
+        160.99,
+        159.31,
+        159.89,
+        157.41,
+        159.33,
+        157.85,
+        159.64,
+        157.67,
+        158.59,
+        158.29,
+        157.81,
+        156.71,
+        149.93,
+        147.54,
+        152.7,
+        146.0,
+        148.04,
+        150.92
+       ]
+      },
+      "spark": [
+       150.18,
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86,
+       149.58,
+       150.14,
+       150.5,
+       146.0,
+       146.11,
+       144.65,
+       142.91,
+       144.14,
+       148.04,
+       148.24,
+       149.3,
+       148.8,
+       149.89,
+       150.92
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-24",
+      "close": 70.76,
+      "change": 0.01,
+      "change_pct": 0.01,
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.03,
+       "change_pct": -0.04,
+       "spark": [
+        70.79,
+        70.87,
+        70.72,
+        70.74,
+        70.75,
+        70.76
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3.31,
+       "change_pct": -4.47,
+       "spark": [
+        74.07,
+        74.18,
+        74.22,
+        73.93,
+        74.28,
+        73.93,
+        74.47,
+        74.79,
+        74.91,
+        74.51,
+        73.89,
+        73.68,
+        73.54,
+        73.42,
+        73.75,
+        73.77,
+        73.73,
+        73.5,
+        73.36,
+        73.16,
+        72.93,
+        73.46,
+        72.83,
+        73.24,
+        73.14,
+        73.71,
+        72.85,
+        72.7,
+        72.52,
+        72.64,
+        72.44,
+        72.21,
+        72.22,
+        72.67,
+        71.79,
+        71.73,
+        71.11,
+        70.81,
+        70.15,
+        70.0,
+        70.4,
+        70.75,
+        71.19,
+        71.5,
+        71.1,
+        70.87,
+        71.6,
+        70.64,
+        71.25,
+        70.79,
+        70.76
+       ]
+      },
+      "spark": [
+       71.38,
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91,
+       70.93,
+       70.88,
+       71.13,
+       71.25,
+       71.34,
+       71.51,
+       71.55,
+       71.38,
+       70.79,
+       70.87,
+       70.72,
+       70.74,
+       70.75,
+       70.76
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-24",
+      "close": 3646.7,
+      "change": 28.1,
+      "change_pct": 0.78,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-12-17",
+       "change": -87.9,
+       "change_pct": -2.35,
+       "spark": [
+        3734.6,
+        3677.9,
+        3635.9,
+        3607.3,
+        3618.6,
+        3646.7
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -694.4,
+       "change_pct": -16.0,
+       "spark": [
+        4341.1,
+        4451.5,
+        4614.7,
+        4765.8,
+        5082.6,
+        4935.0,
+        5031.0,
+        5009.5,
+        5226.2,
+        5134.7,
+        5179.1,
+        4896.2,
+        4552.3,
+        4813.1,
+        4818.0,
+        4808.3,
+        4724.0,
+        4629.6,
+        4710.9,
+        4685.3,
+        4542.5,
+        4593.0,
+        4365.3,
+        4238.8,
+        4202.7,
+        4038.9,
+        4157.4,
+        4069.7,
+        4076.4,
+        4038.7,
+        4152.6,
+        4441.1,
+        4420.6,
+        4694.5,
+        4396.4,
+        4460.7,
+        4387.5,
+        4318.4,
+        4186.7,
+        4140.7,
+        4107.9,
+        4150.0,
+        4051.6,
+        4073.0,
+        4000.5,
+        3741.9,
+        3535.8,
+        3770.9,
+        3745.8,
+        3734.6,
+        3646.7
+       ]
+      },
+      "spark": [
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1,
+       3638.8,
+       3734.6,
+       3677.9,
+       3635.9,
+       3607.3,
+       3618.6,
+       3646.7
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-24",
+      "close": 90.8,
+      "change": 0.15,
+      "change_pct": 0.17,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-17",
+       "change": 1.14,
+       "change_pct": 1.27,
+       "spark": [
+        89.66,
+        90.02,
+        90.61,
+        93.9,
+        90.65,
+        90.8
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 29.95,
+       "change_pct": 49.22,
+       "spark": [
+        60.85,
+        61.76,
+        63.87,
+        64.92,
+        67.57,
+        67.33,
+        68.8,
+        70.35,
+        70.85,
+        81.4,
+        91.98,
+        107.38,
+        102.22,
+        101.16,
+        95.92,
+        99.39,
+        105.07,
+        114.01,
+        100.06,
+        105.72,
+        102.58,
+        92.05,
+        93.09,
+        87.33,
+        77.9,
+        73.15,
+        74.16,
+        84.73,
+        91.01,
+        84.09,
+        79.36,
+        88.91,
+        91.02,
+        88.58,
+        94.65,
+        101.21,
+        105.83,
+        103.08,
+        103.53,
+        100.2,
+        106.06,
+        108.82,
+        115.32,
+        94.62,
+        92.76,
+        91.95,
+        94.61,
+        92.94,
+        90.18,
+        89.66,
+        90.8
+       ]
+      },
+      "spark": [
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02,
+       90.61,
+       93.9,
+       90.65,
+       90.8
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-24",
+      "close": 80.93,
+      "change": -0.36,
+      "change_pct": -0.44,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.58,
+       "change_pct": -0.71,
+       "spark": [
+        81.51,
+        81.25,
+        81.94,
+        84.34,
+        81.29,
+        80.93
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 23.51,
+       "change_pct": 40.94,
+       "spark": [
+        57.42,
+        58.32,
+        59.5,
+        60.34,
+        62.39,
+        63.21,
+        63.96,
+        65.19,
+        65.42,
+        74.66,
+        87.25,
+        96.32,
+        90.32,
+        100.12,
+        97.87,
+        94.69,
+        95.85,
+        105.07,
+        94.81,
+        101.17,
+        96.35,
+        87.36,
+        90.54,
+        84.88,
+        74.82,
+        70.75,
+        70.44,
+        79.34,
+        84.91,
+        79.26,
+        75.77,
+        83.2,
+        84.94,
+        82.36,
+        90.22,
+        96.05,
+        102.43,
+        92.16,
+        90.42,
+        88.28,
+        95.09,
+        97.15,
+        102.78,
+        88.12,
+        86.53,
+        83.26,
+        83.68,
+        84.36,
+        81.91,
+        81.51,
+        80.93
+       ]
+      },
+      "spark": [
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51,
+       81.25,
+       81.94,
+       84.34,
+       81.29,
+       80.93
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-24",
+      "close": 3.444,
+      "change": -0.099,
+      "change_pct": -2.79,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.163,
+       "change_pct": -4.52,
+       "spark": [
+        3.607,
+        3.571,
+        3.499,
+        3.579,
+        3.543,
+        3.444
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.242,
+       "change_pct": -6.57,
+       "spark": [
+        3.686,
+        3.523,
+        3.409,
+        3.907,
+        6.954,
+        3.311,
+        3.115,
+        3.011,
+        2.969,
+        2.917,
+        3.209,
+        3.065,
+        2.952,
+        2.819,
+        2.67,
+        2.647,
+        2.614,
+        2.767,
+        2.769,
+        2.894,
+        3.018,
+        3.29,
+        3.229,
+        3.12,
+        3.253,
+        3.181,
+        3.265,
+        2.904,
+        2.865,
+        2.662,
+        2.682,
+        2.767,
+        2.776,
+        2.77,
+        2.904,
+        2.822,
+        2.891,
+        3.023,
+        3.026,
+        3.203,
+        3.198,
+        2.79,
+        2.817,
+        2.959,
+        3.215,
+        3.372,
+        3.269,
+        3.659,
+        3.974,
+        3.607,
+        3.444
+       ]
+      },
+      "spark": [
+       3.491,
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584,
+       3.477,
+       3.607,
+       3.648,
+       3.974,
+       3.971,
+       3.939,
+       3.852,
+       3.897,
+       3.607,
+       3.571,
+       3.499,
+       3.579,
+       3.543,
+       3.444
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-24",
+      "close": 5.455,
+      "change": 0.044,
+      "change_pct": 0.81,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-12-17",
+       "change": 0.043,
+       "change_pct": 0.8,
+       "spark": [
+        5.411,
+        5.383,
+        5.416,
+        5.389,
+        5.411,
+        5.455
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.175,
+       "change_pct": -3.11,
+       "spark": [
+        5.63,
+        5.924,
+        5.985,
+        5.773,
+        5.828,
+        6.062,
+        5.896,
+        5.793,
+        5.979,
+        5.855,
+        5.845,
+        5.554,
+        5.529,
+        5.624,
+        5.748,
+        6.067,
+        6.076,
+        5.926,
+        6.128,
+        6.568,
+        6.257,
+        6.359,
+        6.264,
+        6.431,
+        6.357,
+        6.097,
+        6.172,
+        6.33,
+        6.511,
+        6.322,
+        6.619,
+        6.612,
+        6.483,
+        6.709,
+        6.506,
+        6.804,
+        6.431,
+        6.678,
+        6.559,
+        6.596,
+        6.611,
+        6.543,
+        6.641,
+        6.403,
+        6.274,
+        5.66,
+        5.332,
+        5.618,
+        5.475,
+        5.411,
+        5.455
+       ]
+      },
+      "spark": [
+       5.517,
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.578,
+       5.469,
+       5.503,
+       5.578,
+       5.475,
+       5.389,
+       5.235,
+       5.244,
+       5.222,
+       5.411,
+       5.383,
+       5.416,
+       5.389,
+       5.411,
+       5.455
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-26",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 43,
+    "lo": 32,
+    "rain": 2,
+    "wind": 12,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-27",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 47,
+    "lo": 33,
+    "rain": 56,
+    "wind": 12,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
