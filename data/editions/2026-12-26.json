@@ -1,0 +1,3652 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-27T05:16:06+00:00",
+ "model": null,
+ "item_count": 328,
+ "event_count": 239,
+ "usage": null,
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 8,
+     "outlets": [
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+       "url": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+       "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+       "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+       "url": "https://www.washingtontimes.com/news/2026/dec/26/russia-hits-kyiv-missiles-christmas-truce-ends-killing-1/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+       "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+       "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+     "lede": null,
+     "body": [
+      "Russia ended its two-day Christmas ceasefire with Ukraine by bombarding the capital city of Kyiv with ballistic missiles early Saturday morning. The strikes came shortly after the ceasefire ended at 9:01 p.m. local time. Kyiv Mayor Vitali Klitschko announced on social media that his city was under attack. “Explosions in Kyiv,” Klitschko posted on Telegram. […]"
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/NativityChristmasLights2.jpg/960px-NativityChristmasLights2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 686,
+      "file_page": "https://commons.wikimedia.org/wiki/File:NativityChristmasLights2.jpg",
+      "author": "File:NativityChristmasLights.jpg: derivative work: Crumpled Fire",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Christmas",
+      "file": "NativityChristmasLights2.jpg",
+      "article": "https://en.wikipedia.org/wiki/Christmas"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Post",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
+       "url": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+       "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "White House warns Cuba’s communist regime ‘falling apart’ — as US Navy warship spotted off nation’s coast",
+       "url": "https://nypost.com/2026/12/26/us-news/cubas-communist-regime-falling-apart-white-house/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+       "url": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Lawmakers from both parties oppose military operation against Cuba",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4844877/lawmakers-both-parties-oppose-military-operation-cuba/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Why are tensions high between the US and Cuba right now?",
+       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Waltz: Cuban regime about to collapse",
+       "url": "https://www.washingtontimes.com/news/2026/dec/26/waltz-cuban-regime-collapse/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+       "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
+       "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Bannon on possible Cuba operation: 'MAGA supporters have seen enough wars'",
+       "url": "https://thehill.com/media/6302774-bannon-warns-trump-cuba-action/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "US raises pressure on Cuba amid signs of possible military action",
+       "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
+     "lede": null,
+     "body": [
+      "U.S. Ambassador to the United Nations Mike Waltz criticized Cuba on Saturday amid escalating threats from the Trump administration to launch a military intervention in the country. “The regime is losing its footing, it’s shaky,” Waltz said in a video shared on social media. “It’s the most diplomatically isolated that it has ever been, and..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "Fox News",
+      "New York Post",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "What to Know About the Anti-Government Protests in Israel",
+       "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+       "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Israeli leader warns against 'immediate threat' as latest anti-government protest begins",
+       "url": "https://www.washingtontimes.com/news/2026/dec/26/israeli-leader-warns-immediate-threat-anti-government-protest/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "What to Know About the Anti-Government Protests in Israel",
+     "lede": null,
+     "body": [
+      "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "NPR",
+      "New York Times",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "Financial Times",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+       "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses",
+       "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+     "lede": null,
+     "body": [
+      "Iraq’s interior ministry issued a heavy security force response in the country’s capital city after an Iran-backed militia threatened the U.S. Embassy in Baghdad on Saturday. Interior Minister Yasser al-Maliki directed the ministry’s security forces to deploy in large numbers across Baghdad after the heavily armed militia, Kataib Hezbollah, warned residents to “stay at least..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Financial Times",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/960px-5628442718_b10fc2c47f_o.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 630,
+      "file_page": "https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg",
+      "author": "USACE HQ , JIM GORDAN, CIV, USACE",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Baghdad",
+      "file": "5628442718_b10fc2c47f_o.jpg",
+      "article": "https://en.wikipedia.org/wiki/Baghdad"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
+       "url": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Feds reportedly issue at least 80 subpoenas in Ilhan Omar probe that includes alleged bro marriage",
+       "url": "https://nypost.com/2026/12/26/us-news/feds-issue-at-least-80-subpoenas-in-sweeping-ilhan-omar-immigration-probe-that-includes-alleged-marriage-to-brother-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
+       "url": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
+     "lede": null,
+     "body": [
+      "Hindi Omar Mohamed, subpoenaed in the Ilhan Omar immigration probe, sought to withdraw from grand jury testimony, citing a brain aneurysm, her lawyer says."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "New York Post",
+      "New York Times"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ilhan_Omar%2C_official_portrait%2C_116th_Congress_%28cropped%29_A.jpg/960px-Ilhan_Omar%2C_official_portrait%2C_116th_Congress_%28cropped%29_A.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1197,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Ilhan_Omar,_official_portrait,_116th_Congress_(cropped)_A.jpg",
+      "author": "Kristie Boyd; U.S. House Office of Photography",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Ilhan Omar",
+      "file": "Ilhan_Omar,_official_portrait,_116th_Congress_(cropped)_A.jpg",
+      "article": "https://en.wikipedia.org/wiki/Ilhan_Omar"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "NPR",
+      "New York Times",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Vance favored over Rubio for 2028 GOP presidential nomination: Poll",
+       "url": "https://www.washingtontimes.com/news/2026/dec/26/vance-favored-rubio-2028-gop-presidential-nomination-poll/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+       "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Ahead of 2028, Vance navigates the VP trap",
+       "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Vance favored over Rubio for 2028 GOP presidential nomination: Poll",
+     "lede": null,
+     "body": [
+      "Vice President J.D. Vance was picked over Secretary of State Marco Rubio in a new poll among likely voters ahead of the race for the 2028 GOP presidential nomination."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "NPR",
+      "New York Times",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 6,
+     "outlets": [
+      "Fox News",
+      "Gothamist",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
+       "url": "https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Missing autistic boy, 5, found dead near Staten Island home on Christmas",
+       "url": "https://gothamist.com/news/missing-autistic-boy-5-found-dead-near-staten-island-home-on-christmas",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Staten Island Boy With Autism Found Dead in Water on Christmas Day",
+       "url": "https://www.nytimes.com/2026/12/26/nyregion/staten-island-boy-autism-dead.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NYPD searching for autistic boy, 11, who vanished from NYCHA apartment on Christmas",
+       "url": "https://nypost.com/2026/12/26/us-news/nyc-autistic-boy-vanished-from-nycha-apartment-on-christmas/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
+     "lede": null,
+     "body": [
+      "Shawnelliott Caldwell, 5, was found dead in the water off Navy Pier Court hours after vanishing from his Staten Island home on Christmas Day, police said."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "Gothamist",
+      "New York Post",
+      "New York Times"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Look_out_point_%28cropped%29.jpg/960px-Look_out_point_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 591,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Look_out_point_(cropped).jpg",
+      "author": "Jesse Vega",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Staten Island",
+      "file": "Look_out_point_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Staten_Island"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Gothamist",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "More rain expected in NYC on Sunday and Monday",
+       "url": "https://gothamist.com/news/more-rain-expected-in-nyc-on-sunday-and-monday",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Coastal storm set to batter NYC, tri-state area with heavy rain, 50 mph wind gusts before giving way to clear NYE",
+       "url": "https://nypost.com/2026/12/26/us-news/coastal-storm-set-to-batter-nyc-with-heavy-rain-and-50-mph-wind-gusts-before-dry-nye/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Northeast Faces Heavy Rain and Some Snow on the Heels of Holiday Storm",
+       "url": "https://www.nytimes.com/2026/12/26/weather/northeast-storm-snow-rain.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "More rain expected in NYC on Sunday and Monday",
+     "lede": null,
+     "body": [
+      "More rain is expected in New York City, beginning on Sunday evening. The rain comes days after New York City had its wettest Christmas Eve ever. [ more › ]"
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Gothamist",
+      "New York Post",
+      "New York Times"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City",
+      "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Gothamist",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "‘Disoriented’ Arctic seabird found in Brooklyn after ‘mistaking wet pavement for water’",
+       "url": "https://nypost.com/2026/12/26/us-news/disoriented-arctic-seabird-found-in-brooklyn-after-mistaking-wet-pavement-for-water/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Elusive Arctic seabird found in Brooklyn on Christmas Eve",
+       "url": "https://gothamist.com/news/elusive-arctic-seabird-found-in-brooklyn-on-christmas-eve",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "‘Disoriented’ Arctic seabird found in Brooklyn after ‘mistaking wet pavement for water’",
+     "lede": null,
+     "body": [
+      "Everyone wants to spend Christmas in the Big Apple."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Gothamist",
+      "New York Post"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Brooklyn_skyline.jpg/960px-Brooklyn_skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_skyline.jpg",
+      "author": "Sashimi-b",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Brooklyn",
+      "file": "Brooklyn_skyline.jpg",
+      "article": "https://en.wikipedia.org/wiki/Brooklyn"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "amNY"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "2026 YEAR IN REVIEW: The most notable cases and trials in New York’s courts this year",
+       "url": "https://www.amny.com/news/2026-year-in-review-notable-cases-trials/",
+       "source": "amNY",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "2026 YEAR IN REVIEW: The most notable cases and trials in New York’s courts this year",
+     "lede": null,
+     "body": [
+      "New York’s courts were full of high-profile and high-stakes cases this year, and amNewYork Law was there to cover them. From Luigi Mangione pleading guilty to charges over the killing of UnitedHealthcare CEO Brian Thompson to litigation against Mayor Zohran Mamdani’s City Hall to Venezuelan leader Nicolás Maduro being kidnapped and flown into Manhattan federal... Read More"
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "amNY"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Sarah Huckabee Sanders argues Republicans should return to traditional conservative principles rather than embrace economic populism as the party looks toward 2028",
+       "url": "https://www.wsj.com/politics/policy/sarah-huckabee-sanders-says-tax-cuts-not-populism-are-the-gops-way-back-8f7bf0d0",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
+       "url": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Sarah Huckabee Sanders says Republicans must return to ‘conservative roots’ in 2028",
+       "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4844965/sarah-huckabee-sanders-republicans-return-conservative-roots-2028/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Sarah Huckabee Sanders argues Republicans should return to traditional conservative principles rather than embrace economic populism as the party looks toward 2028",
+     "lede": null,
+     "body": [
+      "The Arkansas governor, a former White House press secretary, was a rare Republican bright spot in the midterms. Now she is in the mix of possible 2028 presidential candidates."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Governor_Sarah_Huckabee_Sanders_2026.jpg/960px-Governor_Sarah_Huckabee_Sanders_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1233,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Governor_Sarah_Huckabee_Sanders_2026.jpg",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Sarah Huckabee Sanders",
+      "file": "Governor_Sarah_Huckabee_Sanders_2026.jpg",
+      "article": "https://en.wikipedia.org/wiki/Sarah_Huckabee_Sanders"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "Washington Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump administration warns American tourists of reported Christmas ban in Maldives",
+       "url": "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump administration warns American tourists of reported Christmas ban in tropical island",
+       "url": "https://nypost.com/2026/12/26/world-news/trump-administration-warns-american-tourists-of-reported-christmas-ban-in-maldives/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Maldives issues Christmas ban for tourists; Trump team calls out country",
+       "url": "https://www.washingtontimes.com/news/2026/dec/26/maldives-issues-christmas-ban-tourists-trump-team-calls-country/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Trump administration warns American tourists of reported Christmas ban in Maldives",
+     "lede": null,
+     "body": [
+      "The State Department is vowing to help U.S. citizens after a reported Maldives directive called for banning Christmas celebrations across the island nation."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "New York Post",
+      "Washington Times"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/NativityChristmasLights2.jpg/960px-NativityChristmasLights2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 686,
+      "file_page": "https://commons.wikimedia.org/wiki/File:NativityChristmasLights2.jpg",
+      "author": "File:NativityChristmasLights.jpg: derivative work: Crumpled Fire",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Christmas",
+      "file": "NativityChristmasLights2.jpg",
+      "article": "https://en.wikipedia.org/wiki/Christmas"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump’s DNI warns feds will ‘step in’ if NYC ‘can’t deliver safety’ on subways",
+       "url": "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
+       "url": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump shares Post column while putting NYC subways on notice in pair of Christmas posts",
+       "url": "https://nypost.com/2026/12/26/us-news/trump-put-nyc-subways-on-notice-in-christmas-posts-including-post-column/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Trump’s DNI warns feds will ‘step in’ if NYC ‘can’t deliver safety’ on subways",
+     "lede": null,
+     "body": [
+      "Jay Clayton, the US Director of National Intelligence, claimed the 'federal tools' will be brought to the subway network."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump and Federal Reserve set for confrontation in 2027",
+       "url": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+       "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Trump and Federal Reserve set for confrontation in 2027",
+     "lede": null,
+     "body": [
+      "President Trump and the Federal Reserve are on a collision course heading into 2027, as the central bank is likely to further hike interest rates despite the president's opposition. The president locking horns with the Fed would come on the heels of a year marked by Trump and his administration repeatedly threatening the Fed’s independence..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "CNBC",
+      "The Hill"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 2,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Retailers are closing out 2026 with big price cuts — here's what's worth buying",
+       "url": "https://www.foxnews.com/deals/end-of-year-sales",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Retailers are closing out 2026 with big price cuts — here's what's worth buying",
+     "lede": null,
+     "body": [
+      "Extended holiday sales offer deep cuts on Dyson vacuums, Apple AirPods, Hoka sneakers and power tools, with savings reaching up to 79%."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+       "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Boxing Day sales off to steady start, early data suggests",
+       "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Watch: Are Boxing Day sales as popular as they used to be?",
+     "lede": null,
+     "body": [
+      "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Eaton_Centre_Boxing_Day%2C_2019.jpg/960px-Eaton_Centre_Boxing_Day%2C_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Eaton_Centre_Boxing_Day,_2019.jpg",
+      "author": "Chickenwaddle77",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Boxing Day",
+      "file": "Eaton_Centre_Boxing_Day,_2019.jpg",
+      "article": "https://en.wikipedia.org/wiki/Boxing_Day"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "One-of-a-kind Clint Eastwood represented American greatness",
+       "url": "https://nypost.com/2026/12/26/business/clint-eastwood-represented-american-greatness/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "One-of-a-kind Clint Eastwood represented American greatness",
+     "lede": null,
+     "body": [
+      "Indeed, it takes only a couple of minutes or even seconds of Clint Eastwood to clearly see that, in the age of AI algos threatening to supplant human talent, Clint Eastwood was proof they really can’t."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Post"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1440,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg",
+      "author": "Lance Cpl. Melissa I. Ugalde",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Clint Eastwood",
+      "file": "Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+       "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Forget humanoids for routine factory work, says Japanese robotics boss",
+     "lede": null,
+     "body": [
+      "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief"
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "China Industrial Profit Growth Slows in November",
+       "url": "https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "China Industrial Profit Growth Slows in November",
+     "lede": null,
+     "body": [],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Boko Haram attack kills dozens of Chadian soldiers",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+       "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "lede": null,
+     "body": [
+      "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "NPR",
+      "Washington Examiner"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lake_Chad_%28MODIS_2018-06-07%29.jpg/960px-Lake_Chad_%28MODIS_2018-06-07%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 744,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Lake_Chad_(MODIS_2018-06-07).jpg",
+      "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Lake Chad",
+      "file": "Lake_Chad_(MODIS_2018-06-07).jpg",
+      "article": "https://en.wikipedia.org/wiki/Lake_Chad"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "New York Times",
+      "Washington Examiner",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "2026 YEAR IN REVIEW: These were this year’s top NYC news stories",
+       "url": "https://www.amny.com/news/top-nyc-news-stories-in-2026/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "The year in numbers that defined the US",
+       "url": "https://www.washingtonexaminer.com/news/entertainment/4837026/2026-year-in-numbers-us/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Best of 2026, Canada Edition",
+       "url": "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "2026 YEAR IN REVIEW: These were this year’s top NYC news stories",
+     "lede": null,
+     "body": [
+      "As 2026 draws to a close, NYC has delivered a year of many headline-making moments. Marked by victories, celebrations, moments of remembrance and heartbreak – with plenty in between – the year brought with it significant moments in politics and society, sports, crime and other topics that kept New Yorkers across the boroughs talking. The... Read More"
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Times",
+      "Washington Examiner",
+      "amNY"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "NPR",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+       "url": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+       "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+     "lede": null,
+     "body": [
+      "The Israeli army said that the soldier, who was abducted by Hamas over three years ago, was killed two days later by an airstrike while being held in a building in Gaza. Staff Sgt. Tamir Nimrodi was one of 251 people who were taken hostage in Hamas’ attack on Oct. 7, 2023, which sparked the..."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "NPR",
+      "The Hill"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+       "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+     "lede": null,
+     "body": [
+      "European leaders are standing with Finland after the country confirmed it shot down a Russian missile, the latest incursion by Russia into Europe but the first in Finland. Finland shot down an object that crossed its eastern border Wednesday and later said it had been in contact with Russian authorities, but declined to share details...."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "The Hill"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "SF tech bro torched for bragging about Christmas Day hustle: ‘What’s it like to be dead inside?’",
+       "url": "https://nypost.com/2026/12/26/tech/tech-bro-torched-for-bragging-about-working-on-christmas/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "SF tech bro torched for bragging about Christmas Day hustle: ‘What’s it like to be dead inside?’",
+     "lede": null,
+     "body": [
+      "\"No day better to work than when your competitors are being lazy with their loved ones!\""
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Post"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
+       "url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
+     "lede": null,
+     "body": [
+      "AI is expected to suck up even more of our time in the coming years, according to a new report."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Luxury yachts prove no safe harbour from cyber attack",
+       "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Luxury yachts prove no safe harbour from cyber attack",
+     "lede": null,
+     "body": [
+      "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail"
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "10 Ways Science Is Under Siege",
+       "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "10 Ways Science Is Under Siege",
+     "lede": null,
+     "body": [
+      "President Trump has shaken the American research engine to its core."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
+       "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
+     "lede": null,
+     "body": [
+      "These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Times"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Can Diet Weaken, or Strengthen, Mental Health?",
+       "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": null,
+     "headline": "Can Diet Weaken, or Strengthen, Mental Health?",
+     "lede": null,
+     "body": [
+      "Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Times"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
+       "url": "https://www.foxnews.com/health/illinois-man-23-dies-contracting-rare-powassan-virus-single-tick-bite",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "23-year-old dies from tick disease you’ve probably never heard of — and cases are rising in the US",
+       "url": "https://nypost.com/2026/12/26/health/23-year-old-dies-from-tick-disease-youve-probably-never-heard-of/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
+     "lede": null,
+     "body": [
+      "Chandler Reliford of Illinois died after a tick bite led to Powassan virus, seizures and paralysis, as U.S. cases hit a record high in 2025, data show."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": false,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Powassan_ON.JPG/960px-Powassan_ON.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Powassan_ON.JPG",
+      "author": "P199",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Powassan",
+      "file": "Powassan_ON.JPG",
+      "article": "https://en.wikipedia.org/wiki/Powassan"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
+       "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "Fire rips through retirement home killing 14 on Christmas Day: report",
+     "lede": null,
+     "body": [
+      "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people as oxygen cylinders for oxygen therapy fueled the spread."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News",
+      "Fox News"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "More Americans die of heart attacks on these 3 holiday dates, research shows",
+       "url": "https://www.foxnews.com/health/more-americans-die-heart-attacks-3-holiday-dates-research-shows",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Americans more likely to die of heart attacks on 3 key dates — especially around the holidays",
+       "url": "https://nypost.com/2026/12/26/health/americans-more-likely-to-die-of-heart-attacks-on-3-key-dates-especially-around-the-holidays/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "More Americans die of heart attacks on these 3 holiday dates, research shows",
+     "lede": null,
+     "body": [
+      "Heart attack deaths peak around the holidays, with the American Heart Association reporting cardiac deaths highest on Dec. 25, Dec. 26 and Jan. 1."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": false,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "It could be another bumpy year for the health service as 2027 approaches",
+       "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": null,
+     "headline": "It could be another bumpy year for the health service as 2027 approaches",
+     "lede": null,
+     "body": [
+      "As Northern Ireland prepares to head to the polls, what are the biggest challenges and changes facing the health service in 2027?"
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "BBC News"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-26",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-24",
+      "close": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "week": {
+       "from": "2026-12-17",
+       "change": 234.33,
+       "change_pct": 3.26,
+       "spark": [
+        7196.6,
+        7301.33,
+        7349.16,
+        7318.07,
+        7378.44,
+        7430.93
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 585.43,
+       "change_pct": 8.55,
+       "spark": [
+        6845.5,
+        6902.05,
+        6977.27,
+        6796.86,
+        6978.6,
+        6917.81,
+        6941.81,
+        6881.31,
+        6946.13,
+        6869.5,
+        6775.8,
+        6624.7,
+        6591.9,
+        6575.32,
+        6824.66,
+        7041.28,
+        7108.4,
+        7209.01,
+        7337.11,
+        7501.24,
+        7445.72,
+        7580.06,
+        7383.74,
+        7431.46,
+        7472.79,
+        7440.43,
+        7503.85,
+        7543.59,
+        7509.2,
+        7428.78,
+        7736.52,
+        7728.2,
+        7691.76,
+        7677.28,
+        7631.47,
+        7636.36,
+        7551.81,
+        7706.03,
+        7651.54,
+        7801.77,
+        7718.94,
+        7757.17,
+        7743.98,
+        7688.62,
+        7619.38,
+        7323.63,
+        7182.78,
+        7405.98,
+        7046.57,
+        7196.6,
+        7430.93
+       ]
+      },
+      "spark": [
+       7297.49,
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07,
+       7222.54,
+       7257.08,
+       7258.07,
+       7046.57,
+       7066.17,
+       6984.58,
+       6893.46,
+       6974.08,
+       7196.6,
+       7301.33,
+       7349.16,
+       7318.07,
+       7378.44,
+       7430.93
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-24",
+      "close": 25187.15,
+      "change": 158.189,
+      "change_pct": 0.63,
+      "week": {
+       "from": "2026-12-17",
+       "change": 766.971,
+       "change_pct": 3.14,
+       "spark": [
+        24420.18,
+        24888.18,
+        25017.279,
+        24745.98,
+        25028.961,
+        25187.15
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1945.16,
+       "change_pct": 8.37,
+       "spark": [
+        23241.99,
+        23395.82,
+        23733.9,
+        22954.32,
+        23817.1,
+        23255.189,
+        23102.471,
+        22753.631,
+        23152.08,
+        22807.48,
+        22716.131,
+        22152.42,
+        21929.82,
+        21840.949,
+        22822.42,
+        24102.699,
+        24438.5,
+        24892.311,
+        25806.199,
+        26635.221,
+        26293.1,
+        26972.619,
+        25709.43,
+        25888.84,
+        26166.6,
+        25820.141,
+        25818.689,
+        26107.01,
+        25837.211,
+        24876.91,
+        26584.99,
+        26445.449,
+        26289.711,
+        26151.301,
+        26099.77,
+        26253.34,
+        25978.43,
+        26936.039,
+        26861.061,
+        27538.689,
+        26692.869,
+        26702.859,
+        26549.85,
+        25736.51,
+        25466.189,
+        24429.881,
+        23585.801,
+        24773.02,
+        23334.34,
+        24420.18,
+        25187.15
+       ]
+      },
+      "spark": [
+       24129.5,
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779,
+       23826.039,
+       24026.109,
+       24063.381,
+       23334.34,
+       23587.961,
+       23308.75,
+       23106.43,
+       23448.5,
+       24420.18,
+       24888.18,
+       25017.279,
+       24745.98,
+       25028.961,
+       25187.15
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-24",
+      "close": 50539.148,
+      "change": 432.688,
+      "change_pct": 0.86,
+      "week": {
+       "from": "2026-12-17",
+       "change": 1565.359,
+       "change_pct": 3.2,
+       "spark": [
+        48973.789,
+        49574.629,
+        49799.828,
+        49781.23,
+        50106.461,
+        50539.148
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 2475.859,
+       "change_pct": 5.15,
+       "spark": [
+        48063.289,
+        48977.18,
+        49590.199,
+        48488.59,
+        49003.41,
+        49240.988,
+        50188.141,
+        49662.66,
+        49482.148,
+        48739.41,
+        47417.27,
+        46225.148,
+        46429.488,
+        46565.738,
+        48185.801,
+        48578.719,
+        49310.32,
+        49652.141,
+        49596.969,
+        50063.461,
+        50285.66,
+        51032.461,
+        50866.781,
+        51202.262,
+        51712.711,
+        52182.738,
+        52925.148,
+        52508.27,
+        52224.641,
+        52747.32,
+        54085.879,
+        53791.852,
+        53343.398,
+        53577.398,
+        52766.879,
+        52380.66,
+        51461.898,
+        51511.59,
+        50906.051,
+        51179.871,
+        51621.48,
+        52856.09,
+        52475.102,
+        53356.121,
+        52486.488,
+        50198.172,
+        50182.949,
+        51156.871,
+        49148.59,
+        48973.789,
+        50539.148
+       ]
+      },
+      "spark": [
+       50774.941,
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789,
+       50420.609,
+       50738.801,
+       50735.172,
+       49148.59,
+       48993.879,
+       48499.551,
+       47713.512,
+       47916.422,
+       48973.789,
+       49574.629,
+       49799.828,
+       49781.23,
+       50106.461,
+       50539.148
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-24",
+      "close": 5.028,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "change_bp": 0,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-17",
+       "change": 0.057,
+       "change_pct": 1.15,
+       "change_bp": 6,
+       "spark": [
+        4.971,
+        4.979,
+        5.01,
+        5.011,
+        5.028,
+        5.028
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.865,
+       "change_pct": 20.78,
+       "change_bp": 86,
+       "spark": [
+        4.163,
+        4.165,
+        4.187,
+        4.295,
+        4.223,
+        4.274,
+        4.147,
+        4.079,
+        4.048,
+        4.08,
+        4.208,
+        4.259,
+        4.328,
+        4.319,
+        4.293,
+        4.309,
+        4.323,
+        4.39,
+        4.392,
+        4.461,
+        4.586,
+        4.453,
+        4.536,
+        4.487,
+        4.509,
+        4.374,
+        4.529,
+        4.585,
+        4.628,
+        4.604,
+        4.627,
+        4.684,
+        4.706,
+        4.639,
+        4.796,
+        4.837,
+        5.006,
+        5.114,
+        5.293,
+        5.277,
+        5.19,
+        5.146,
+        5.045,
+        4.894,
+        4.998,
+        5.066,
+        4.848,
+        5.076,
+        4.929,
+        4.971,
+        5.028
+       ]
+      },
+      "spark": [
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979,
+       5.01,
+       5.011,
+       5.028,
+       5.028
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-24",
+      "close": 5.432,
+      "change": 0.006,
+      "change_pct": 0.11,
+      "change_bp": 1,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-17",
+       "change": 0.068,
+       "change_pct": 1.27,
+       "change_bp": 7,
+       "spark": [
+        5.364,
+        5.372,
+        5.399,
+        5.41,
+        5.426,
+        5.432
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.592,
+       "change_pct": 12.23,
+       "change_bp": 59,
+       "spark": [
+        4.84,
+        4.854,
+        4.84,
+        4.92,
+        4.832,
+        4.906,
+        4.788,
+        4.706,
+        4.694,
+        4.716,
+        4.857,
+        4.881,
+        4.897,
+        4.9,
+        4.897,
+        4.929,
+        4.918,
+        4.987,
+        4.969,
+        5.012,
+        5.112,
+        4.993,
+        4.999,
+        4.975,
+        4.947,
+        4.86,
+        5.043,
+        5.094,
+        5.13,
+        5.096,
+        5.19,
+        5.236,
+        5.285,
+        5.174,
+        5.268,
+        5.286,
+        5.349,
+        5.401,
+        5.638,
+        5.661,
+        5.525,
+        5.439,
+        5.361,
+        5.282,
+        5.356,
+        5.412,
+        5.235,
+        5.418,
+        5.303,
+        5.364,
+        5.432
+       ]
+      },
+      "spark": [
+       5.325,
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378,
+       5.366,
+       5.367,
+       5.312,
+       5.303,
+       5.267,
+       5.242,
+       5.243,
+       5.298,
+       5.364,
+       5.372,
+       5.399,
+       5.41,
+       5.426,
+       5.432
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-24",
+      "close": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44,
+      "week": {
+       "from": "2026-12-17",
+       "change": 92.77,
+       "change_pct": 1.8,
+       "spark": [
+        5153.66,
+        5150.48,
+        5290.34,
+        5173.41,
+        5223.44,
+        5246.43
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 1032.26,
+       "change_pct": 24.49,
+       "spark": [
+        4214.17,
+        4309.63,
+        4586.32,
+        4840.74,
+        4990.07,
+        5224.36,
+        5089.14,
+        5507.01,
+        6083.86,
+        5583.9,
+        5583.25,
+        5763.22,
+        5460.46,
+        5234.05,
+        5778.01,
+        6226.05,
+        6475.81,
+        6598.87,
+        7822.24,
+        7516.04,
+        8047.51,
+        8801.49,
+        7730.82,
+        8864.24,
+        8471.02,
+        8303.41,
+        7246.79,
+        7284.41,
+        7096.89,
+        5593.56,
+        6296.38,
+        6813.34,
+        6912.95,
+        6788.88,
+        6687.21,
+        6909.91,
+        6894.23,
+        6870.81,
+        6803.9,
+        5554.22,
+        5533.77,
+        5937.66,
+        5383.8,
+        5342.73,
+        5137.89,
+        4711.21,
+        5518.27,
+        5351.09,
+        5153.66,
+        5246.43
+       ]
+      },
+      "spark": [
+       4915.68,
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55,
+       5223.94,
+       5328.41,
+       5260.88,
+       5351.09,
+       5064.32,
+       5131.24,
+       5010.04,
+       5039.69,
+       5153.66,
+       5150.48,
+       5290.34,
+       5173.41,
+       5223.44,
+       5246.43
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-25",
+      "close": 60245.039,
+      "change": -370.352,
+      "change_pct": -0.61,
+      "week": {
+       "from": "2026-12-18",
+       "change": -237.312,
+       "change_pct": -0.39,
+       "spark": [
+        60482.352,
+        61438.762,
+        61013.602,
+        60196.629,
+        60615.391,
+        60245.039
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 9905.559,
+       "change_pct": 19.68,
+       "spark": [
+        50339.48,
+        51117.262,
+        53936.172,
+        53846.871,
+        53322.852,
+        54253.68,
+        56806.41,
+        57321.09,
+        56279.051,
+        54248.391,
+        53700.391,
+        53749.621,
+        53739.68,
+        56308.422,
+        58134.238,
+        59585.859,
+        59284.922,
+        62742.57,
+        60550.59,
+        64996.09,
+        66734.242,
+        65416.629,
+        69404.5,
+        69788.383,
+        70062.32,
+        68256.961,
+        67743.5,
+        66115.602,
+        61434.191,
+        66300.438,
+        68308.594,
+        66216.789,
+        66131.977,
+        64214.48,
+        65270.949,
+        64136.25,
+        65481.27,
+        70683.977,
+        67744.289,
+        64621.238,
+        63954.191,
+        61077.898,
+        60819.359,
+        59444.211,
+        58711.109,
+        59944.73,
+        57564.609,
+        60482.352,
+        60245.039
+       ]
+      },
+      "spark": [
+       60070.75,
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73,
+       59623.359,
+       60012.328,
+       59354.988,
+       59814.039,
+       57564.609,
+       58683.559,
+       58198.211,
+       58033.109,
+       59765.961,
+       60482.352,
+       61438.762,
+       61013.602,
+       60196.629,
+       60615.391,
+       60245.039
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-25",
+      "close": 3557.737,
+      "change": -25.987,
+      "change_pct": -0.73,
+      "week": {
+       "from": "2026-12-18",
+       "change": -62.003,
+       "change_pct": -1.71,
+       "spark": [
+        3619.74,
+        3624.261,
+        3603.057,
+        3578.627,
+        3583.724,
+        3557.737
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -411.103,
+       "change_pct": -10.36,
+       "spark": [
+        3968.84,
+        4085.772,
+        4126.093,
+        4116.94,
+        4151.238,
+        4102.202,
+        4131.985,
+        4146.631,
+        4108.567,
+        4129.103,
+        4006.552,
+        3889.083,
+        3919.285,
+        3986.225,
+        4051.425,
+        4079.9,
+        4160.174,
+        4242.572,
+        4162.185,
+        4093.727,
+        4083.974,
+        3993.226,
+        4108.076,
+        4120.281,
+        4028.904,
+        4036.588,
+        3882.413,
+        3876.777,
+        3804.693,
+        3900.352,
+        3926.965,
+        3903.721,
+        3956.571,
+        3942.088,
+        3934.404,
+        3875.604,
+        3888.374,
+        3813.791,
+        3716.284,
+        3690.475,
+        3599.017,
+        3649.177,
+        3634.353,
+        3533.793,
+        3606.487,
+        3618.689,
+        3629.098,
+        3619.74,
+        3557.737
+       ]
+      },
+      "spark": [
+       3674.492,
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689,
+       3600.621,
+       3639.595,
+       3635.071,
+       3652.708,
+       3629.098,
+       3632.585,
+       3627.564,
+       3622.139,
+       3616.042,
+       3619.74,
+       3624.261,
+       3603.057,
+       3578.627,
+       3583.724,
+       3557.737
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-24",
+      "close": 22697.41,
+      "change": 103.92,
+      "change_pct": 0.46,
+      "week": {
+       "from": "2026-12-17",
+       "change": 824.74,
+       "change_pct": 3.77,
+       "spark": [
+        21872.67,
+        22006.641,
+        22214.801,
+        22230.68,
+        22593.49,
+        22697.41
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -2933.129,
+       "change_pct": -11.44,
+       "spark": [
+        25630.539,
+        26710.449,
+        26848.471,
+        26487.51,
+        27126.949,
+        26834.77,
+        27183.15,
+        26413.35,
+        26630.539,
+        25757.289,
+        25465.6,
+        25277.32,
+        24951.881,
+        25893.02,
+        25947.32,
+        26163.24,
+        26111.84,
+        26626.279,
+        26389.039,
+        25386.52,
+        25182.391,
+        24961.949,
+        24718.1,
+        23768.52,
+        23026.68,
+        23496.891,
+        24340.73,
+        25132.289,
+        25310.85,
+        25852.92,
+        25652.82,
+        25471.15,
+        25511.1,
+        25329.73,
+        25317.18,
+        24667.24,
+        25087.75,
+        24523.57,
+        24130.5,
+        24314.17,
+        22934.68,
+        22958.65,
+        24796.98,
+        24008.551,
+        22841.619,
+        22226.881,
+        22536.619,
+        22424.43,
+        21872.67,
+        22697.41
+       ]
+      },
+      "spark": [
+       22694.77,
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52,
+       22351.859,
+       22552.779,
+       22443.289,
+       22424.43,
+       22227.41,
+       22332.369,
+       22126.359,
+       21956.811,
+       21872.67,
+       22006.641,
+       22214.801,
+       22230.68,
+       22593.49,
+       22697.41
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-24",
+      "close": 6257.19,
+      "change": 15.69,
+      "change_pct": 0.25,
+      "week": {
+       "from": "2026-12-17",
+       "change": 205.91,
+       "change_pct": 3.4,
+       "spark": [
+        6051.28,
+        6120.59,
+        6160.26,
+        6173.03,
+        6241.5,
+        6257.19
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 460.97,
+       "change_pct": 7.95,
+       "spark": [
+        5796.22,
+        5904.32,
+        6041.14,
+        5956.17,
+        5891.95,
+        5925.7,
+        6011.29,
+        6059.62,
+        6161.56,
+        5782.89,
+        5748.89,
+        5613.83,
+        5565.93,
+        5692.86,
+        5905.02,
+        5982.63,
+        5860.32,
+        5869.63,
+        5808.45,
+        5976.07,
+        6055.11,
+        6103.33,
+        6056.96,
+        6323.27,
+        6267.53,
+        6360.47,
+        6284.27,
+        6283.61,
+        6210.17,
+        6344.4,
+        6502.56,
+        6545.47,
+        6422.06,
+        6424.73,
+        6382.59,
+        6268.97,
+        6322.9,
+        6272.5,
+        6175.45,
+        6126.73,
+        6168.26,
+        6087.01,
+        6207.07,
+        6231.54,
+        6398.98,
+        6113.86,
+        6014.74,
+        6221.01,
+        6120.96,
+        6051.28,
+        6257.19
+       ]
+      },
+      "spark": [
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54,
+       6188.39,
+       6173.87,
+       6210.3,
+       6120.96,
+       6075.43,
+       6075.15,
+       6008.3,
+       5948.72,
+       6051.28,
+       6120.59,
+       6160.26,
+       6173.03,
+       6241.5,
+       6257.19
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-24",
+      "close": 364.72,
+      "change": 2.61,
+      "change_pct": 0.72,
+      "week": {
+       "from": "2026-12-17",
+       "change": 10.01,
+       "change_pct": 2.82,
+       "spark": [
+        354.71,
+        359.8,
+        361.91,
+        359.13,
+        362.11,
+        364.72
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 29.45,
+       "change_pct": 8.78,
+       "spark": [
+        335.27,
+        338.84,
+        343.03,
+        335.11,
+        343.27,
+        339.85,
+        341.8,
+        338.83,
+        341.83,
+        338.19,
+        333.24,
+        326.02,
+        325.15,
+        323.24,
+        335.45,
+        346.03,
+        349.8,
+        354.18,
+        360.2,
+        367.4,
+        365.09,
+        372.54,
+        363.38,
+        366.36,
+        368.81,
+        367.12,
+        369.61,
+        371.16,
+        369.45,
+        365.99,
+        380.82,
+        380.65,
+        379.04,
+        378.15,
+        375.17,
+        375.56,
+        371.26,
+        378.23,
+        374.24,
+        381.03,
+        376.88,
+        379.15,
+        379.17,
+        376.92,
+        374.25,
+        359.48,
+        353.2,
+        364.87,
+        347.49,
+        354.71,
+        364.72
+       ]
+      },
+      "spark": [
+       359.4,
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9,
+       356.1,
+       357.76,
+       357.97,
+       347.49,
+       348.38,
+       344.55,
+       340.26,
+       343.82,
+       354.71,
+       359.8,
+       361.91,
+       359.13,
+       362.11,
+       364.72
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-24",
+      "close": 680.68,
+      "change": 5.29,
+      "change_pct": 0.78,
+      "week": {
+       "from": "2026-12-17",
+       "change": 19.73,
+       "change_pct": 2.99,
+       "spark": [
+        660.95,
+        670.7,
+        672.5,
+        669.94,
+        675.39,
+        680.68
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 53.55,
+       "change_pct": 8.54,
+       "spark": [
+        627.13,
+        632.46,
+        639.34,
+        623.15,
+        639.7,
+        634.15,
+        636.44,
+        631.15,
+        637.53,
+        630.18,
+        622.03,
+        608.38,
+        605.66,
+        602.3,
+        625.02,
+        644.86,
+        651.26,
+        660.58,
+        672.54,
+        687.73,
+        682.84,
+        695.49,
+        678.0,
+        681.95,
+        686.1,
+        681.01,
+        687.08,
+        691.1,
+        687.87,
+        680.96,
+        708.98,
+        708.42,
+        705.4,
+        704.02,
+        700.28,
+        700.87,
+        693.24,
+        707.6,
+        700.86,
+        714.34,
+        707.43,
+        710.72,
+        709.9,
+        704.78,
+        698.35,
+        671.31,
+        658.87,
+        679.48,
+        646.73,
+        660.95,
+        680.68
+       ]
+      },
+      "spark": [
+       669.79,
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37,
+       662.89,
+       665.88,
+       666.08,
+       646.73,
+       648.43,
+       641.02,
+       633.02,
+       639.83,
+       660.95,
+       670.7,
+       672.5,
+       669.94,
+       675.39,
+       680.68
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-24",
+      "close": 78.5,
+      "change": 0.54,
+      "change_pct": 0.69,
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.03,
+       "change_pct": -0.04,
+       "spark": [
+        78.53,
+        76.92,
+        77.59,
+        77.55,
+        77.96,
+        78.5
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 3.06,
+       "change_pct": 4.06,
+       "spark": [
+        75.44,
+        77.35,
+        78.55,
+        77.73,
+        81.1,
+        80.31,
+        82.35,
+        82.51,
+        84.2,
+        80.34,
+        79.04,
+        77.25,
+        77.08,
+        78.01,
+        81.07,
+        82.63,
+        81.72,
+        83.06,
+        84.25,
+        85.02,
+        84.58,
+        86.06,
+        83.03,
+        85.68,
+        87.06,
+        84.93,
+        84.65,
+        84.66,
+        84.45,
+        83.25,
+        86.45,
+        86.92,
+        86.44,
+        88.12,
+        86.71,
+        87.41,
+        85.41,
+        85.92,
+        84.96,
+        84.79,
+        83.58,
+        84.0,
+        83.75,
+        83.88,
+        83.44,
+        79.24,
+        78.02,
+        81.29,
+        78.13,
+        78.53,
+        78.5
+       ]
+      },
+      "spark": [
+       79.52,
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53,
+       80.06,
+       80.28,
+       80.69,
+       78.13,
+       78.26,
+       77.42,
+       76.59,
+       76.91,
+       78.53,
+       76.92,
+       77.59,
+       77.55,
+       77.96,
+       78.5
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-24",
+      "close": 150.92,
+      "change": 1.03,
+      "change_pct": 0.69,
+      "week": {
+       "from": "2026-12-17",
+       "change": 2.88,
+       "change_pct": 1.95,
+       "spark": [
+        148.04,
+        148.24,
+        149.3,
+        148.8,
+        149.89,
+        150.92
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 9.86,
+       "change_pct": 6.99,
+       "spark": [
+        141.06,
+        143.3,
+        145.24,
+        142.45,
+        147.05,
+        145.61,
+        147.58,
+        147.01,
+        148.91,
+        145.26,
+        143.04,
+        139.82,
+        139.17,
+        139.69,
+        144.95,
+        148.79,
+        149.15,
+        151.2,
+        153.72,
+        156.02,
+        155.21,
+        158.12,
+        153.68,
+        156.29,
+        157.56,
+        155.83,
+        156.34,
+        156.78,
+        156.14,
+        154.35,
+        160.45,
+        160.82,
+        160.06,
+        160.99,
+        159.31,
+        159.89,
+        157.41,
+        159.33,
+        157.85,
+        159.64,
+        157.67,
+        158.59,
+        158.29,
+        157.81,
+        156.71,
+        149.93,
+        147.54,
+        152.7,
+        146.0,
+        148.04,
+        150.92
+       ]
+      },
+      "spark": [
+       150.18,
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86,
+       149.58,
+       150.14,
+       150.5,
+       146.0,
+       146.11,
+       144.65,
+       142.91,
+       144.14,
+       148.04,
+       148.24,
+       149.3,
+       148.8,
+       149.89,
+       150.92
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-24",
+      "close": 70.76,
+      "change": 0.01,
+      "change_pct": 0.01,
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.03,
+       "change_pct": -0.04,
+       "spark": [
+        70.79,
+        70.87,
+        70.72,
+        70.74,
+        70.75,
+        70.76
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3.31,
+       "change_pct": -4.47,
+       "spark": [
+        74.07,
+        74.18,
+        74.22,
+        73.93,
+        74.28,
+        73.93,
+        74.47,
+        74.79,
+        74.91,
+        74.51,
+        73.89,
+        73.68,
+        73.54,
+        73.42,
+        73.75,
+        73.77,
+        73.73,
+        73.5,
+        73.36,
+        73.16,
+        72.93,
+        73.46,
+        72.83,
+        73.24,
+        73.14,
+        73.71,
+        72.85,
+        72.7,
+        72.52,
+        72.64,
+        72.44,
+        72.21,
+        72.22,
+        72.67,
+        71.79,
+        71.73,
+        71.11,
+        70.81,
+        70.15,
+        70.0,
+        70.4,
+        70.75,
+        71.19,
+        71.5,
+        71.1,
+        70.87,
+        71.6,
+        70.64,
+        71.25,
+        70.79,
+        70.76
+       ]
+      },
+      "spark": [
+       71.38,
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91,
+       70.93,
+       70.88,
+       71.13,
+       71.25,
+       71.34,
+       71.51,
+       71.55,
+       71.38,
+       70.79,
+       70.87,
+       70.72,
+       70.74,
+       70.75,
+       70.76
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-24",
+      "close": 3646.7,
+      "change": 28.1,
+      "change_pct": 0.78,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-12-17",
+       "change": -87.9,
+       "change_pct": -2.35,
+       "spark": [
+        3734.6,
+        3677.9,
+        3635.9,
+        3607.3,
+        3618.6,
+        3646.7
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -694.4,
+       "change_pct": -16.0,
+       "spark": [
+        4341.1,
+        4451.5,
+        4614.7,
+        4765.8,
+        5082.6,
+        4935.0,
+        5031.0,
+        5009.5,
+        5226.2,
+        5134.7,
+        5179.1,
+        4896.2,
+        4552.3,
+        4813.1,
+        4818.0,
+        4808.3,
+        4724.0,
+        4629.6,
+        4710.9,
+        4685.3,
+        4542.5,
+        4593.0,
+        4365.3,
+        4238.8,
+        4202.7,
+        4038.9,
+        4157.4,
+        4069.7,
+        4076.4,
+        4038.7,
+        4152.6,
+        4441.1,
+        4420.6,
+        4694.5,
+        4396.4,
+        4460.7,
+        4387.5,
+        4318.4,
+        4186.7,
+        4140.7,
+        4107.9,
+        4150.0,
+        4051.6,
+        4073.0,
+        4000.5,
+        3741.9,
+        3535.8,
+        3770.9,
+        3745.8,
+        3734.6,
+        3646.7
+       ]
+      },
+      "spark": [
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1,
+       3638.8,
+       3734.6,
+       3677.9,
+       3635.9,
+       3607.3,
+       3618.6,
+       3646.7
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-24",
+      "close": 87.94,
+      "change": -2.71,
+      "change_pct": -2.99,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-17",
+       "change": -1.72,
+       "change_pct": -1.92,
+       "spark": [
+        89.66,
+        90.02,
+        90.61,
+        93.9,
+        90.65,
+        87.94
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 27.09,
+       "change_pct": 44.52,
+       "spark": [
+        60.85,
+        61.76,
+        63.87,
+        64.92,
+        67.57,
+        67.33,
+        68.8,
+        70.35,
+        70.85,
+        81.4,
+        91.98,
+        107.38,
+        102.22,
+        101.16,
+        95.92,
+        99.39,
+        105.07,
+        114.01,
+        100.06,
+        105.72,
+        102.58,
+        92.05,
+        93.09,
+        87.33,
+        77.9,
+        73.15,
+        74.16,
+        84.73,
+        91.01,
+        84.09,
+        79.36,
+        88.91,
+        91.02,
+        88.58,
+        94.65,
+        101.21,
+        105.83,
+        103.08,
+        103.53,
+        100.2,
+        106.06,
+        108.82,
+        115.32,
+        94.62,
+        92.76,
+        91.95,
+        94.61,
+        92.94,
+        90.18,
+        89.66,
+        87.94
+       ]
+      },
+      "spark": [
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02,
+       90.61,
+       93.9,
+       90.65,
+       87.94
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-24",
+      "close": 80.63,
+      "change": -0.66,
+      "change_pct": -0.81,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.88,
+       "change_pct": -1.08,
+       "spark": [
+        81.51,
+        81.25,
+        81.94,
+        84.34,
+        81.29,
+        80.63
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 23.21,
+       "change_pct": 40.42,
+       "spark": [
+        57.42,
+        58.32,
+        59.5,
+        60.34,
+        62.39,
+        63.21,
+        63.96,
+        65.19,
+        65.42,
+        74.66,
+        87.25,
+        96.32,
+        90.32,
+        100.12,
+        97.87,
+        94.69,
+        95.85,
+        105.07,
+        94.81,
+        101.17,
+        96.35,
+        87.36,
+        90.54,
+        84.88,
+        74.82,
+        70.75,
+        70.44,
+        79.34,
+        84.91,
+        79.26,
+        75.77,
+        83.2,
+        84.94,
+        82.36,
+        90.22,
+        96.05,
+        102.43,
+        92.16,
+        90.42,
+        88.28,
+        95.09,
+        97.15,
+        102.78,
+        88.12,
+        86.53,
+        83.26,
+        83.68,
+        84.36,
+        81.91,
+        81.51,
+        80.63
+       ]
+      },
+      "spark": [
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51,
+       81.25,
+       81.94,
+       84.34,
+       81.29,
+       80.63
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-24",
+      "close": 3.126,
+      "change": -0.417,
+      "change_pct": -11.77,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.481,
+       "change_pct": -13.34,
+       "spark": [
+        3.607,
+        3.571,
+        3.499,
+        3.579,
+        3.543,
+        3.126
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.56,
+       "change_pct": -15.19,
+       "spark": [
+        3.686,
+        3.523,
+        3.409,
+        3.907,
+        6.954,
+        3.311,
+        3.115,
+        3.011,
+        2.969,
+        2.917,
+        3.209,
+        3.065,
+        2.952,
+        2.819,
+        2.67,
+        2.647,
+        2.614,
+        2.767,
+        2.769,
+        2.894,
+        3.018,
+        3.29,
+        3.229,
+        3.12,
+        3.253,
+        3.181,
+        3.265,
+        2.904,
+        2.865,
+        2.662,
+        2.682,
+        2.767,
+        2.776,
+        2.77,
+        2.904,
+        2.822,
+        2.891,
+        3.023,
+        3.026,
+        3.203,
+        3.198,
+        2.79,
+        2.817,
+        2.959,
+        3.215,
+        3.372,
+        3.269,
+        3.659,
+        3.974,
+        3.607,
+        3.126
+       ]
+      },
+      "spark": [
+       3.491,
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584,
+       3.477,
+       3.607,
+       3.648,
+       3.974,
+       3.971,
+       3.939,
+       3.852,
+       3.897,
+       3.607,
+       3.571,
+       3.499,
+       3.579,
+       3.543,
+       3.126
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-24",
+      "close": 5.514,
+      "change": 0.103,
+      "change_pct": 1.89,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-12-17",
+       "change": 0.102,
+       "change_pct": 1.88,
+       "spark": [
+        5.411,
+        5.383,
+        5.416,
+        5.389,
+        5.411,
+        5.514
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.116,
+       "change_pct": -2.07,
+       "spark": [
+        5.63,
+        5.924,
+        5.985,
+        5.773,
+        5.828,
+        6.062,
+        5.896,
+        5.793,
+        5.979,
+        5.855,
+        5.845,
+        5.554,
+        5.529,
+        5.624,
+        5.748,
+        6.067,
+        6.076,
+        5.926,
+        6.128,
+        6.568,
+        6.257,
+        6.359,
+        6.264,
+        6.431,
+        6.357,
+        6.097,
+        6.172,
+        6.33,
+        6.511,
+        6.322,
+        6.619,
+        6.612,
+        6.483,
+        6.709,
+        6.506,
+        6.804,
+        6.431,
+        6.678,
+        6.559,
+        6.596,
+        6.611,
+        6.543,
+        6.641,
+        6.403,
+        6.274,
+        5.66,
+        5.332,
+        5.618,
+        5.475,
+        5.411,
+        5.514
+       ]
+      },
+      "spark": [
+       5.517,
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.578,
+       5.469,
+       5.503,
+       5.578,
+       5.475,
+       5.389,
+       5.235,
+       5.244,
+       5.222,
+       5.411,
+       5.383,
+       5.416,
+       5.389,
+       5.411,
+       5.514
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-27",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 47,
+    "lo": 34,
+    "rain": 12,
+    "wind": 8,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-28",
+    "code": 71,
+    "summary": "Light snow",
+    "icon": "🌨️",
+    "hi": 45,
+    "lo": 40,
+    "rain": 100,
+    "wind": 24,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
