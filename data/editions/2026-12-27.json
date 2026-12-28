@@ -1,0 +1,4269 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-28T05:18:39+00:00",
+ "model": "haiku",
+ "item_count": 360,
+ "event_count": 259,
+ "usage": {
+  "input_tokens": 94,
+  "output_tokens": 74536,
+  "cache_creation_input_tokens": 74774,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 58888,
+  "cost_usd": 0.0522,
+  "calls": 47,
+  "total_tokens": 149404
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "What did President Trump give himself to decide on possible action against Cuba?",
+     "options": [
+      "A couple of weeks",
+      "Until Congress votes",
+      "Until the end of the year",
+      "A couple of days"
+     ],
+     "answer": 0,
+     "why": "Trump said he gave himself \"a couple of weeks\" to decide, while lawmakers urged restraint and Caribbean nations offered to mediate.",
+     "story": 1
+    },
+    {
+     "q": "What is the estimated annual amount Somalia receives from its diaspora, which Trump's planned order would target?",
+     "options": [
+      "$2 billion",
+      "$200 million",
+      "$500 million",
+      "$20 billion"
+     ],
+     "answer": 0,
+     "why": "The BBC estimates Somalia receives about $2 billion a year from its diaspora, and Trump plans to ban US remittances to the country.",
+     "story": 2
+    },
+    {
+     "q": "How will the AI chip export bill become law, given Trump's choice?",
+     "options": [
+      "It was struck down by the courts",
+      "He signed it with a statement",
+      "He neither signed nor vetoed it, so it becomes law automatically",
+      "He vetoed it and Congress overrode him"
+     ],
+     "answer": 2,
+     "why": "Trump said he won't sign or veto the Export Controls Modernization Act, so it becomes law automatically under the process for bills not acted on within 10 days.",
+     "story": 3
+    },
+    {
+     "q": "Who did Israel kill in the air strike near Beirut?",
+     "options": [
+      "Iran's top military commander",
+      "Israel's defense minister",
+      "A senior Hamas leader",
+      "Hezbollah's chief of staff, Bilal Abu Issa"
+     ],
+     "answer": 3,
+     "why": "Israel's foreign ministry named the dead man as Bilal Abu Issa, Hezbollah's chief of staff, in a strike described as precise and targeted.",
+     "story": 4
+    },
+    {
+     "q": "What kind of infrastructure did Zelensky say the overnight Russian strikes hit?",
+     "options": [
+      "Energy infrastructure and residential areas",
+      "Only military airfields",
+      "Railway bridges and ports",
+      "Government buildings in Kyiv"
+     ],
+     "answer": 0,
+     "why": "Zelensky said the strikes hit energy infrastructure and residential areas, wounding 12 people across several regions.",
+     "story": 5
+    },
+    {
+     "q": "What did police use against protesters in Tel Aviv?",
+     "options": [
+      "Tear gas and rubber bullets",
+      "Mounted charges and barricades",
+      "Stun grenades and water cannon",
+      "Drones and sound cannons"
+     ],
+     "answer": 2,
+     "why": "Police responded to the Netanyahu-supporter protests in Tel Aviv with stun grenades and water cannon after the main highway was closed.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 11,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Live updates: US raises pressure on Cuba, Democrats prepare to take control in Congress",
+       "url": "https://thehill.com/homenews/administration/6302864-live-updates-us-raises-pressure-on-cuba-democrats-prepare-to-take-control-in-congress/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+       "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Rep. Jim Hines discusses the possibility of a U.S. invasion of Cuba",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-hines-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "U.S. warship sighted off Cuba as Trump mulls invasion, regime change",
+       "url": "https://www.washingtontimes.com/news/2026/dec/27/us-warship-sighted-cuba-trump-mulls-invasion-regime-change/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "U.S. warship sighted off Cuba as Trump mulls invasion, regime change",
+       "url": "https://www.washingtontimes.com/news/2026/dec/27/caribbean-nations-offer-mediate-us-cuba-talks-trump-mulls-military/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Schumer and AOC join Democrats warning against Cuba action",
+       "url": "https://www.washingtonexaminer.com/news/world/4845187/schumer-aoc-join-democrats-warning-cuba-action/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Abdul El-Sayed warns against military action in Cuba, vows accountability for 'illegal, unjustifiable wars'",
+       "url": "https://www.foxnews.com/media/abdul-el-sayed-warns-against-military-action-cuba-vows-accountability-illegal-unjustifiable-wars",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "What to know about rising tensions between the U.S. and Cuba",
+       "url": "https://www.washingtontimes.com/news/2026/dec/27/look-rising-tensions-us-cuba/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+       "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump gave himself 2 weeks to decide Cuba’s fate — and Republicans are split on whether to strike and ‘finish the job’",
+       "url": "https://nypost.com/2026/12/27/us-news/republicans-split-on-cuba-strikes-to-finish-the-job/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+       "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+       "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US builds up military presence near Cuba as speculation of strike mounts",
+       "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Schmitt says US likely to stick with economic sanctions on Cuba",
+       "url": "https://thehill.com/homenews/senate/6303159-eric-schmitt-us-economic-sanctions-cuba/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Jeffries says war ‘not the answer’ to Cuba’s humanitarian crisis",
+       "url": "https://www.washingtonexaminer.com/news/house/4845002/hakeem-jeffries-cuba-war-trump/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Cuban President Diaz-Canel says a US attack would be 'unjustifiable'",
+       "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Ocasio-Cortez warns military intervention in Cuba would result in 'more suffering’",
+       "url": "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Pompeo: Overthrowing Cuban regime would 'benefit' US and Cuba",
+       "url": "https://thehill.com/policy/international/6303287-mike-pompeo-overthrowing-cuban-regime-enormous-benefit/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "What are the Trump administration's goals with Cuba?",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Cuba",
+     "headline": "US and Cuba edge closer to confrontation as lawmakers push back",
+     "lede": "Tensions between the U.S. and Cuba are climbing as President Trump weighs military action and lawmakers from both parties urge restraint.",
+     "why_it_matters": "Any move against Cuba would be a major escalation, and it is splitting lawmakers in both parties while the U.S. is still fighting its war with Iran.",
+     "what_next": "Trump has given himself a couple of weeks to decide whether to act against Cuba.",
+     "image_subject": "Cuba",
+     "body": [
+      "Hints of a showdown are piling up. The U.S. military is running exercises near the island, and a U.S. warship was spotted off the coast before Christmas Eve. Cuban President Miguel Díaz-Canel insists his country won’t surrender, while a group of Caribbean nations offered on Sunday to mediate talks that could ease things. Trump says the U.S. has a “chance to free Cuba” and gave himself **“a couple of weeks”** to decide.",
+      "Relations have deteriorated, with tougher U.S. sanctions and severe energy restrictions limiting Cuban oil imports. The timing is complicated because Washington is still trying to find a way out of its war with Iran. Democrats and some Republicans say Cuba poses no immediate threat, and Republicans are split on whether to strike and **“finish the job.”**"
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "New York Times",
+      "NPR",
+      "Washington Times",
+      "Washington Examiner",
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 10,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+       "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump moves to ban US money transfers to Somalia via executive order",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump banning money transfers from US to Somalia as he blasts ‘scammers’ funding terror overseas",
+       "url": "https://nypost.com/2026/12/27/us-news/trump-banning-money-transfers-from-us-to-somalia-as-he-blasts-scammers-funding-terror-overseas/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The Trump administration plans to ban remittance payments to Somalia by Somali immigrants living in the U.S.",
+       "url": "https://www.wsj.com/politics/policy/trump-plans-ban-on-money-sent-to-somalia-3d8b97a5",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
+       "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump says he plans to ban US cash transfers to Somalia",
+       "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump targets Somali remittances in new national security move",
+       "url": "https://www.washingtontimes.com/news/2026/dec/27/trump-targets-somali-remittances-new-national-security-move/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+       "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Somalia",
+     "headline": "Trump plans to ban money transfers from US to Somalia",
+     "lede": "President Trump says he will sign an executive order banning remittances from the United States to Somalia, citing alleged welfare fraud and claims that the money funds terrorism.",
+     "why_it_matters": "The plan would cut a financial lifeline for many families abroad and marks another immigration step aimed at a specific national community. Its legal path and reach remain to be seen.",
+     "what_next": "Trump says he will sign an executive order to carry out the ban.",
+     "image_subject": "Somalia",
+     "body": [
+      "The order would target money Somali immigrants in the US send back to their home country, which the BBC says receives an estimated **$2bn a year** from its diaspora. Trump has accused the Somali community of looting billions of dollars in welfare funds, a claim he tied to the previous administration's immigration policies, and he has said the money is reaching terrorist groups overseas.\n\nThe move comes amid a broader push by the administration against Somali immigrants. The New York Times reports that Trump has also sought to deport thousands of Somali refugees, part of an immigration overhaul that has targeted entire nationalities."
+     ],
+     "key_numbers": [
+      "**$2bn**: estimated yearly overseas funds Somalia receives from its diaspora"
+     ],
+     "sources": [
+      "Fox News",
+      "Washington Examiner",
+      "New York Post",
+      "Wall Street Journal",
+      "The Hill",
+      "BBC News",
+      "Washington Times",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 9,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+       "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump says he will not sign chip export bill because it's 'not necessary'",
+       "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump says he will let export-control bill become law without his signature",
+       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4845164/trump-chips-export-restrictions-bill-allow-to-become-law/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump says China export controls bill will become law without his signature",
+       "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump says he won’t veto China chip ban — despite warning of ‘dangerous harms,’ including to Taiwan",
+       "url": "https://nypost.com/2026/12/27/us-news/trump-wont-veto-china-chip-ban-despite-warning-of-harms-including-to-taiwan/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "AI chips",
+     "headline": "Trump lets AI chip export bill become law without his signature",
+     "lede": "President Trump says he won't sign a bill restricting advanced AI chip exports, but he won't veto it either, so it will become law without his signature.",
+     "why_it_matters": "The measure sets tighter rules on exports of advanced AI chips, and the president's objections put him at odds with the lawmakers who passed it by wide margins.",
+     "what_next": "The bill will become law automatically if Trump neither signs nor vetoes it within 10 days of receiving it.",
+     "image_subject": "Donald Trump",
+     "body": [
+      "The bill is the Export Controls Modernization Act of 2026, aimed at combating computer chip smuggling and restricting exports of advanced AI chips. In a lengthy Sunday statement, Trump called it **\"misguided legislation\"** and said it will damage the US relationship with China. He reportedly warned lawmakers privately that it could \"lead to World War III,\" and he cited dangerous harms, including to Taiwan.",
+      "Lawmakers passed the bill by overwhelming margins in both chambers earlier this month, with bipartisan support. Under the process, a bill that the president neither signs nor vetoes within **10 days** of receiving it becomes law automatically. Trump has said he will let it take that route rather than veto it."
+     ],
+     "key_numbers": [
+      "**10 days**: window for the president to sign or veto a bill before it automatically becomes law"
+     ],
+     "sources": [
+      "New York Times",
+      "BBC News",
+      "The Hill",
+      "CNBC",
+      "Washington Examiner",
+      "Financial Times",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "NPR",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+       "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
+       "url": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Israel kills Hezbollah chief of staff in targeted strike, citing ‘immediate threat’",
+       "url": "https://www.washingtonexaminer.com/news/world/4845038/israel-hezbollah-chief-of-staff-abu-issa-killed/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Israeli airstrike kills top Hezbollah military commander as Eisenkot government takes over",
+       "url": "https://www.washingtontimes.com/news/2026/dec/27/israeli-airstrike-kills-top-hezbollah-military-commander-eisenkot/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+       "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+       "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Israel-Hezbollah",
+     "headline": "Israel kills top Hezbollah commander as Eisenkot government faces protests",
+     "lede": "Israel has killed Hezbollah's top military commander in an air strike near Beirut, prompting mourners to fill the streets and protesters to clash in Tel Aviv.",
+     "why_it_matters": "The strike and the protests happened at the same time, offering an early look at how the new Israeli government is handling Lebanon and how it is being received at home.",
+     "what_next": null,
+     "image_subject": "Hezbollah",
+     "body": [
+      "Israel's foreign ministry named the dead man as Bilal Abu Issa, Hezbollah's chief of staff, and called the strike **'precise and targeted'**. An Israeli military official said Jerusalem notified the U.S. Thousands of mourners packed Beirut's streets on Sunday for his funeral procession. Back in Israel, protests against the Eisenkot government turned into clashes in Tel Aviv that left more than 120 people injured.",
+      "The killing is the **first high-profile killing** under Prime Minister Gadi Eisenkot's new government. Hezbollah is an Iran-backed militia, and the strike was the closest Israeli attack to Beirut in several months, which is why it has drawn so much attention across the region."
+     ],
+     "key_numbers": [
+      "**120+**: people injured in Tel Aviv clashes over protests against the Eisenkot government"
+     ],
+     "sources": [
+      "NPR",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times",
+      "BBC News",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gadi_Eisenkot_2_%28cropped2%29.jpg/960px-Gadi_Eisenkot_2_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1269,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+      "author": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Gadi Eisenkot",
+      "file": "Gadi_Eisenkot_2_(cropped2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+       "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Russian strikes kill 12 in Ukraine as drones spill over European borders",
+       "url": "https://www.washingtonexaminer.com/news/world/4845132/russia-strikes-deaths-ukraine-drones-europe/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+       "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "How Ukraine Is Fighting Russia Around the World",
+       "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+       "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+       "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Ukraine",
+     "headline": "Russian strikes resume in Ukraine as drones spill into Poland, Moldova",
+     "lede": "Russian strikes across Ukraine killed at least ten people just after a short Christmas truce ended, while drones spilled into Poland and Moldova.",
+     "why_it_matters": "Drones crossing into Poland and Moldova show the conflict's effects reaching beyond Ukraine's borders. Ukraine's push for its own ballistic missiles points to a long-running effort to narrow its military gap with Russia.",
+     "what_next": null,
+     "image_subject": "Volodymyr Zelenskyy",
+     "body": [
+      "Zelensky said the overnight strikes hit **energy infrastructure** and residential areas, wounding 12 people across regions from Zaporizhzhia to Odesa. In the front-line Donetsk region, four people died and two high-rise apartment blocks were partly destroyed. Tallies vary: the Washington Examiner counts 12 dead.",
+      "Ukraine also announced its own attack, a strike on a Russian plant carried out with only its **homegrown ballistic and cruise missiles**. Zelensky said the country had reached its goal of putting its home-made ballistic missiles into operational use before the end of the year. The push follows a long effort to build its own ballistic missiles and narrow the gap with Russia. The New York Times reports that Ukraine has also opened multiple fronts against Russia, dispatching special forces, drone teams and technology from Africa to the Middle East."
+     ],
+     "key_numbers": [
+      "**12**: people wounded in overnight strikes on energy and residential targets",
+      "**4**: people killed in the front-line Donetsk region",
+      "**2**: high-rise apartment blocks partly destroyed in Donetsk"
+     ],
+     "sources": [
+      "The Hill",
+      "Washington Examiner",
+      "BBC News",
+      "New York Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1244,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+      "author": "Press Service of the President of Ukraine",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Volodymyr Zelenskyy",
+      "file": "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Israel’s Eisenkot pledges ‘firm hand’ after third weekend of anti-government protests",
+       "url": "https://www.washingtonexaminer.com/news/world/4845129/eisenkot-pledges-firm-hand-third-weekend-protests/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+       "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+       "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Israel",
+     "headline": "Eisenkot vows 'firm hand' as Netanyahu supporters protest for third weekend",
+     "lede": "Israel's new prime minister, Gadi Eisenkot, is facing anti-government protests from supporters of former leader Benjamin Netanyahu, now into their third weekend.",
+     "why_it_matters": "Israel's new government is facing street unrest early in its term, while its main rival in opposition has vowed to push back at every turn. The standoff puts the new leader's promise of stability under immediate pressure.",
+     "what_next": null,
+     "image_subject": "Gadi Eisenkot",
+     "body": [
+      "On Saturday night, Tel Aviv's main highway was closed for hours as thousands took to the streets. Police responded with **stun grenades and water cannon** against protesters in the city. On Sunday, Eisenkot promised a \"firm hand\" in response to the demonstrations.",
+      "Eisenkot took office two weeks ago after winning the election, a result that followed years of war and his promise to usher in stability. Netanyahu, a former prime minister, is now in opposition, and he says he will fight the new government at every turn. He has also said the rallies will continue until Eisenkot's government is ousted."
+     ],
+     "key_numbers": [
+      "**3**: consecutive weekends of anti-government protests",
+      "**Two weeks**: time since Eisenkot took office"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "New York Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1314,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023_(cropped)(b).jpg",
+      "author": "Avi Ohayon",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Benjamin Netanyahu",
+      "file": "Benjamin_Netanyahu,_February_2023_(cropped)(b).jpg",
+      "article": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "A powerful nor'easter is bearing down on New York City and the Northeast, with the worst expected Monday between mid-morning and mid-afternoon, bringing heavy rain, strong winds and flooding risks.",
+    "A Saturday night shooting at New Jersey's American Dream Mall sent shoppers barricading themselves inside stores, and the mall was evacuated; police say no one was hurt.",
+    "A Christmas morning shooting in Queens killed a 30-year-old man, and the gunman is still being sought after police say he drove into pedestrians while fleeing.",
+    "A Baby Jesus statue was stolen and smashed outside a SoHo church on Christmas morning, and some officials are calling for a hate-crime investigation."
+   ],
+   "quiz": [
+    {
+     "q": "What is the main threat a powerful nor'easter poses to New York City and the Northeast?",
+     "options": [
+      "Extreme heat and drought",
+      "Dense fog that closes the airports",
+      "Heavy rain, strong winds and flooding",
+      "A major earthquake and aftershocks"
+     ],
+     "answer": 2,
+     "why": "The storm is barreling toward the region with the threat of heavy rain, strong winds and flooding, with the worst expected between mid-morning and mid-afternoon Monday.",
+     "story": 1
+    },
+    {
+     "q": "What did shoppers at American Dream Mall do when gunshots rang out on Saturday night?",
+     "options": [
+      "Ran out into the parking lot",
+      "Hid in the mall's food court",
+      "Barricaded themselves inside stores",
+      "Locked themselves in the mall's parking garage"
+     ],
+     "answer": 2,
+     "why": "Witnesses said shoppers barricaded themselves inside stores as gunshots rang out, and no one was hurt according to police.",
+     "story": 2
+    },
+    {
+     "q": "What happened after the Christmas morning shooting in Queens?",
+     "options": [
+      "The gunman was arrested at the nearby lounge",
+      "The gunman turned himself in at a police station",
+      "The victim's family set up a memorial",
+      "The gunman drove into pedestrians as he fled"
+     ],
+     "answer": 3,
+     "why": "Police say the gunman drove into pedestrians as he fled after the shooting that left one man dead and another hurt, and he remains sought.",
+     "story": 3
+    },
+    {
+     "q": "What was stolen and smashed outside a SoHo church on Christmas morning?",
+     "options": [
+      "A stained-glass window",
+      "A donation box from the church entrance",
+      "A Baby Jesus statue from a Nativity scene",
+      "A church bell from the bell tower"
+     ],
+     "answer": 2,
+     "why": "A Baby Jesus statue was taken from a Nativity scene outside the Church of St. Anthony of Padua and surveillance video shows it being smashed on the street.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 7,
+     "outlets": [
+      "BBC News",
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Another travel advisory set for Monday As nor’easter barrels toward NYC",
+       "url": "https://gothamist.com/news/another-travel-advisory-set-for-monday-as-noreaster-barrels-toward-nyc",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NYC braces for nor’easter, bringing heavy rain, strong winds and flooding",
+       "url": "https://www.amny.com/news/nyc-noreaster-start-the-work-week/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Wicked Nor’easter set to drench NYC again: ‘Nasty stormy day’",
+       "url": "https://nypost.com/2026/12/27/us-news/wicked-noreaster-set-to-drench-nyc-again-nasty-stormy-day/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
+       "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US northeast braces for another powerful winter storm",
+       "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Weather",
+     "headline": "Nor'easter sets its sights on New York and the Northeast",
+     "lede": "A powerful nor'easter is barreling toward New York City and the wider Northeast, bringing the threat of heavy rain, strong winds and flooding.",
+     "why_it_matters": "The storm is hitting during a busy stretch of the holiday week, when commuters and travelers across a large part of the Northeast could face disruptions. Flood and power risks spread the impact well beyond the city.",
+     "what_next": "The worst of the storm is expected to arrive in New York City on Monday, between mid-morning and mid-afternoon.",
+     "image_subject": "New York City",
+     "body": [
+      "The worst of the storm is expected to hit the city between mid-morning and mid-afternoon on Monday, and officials have issued a travel advisory urging New Yorkers to take precautions. Forecasters expect **heavy downpours** during the Monday morning commute, which could cause travel disruptions and localized flooding in low-lying, poor-drainage areas.",
+      "Mountain regions of New York and Vermont could see as much as a foot of snow, while other parts of the Northeast face flooding rains, possible power failures and coastal erosion. Major cities including Philadelphia and Washington are also under flood watches ahead of the system."
+     ],
+     "key_numbers": [
+      "**1 foot**: possible snowfall in mountain regions of New York and Vermont"
+     ],
+     "sources": [
+      "Gothamist",
+      "amNY",
+      "New York Post",
+      "New York Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City",
+      "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "Gothamist",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "American Dream Mall shooting witnesses describe terror, confusion as thousands fled NJ shopping center",
+       "url": "https://nypost.com/2026/12/27/us-news/american-dream-mall-shooting-witness-describes-terror-confusion-as-thousands-fled-nj-shopping-center/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "American Dream mall in NJ evacuated on Boxing Day after reported shooting",
+       "url": "https://gothamist.com/news/boxing-day-shoppers-evacuated-from-american-dream-mall-in-nj-after-reports-of-shots-fired",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "3 masked thugs involved in NJ American Dream Mall shooting still at large — as shopping center set to reopen",
+       "url": "https://nypost.com/2026/12/27/us-news/3-masked-thugs-involved-in-nj-american-dream-mall-shooting-at-large/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Shooting at major NJ mall draws massive police response, yet suspect escapes",
+       "url": "https://www.foxnews.com/us/shooting-major-nj-mall-draws-massive-police-response-suspect-escapes",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "New Jersey",
+     "headline": "Shooting at American Dream Mall sends shoppers barricading into stores",
+     "lede": "A Saturday night shooting at New Jersey's American Dream Mall sent thousands fleeing and triggered a major police response.",
+     "why_it_matters": "The incident shows how quickly a crowded shopping center can shift into lockdown and evacuation mode, and how much planning goes into moving large crowds safely.",
+     "what_next": "Police are still searching for the suspects.",
+     "image_subject": "American Dream Mall",
+     "body": [
+      "Witnesses said they **barricaded themselves inside stores** as gunshots rang out, and the sprawling East Rutherford center was evacuated on Boxing Day. Police say no one was hurt. Outlets differ on how many suspects remain at large: the New York Post reports three masked men, while Fox News describes a single gunman. The mall was set to reopen Sunday after a five-hour police sweep."
+     ],
+     "key_numbers": [
+      "**Thousands**: people who fled the mall",
+      "**5 hours**: length of the police sweep"
+     ],
+     "sources": [
+      "New York Post",
+      "Gothamist",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/American_Dream_Mall%2C_Drone_Aerial_at_NJ-3_%28May_2026%29.jpg/960px-American_Dream_Mall%2C_Drone_Aerial_at_NJ-3_%28May_2026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:American_Dream_Mall,_Drone_Aerial_at_NJ-3_(May_2026).jpg",
+      "author": "MiracleMiles",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "American Dream (shopping mall)",
+      "file": "American_Dream_Mall,_Drone_Aerial_at_NJ-3_(May_2026).jpg",
+      "article": "https://en.wikipedia.org/wiki/American_Dream_(shopping_mall)"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "New York Post",
+      "amNY"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Cops release photo of man wanted for Queens Christmas day shooting homicide",
+       "url": "https://www.amny.com/politics/cops-wanted-photo-queens-christmas-shooting/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Christmas killer guns down 30-year-old, injures another and strikes 5 in crowd with car as he flees: sources",
+       "url": "https://nypost.com/2026/12/27/us-news/christmas-killer-fatally-shoots-one-injures-another-and-strikes-crowd-as-he-flees-sources/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Queens crime",
+     "headline": "Man sought after deadly Queens Christmas shooting and vehicle strikes",
+     "lede": "A Christmas morning shooting in Queens left one man dead and another hurt, and police say the gunman then drove into pedestrians as he fled.",
+     "why_it_matters": "A holiday morning turned deadly for bystanders in a busy city neighborhood, a reminder of how quickly street violence can spill into public spaces.",
+     "what_next": null,
+     "image_subject": "Queens",
+     "body": [
+      "Detectives have released surveillance images of the man they say is responsible, and he remains sought. Accounts differ on how many people he hit with his vehicle: police say at least three, while the New York Post, citing sources, reports five. The incident occurred near a lounge. The man killed was 30 years old."
+     ],
+     "key_numbers": [
+      "**30**: age of the man killed",
+      "**3 to 5**: people struck by the vehicle, with counts differing across reports"
+     ],
+     "sources": [
+      "amNY",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Flushing_Meadows_May_2024_64.jpg/960px-Flushing_Meadows_May_2024_64.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Flushing_Meadows_May_2024_64.jpg",
+      "author": "Epicgenius",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Queens",
+      "file": "Flushing_Meadows_May_2024_64.jpg",
+      "article": "https://en.wikipedia.org/wiki/Queens"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "New York Post",
+      "amNY"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Pols seek hate-crime probe into stolen Baby Jesus statue at Manhattan church on Christmas",
+       "url": "https://www.amny.com/new-york/manhattan/baby-jesus-statue-theft-manhattan-church/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Godless grinch smashes baby Jesus from NYC church nativity scene in Christmas Day vandalism",
+       "url": "https://nypost.com/2026/12/27/us-news/grinch-smashes-baby-jesus-from-nyc-church-nativity-scene-in-christmas-day-vandalism/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC crime",
+     "headline": "Baby Jesus statue stolen and smashed at SoHo church on Christmas morning",
+     "lede": "A Baby Jesus statue was taken from a Nativity scene outside a Manhattan church early on Christmas morning, and surveillance video shows it being smashed on the street.",
+     "why_it_matters": "Vandalism of religious displays can unsettle congregations and raise questions about how houses of worship are protected during high-profile holidays.",
+     "what_next": "Officials have asked for a hate-crime probe, but the articles don't say whether police have opened one.",
+     "image_subject": "Church of St. Anthony of Padua",
+     "body": [
+      "Police have released video showing a man hop a fence outside the Church of St. Anthony of Padua in SoHo before taking the figure. Several elected officials have reacted strongly, and some are calling for a hate-crime investigation into the incident.",
+      "The statue is part of a nativity display, and the church sits in one of the city's busiest neighborhoods. Hate-crime probes depend on whether investigators find evidence that the act targeted people because of their religion, a question the articles leave open."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "amNY",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Soho_%281877979497%29.jpg/960px-Soho_%281877979497%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Soho_(1877979497).jpg",
+      "author": "Leandro Neumann Ciuffo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Soho",
+      "file": "Soho_(1877979497).jpg",
+      "article": "https://en.wikipedia.org/wiki/Soho"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "The White House reportedly warns that a newly passed chip export bill could spark a Chinese attack on Taiwan, and Trump calls such an attack inevitable.",
+    "Putin says he has a good working rapport with Trump as Washington works to end Russia's nearly five-year war in Ukraine.",
+    "Democrats plan a series of investigations into Trump's second term once they take control of Congress next year.",
+    "Lauren Boebert says she will volunteer as a labor doula after leaving Congress.",
+    "The Speaker vote on Jan. 3 is expected to go smoothly, with Hakeem Jeffries poised to make history in the role."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump says a Chinese attack on Taiwan is inevitable, departing from decades of U.S. policy as he criticizes new congressional restrictions on chip exports to China",
+       "url": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Why Taiwan matters to America's national security as experts weigh threats from China",
+       "url": "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+       "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Taiwan",
+     "headline": "Trump Calls Chinese Attack on Taiwan Inevitable, Criticizing Chip Bill",
+     "lede": "The White House is reportedly warning that a newly passed chip export bill could spark a Chinese attack on Taiwan.",
+     "why_it_matters": "Chip export rules and Taiwan's security are now tangled together, raising the stakes of US-China tech policy. Taiwan's role in advanced chipmaking makes the debate about both economics and national security.",
+     "what_next": null,
+     "image_subject": "Taiwan",
+     "body": [
+      "Trump says the bill could lead to **World War III**, yet he's letting it become law. He also called a Chinese attack on Taiwan inevitable, a stance that breaks from decades of U.S. policy.",
+      "Taiwan is central to **semiconductor manufacturing**, with its dominance in advanced chips, and its strategic location sits amid China's growing military buildup. That mix helps explain why a chip rule and a potential Taiwan crisis are now being discussed in the same breath."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "The Hill",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/960px-White_House_north_and_south_sides.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1099,
+      "file_page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+      "author": "(top)Cezary p(bottom)MattWade",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "White House",
+      "file": "White_House_north_and_south_sides.jpg",
+      "article": "https://en.wikipedia.org/wiki/White_House"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Lauren Boebert announces new career after Congress — and she’s already tried it out on Matt Gaetz",
+       "url": "https://nypost.com/2026/12/27/us-news/lauren-boebert-announces-new-career-after-congress-and-shes-already-tried-it-out-on-matt-gaetz/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Lauren Boebert trades Congress for Cameo, reveals surprising passion she hopes to pursue for life",
+       "url": "https://www.foxnews.com/media/lauren-boebert-trades-congress-cameo-reveals-surprising-passion-pursue-life",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Boebert’s next chapter? Helping mothers deliver babies",
+       "url": "https://www.washingtonexaminer.com/policy/healthcare/4845097/lauren-boebert-volunteer-labor-doula/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Career change",
+     "headline": "Lauren Boebert says she'll volunteer as a labor doula after Congress",
+     "lede": "Former Colorado Rep. Lauren Boebert says she wants to spend the rest of her life as a volunteer labor doula after leaving Congress.",
+     "why_it_matters": "Leaving office doesn't always mean leaving public life, and Boebert's pivot shows how former lawmakers can channel their time into very different kinds of service.",
+     "what_next": null,
+     "image_subject": "Lauren Boebert",
+     "body": [
+      "Boebert says she isn't certified for the role yet, but she calls childbirth support her **\"absolute passion.\"** She says the work brings her to life, and that when people ask what she would do if money weren't a concern, the answer comes easily.",
+      "The move is a sharp turn from politics. Boebert says she's done delivering political speeches and would rather help deliver babies, a shift she presents as a personal choice."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "Fox News",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Lauren_Boebert_117th_U.S_Congress_%283x4_cropped%29_%282%29.jpg/960px-Lauren_Boebert_117th_U.S_Congress_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1125,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Lauren_Boebert_117th_U.S_Congress_(3x4_cropped)_(2).jpg",
+      "author": "House Creative Services",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Lauren Boebert",
+      "file": "Lauren_Boebert_117th_U.S_Congress_(3x4_cropped)_(2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Lauren_Boebert"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Putin says he has ‘a certain chemistry’ with Trump",
+       "url": "https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Putin gushes over ‘chemistry’ with Trump — as questions swirl over Russia sabotage",
+       "url": "https://nypost.com/2026/12/27/us-news/putin-gushes-over-chemistry-with-trump-as-questions-swirl-over-russia-sabotage/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Russia",
+     "headline": "Putin says he has a good working rapport with Trump",
+     "lede": "Russian President Vladimir Putin is publicly praising his relationship with President Trump as Washington pushes to end Russia's nearly five-year war in Ukraine.",
+     "why_it_matters": "Direct communication between the U.S. and Russian leaders matters for any path toward ending the Ukraine war. Public signals of rapport can shape expectations on both sides.",
+     "what_next": null,
+     "image_subject": "Vladimir Putin",
+     "body": [
+      "Putin said Sunday he trusts Trump and hopes the feeling is mutual, and he framed their joint work as aimed at producing **positive results** on a list of issues both leaders want resolved. He spoke in remarks to Russian state media, and the comments come as questions are being raised about Russian sabotage.",
+      "The war in Ukraine has dragged on for nearly five years, and U.S. efforts to bring it to an end have been a major diplomatic thread between Washington and Moscow. Leader-level warmth like this often draws scrutiny, since public statements don't always translate into concrete agreements."
+     ],
+     "key_numbers": [
+      "**Nearly five years**: length of the war in Ukraine"
+     ],
+     "sources": [
+      "The Hill",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(3x4_cropped;_Rule_of_thirds).jpg",
+      "author": "Kremlin.ru",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Vladimir Putin",
+      "file": "Vladimir_Putin_(2026_02_23)_(3x4_cropped;_Rule_of_thirds).jpg",
+      "article": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "This week on The Hill: Democrats plot investigations as they take power",
+       "url": "https://thehill.com/homenews/6301958-democrats-plan-trump-investigations/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Democrats lay groundwork for investigating Trump from every angle",
+       "url": "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Congress",
+     "headline": "Democrats gear up to investigate Trump's second term",
+     "lede": "Once Democrats take control of Congress next year, they plan a series of investigations into President Trump's second term.",
+     "why_it_matters": "Control of Congress gives Democrats the power to open investigations and scrutinize the administration's second term. The outcome will shape how much oversight the White House faces over the next two years.",
+     "what_next": "The Speaker vote takes place on Jan. 3.",
+     "image_subject": "Hakeem Jeffries",
+     "body": [
+      "The probes could reach his business dealings and his plans for monuments, including ones honoring himself, and Democrats have pledged to pursue the Epstein files too. First comes the **Speaker vote** on Jan. 3, which is expected to go smoothly, with House Minority Leader Hakeem Jeffries (D-N.Y.) poised to make history in the role."
+     ],
+     "key_numbers": [
+      "**Jan. 3**: date of the Speaker vote"
+     ],
+     "sources": [
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg/960px-Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1333,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
+      "author": "Office of Representative Hakeem Jeffries",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Hakeem Jeffries",
+      "file": "Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Hakeem_Jeffries"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "Gold's volatile year is squeezing India's $100 billion bullion loan market, as falling prices shrink the collateral behind loans and lenders issue margin calls demanding more.",
+    "AI has spread across South Korean life in 2026, from chip workers' paychecks and university choices to government services and K-pop, all starting with a Kospi boom.",
+    "Wall Street is hoping for a traditional year-end Santa Claus rally, but concerns about chip exports are getting in the way.",
+    "Japan's megabanks are betting billions on India's credit boom, while Western lenders are expanding there more cautiously."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+       "url": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Japan’s megabanks are betting billions on India’s credit boom",
+       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Gold loans",
+     "headline": "Gold's wild year squeezes India's bullion loan borrowers",
+     "lede": "Gold's volatile year is squeezing India's $100 billion bullion loan market and piling pressure on millions of borrowers.",
+     "why_it_matters": "Gold-backed lending reaches millions of households in a huge economy, so a volatile metal can ripple through everyday finances. Foreign banks are also weighing in on India's credit growth, which shows how much the country's lending market is drawing attention.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Because a sharp price fall shrinks the value of the gold backing these loans, lenders are issuing **margin calls** that demand extra collateral from borrowers. Many households are already feeling the strain, adding to consumer stress in the world's most populous economy.",
+      "Separately, **Japan's megabanks** are betting billions on India's credit boom, while Western lenders are eyeing expansion in the market more cautiously."
+     ],
+     "key_numbers": [
+      "**$100bn**: size of India's bullion loan market",
+      "**Millions**: borrowers affected by margin calls"
+     ],
+     "sources": [
+      "Financial Times",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+       "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "South Korea",
+     "headline": "How AI reshaped South Korea's economy, schools and pop culture in 2026",
+     "lede": "A year-end review shows AI touching nearly every corner of South Korean life, from chip workers' paychecks to K-pop.",
+     "why_it_matters": "South Korea's experience offers a snapshot of how quickly AI can move from markets into workplaces, classrooms, public services and popular culture at once.",
+     "what_next": null,
+     "image_subject": "Artificial intelligence in South Korea",
+     "body": [
+      "The thread running through the year's changes starts with a **Kospi boom**, the rally in South Korea's main stock index. From there the AI wave spread into jobs, university choices, government services and entertainment, reaching well beyond the tech sector."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+       "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Markets",
+     "headline": "Santa rally hopes collide with chip export concerns",
+     "lede": "Wall Street is hoping for a traditional year-end Santa Claus rally, but worries about chip exports are getting in the way.",
+     "why_it_matters": "Investors heading into the new year have to balance hopes for a seasonal rally against concerns tied to chip exports.",
+     "what_next": null,
+     "image_subject": "Wall Street",
+     "body": [
+      "Investors are looking for gains outside tech as they weigh the year-end outlook. CNBC's portfolio team lays out how it is positioning its holdings for that search."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/960px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_(55314253740).jpg",
+      "author": "Ajay Suresh",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Wall Street",
+      "file": "Wall_Street_(55314253740).jpg",
+      "article": "https://en.wikipedia.org/wiki/Wall_Street"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Why sleep is a leadership superpower",
+       "url": "https://www.ft.com/content/5fde4b2c-3ccf-4a11-9dc5-293219dd1b50",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Leadership",
+     "headline": "Why sleep is a leadership superpower",
+     "lede": "Before paying for pricey coaching or courses, leaders might try the simplest fix: more rest.",
+     "why_it_matters": "Leaders are often offered expensive programs for better performance, but a basic habit like sleep may be easy to neglect. The point is that a free, simple change could matter as much as the costly options.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The overlooked tool is **rest itself**, which can improve both health and judgment."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "Businesses are planning their steepest year-end price hikes since 2022 for 2027, betting shoppers will keep spending.",
+    "Japan's experience keeping seniors in jobs into their 70s is becoming a guide for other countries.",
+    "U.S. trade restrictions have steadily grown since Trump returned to office, and once trade barriers are in place they can be hard to dismantle."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "NPR",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Prices are set to skyrocket in 2027 — and companies expect you to just suck it up",
+       "url": "https://nypost.com/2026/12/27/us-news/prices-are-set-to-skyrocket-in-2027-and-companies-expect-you-to-just-suck-it-up/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The price of oil and gas saw wild fluctuations in 2026",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Prices",
+     "headline": "Companies Plan Steeper Price Hikes for 2027, Betting Shoppers Keep Spending",
+     "lede": "Businesses are bracing for pricier 2027 shelves and betting shoppers will keep spending anyway.",
+     "why_it_matters": "Expected price increases land directly on household budgets, and companies' plans show how they expect shoppers to respond. Energy swings this year show how quickly outside shocks can move prices.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The **steepest year-end price-hike forecast since 2022** arrives at the end of a volatile year for energy. Oil was one of 2026's biggest stories: gas prices shot up after the U.S. and Israel attacked Iran, and the price of oil and gas saw wild fluctuations through the year. Those swings had both political and economic consequences that reached well beyond the pump."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "As people around the world choose to keep working into their later years, Japan offers a road map to other countries that want to make it easier for seniors to stay employed",
+       "url": "https://www.wsj.com/economy/jobs/approaching-retirement-in-japan-time-to-go-job-hunting-b584746e",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Japan",
+     "headline": "Japan Shows How Seniors Can Keep Working Into Their 70s",
+     "lede": "Japan, one of the world's fastest-aging countries, is offering a road map for other nations trying to keep older workers employed.",
+     "why_it_matters": "As people around the world keep working later in life, Japan's approach gives other countries a practical example to consider.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "As more people around the world choose to keep working into their later years, countries that want to make it easier for seniors to stay in jobs are looking at **Japan's experience** as a guide."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Since President Trump returned to office, the U.S. has cranked up measures impeding global trade, according to specialists at the Global Trade Alert. History shows such rules can be hard to unwind.",
+       "url": "https://www.wsj.com/economy/trade/see-how-trumps-policies-are-remaking-global-business-ties-d9badd19",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Trade",
+     "headline": "U.S. Ramps Up Trade Barriers, and They're Hard to Undo",
+     "lede": "Since President Trump returned to office, the U.S. has steadily stepped up measures that restrict global trade.",
+     "why_it_matters": "Trade restrictions that are hard to reverse can keep shaping how goods move across borders long after the policies that created them.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Specialists at the Global Trade Alert are tracking the trend, and their analysis points to a bigger concern: once **trade barriers are in place**, they can be tough to dismantle."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Congo's Ebola outbreak has passed 14,000 confirmed cases, with 7,066 people dead since May.",
+    "Serbians voted Sunday in an early presidential election seen as a test for the student movement that helped topple Vučić's government.",
+    "Singapore became the first country to charge Megaspeed, a former Nvidia customer, over conspiracy to transfer 576 Nvidia-powered servers worth $161.84 million.",
+    "A secret Air Force study says failures in planning, targeting and communications marked the early weeks of the Iran war, and it became public Sunday via the New York Times."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
+       "url": "https://www.washingtontimes.com/news/2026/dec/27/serbia-votes-presidential-election-students-remove-parts-vucics-power/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Serbia",
+     "headline": "Serbia votes in early presidential election as students reshape power",
+     "lede": "Serbians cast ballots Sunday in an early presidential election seen as a test for the student movement that helped topple Vučić's government.",
+     "why_it_matters": "The vote will show whether a student-led challenge to a long-ruling party can turn into lasting political control in Serbia. It is a major test of how far the movement can carry its push for change.",
+     "what_next": null,
+     "image_subject": "Aleksandar Vučić",
+     "body": [
+      "The campaign was **overshadowed by a factory explosion** earlier this month that killed 20 people and injured 1,800. Polls have now closed, and the result will shape who holds the presidency as the student movement works to take a bigger role in running the state.",
+      "Vučić's party had governed Serbia for 14 years before the government fell. The presidency is now a key piece of the movement's effort to take direct control of the administration it helped bring down."
+     ],
+     "key_numbers": [
+      "**20**: people killed in the factory explosion",
+      "**1,800**: people injured in the factory explosion",
+      "**14**: years of rule by Vučić's party"
+     ],
+     "sources": [
+      "NPR",
+      "Washington Times",
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Aleksandar_Vu%C4%8Di%C4%87_2025_%28cropped%29.jpg/960px-Aleksandar_Vu%C4%8Di%C4%87_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1280,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Vu%C4%8Di%C4%87_2025_(cropped).jpg",
+      "author": "Oliver Bunic",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Aleksandar Vučić",
+      "file": "Aleksandar_Vučić_2025_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Aleksandar_Vučić"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "NPR",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+       "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Ebola in Congo tops 14,000 confirmed cases",
+       "url": "https://www.washingtontimes.com/news/2026/dec/27/ebola-congo-tops-14000-confirmed-cases/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Ebola",
+     "headline": "Congo's Ebola outbreak tops 14,000 confirmed cases",
+     "lede": "Congo's Ebola outbreak has passed 14,000 confirmed cases, the government said Sunday.",
+     "why_it_matters": "The scale of the outbreak means a major public health burden for Congo, with deaths already in the thousands. The figures are the government's latest count.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The toll is grave: **7,066 people have died** since the outbreak was declared in May, roughly half of all recorded cases."
+     ],
+     "key_numbers": [
+      "**14,001**: confirmed cases recorded since the outbreak was declared in May",
+      "**7,066**: deaths recorded in the outbreak"
+     ],
+     "sources": [
+      "NPR",
+      "Washington Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "BBC News",
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Singapore charges Megaspeed in Nvidia chip scandal",
+     "lede": "Singapore has become the first country to charge Megaspeed, a former Nvidia customer, in the Nvidia chip scandal.",
+     "why_it_matters": "The charges bring a chip-smuggling allegation into criminal court rather than leaving it as a scrutiny story. It is a scandal that touches Nvidia directly.",
+     "what_next": null,
+     "image_subject": "Megaspeed",
+     "body": [
+      "The charge centres on **conspiracy to transfer 576 Nvidia-powered servers**, worth $161.84 million, which prosecutors allege were proceeds of crime.",
+      "Before the charges, Megaspeed was already under scrutiny over alleged chip smuggling. A separate storyline, an ex-executive's affair with Jensen Huang, has also kept the firm in the spotlight, so the case reaches well beyond the chips."
+     ],
+     "key_numbers": [
+      "**576**: Nvidia-powered servers in the alleged transfer",
+      "**$161.84 million**: value of the servers prosecutors allege were proceeds of crime"
+     ],
+     "sources": [
+      "BBC News",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Secret Report Found Air Force Was Unprepared for Iran War",
+       "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+       "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Air Force",
+     "headline": "Secret Air Force study says Iran war exposed weaknesses",
+     "lede": "A secret Air Force study says the early weeks of the Iran war exposed problems that could leave the U.S. vulnerable to China.",
+     "why_it_matters": "The gaps the study flagged go to how prepared the U.S. military would be in any future conflict with China. They also show how the early phase of the Iran war was judged from inside the service.",
+     "what_next": null,
+     "image_subject": "United States Air Force",
+     "body": [
+      "The Air Force commissioned the study itself, and it pinpointed **failures in planning, targeting and communications** that plagued the conflict's first weeks. The study says those shortcomings must be fixed, and the findings became public when the New York Times published them on Sunday. Until then, the assessment had stayed out of view, leaving outside observers with little sense of how the service judged its own performance during the early fighting."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Tupolev_Tu-22M3_at_Ryazan_Dyagilevo.jpg/960px-Tupolev_Tu-22M3_at_Ryazan_Dyagilevo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-22M3_at_Ryazan_Dyagilevo.jpg",
+      "author": "Alexander Beltyukov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Air force",
+      "file": "Tupolev_Tu-22M3_at_Ryazan_Dyagilevo.jpg",
+      "article": "https://en.wikipedia.org/wiki/Air_force"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "Hackers may have accessed sensitive data, including Social Security numbers and lab results, for 2.45 million patients of Quest Diagnostics.",
+    "India's courts have more than 50 million pending cases, and people are debating whether AI tools like Adalat AI and Nyaay AI can help clear them.",
+    "Federal officials say existing technology isn't enough to address a \"big problem\" in New York prison security after recent incidents at Wallkill and Sing Sing.",
+    "The New York Times argues that AI could make everyday infrastructure an easier target for hackers."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Blood test giant's data breach exposes 2.45 million patients",
+       "url": "https://www.foxnews.com/tech/blood-test-giant-data-breach-exposes-2-45-million-patients",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Quest Diagnostics data breach exposes 2.45 million patients",
+       "url": "https://nypost.com/2026/12/27/health/quest-diagnostics-data-breach-exposes-2-45-million-patients/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Data breach",
+     "headline": "Quest Diagnostics breach exposes data of 2.45 million patients",
+     "lede": "A hacker got into blood-test giant Quest Diagnostics' systems and may have reached sensitive patient information for 2.45 million people.",
+     "why_it_matters": "Medical records are some of the most sensitive data people hand over, and breaches like this keep raising questions about how well healthcare companies protect it.",
+     "what_next": null,
+     "image_subject": "Quest Diagnostics",
+     "body": [
+      "The company says the intruder had access to its Quanum system for nine days. The exposed information can include **Social Security numbers** and private lab results, which is the kind of combo that makes identity thieves very happy.",
+      "Quest is one of the largest diagnostic labs in the country, so a breach at this scale puts a lot of medical and personal data in play. Patients whose records were in the affected system are the ones most directly at risk."
+     ],
+     "key_numbers": [
+      "**2.45 million**: patients whose information may have been exposed",
+      "**9 days**: how long the hacker reportedly had access to the Quanum system"
+     ],
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Indian courts have more than 50 million pending cases - can AI help?",
+       "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "India courts",
+     "headline": "Can AI help clear India's courts of 50 million pending cases?",
+     "lede": "India's courts have more than 50 million cases waiting to be heard, and people are asking whether artificial intelligence could help clear the backlog.",
+     "why_it_matters": "With a backlog that size, the speed of justice affects a huge number of people, so any tool that could shorten the wait matters.",
+     "what_next": null,
+     "image_subject": "Judiciary of India",
+     "body": [
+      "Two tools, **Adalat AI** and **Nyaay AI**, are at the centre of the discussion over whether technology can help India's courts work through their caseload. The goal is quicker justice for people waiting on decisions. Whether AI can actually deliver that is the open question."
+     ],
+     "key_numbers": [
+      "**50 million+**: cases pending in Indian courts"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Frantic feds warn of ‘big problem’ to prison security — and claim not enough tech to thwart it",
+       "url": "https://nypost.com/2026/12/27/us-news/feds-warn-drones-are-big-problem-to-prison-security/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Prison security",
+     "headline": "Feds warn of 'big problem' in prison security, say tech is lacking",
+     "lede": "Federal officials are sounding the alarm over New York prison security after the latest incidents at Wallkill and Sing Sing.",
+     "why_it_matters": "The warning puts a spotlight on how well prisons are equipped to prevent security breaches, a question that affects staff, inmates and the public.",
+     "what_next": null,
+     "image_subject": "Sing Sing Correctional Facility",
+     "body": [
+      "Federal officials describe a **\"big problem\"** facing prison security and argue that existing technology isn't enough to stop it."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Sing_Sing.jpg/960px-Sing_Sing.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Sing_Sing.jpg",
+      "author": "Original uploader was Brett Weinstein (Nrbelex) at en.wikipedia",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "subject": "Sing Sing",
+      "file": "Sing_Sing.jpg",
+      "article": "https://en.wikipedia.org/wiki/Sing_Sing"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+       "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI",
+     "headline": "AI Could Make Everyday Infrastructure an Easier Target for Hackers",
+     "lede": "Artificial intelligence may be making it easier than ever for hackers to attack the everyday infrastructure people rely on.",
+     "why_it_matters": "As more of everyday life depends on connected systems, attacks that use AI could affect far more people than a single breach of one company's data.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The New York Times argues that the biggest danger from AI may be to the systems that keep daily life running, such as the infrastructure people tend to take for granted."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "Rare birds such as egrets, waxwings and spoonbills have been appearing in the North East this year, a trend linked to climate change.",
+    "A beaver family with a new baby is building wetland habitat in Lincolnshire, which may help protect the area from floods and drought.",
+    "A proposed Manx scheme would let landowners earn sellable credits for restoring nature, with businesses as buyers, though it is still at the proposal stage.",
+    "In Kirkcudbright, a community bought a former primary school for £1, and it now houses a planetarium, pottery and a distillery."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The sky's the limit - what can you do with a school that cost £1?",
+       "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Community",
+     "headline": "A £1 primary school now houses a planetarium, pottery and distillery",
+     "lede": "Turns out a school can be bought for £1 and then become something entirely different.",
+     "why_it_matters": "It shows how a local community can give a former school building a new life.",
+     "what_next": null,
+     "image_subject": "Kirkcudbright",
+     "body": [
+      "The community in Kirkcudbright bought the former primary, and it now hosts a **planetarium**, pottery and a distillery."
+     ],
+     "key_numbers": [
+      "**£1**: price paid for the former primary school"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Aerial_view_of_Kirkcudbright_%26_the_River_Dee_%28geograph_3644499%29.jpg/960px-Aerial_view_of_Kirkcudbright_%26_the_River_Dee_%28geograph_3644499%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Kirkcudbright_%26_the_River_Dee_(geograph_3644499).jpg",
+      "author": "M J Richardson",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Kirkcudbright",
+      "file": "Aerial_view_of_Kirkcudbright_&_the_River_Dee_(geograph_3644499).jpg",
+      "article": "https://en.wikipedia.org/wiki/Kirkcudbright"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "New Manx scheme could pay landowners to help nature",
+       "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Nature",
+     "headline": "Proposed Manx scheme could pay landowners to restore nature",
+     "lede": "A proposed new Manx scheme could pay landowners to help nature, with restoration projects earning credits that can be sold on.",
+     "why_it_matters": "The plan puts a price on restoration work, offering landowners a potential payment for helping nature while giving businesses a way to buy carbon credits.",
+     "what_next": null,
+     "image_subject": "Isle of Man",
+     "body": [
+      "The proposed rules would let restoration projects generate carbon credits, and businesses would be the buyers. The scheme is still at the proposal stage."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Beavers and their baby create new wetland habitat",
+       "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Wildlife",
+     "headline": "Beavers and their baby are creating new wetland habitat in Lincolnshire",
+     "lede": "A beaver family, including a new baby, is building wetland habitat in Lincolnshire.",
+     "why_it_matters": "The project is hoped to offer a natural way to guard against both flooding and drought.",
+     "what_next": null,
+     "image_subject": "Lincolnshire",
+     "body": [
+      "The hope is that the family will help protect the area from **floods and drought**."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/1388680_Cathedral_Church_of_St_Mary%2C_West_Front_Lincoln_20240519_0252.jpg/960px-1388680_Cathedral_Church_of_St_Mary%2C_West_Front_Lincoln_20240519_0252.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:1388680_Cathedral_Church_of_St_Mary,_West_Front_Lincoln_20240519_0252.jpg",
+      "author": "Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Lincolnshire",
+      "file": "1388680_Cathedral_Church_of_St_Mary,_West_Front_Lincoln_20240519_0252.jpg",
+      "article": "https://en.wikipedia.org/wiki/Lincolnshire"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Rise in rare bird sightings part of climate change",
+       "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Climate change",
+     "headline": "Rare bird sightings in North East tied to climate change",
+     "lede": "Rare birds have been showing up in the North East this year, a trend linked to climate change.",
+     "why_it_matters": "Shifts in which birds turn up in an area are one visible way climate change can show up in everyday life.",
+     "what_next": null,
+     "image_subject": "North East England",
+     "body": [
+      "Among the species spotted are **egrets, waxwings and spoonbills**, each seen in the region during 2026."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Angel_of_the_North_2-10-14.png/960px-Angel_of_the_North_2-10-14.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 497,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Angel_of_the_North_2-10-14.png",
+      "author": "Picnicin",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "North East England",
+      "file": "Angel_of_the_North_2-10-14.png",
+      "article": "https://en.wikipedia.org/wiki/North_East_England"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "Experts warn children are missing out on movement skills, and urge parents to swap some screen time for active play with balls and bats.",
+    "A new report says obesity is \"socially contagious,\" with close friends possibly shaping your weight more than others in your life.",
+    "Dietitians point to healthier snacks at Trader Joe's, alongside fan favorites like cookie butter and mac and cheese bites.",
+    "The BBC has rounded up five remarkable podcast stories from the year, including tales of surprise sisters and epic adventures."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+       "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "BBC Podcasts",
+     "headline": "BBC podcasts looks back at five remarkable stories from the year",
+     "lede": "The BBC has rounded up some of the year's most uplifting podcast moments in a year-end look back.",
+     "why_it_matters": "A year-end roundup like this is a reminder of the human stories podcasts can bring to a wide audience. It shows how one broadcaster chose to close out the year by highlighting uplifting material.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Its picks include stories of **surprise sisters** and **epic adventures**, which the piece reflects on rather than retelling in full, leaving the complete tales to the original podcast episodes. The roundup is a retrospective on the broadcaster's podcast output, not a new development. Because it looks back, it sums up episodes already heard this year rather than covering anything still unfolding for listeners."
+     ],
+     "key_numbers": [
+      "**5**: podcast stories highlighted in the year-end roundup"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+       "url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Kids' health",
+     "headline": "Parents urged to trade screens for balls and bats",
+     "lede": "Experts warn that children are missing out on movement skills, and parents are being urged to act before a wider problem takes hold.",
+     "why_it_matters": "Movement skills learned in childhood could shape health well beyond the school years. If children miss out now, the effects may not be visible until later.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The advice is to swap some screen time for active play with balls and bats. Experts say the gap in movement skills could affect children's **long-term health**."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Dietitians’ favorite healthy snacks from Trader Joes: revealed",
+       "url": "https://nypost.com/2026/12/27/health/dietitians-favorite-healthy-snacks-from-trader-joes-revealed/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Healthy snacks",
+     "headline": "Dietitians point to healthier snacks worth buying at Trader Joe's",
+     "lede": "Trader Joe's is known for indulgent treats, but dietitians have also flagged healthier options worth adding to your cart.",
+     "why_it_matters": "Grocery shopping often means balancing cravings with nutrition, and expert recommendations can help shoppers make that choice in the aisle.",
+     "what_next": null,
+     "image_subject": "Trader Joe's",
+     "body": [
+      "Alongside fan favorites like **cookie butter** and mac and cheese bites, the store stocks more nutritious items that nutrition experts recommend. The mix means shoppers who want a treat and shoppers looking for better-for-you choices can find both under one roof."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Trader_Joe%27s_in_Chattanooga%2C_Tennessee.jpg/960px-Trader_Joe%27s_in_Chattanooga%2C_Tennessee.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Trader_Joe%27s_in_Chattanooga,_Tennessee.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Trader Joe's",
+      "file": "Trader_Joe's_in_Chattanooga,_Tennessee.jpg",
+      "article": "https://en.wikipedia.org/wiki/Trader_Joe's"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Your friends may be the reason you’re fat (or skinny, for that matter)",
+       "url": "https://nypost.com/2026/12/27/health/your-friends-may-be-the-reason-youre-fat-or-skinny-for-that-matter/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Health",
+     "headline": "Your friends may affect your waistline more than anyone else",
+     "lede": "A new report says obesity is \"socially contagious,\" and the people you spend time with may shape your weight more than other people in your life do.",
+     "why_it_matters": "If weight is shaped by social circles, health isn't only a matter of individual willpower. It points to the people around us as part of the picture.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The idea is that weight spreads through social circles much like a habit does, so the influence of close friends carries more weight than that of others in your life.",
+      "Researchers describing the finding use the phrase **socially contagious** to explain how body weight can travel through relationships."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-27",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-24",
+      "close": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "week": {
+       "from": "2026-12-17",
+       "change": 234.33,
+       "change_pct": 3.26,
+       "spark": [
+        7196.6,
+        7301.33,
+        7349.16,
+        7318.07,
+        7378.44,
+        7430.93
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 585.43,
+       "change_pct": 8.55,
+       "spark": [
+        6845.5,
+        6902.05,
+        6977.27,
+        6796.86,
+        6978.6,
+        6917.81,
+        6941.81,
+        6881.31,
+        6946.13,
+        6869.5,
+        6775.8,
+        6624.7,
+        6591.9,
+        6575.32,
+        6824.66,
+        7041.28,
+        7108.4,
+        7209.01,
+        7337.11,
+        7501.24,
+        7445.72,
+        7580.06,
+        7383.74,
+        7431.46,
+        7472.79,
+        7440.43,
+        7503.85,
+        7543.59,
+        7509.2,
+        7428.78,
+        7736.52,
+        7728.2,
+        7691.76,
+        7677.28,
+        7631.47,
+        7636.36,
+        7551.81,
+        7706.03,
+        7651.54,
+        7801.77,
+        7718.94,
+        7757.17,
+        7743.98,
+        7688.62,
+        7619.38,
+        7323.63,
+        7182.78,
+        7405.98,
+        7046.57,
+        7196.6,
+        7430.93
+       ]
+      },
+      "spark": [
+       7297.49,
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07,
+       7222.54,
+       7257.08,
+       7258.07,
+       7046.57,
+       7066.17,
+       6984.58,
+       6893.46,
+       6974.08,
+       7196.6,
+       7301.33,
+       7349.16,
+       7318.07,
+       7378.44,
+       7430.93
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-24",
+      "close": 25187.15,
+      "change": 158.189,
+      "change_pct": 0.63,
+      "week": {
+       "from": "2026-12-17",
+       "change": 766.971,
+       "change_pct": 3.14,
+       "spark": [
+        24420.18,
+        24888.18,
+        25017.279,
+        24745.98,
+        25028.961,
+        25187.15
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1945.16,
+       "change_pct": 8.37,
+       "spark": [
+        23241.99,
+        23395.82,
+        23733.9,
+        22954.32,
+        23817.1,
+        23255.189,
+        23102.471,
+        22753.631,
+        23152.08,
+        22807.48,
+        22716.131,
+        22152.42,
+        21929.82,
+        21840.949,
+        22822.42,
+        24102.699,
+        24438.5,
+        24892.311,
+        25806.199,
+        26635.221,
+        26293.1,
+        26972.619,
+        25709.43,
+        25888.84,
+        26166.6,
+        25820.141,
+        25818.689,
+        26107.01,
+        25837.211,
+        24876.91,
+        26584.99,
+        26445.449,
+        26289.711,
+        26151.301,
+        26099.77,
+        26253.34,
+        25978.43,
+        26936.039,
+        26861.061,
+        27538.689,
+        26692.869,
+        26702.859,
+        26549.85,
+        25736.51,
+        25466.189,
+        24429.881,
+        23585.801,
+        24773.02,
+        23334.34,
+        24420.18,
+        25187.15
+       ]
+      },
+      "spark": [
+       24129.5,
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779,
+       23826.039,
+       24026.109,
+       24063.381,
+       23334.34,
+       23587.961,
+       23308.75,
+       23106.43,
+       23448.5,
+       24420.18,
+       24888.18,
+       25017.279,
+       24745.98,
+       25028.961,
+       25187.15
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-24",
+      "close": 50539.148,
+      "change": 432.688,
+      "change_pct": 0.86,
+      "week": {
+       "from": "2026-12-17",
+       "change": 1565.359,
+       "change_pct": 3.2,
+       "spark": [
+        48973.789,
+        49574.629,
+        49799.828,
+        49781.23,
+        50106.461,
+        50539.148
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 2475.859,
+       "change_pct": 5.15,
+       "spark": [
+        48063.289,
+        48977.18,
+        49590.199,
+        48488.59,
+        49003.41,
+        49240.988,
+        50188.141,
+        49662.66,
+        49482.148,
+        48739.41,
+        47417.27,
+        46225.148,
+        46429.488,
+        46565.738,
+        48185.801,
+        48578.719,
+        49310.32,
+        49652.141,
+        49596.969,
+        50063.461,
+        50285.66,
+        51032.461,
+        50866.781,
+        51202.262,
+        51712.711,
+        52182.738,
+        52925.148,
+        52508.27,
+        52224.641,
+        52747.32,
+        54085.879,
+        53791.852,
+        53343.398,
+        53577.398,
+        52766.879,
+        52380.66,
+        51461.898,
+        51511.59,
+        50906.051,
+        51179.871,
+        51621.48,
+        52856.09,
+        52475.102,
+        53356.121,
+        52486.488,
+        50198.172,
+        50182.949,
+        51156.871,
+        49148.59,
+        48973.789,
+        50539.148
+       ]
+      },
+      "spark": [
+       50774.941,
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789,
+       50420.609,
+       50738.801,
+       50735.172,
+       49148.59,
+       48993.879,
+       48499.551,
+       47713.512,
+       47916.422,
+       48973.789,
+       49574.629,
+       49799.828,
+       49781.23,
+       50106.461,
+       50539.148
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-24",
+      "close": 5.028,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "change_bp": 0,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-17",
+       "change": 0.057,
+       "change_pct": 1.15,
+       "change_bp": 6,
+       "spark": [
+        4.971,
+        4.979,
+        5.01,
+        5.011,
+        5.028,
+        5.028
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.865,
+       "change_pct": 20.78,
+       "change_bp": 86,
+       "spark": [
+        4.163,
+        4.165,
+        4.187,
+        4.295,
+        4.223,
+        4.274,
+        4.147,
+        4.079,
+        4.048,
+        4.08,
+        4.208,
+        4.259,
+        4.328,
+        4.319,
+        4.293,
+        4.309,
+        4.323,
+        4.39,
+        4.392,
+        4.461,
+        4.586,
+        4.453,
+        4.536,
+        4.487,
+        4.509,
+        4.374,
+        4.529,
+        4.585,
+        4.628,
+        4.604,
+        4.627,
+        4.684,
+        4.706,
+        4.639,
+        4.796,
+        4.837,
+        5.006,
+        5.114,
+        5.293,
+        5.277,
+        5.19,
+        5.146,
+        5.045,
+        4.894,
+        4.998,
+        5.066,
+        4.848,
+        5.076,
+        4.929,
+        4.971,
+        5.028
+       ]
+      },
+      "spark": [
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979,
+       5.01,
+       5.011,
+       5.028,
+       5.028
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-24",
+      "close": 5.432,
+      "change": 0.006,
+      "change_pct": 0.11,
+      "change_bp": 1,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-17",
+       "change": 0.068,
+       "change_pct": 1.27,
+       "change_bp": 7,
+       "spark": [
+        5.364,
+        5.372,
+        5.399,
+        5.41,
+        5.426,
+        5.432
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.592,
+       "change_pct": 12.23,
+       "change_bp": 59,
+       "spark": [
+        4.84,
+        4.854,
+        4.84,
+        4.92,
+        4.832,
+        4.906,
+        4.788,
+        4.706,
+        4.694,
+        4.716,
+        4.857,
+        4.881,
+        4.897,
+        4.9,
+        4.897,
+        4.929,
+        4.918,
+        4.987,
+        4.969,
+        5.012,
+        5.112,
+        4.993,
+        4.999,
+        4.975,
+        4.947,
+        4.86,
+        5.043,
+        5.094,
+        5.13,
+        5.096,
+        5.19,
+        5.236,
+        5.285,
+        5.174,
+        5.268,
+        5.286,
+        5.349,
+        5.401,
+        5.638,
+        5.661,
+        5.525,
+        5.439,
+        5.361,
+        5.282,
+        5.356,
+        5.412,
+        5.235,
+        5.418,
+        5.303,
+        5.364,
+        5.432
+       ]
+      },
+      "spark": [
+       5.325,
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378,
+       5.366,
+       5.367,
+       5.312,
+       5.303,
+       5.267,
+       5.242,
+       5.243,
+       5.298,
+       5.364,
+       5.372,
+       5.399,
+       5.41,
+       5.426,
+       5.432
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-24",
+      "close": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44,
+      "week": {
+       "from": "2026-12-17",
+       "change": 92.77,
+       "change_pct": 1.8,
+       "spark": [
+        5153.66,
+        5150.48,
+        5290.34,
+        5173.41,
+        5223.44,
+        5246.43
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 1032.26,
+       "change_pct": 24.49,
+       "spark": [
+        4214.17,
+        4309.63,
+        4586.32,
+        4840.74,
+        4990.07,
+        5224.36,
+        5089.14,
+        5507.01,
+        6083.86,
+        5583.9,
+        5583.25,
+        5763.22,
+        5460.46,
+        5234.05,
+        5778.01,
+        6226.05,
+        6475.81,
+        6598.87,
+        7822.24,
+        7516.04,
+        8047.51,
+        8801.49,
+        7730.82,
+        8864.24,
+        8471.02,
+        8303.41,
+        7246.79,
+        7284.41,
+        7096.89,
+        5593.56,
+        6296.38,
+        6813.34,
+        6912.95,
+        6788.88,
+        6687.21,
+        6909.91,
+        6894.23,
+        6870.81,
+        6803.9,
+        5554.22,
+        5533.77,
+        5937.66,
+        5383.8,
+        5342.73,
+        5137.89,
+        4711.21,
+        5518.27,
+        5351.09,
+        5153.66,
+        5246.43
+       ]
+      },
+      "spark": [
+       4915.68,
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55,
+       5223.94,
+       5328.41,
+       5260.88,
+       5351.09,
+       5064.32,
+       5131.24,
+       5010.04,
+       5039.69,
+       5153.66,
+       5150.48,
+       5290.34,
+       5173.41,
+       5223.44,
+       5246.43
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-25",
+      "close": 60245.039,
+      "change": -370.352,
+      "change_pct": -0.61,
+      "week": {
+       "from": "2026-12-18",
+       "change": -237.312,
+       "change_pct": -0.39,
+       "spark": [
+        60482.352,
+        61438.762,
+        61013.602,
+        60196.629,
+        60615.391,
+        60245.039
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 9905.559,
+       "change_pct": 19.68,
+       "spark": [
+        50339.48,
+        51117.262,
+        53936.172,
+        53846.871,
+        53322.852,
+        54253.68,
+        56806.41,
+        57321.09,
+        56279.051,
+        54248.391,
+        53700.391,
+        53749.621,
+        53739.68,
+        56308.422,
+        58134.238,
+        59585.859,
+        59284.922,
+        62742.57,
+        60550.59,
+        64996.09,
+        66734.242,
+        65416.629,
+        69404.5,
+        69788.383,
+        70062.32,
+        68256.961,
+        67743.5,
+        66115.602,
+        61434.191,
+        66300.438,
+        68308.594,
+        66216.789,
+        66131.977,
+        64214.48,
+        65270.949,
+        64136.25,
+        65481.27,
+        70683.977,
+        67744.289,
+        64621.238,
+        63954.191,
+        61077.898,
+        60819.359,
+        59444.211,
+        58711.109,
+        59944.73,
+        57564.609,
+        60482.352,
+        60245.039
+       ]
+      },
+      "spark": [
+       60070.75,
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73,
+       59623.359,
+       60012.328,
+       59354.988,
+       59814.039,
+       57564.609,
+       58683.559,
+       58198.211,
+       58033.109,
+       59765.961,
+       60482.352,
+       61438.762,
+       61013.602,
+       60196.629,
+       60615.391,
+       60245.039
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-25",
+      "close": 3557.737,
+      "change": -25.987,
+      "change_pct": -0.73,
+      "week": {
+       "from": "2026-12-18",
+       "change": -62.003,
+       "change_pct": -1.71,
+       "spark": [
+        3619.74,
+        3624.261,
+        3603.057,
+        3578.627,
+        3583.724,
+        3557.737
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -411.103,
+       "change_pct": -10.36,
+       "spark": [
+        3968.84,
+        4085.772,
+        4126.093,
+        4116.94,
+        4151.238,
+        4102.202,
+        4131.985,
+        4146.631,
+        4108.567,
+        4129.103,
+        4006.552,
+        3889.083,
+        3919.285,
+        3986.225,
+        4051.425,
+        4079.9,
+        4160.174,
+        4242.572,
+        4162.185,
+        4093.727,
+        4083.974,
+        3993.226,
+        4108.076,
+        4120.281,
+        4028.904,
+        4036.588,
+        3882.413,
+        3876.777,
+        3804.693,
+        3900.352,
+        3926.965,
+        3903.721,
+        3956.571,
+        3942.088,
+        3934.404,
+        3875.604,
+        3888.374,
+        3813.791,
+        3716.284,
+        3690.475,
+        3599.017,
+        3649.177,
+        3634.353,
+        3533.793,
+        3606.487,
+        3618.689,
+        3629.098,
+        3619.74,
+        3557.737
+       ]
+      },
+      "spark": [
+       3674.492,
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689,
+       3600.621,
+       3639.595,
+       3635.071,
+       3652.708,
+       3629.098,
+       3632.585,
+       3627.564,
+       3622.139,
+       3616.042,
+       3619.74,
+       3624.261,
+       3603.057,
+       3578.627,
+       3583.724,
+       3557.737
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-24",
+      "close": 22697.41,
+      "change": 103.92,
+      "change_pct": 0.46,
+      "week": {
+       "from": "2026-12-17",
+       "change": 824.74,
+       "change_pct": 3.77,
+       "spark": [
+        21872.67,
+        22006.641,
+        22214.801,
+        22230.68,
+        22593.49,
+        22697.41
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -2933.129,
+       "change_pct": -11.44,
+       "spark": [
+        25630.539,
+        26710.449,
+        26848.471,
+        26487.51,
+        27126.949,
+        26834.77,
+        27183.15,
+        26413.35,
+        26630.539,
+        25757.289,
+        25465.6,
+        25277.32,
+        24951.881,
+        25893.02,
+        25947.32,
+        26163.24,
+        26111.84,
+        26626.279,
+        26389.039,
+        25386.52,
+        25182.391,
+        24961.949,
+        24718.1,
+        23768.52,
+        23026.68,
+        23496.891,
+        24340.73,
+        25132.289,
+        25310.85,
+        25852.92,
+        25652.82,
+        25471.15,
+        25511.1,
+        25329.73,
+        25317.18,
+        24667.24,
+        25087.75,
+        24523.57,
+        24130.5,
+        24314.17,
+        22934.68,
+        22958.65,
+        24796.98,
+        24008.551,
+        22841.619,
+        22226.881,
+        22536.619,
+        22424.43,
+        21872.67,
+        22697.41
+       ]
+      },
+      "spark": [
+       22694.77,
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52,
+       22351.859,
+       22552.779,
+       22443.289,
+       22424.43,
+       22227.41,
+       22332.369,
+       22126.359,
+       21956.811,
+       21872.67,
+       22006.641,
+       22214.801,
+       22230.68,
+       22593.49,
+       22697.41
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-24",
+      "close": 6257.19,
+      "change": 15.69,
+      "change_pct": 0.25,
+      "week": {
+       "from": "2026-12-17",
+       "change": 205.91,
+       "change_pct": 3.4,
+       "spark": [
+        6051.28,
+        6120.59,
+        6160.26,
+        6173.03,
+        6241.5,
+        6257.19
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 460.97,
+       "change_pct": 7.95,
+       "spark": [
+        5796.22,
+        5904.32,
+        6041.14,
+        5956.17,
+        5891.95,
+        5925.7,
+        6011.29,
+        6059.62,
+        6161.56,
+        5782.89,
+        5748.89,
+        5613.83,
+        5565.93,
+        5692.86,
+        5905.02,
+        5982.63,
+        5860.32,
+        5869.63,
+        5808.45,
+        5976.07,
+        6055.11,
+        6103.33,
+        6056.96,
+        6323.27,
+        6267.53,
+        6360.47,
+        6284.27,
+        6283.61,
+        6210.17,
+        6344.4,
+        6502.56,
+        6545.47,
+        6422.06,
+        6424.73,
+        6382.59,
+        6268.97,
+        6322.9,
+        6272.5,
+        6175.45,
+        6126.73,
+        6168.26,
+        6087.01,
+        6207.07,
+        6231.54,
+        6398.98,
+        6113.86,
+        6014.74,
+        6221.01,
+        6120.96,
+        6051.28,
+        6257.19
+       ]
+      },
+      "spark": [
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54,
+       6188.39,
+       6173.87,
+       6210.3,
+       6120.96,
+       6075.43,
+       6075.15,
+       6008.3,
+       5948.72,
+       6051.28,
+       6120.59,
+       6160.26,
+       6173.03,
+       6241.5,
+       6257.19
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-24",
+      "close": 364.72,
+      "change": 2.61,
+      "change_pct": 0.72,
+      "week": {
+       "from": "2026-12-17",
+       "change": 10.01,
+       "change_pct": 2.82,
+       "spark": [
+        354.71,
+        359.8,
+        361.91,
+        359.13,
+        362.11,
+        364.72
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 29.45,
+       "change_pct": 8.78,
+       "spark": [
+        335.27,
+        338.84,
+        343.03,
+        335.11,
+        343.27,
+        339.85,
+        341.8,
+        338.83,
+        341.83,
+        338.19,
+        333.24,
+        326.02,
+        325.15,
+        323.24,
+        335.45,
+        346.03,
+        349.8,
+        354.18,
+        360.2,
+        367.4,
+        365.09,
+        372.54,
+        363.38,
+        366.36,
+        368.81,
+        367.12,
+        369.61,
+        371.16,
+        369.45,
+        365.99,
+        380.82,
+        380.65,
+        379.04,
+        378.15,
+        375.17,
+        375.56,
+        371.26,
+        378.23,
+        374.24,
+        381.03,
+        376.88,
+        379.15,
+        379.17,
+        376.92,
+        374.25,
+        359.48,
+        353.2,
+        364.87,
+        347.49,
+        354.71,
+        364.72
+       ]
+      },
+      "spark": [
+       359.4,
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9,
+       356.1,
+       357.76,
+       357.97,
+       347.49,
+       348.38,
+       344.55,
+       340.26,
+       343.82,
+       354.71,
+       359.8,
+       361.91,
+       359.13,
+       362.11,
+       364.72
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-24",
+      "close": 680.68,
+      "change": 5.29,
+      "change_pct": 0.78,
+      "week": {
+       "from": "2026-12-17",
+       "change": 19.73,
+       "change_pct": 2.99,
+       "spark": [
+        660.95,
+        670.7,
+        672.5,
+        669.94,
+        675.39,
+        680.68
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 53.55,
+       "change_pct": 8.54,
+       "spark": [
+        627.13,
+        632.46,
+        639.34,
+        623.15,
+        639.7,
+        634.15,
+        636.44,
+        631.15,
+        637.53,
+        630.18,
+        622.03,
+        608.38,
+        605.66,
+        602.3,
+        625.02,
+        644.86,
+        651.26,
+        660.58,
+        672.54,
+        687.73,
+        682.84,
+        695.49,
+        678.0,
+        681.95,
+        686.1,
+        681.01,
+        687.08,
+        691.1,
+        687.87,
+        680.96,
+        708.98,
+        708.42,
+        705.4,
+        704.02,
+        700.28,
+        700.87,
+        693.24,
+        707.6,
+        700.86,
+        714.34,
+        707.43,
+        710.72,
+        709.9,
+        704.78,
+        698.35,
+        671.31,
+        658.87,
+        679.48,
+        646.73,
+        660.95,
+        680.68
+       ]
+      },
+      "spark": [
+       669.79,
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37,
+       662.89,
+       665.88,
+       666.08,
+       646.73,
+       648.43,
+       641.02,
+       633.02,
+       639.83,
+       660.95,
+       670.7,
+       672.5,
+       669.94,
+       675.39,
+       680.68
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-24",
+      "close": 78.5,
+      "change": 0.54,
+      "change_pct": 0.69,
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.03,
+       "change_pct": -0.04,
+       "spark": [
+        78.53,
+        76.92,
+        77.59,
+        77.55,
+        77.96,
+        78.5
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 3.06,
+       "change_pct": 4.06,
+       "spark": [
+        75.44,
+        77.35,
+        78.55,
+        77.73,
+        81.1,
+        80.31,
+        82.35,
+        82.51,
+        84.2,
+        80.34,
+        79.04,
+        77.25,
+        77.08,
+        78.01,
+        81.07,
+        82.63,
+        81.72,
+        83.06,
+        84.25,
+        85.02,
+        84.58,
+        86.06,
+        83.03,
+        85.68,
+        87.06,
+        84.93,
+        84.65,
+        84.66,
+        84.45,
+        83.25,
+        86.45,
+        86.92,
+        86.44,
+        88.12,
+        86.71,
+        87.41,
+        85.41,
+        85.92,
+        84.96,
+        84.79,
+        83.58,
+        84.0,
+        83.75,
+        83.88,
+        83.44,
+        79.24,
+        78.02,
+        81.29,
+        78.13,
+        78.53,
+        78.5
+       ]
+      },
+      "spark": [
+       79.52,
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53,
+       80.06,
+       80.28,
+       80.69,
+       78.13,
+       78.26,
+       77.42,
+       76.59,
+       76.91,
+       78.53,
+       76.92,
+       77.59,
+       77.55,
+       77.96,
+       78.5
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-24",
+      "close": 150.92,
+      "change": 1.03,
+      "change_pct": 0.69,
+      "week": {
+       "from": "2026-12-17",
+       "change": 2.88,
+       "change_pct": 1.95,
+       "spark": [
+        148.04,
+        148.24,
+        149.3,
+        148.8,
+        149.89,
+        150.92
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 9.86,
+       "change_pct": 6.99,
+       "spark": [
+        141.06,
+        143.3,
+        145.24,
+        142.45,
+        147.05,
+        145.61,
+        147.58,
+        147.01,
+        148.91,
+        145.26,
+        143.04,
+        139.82,
+        139.17,
+        139.69,
+        144.95,
+        148.79,
+        149.15,
+        151.2,
+        153.72,
+        156.02,
+        155.21,
+        158.12,
+        153.68,
+        156.29,
+        157.56,
+        155.83,
+        156.34,
+        156.78,
+        156.14,
+        154.35,
+        160.45,
+        160.82,
+        160.06,
+        160.99,
+        159.31,
+        159.89,
+        157.41,
+        159.33,
+        157.85,
+        159.64,
+        157.67,
+        158.59,
+        158.29,
+        157.81,
+        156.71,
+        149.93,
+        147.54,
+        152.7,
+        146.0,
+        148.04,
+        150.92
+       ]
+      },
+      "spark": [
+       150.18,
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86,
+       149.58,
+       150.14,
+       150.5,
+       146.0,
+       146.11,
+       144.65,
+       142.91,
+       144.14,
+       148.04,
+       148.24,
+       149.3,
+       148.8,
+       149.89,
+       150.92
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-24",
+      "close": 70.76,
+      "change": 0.01,
+      "change_pct": 0.01,
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.03,
+       "change_pct": -0.04,
+       "spark": [
+        70.79,
+        70.87,
+        70.72,
+        70.74,
+        70.75,
+        70.76
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3.31,
+       "change_pct": -4.47,
+       "spark": [
+        74.07,
+        74.18,
+        74.22,
+        73.93,
+        74.28,
+        73.93,
+        74.47,
+        74.79,
+        74.91,
+        74.51,
+        73.89,
+        73.68,
+        73.54,
+        73.42,
+        73.75,
+        73.77,
+        73.73,
+        73.5,
+        73.36,
+        73.16,
+        72.93,
+        73.46,
+        72.83,
+        73.24,
+        73.14,
+        73.71,
+        72.85,
+        72.7,
+        72.52,
+        72.64,
+        72.44,
+        72.21,
+        72.22,
+        72.67,
+        71.79,
+        71.73,
+        71.11,
+        70.81,
+        70.15,
+        70.0,
+        70.4,
+        70.75,
+        71.19,
+        71.5,
+        71.1,
+        70.87,
+        71.6,
+        70.64,
+        71.25,
+        70.79,
+        70.76
+       ]
+      },
+      "spark": [
+       71.38,
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91,
+       70.93,
+       70.88,
+       71.13,
+       71.25,
+       71.34,
+       71.51,
+       71.55,
+       71.38,
+       70.79,
+       70.87,
+       70.72,
+       70.74,
+       70.75,
+       70.76
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-24",
+      "close": 3646.7,
+      "change": 28.1,
+      "change_pct": 0.78,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-12-17",
+       "change": -87.9,
+       "change_pct": -2.35,
+       "spark": [
+        3734.6,
+        3677.9,
+        3635.9,
+        3607.3,
+        3618.6,
+        3646.7
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -694.4,
+       "change_pct": -16.0,
+       "spark": [
+        4341.1,
+        4451.5,
+        4614.7,
+        4765.8,
+        5082.6,
+        4935.0,
+        5031.0,
+        5009.5,
+        5226.2,
+        5134.7,
+        5179.1,
+        4896.2,
+        4552.3,
+        4813.1,
+        4818.0,
+        4808.3,
+        4724.0,
+        4629.6,
+        4710.9,
+        4685.3,
+        4542.5,
+        4593.0,
+        4365.3,
+        4238.8,
+        4202.7,
+        4038.9,
+        4157.4,
+        4069.7,
+        4076.4,
+        4038.7,
+        4152.6,
+        4441.1,
+        4420.6,
+        4694.5,
+        4396.4,
+        4460.7,
+        4387.5,
+        4318.4,
+        4186.7,
+        4140.7,
+        4107.9,
+        4150.0,
+        4051.6,
+        4073.0,
+        4000.5,
+        3741.9,
+        3535.8,
+        3770.9,
+        3745.8,
+        3734.6,
+        3646.7
+       ]
+      },
+      "spark": [
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1,
+       3638.8,
+       3734.6,
+       3677.9,
+       3635.9,
+       3607.3,
+       3618.6,
+       3646.7
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-24",
+      "close": 90.8,
+      "change": 0.15,
+      "change_pct": 0.17,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-17",
+       "change": 1.14,
+       "change_pct": 1.27,
+       "spark": [
+        89.66,
+        90.02,
+        90.61,
+        93.9,
+        90.65,
+        90.8
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 29.95,
+       "change_pct": 49.22,
+       "spark": [
+        60.85,
+        61.76,
+        63.87,
+        64.92,
+        67.57,
+        67.33,
+        68.8,
+        70.35,
+        70.85,
+        81.4,
+        91.98,
+        107.38,
+        102.22,
+        101.16,
+        95.92,
+        99.39,
+        105.07,
+        114.01,
+        100.06,
+        105.72,
+        102.58,
+        92.05,
+        93.09,
+        87.33,
+        77.9,
+        73.15,
+        74.16,
+        84.73,
+        91.01,
+        84.09,
+        79.36,
+        88.91,
+        91.02,
+        88.58,
+        94.65,
+        101.21,
+        105.83,
+        103.08,
+        103.53,
+        100.2,
+        106.06,
+        108.82,
+        115.32,
+        94.62,
+        92.76,
+        91.95,
+        94.61,
+        92.94,
+        90.18,
+        89.66,
+        90.8
+       ]
+      },
+      "spark": [
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02,
+       90.61,
+       93.9,
+       90.65,
+       90.8
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-24",
+      "close": 80.93,
+      "change": -0.36,
+      "change_pct": -0.44,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.58,
+       "change_pct": -0.71,
+       "spark": [
+        81.51,
+        81.25,
+        81.94,
+        84.34,
+        81.29,
+        80.93
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 23.51,
+       "change_pct": 40.94,
+       "spark": [
+        57.42,
+        58.32,
+        59.5,
+        60.34,
+        62.39,
+        63.21,
+        63.96,
+        65.19,
+        65.42,
+        74.66,
+        87.25,
+        96.32,
+        90.32,
+        100.12,
+        97.87,
+        94.69,
+        95.85,
+        105.07,
+        94.81,
+        101.17,
+        96.35,
+        87.36,
+        90.54,
+        84.88,
+        74.82,
+        70.75,
+        70.44,
+        79.34,
+        84.91,
+        79.26,
+        75.77,
+        83.2,
+        84.94,
+        82.36,
+        90.22,
+        96.05,
+        102.43,
+        92.16,
+        90.42,
+        88.28,
+        95.09,
+        97.15,
+        102.78,
+        88.12,
+        86.53,
+        83.26,
+        83.68,
+        84.36,
+        81.91,
+        81.51,
+        80.93
+       ]
+      },
+      "spark": [
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51,
+       81.25,
+       81.94,
+       84.34,
+       81.29,
+       80.93
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-24",
+      "close": 3.444,
+      "change": -0.099,
+      "change_pct": -2.79,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-12-17",
+       "change": -0.163,
+       "change_pct": -4.52,
+       "spark": [
+        3.607,
+        3.571,
+        3.499,
+        3.579,
+        3.543,
+        3.444
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.242,
+       "change_pct": -6.57,
+       "spark": [
+        3.686,
+        3.523,
+        3.409,
+        3.907,
+        6.954,
+        3.311,
+        3.115,
+        3.011,
+        2.969,
+        2.917,
+        3.209,
+        3.065,
+        2.952,
+        2.819,
+        2.67,
+        2.647,
+        2.614,
+        2.767,
+        2.769,
+        2.894,
+        3.018,
+        3.29,
+        3.229,
+        3.12,
+        3.253,
+        3.181,
+        3.265,
+        2.904,
+        2.865,
+        2.662,
+        2.682,
+        2.767,
+        2.776,
+        2.77,
+        2.904,
+        2.822,
+        2.891,
+        3.023,
+        3.026,
+        3.203,
+        3.198,
+        2.79,
+        2.817,
+        2.959,
+        3.215,
+        3.372,
+        3.269,
+        3.659,
+        3.974,
+        3.607,
+        3.444
+       ]
+      },
+      "spark": [
+       3.491,
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584,
+       3.477,
+       3.607,
+       3.648,
+       3.974,
+       3.971,
+       3.939,
+       3.852,
+       3.897,
+       3.607,
+       3.571,
+       3.499,
+       3.579,
+       3.543,
+       3.444
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-24",
+      "close": 5.455,
+      "change": 0.044,
+      "change_pct": 0.81,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-12-17",
+       "change": 0.043,
+       "change_pct": 0.8,
+       "spark": [
+        5.411,
+        5.383,
+        5.416,
+        5.389,
+        5.411,
+        5.455
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.175,
+       "change_pct": -3.11,
+       "spark": [
+        5.63,
+        5.924,
+        5.985,
+        5.773,
+        5.828,
+        6.062,
+        5.896,
+        5.793,
+        5.979,
+        5.855,
+        5.845,
+        5.554,
+        5.529,
+        5.624,
+        5.748,
+        6.067,
+        6.076,
+        5.926,
+        6.128,
+        6.568,
+        6.257,
+        6.359,
+        6.264,
+        6.431,
+        6.357,
+        6.097,
+        6.172,
+        6.33,
+        6.511,
+        6.322,
+        6.619,
+        6.612,
+        6.483,
+        6.709,
+        6.506,
+        6.804,
+        6.431,
+        6.678,
+        6.559,
+        6.596,
+        6.611,
+        6.543,
+        6.641,
+        6.403,
+        6.274,
+        5.66,
+        5.332,
+        5.618,
+        5.475,
+        5.411,
+        5.455
+       ]
+      },
+      "spark": [
+       5.517,
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.578,
+       5.469,
+       5.503,
+       5.578,
+       5.475,
+       5.389,
+       5.235,
+       5.244,
+       5.222,
+       5.411,
+       5.383,
+       5.416,
+       5.389,
+       5.411,
+       5.455
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-28",
+    "code": 63,
+    "summary": "Rain",
+    "icon": "🌧️",
+    "hi": 48,
+    "lo": 43,
+    "rain": 100,
+    "wind": 27,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-29",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 45,
+    "lo": 40,
+    "rain": 39,
+    "wind": 15,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
