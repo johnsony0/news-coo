@@ -1,0 +1,4960 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-29T05:18:51+00:00",
+ "model": "haiku",
+ "item_count": 531,
+ "event_count": 289,
+ "usage": {
+  "input_tokens": 94,
+  "output_tokens": 86494,
+  "cache_creation_input_tokens": 74655,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 70606,
+  "cost_usd": 0.0582,
+  "calls": 47,
+  "total_tokens": 161243
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "What did the U.S. do to Cuban military sites in Havana, according to Trump?",
+     "options": [
+      "Sent ground troops to seize the port",
+      "Launched a precision strike with no ground troops",
+      "Negotiated a withdrawal of Cuban forces",
+      "Imposed a new energy blockade"
+     ],
+     "answer": 1,
+     "why": "Trump said the U.S. military struck the sites with a precision strike and that the operation involved no ground troops.",
+     "story": 1
+    },
+    {
+     "q": "What is the significance of Singapore's charges against Megaspeed?",
+     "options": [
+      "They ended the company's cloud computing business",
+      "They were filed by Nvidia against the company",
+      "They are the first criminal action against the company",
+      "They confirmed the company smuggled chips to China"
+     ],
+     "answer": 2,
+     "why": "The indictment is the first criminal action against Megaspeed, and the charges are allegations rather than findings.",
+     "story": 2
+    },
+    {
+     "q": "Which group has been gaining ground as AI reshapes the job market in 2026?",
+     "options": [
+      "Oil traders",
+      "Junior workers",
+      "Senior workers",
+      "Frontier model developers"
+     ],
+     "answer": 2,
+     "why": "The story says senior workers have been gaining ground while junior workers have been losing out.",
+     "story": 3
+    },
+    {
+     "q": "How many people were killed in the shooting at the Sikh temple in French Camp, California?",
+     "options": [
+      "Seven people",
+      "No one",
+      "One person",
+      "Six people"
+     ],
+     "answer": 2,
+     "why": "The shooting left one person dead and six others injured, and authorities called it a targeted incident.",
+     "story": 4
+    },
+    {
+     "q": "What did Taiwan's Ministry of Foreign Affairs say in response to Trump's remarks?",
+     "options": [
+      "\"The chips are made in China, not Taiwan.\"",
+      "\"Taiwan is part of China and will accept reunification.\"",
+      "\"Taiwan will sign the export control package.\"",
+      "\"Taiwan is Taiwan. Taiwan & China are not subordinate to each other.\""
+     ],
+     "answer": 3,
+     "why": "Taiwan's ministry responded in a Monday statement that Taiwan is Taiwan and that Taiwan and China are not subordinate to each other.",
+     "story": 5
+    },
+    {
+     "q": "Why would Sheikh Hasina face the death penalty if she returned to Bangladesh?",
+     "options": [
+      "Her party has been banned from elections",
+      "She lost her citizenship in 2024",
+      "She was convicted of treason in India",
+      "She still faces a death penalty sentence at home"
+     ],
+     "answer": 3,
+     "why": "The story states that going back would expose Hasina to the death penalty, a sentence she still faces.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 15,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Christian Science Monitor",
+      "Financial Times",
+      "Fox News",
+      "Gothamist",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "Washington Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump says U.S. launched 'precision strike' against Cuba",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump says US has launched ‘precision strike’ on Cuba",
+       "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "US attack targets Cuba’s drone and missile programme, Trump says",
+       "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump announces ‘precision strike’ against Cuban military targets",
+       "url": "https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump says US struck Cuba, drastically escalating pressure campaign",
+       "url": "https://thehill.com/policy/defense/6303450-us-military-strikes-cuba-facility/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Why has the US struck Cuba and what do we know so far?",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba’s ‘very powerful weapons’ targeted in US strike revealed in photos",
+       "url": "https://nypost.com/2026/12/28/us-news/pete-hegseth-shows-off-cubas-offensive-weapons-destroyed-in-us-military-strikes/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+       "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+       "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump suggests US might not have destroyed all of Cuba’s drones and missiles",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4845468/us-might-not-have-destroyed-all-cuba-drones-missiles-trump/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "5 takeaways on Cuba strikes as Trump says 'we're not finished'",
+       "url": "https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "How and why did the US strike Cuba now?",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4845479/us-strikes-cuba-drones-attack-military-trump/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump's surprise strike on Cuba, what to know",
+       "url": "https://thehill.com/newsletters/defense-national-security/6305071-trumps-surprise-strike-cuba-what-to-know/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "After weeks of mounting tension with Havana, the U.S. struck a naval shipyard in the Cuban capital that officials said contained an arsenal of drones capable of threatening the U.S.",
+       "url": "https://www.wsj.com/politics/national-security/how-trump-landed-on-a-warning-shot-for-cuba-after-12-month-pressure-campaign-c1d1a95c",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump strikes Cuba, 'locked and loaded' for wider war",
+       "url": "https://thehill.com/newsletters/morning-report/6303585-trump-strikes-cuba-locked-and-loaded-for-wider-war/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump’s Cuba strike draws battle lines between anti-regime lawmakers and growing number of Democrats",
+       "url": "https://www.foxnews.com/politics/trumps-cuba-strike-draws-battle-lines-between-anti-regime-lawmakers-growing-number-democrats",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump creates new political firestorm with attack on Cuba",
+       "url": "https://thehill.com/homenews/editors-call/6303670-editors-call-trump-cuba-strike-firestorm/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+       "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "What Trump Wants in Cuba",
+       "url": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cuba is Trump’s latest foreign conflict to split GOP: ‘Can we not start a new war’",
+       "url": "https://www.washingtonexaminer.com/news/senate/4845725/cuba-trump-latest-foreign-conflict-split-gop/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Cuba’s government condemns US strikes as an ‘act that violates international law’: ‘Homeland or death, we shall overcome!’",
+       "url": "https://nypost.com/2026/12/28/us-news/cubas-government-put-out-a-statement-condemning-the-attack-as-an-act-that-violates-international-law-and-the-islands-sovereignty/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "China, Russia condemn 'unlawful' Cuba strike, pledge support",
+       "url": "https://thehill.com/policy/international/6304148-trump-claims-havana-military-facility-destroyed/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Mayor Zohran Mamdani condemns Trump administration’s Cuba strike as an ‘act of war’",
+       "url": "https://nypost.com/2026/12/28/us-news/mayor-zohran-mamdani-condemns-trump-administrations-cuba-strike-as-an-act-of-war/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Mamdani says he discussed 'illegal' Cuba attack with UN chief",
+       "url": "https://thehill.com/homenews/state-watch/6304903-mamdani-condemns-trump-cuba-strike/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Mamdani says he discussed 'illegal' Cuba attack with UN chief",
+       "url": "https://thehill.com/homenews/6304903-mamdani-condemns-trump-cuba-strike/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Mamdani condemns Trump’s strikes against Cuba as ‘act of war’",
+       "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4845926/mamdani-condemns-trump-strikes-cuba-act-of-war/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "U.S. Strike on Cuba Draws Swift Rebukes From Lawmakers",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump on Cuba: 'We may go all the way'",
+       "url": "https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump says ‘we may go all the way’ when asked about Cuban regime change",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4845524/trump-we-may-go-all-the-way-cuba-regime-change/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump warns US ‘may go all the way,’ vows Cuba ‘will be free’",
+       "url": "https://nypost.com/2026/12/28/us-news/trump-warns-us-may-go-all-the-way-vows-cuba-will-be-free/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The Cuban drones that Trump claims threatened the US",
+       "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba denies developing drone weapons to attack US, calls for emergency UN meeting",
+       "url": "https://www.foxnews.com/politics/cuba-denies-developing-drone-weapons-attack-us-calls-emergency-un-meeting",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Live updates: Trump to hold briefing after Cuba strike",
+       "url": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump defends Cuba strike; to hold press conference Monday morning",
+       "url": "https://thehill.com/homenews/administration/6303604-trump-defends-cuba-military-strikes/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "WATCH LIVE: Trump holds Mar-a-Lago press conference after Cuba strike",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4845325/watch-live-trump-press-conference-cuba-precision-strike/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump posts images of what he says are Cuban attack drones",
+       "url": "https://thehill.com/homenews/administration/6303571-trump-posts-images-of-what-he-says-are-cuban-attack-drones/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Experts divided on Trump claims about Cuban drones",
+       "url": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "As Trump Defends U.S. Strikes on Cuba, He Offers Scant Evidence",
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "President Trump’s rationale for Monday’s attack on Cuba is at odds with the assessments of some current and former officials from his own administration",
+       "url": "https://www.wsj.com/politics/national-security/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny-613109b1",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+       "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "With attack on Cuba, US crosses a line it held for decades",
+       "url": "https://www.csmonitor.com/World/Americas/2026/1228/cuba-havana-trump-strike-drone-facility-communist-regime",
+       "source": "Christian Science Monitor",
+       "bias": "Center"
+      },
+      {
+       "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
+       "url": "https://www.foxnews.com/politics/world-governments-react-trumps-cuba-strikes-skepticism-urge-no-further-escalation",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+       "url": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
+       "url": "https://www.foxnews.com/politics/dsa-3-word-response-cuba-strike-sparks-online-blowback-conservatives-serve-important-reminder",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "ASRA NOMANI: Minutes after US strikes on Havana, DSA, Singham-funded network activate 'Hands Off Cuba' protest",
+       "url": "https://www.foxnews.com/politics/us-strikes-havana-dsa-singham-funded-network-activate-hands-off-cuba-protest",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cuba vows defiance after U.S. military strikes",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump says Cuba ‘badly’ wants to talk following US military strikes on Havana",
+       "url": "https://nypost.com/2026/12/28/us-news/trump-says-cuba-badly-wants-to-talk-following-us-military-strikes-on-havana/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
+       "url": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump says no definitive proof of looming Cuban attack on US",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4845462/trump-no-definitive-proof-looming-cuban-attack-us/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump made his case for Cuba strikes in press conference",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Democrats vow action against Trump over Cuba strike, say Congress not informed",
+       "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Republican warns Cuba could spur Democratic push to 'Defund the Military'",
+       "url": "https://thehill.com/homenews/house/6304752-republican-warns-democrats-defense-funding-cuba/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Jeffries says House Democrats will advance Cuba war powers resolution next week",
+       "url": "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Democrats plot war powers showdown after Cuba strikes",
+       "url": "https://www.washingtonexaminer.com/news/senate/4846033/democrats-plot-war-powers-showdown-trump-cuba-strikes/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "U.S. Strikes on Cuba",
+       "url": "https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Strikes on Cuba draw outrage from US lawmakers",
+       "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "After U.S. strikes on Havana, Florida official warns drone danger is far from over",
+       "url": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Why Cuba’s underwater drones gave US the biggest worries before attack: ‘Houthis of the Caribbean’",
+       "url": "https://nypost.com/2026/12/28/us-news/why-cubas-underwater-drones-gave-us-the-biggest-worries-before-attack-houthis-of-the-caribbean/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "FirstFT: How Trump’s strikes against Cuba unfolded",
+       "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale",
+       "url": "https://www.wsj.com/world/trump-calls-cuba-strike-phase-one-as-officials-question-the-drone-rationale-1ccc78e8",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Jubilant Cuban Americans party in the streets of Miami’s Little Havana after US strikes: ‘Viva Cuba! Viva Trump!’",
+       "url": "https://nypost.com/2026/12/28/us-news/jubilant-cuban-americans-party-in-the-streets-of-miamis-little-havana-after-us-strikes/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Gov. Hochul orders heightened security across NY after attack on Cuba",
+       "url": "https://gothamist.com/news/gov-hochul-orders-heightened-security-across-ny-after-attack-on-cuba",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Fitzpatrick calls for 'legal consequences' for officials over Cuba strikes",
+       "url": "https://thehill.com/homenews/house/6304411-fitzpatrick-calls-cuban-strikes-unauthorized/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says",
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "‘Donroe Doctrine’ meets Democratic outrage as Trump makes case for why Cuba needed hit now",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4846218/donroe-doctrine-democrat-outrage-trump-cuba-strike/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
+       "url": "https://www.bbc.co.uk/news/videos/cjg44596rw00o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "‘No more wars’: Protesters rally near White House following Cuba strikes",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4846354/white-house-protest-cuba-strikes/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The six leaders running Cuba",
+       "url": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Most Americans disapprove of Cuba strikes as Trump calls attack ‘very popular’: Poll",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4846275/most-americans-disapprove-cuba-strikes-poll/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Sanders worries Trump’s Cuba strikes gave ‘green light’ to Russia and China",
+       "url": "https://www.washingtonexaminer.com/news/senate/4846375/bernie-sanders-trump-cuba-strikes-russia-china/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump has a knack for launching strikes during the holidays",
+       "url": "https://www.washingtonexaminer.com/news/world/4845768/trump-knack-launching-strikes-holidays/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US attacked Cuba in ‘bad weather’ to prevent civilian deaths, Gen. Caine says",
+       "url": "https://nypost.com/2026/12/28/us-news/us-attacked-cuba-in-bad-weather-to-prevent-civilian-deaths-gen-caine-says/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Haley Stevens calls on Cuba to ‘disarm and stand down,' takes aim at socialism in America",
+       "url": "https://thehill.com/homenews/house/6305141-stevens-demands-cuba-disarm/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump puts Cuba on the clock after strikes",
+       "url": "https://thehill.com/newsletters/1230-report/6304522-trump-puts-cuba-on-the-clock-after-strikes/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Little Havana erupts in celebration after Trump strikes Cuba as revelers urge him to finish the job",
+       "url": "https://www.foxnews.com/media/little-havana-erupts-celebration-trump-strikes-cuba-revelers-urge-finish-job",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "The U.S. takeover of Cuba’s economy has been underway for months.",
+       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Incoming Senate Intelligence Committee chairman Warner demands legal justification for Cuba strikes",
+       "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4845422/senate-intelligence-committee-chairman-mark-warner-demands-legal-justification-cuba-strikes/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump’s Cuban fireworks are a gamble",
+       "url": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "U.S. launches airstrike on Cuba, targets naval shipyard in Havana, Trump says",
+       "url": "https://www.washingtontimes.com/news/2026/dec/28/donald-trump-says-us-launched-strikes-cuba-major-escalation/",
+       "source": "Washington Times",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Why has the US launched an attack on Cuba?",
+       "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
+       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cuba orders US diplomats out of the country",
+       "url": "https://thehill.com/policy/international/6304188-cuba-expels-us-diplomats-strike/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+       "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba’s president downplays US ‘limited strike’ while threatening that the Revolutionary Armed Forces are fully combat-ready",
+       "url": "https://nypost.com/2026/12/28/us-news/cubas-president-downplays-us-limited-strike-while-threatening-that-the-revolutionary-armed-forces-are-fully-combat-read/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+       "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "El-Sayed calls Cuba strikes 'illegal and immoral'",
+       "url": "https://thehill.com/homenews/senate/6304227-cuba-attack-el-sayed-trump-administation-havana/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump refuses to say where Cuban drones came from",
+       "url": "https://thehill.com/policy/defense/6304448-trump-refuses-to-say-where-cuban-drones-came-from/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Schumer signals new Congress will hold Trump’s feet to the fire over Cuba ‘precision strike’",
+       "url": "https://www.washingtonexaminer.com/news/world/4845400/chuck-schumer-new-congress-trump-cuba-strike/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Schumer says hourlong Cuba call showed no ‘shred’ of imminent threat",
+       "url": "https://www.washingtonexaminer.com/news/senate/4846048/schumer-hourlong-cuba-call-no-imminent-threat/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "President Trump detailed the first direct military confrontation between the U.S. and Cuba’s military on the island nation during a Monday morning telephone interview with the WSJ",
+       "url": "https://www.wsj.com/politics/national-security/what-trump-told-wsj-about-the-strikes-on-cuba-5e858f5a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "How Trump’s Cuba campaign unfolded",
+       "url": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Unclear What Comes Next For Cuba’s Leaders",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Key Moments Leading to the U.S. Strike on Cuba",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+       "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "What to Know About the U.S. Military Strike on Cuba",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Europeans plead for ‘restraint’ after Trump strikes Cuba, but acknowledge ‘decades of repression’ on island",
+       "url": "https://www.washingtonexaminer.com/news/world/4845464/europeans-please-restraint-trump-strikes-cuba/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Cuba Targets Dissent With Arrests, Surveillance and Snitching",
+       "url": "https://www.wsj.com/world/cuba-targets-dissent-with-arrests-surveillance-and-snitching-b8461c9a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Schumer warns Trump: Presidency not a license to wage war",
+       "url": "https://thehill.com/homenews/senate/6303999-schumer-warns-trump-cuba-strikes/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba 'combat-ready' after 'limited blow' from US, president says",
+       "url": "https://thehill.com/policy/international/6303681-diaz-canel-warns-us-aggression/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "US Embassy tells Americans in Cuba to shelter in place",
+       "url": "https://thehill.com/homenews/administration/6303702-us-embassy-issues-cuba-alert/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Miami Cubans celebrate Havana strikes with Cuban and American flags, red hats",
+       "url": "https://nypost.com/2026/12/28/us-news/miami-cubans-celebrate-havana-strikes-with-cuban-and-american-flags-red-hats/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Morning news brief",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The strike marked the first direct military confrontation between the U.S. and Cuba’s military on the island nation.",
+       "url": "https://www.wsj.com/politics/national-security/what-we-know-about-the-u-s-strike-on-cuba-53766649",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
+       "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cuban president says US attacks constitute attempted ‘genocide’",
+       "url": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump launches ‘precision strike’ in Cuba and more top headlines",
+       "url": "https://www.foxnews.com/us/trump-launches-precision-strike-cuba-more-top-headlines",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation",
+       "url": "https://www.foxnews.com/politics/trump-hails-flawless-performance-cuba-military-operation-warns-havana-foolish-retaliation",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Cuba",
+     "headline": "US launches 'precision strike' on Cuban military sites in Havana",
+     "lede": "The U.S. struck Cuban military sites in Havana early Monday, President Trump said.",
+     "why_it_matters": "The strike marks a shift from economic pressure on Cuba to direct military action. Trump has signaled that the U.S. is willing to strike again if tensions continue to rise.",
+     "what_next": "Trump has warned of further strikes if Cuba retaliates or tries to build up its offensive military capabilities.",
+     "image_subject": "Port of Havana",
+     "body": [
+      "Trump said the strike was carried out by the U.S. military and Southern Command, and the administration released photos showing attack drones destroyed by F-35 jets. He says the operation involved **no ground troops** and that all offensive weapons at the site were destroyed. Trump also warned that more strikes could follow if Cuba retaliates.",
+      "The move follows days of American military build-up and weeks of signals about possible action. It also raises the stakes of a **pressure campaign** that began with an energy blockade earlier this year. Trump has said Cuba posed a \"direct threat to our homeland,\" and Havana's port sits about 100 miles from Florida. He has not said what the longer-term goals of the operation are."
+     ],
+     "key_numbers": [
+      "**100 miles**: distance from the Port of Havana to Florida"
+     ],
+     "sources": [
+      "New York Times",
+      "NPR",
+      "CNBC",
+      "Financial Times",
+      "Washington Examiner",
+      "The Hill",
+      "BBC News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/La_Habana_Nasa.jpg/960px-La_Habana_Nasa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 631,
+      "file_page": "https://commons.wikimedia.org/wiki/File:La_Habana_Nasa.jpg",
+      "author": "U.S. Government, NASA - Upload User:Shaka",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Havana Harbor",
+      "file": "La_Habana_Nasa.jpg",
+      "article": "https://en.wikipedia.org/wiki/Havana_Harbor"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "Financial Times",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+       "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+       "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+       "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Singapore charges Megaspeed over Nvidia chips",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4845541/singapore-charges-megaspeed-nvidia-chips/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Firm once run by Jensen Huang’s suspected Chinese spy lover faces charges in alleged $162M server scheme",
+       "url": "https://nypost.com/2026/12/28/business/firm-once-run-by-nvidia-ceo-jensen-huangs-lover-alice-huang-faces-charges/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Nvidia chips",
+     "headline": "Singapore Charges Megaspeed Over Alleged Transfers of Nvidia Chip Servers",
+     "lede": "Singapore has charged Megaspeed International with allegedly fraudulently buying and transferring servers loaded with Nvidia chips.",
+     "why_it_matters": "The case puts a spotlight on Singapore's role in keeping advanced American chips out of China, a priority for Washington. It also shows how scrutiny of chip exports is reaching the companies that handle the hardware.",
+     "what_next": null,
+     "image_subject": "Megaspeed International",
+     "body": [
+      "The indictment is the **first criminal action** against Megaspeed, a cloud computing group suspected of helping smuggle Nvidia chips to China. Authorities say the company conspired to illegally move the servers, and the charges put it at the center of a U.S. investigation that has drawn Nvidia into the spotlight.",
+      "Megaspeed did business with Nvidia until 2025, and it came under intense scrutiny this year. The case lands as **Singapore faces mounting pressure** to show it is not a conduit for advanced American technology that Washington is trying to keep out of China's hands. Washington believes Megaspeed is smuggling valuable U.S. technology to China. These are allegations, not findings."
+     ],
+     "key_numbers": [
+      "**$162 million**: approximate value of the servers at the center of the alleged transfers"
+     ],
+     "sources": [
+      "Financial Times",
+      "New York Times",
+      "NPR",
+      "Wall Street Journal",
+      "Washington Examiner",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    },
+    {
+     "score": 7,
+     "outlets": [
+      "CNBC",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "AI’s Impact on Jobs Is Becoming Clearer",
+       "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+       "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Elon Musk, Jensen Huang, Hollywood and big pharma — these were 2026’s surprise winners and losers in business",
+       "url": "https://nypost.com/2026/12/28/business/elon-musk-conquered-wall-street-david-ellison-took-over-hollywood-and-jensen-huang-endured-a-year-from-hell-2026s-business-winners-and-losers/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+       "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
+       "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "AI dominates news headlines in 2026",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4834027/ai-dominates-headlines-2026/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Markets",
+     "headline": "AI Fuels a Record Year, but 2027 Faces Major Challenges",
+     "lede": "Stocks rallied to records in 2026, with AI driving big deals, but oil shocks and a shift in monetary policy kept investors on their toes.",
+     "why_it_matters": "AI is changing who gets hired, which deals get done and where big money goes, making it a central force in the economy. How investors handle it will shape markets well beyond one year.",
+     "what_next": "Major challenges loom for 2027, and the big question is whether deal-making can repeat its 2026 success.",
+     "image_subject": "Wall Street",
+     "body": [
+      "Not everyone came out the same. **Senior workers** have been gaining ground as AI reshapes the job market, while junior workers have been losing out. Giant takeovers and IPOs, largely tied to the AI boom, drove a big year for dealmaking. Elon Musk and Jensen Huang were among the names on the year's list of surprise winners and losers in business.",
+      "AI dominated headlines all year, from the expansion of **data centers** to worries about the technology's future, even as companies kept developing frontier models. Oil disruptions and a reversal in monetary policy added volatility. Now the wealthiest investors are getting selective about AI bets for 2027, and private credit is dividing opinion."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "CNBC",
+      "New York Post",
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/960px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_(55314253740).jpg",
+      "author": "Ajay Suresh",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Wall Street",
+      "file": "Wall_Street_(55314253740).jpg",
+      "article": "https://en.wikipedia.org/wiki/Wall_Street"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+       "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "6 hospitalized, 1 arrested after shooting at Sikh temple in California, sheriff's office says",
+       "url": "https://thehill.com/homenews/6303501-6-hospitalized-1-arrested-after-shooting-at-sikh-temple-in-california-sheriffs-office-says/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Six injured in California Sikh temple shooting police say was a ‘targeted incident’",
+       "url": "https://www.washingtonexaminer.com/news/crime/4845397/six-injured-california-sikh-temple-shooting-targeted-incident-one-suspect-arrested/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "One Dead in Sikh Temple Shooting as Detained Person Is Released",
+       "url": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "1 killed in mass shooting at California Sikh temple as cops reveal new details of violent outburst",
+       "url": "https://nypost.com/2026/12/28/us-news/1-killed-in-california-sikh-temple-shooting-as-police-reveal-new-details/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Chaotic video shows aftermath of California Sikh temple mass shooting",
+       "url": "https://nypost.com/2026/12/28/us-news/video-shows-california-sikh-temple-mass-shooting-aftermath/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Sikh temple",
+     "headline": "Sikh temple shooting in California leaves one dead, six hurt",
+     "lede": "A Sunday evening shooting at a Sikh temple in Northern California left one person dead and six others injured, and authorities are calling it a targeted incident.",
+     "why_it_matters": "A deadly attack on a place of worship touches the wider community that gathers there. The case is still developing, and the details of who was involved remain under investigation.",
+     "what_next": "Authorities said they are continuing to search for any accomplices.",
+     "image_subject": "French Camp, California",
+     "body": [
+      "The gunfire broke out at Gurdwara Sri Guru Hargobind Sahib Ji in French Camp, in San Joaquin County, where hundreds of people were gathered. Investigators said a suspect was taken into custody, though outlets differ on whether that person has since been released. Video shared on TikTok shows several members of the Sikh community lying on the ground, some unresponsive, as others crouched beside them trying to help.",
+      "Authorities have not established a connection between the detained person and the shooting, and they have said the incident is not being investigated as a hate crime. Officials are still searching for any accomplices, and the investigation into what happened is ongoing."
+     ],
+     "key_numbers": [
+      "**6**: people injured in the attack",
+      "**1**: person killed in the attack",
+      "**Hundreds**: people at the temple when the shooting occurred"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Golden_Gate_Bridge_San_Francisco_April_2011_001.jpg/960px-Golden_Gate_Bridge_San_Francisco_April_2011_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 698,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_San_Francisco_April_2011_001.jpg",
+      "author": "King of Hearts",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Northern California",
+      "file": "Golden_Gate_Bridge_San_Francisco_April_2011_001.jpg",
+      "article": "https://en.wikipedia.org/wiki/Northern_California"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+       "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Taiwan asserts autonomy after Trump refers to island as 'China'",
+       "url": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump’s ‘made in China’ comments about Taiwan chips spark policy debate",
+       "url": "https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
+       "url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Taiwan",
+     "headline": "Taiwan pushes back after Trump calls island part of China",
+     "lede": "President Trump's repeated remarks that Taiwan is part of China, made while he criticized a bill tightening AI chip sales to China, drew a sharp response from Taipei.",
+     "why_it_matters": "The comments touch on the basic framework of U.S. relations with China and Taiwan, and they land amid a fight over how advanced chips flow to China.",
+     "what_next": null,
+     "image_subject": "Taiwan",
+     "body": [
+      "Taiwan's Ministry of Foreign Affairs answered in a Monday statement: “Taiwan is Taiwan. Taiwan & China are not subordinate to each other.” The clash began when Trump refused to sign an **export control package** aimed at cutting China off from advanced computer chips. He also said the chips are made in Taiwan, “to be exact,” and then added, “They’re made in China.” The episode has raised the prospect that U.S. relationships with both Beijing and Taiwan are in trouble.",
+      "For about half a century, U.S. policy has not treated Taiwan as part of China, which makes **Trump's remarks** a notable break from that line. Trump has now said twice that Taiwan is part of China, a position that reinforces the Chinese Communist Party's claims to the democratic island."
+     ],
+     "key_numbers": [
+      "**Twice**: times Trump has said Taiwan is part of China",
+      "**Half a century**: length of the U.S. policy his remarks go against"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "New York Post",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Taipei_Skyline_2022.06.29.jpg/960px-Taipei_Skyline_2022.06.29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg",
+      "author": "毛貓大少爺",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Taipei",
+      "file": "Taipei_Skyline_2022.06.29.jpg",
+      "article": "https://en.wikipedia.org/wiki/Taipei"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+       "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+       "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Ousted Bangladeshi leader denied entry after two years in exile: What to know",
+       "url": "https://www.washingtonexaminer.com/news/world/4845609/sheikh-hasina-denied-entry-bangladesh-two-years-exile/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+       "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Bangladesh",
+     "headline": "Ousted Bangladeshi leader Sheikh Hasina blocked from returning home",
+     "lede": "Former Bangladeshi prime minister Sheikh Hasina was blocked from re-entering Bangladesh on Monday after trying to return from India, where she has lived since fleeing in 2024.",
+     "why_it_matters": "The standoff shows how an ousted leader's legal exposure can keep her out of her own country, even as she keeps pushing to come back. It also puts a spotlight on Bangladesh's transition after the uprising.",
+     "what_next": "Hasina has said she will try to return again next month.",
+     "image_subject": "Sheikh Hasina",
+     "body": [
+      "Hasina, now 79, made her first public appearance since stepping down on Monday, and she has vowed to try again next month. Going back would expose her to the **death penalty**, a sentence she still faces. She has said she wants to return anyway, and her party has publicly backed the effort, keeping the push in the public eye.",
+      "Hasina was prime minister until August 2024, when a **student-led uprising** toppled her government. She faces charges of corruption and crimes against humanity, legal cases that loom over her name at home. The uprising was a turning point that ended her time in power and set the stage for this standoff over whether she can come back."
+     ],
+     "key_numbers": [
+      "**79**: Hasina's age as she makes another attempt to return home"
+     ],
+     "sources": [
+      "New York Times",
+      "BBC News",
+      "Washington Examiner",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1206,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg",
+      "author": "Press Information Department",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Sheikh Hasina",
+      "file": "Sheikh_Hasina_meets_Editors'_Guild_Bangladesh_and_Journalists'_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Sheikh_Hasina"
+     }
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "An immigration agent arrest in Brooklyn detained a man who claimed to be an NYPD traffic agent, accused of rape; the allegation remains unproven.",
+    "A bomb cyclone brought heavy rain, strong winds and coastal flooding to the East Coast, with New York City under a High Wind Warning until 7 p.m. Monday.",
+    "A Brooklyn family was killed in a crash on the New York State Thruway near Saugerties, and the district attorney says a suspect in a rape case had impersonated a brother beforehand.",
+    "City Councilmember Phil Wong is calling for a review of school discipline after a teacher accused of an inappropriate relationship with a student, who later died by suicide, was found to have had warning signs for years."
+   ],
+   "quiz": [
+    {
+     "q": "What was the man arrested by immigration agents on Christmas Eve accused of, according to the article?",
+     "options": [
+      "Stealing a police vehicle",
+      "Rape",
+      "Assaulting a traffic agent",
+      "Impersonating a federal officer"
+     ],
+     "answer": 1,
+     "why": "The article says the Bangladeshi native, Md Karibul Hasan Kabbo, was arrested in Brooklyn and accused of rape, which remains an accusation.",
+     "story": 1
+    },
+    {
+     "q": "What weather alert was New York City under on Monday as the bomb cyclone hit?",
+     "options": [
+      "Blizzard Warning",
+      "Coastal Storm Surge Watch",
+      "High Wind Warning",
+      "Flash Flood Emergency"
+     ],
+     "answer": 2,
+     "why": "The National Weather Service issued a High Wind Warning for New York City through 7 p.m. Monday, alongside a citywide travel advisory.",
+     "story": 2
+    },
+    {
+     "q": "Where did the crash that killed a Brooklyn family take place?",
+     "options": [
+      "On the Taconic State Parkway near Albany",
+      "On the New York State Thruway near Saugerties",
+      "On the Brooklyn-Queens Expressway",
+      "On the Long Island Expressway"
+     ],
+     "answer": 1,
+     "why": "The article places the crash on the New York State Thruway near Saugerties, while the family was driving home.",
+     "story": 3
+    },
+    {
+     "q": "What did City Councilmember Phil Wong call for after the student's death?",
+     "options": [
+      "Mandatory counseling for all students",
+      "A new BOCES funding formula",
+      "A review of school discipline",
+      "A ban on teachers changing schools"
+     ],
+     "answer": 2,
+     "why": "Wong said there were warning signs for years and called for a review of school discipline to find out what was done about them.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "amNY"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "ICE arrests NYPD traffic cop charged in bombshell rape case",
+       "url": "https://nypost.com/2026/12/28/us-news/ice-arrests-nypd-traffic-cop-charged-in-bombshell-rape-case/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "NYPD traffic agent arrested by ICE for rape, DHS says",
+       "url": "https://www.amny.com/new-york/brooklyn/nypd-traffic-agent-arrested-by-ice-rape/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
+       "url": "https://www.foxnews.com/us/nypd-employee-accused-rape-identified-illegal-immigrant-following-ice-arrest",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Immigration",
+     "headline": "ICE arrests NYPD traffic agent accused of rape",
+     "lede": "Immigration agents arrested a New York City traffic agent accused of rape on Christmas Eve, the Department of Homeland Security said.",
+     "why_it_matters": "The case puts federal immigration enforcement in contact with a New York City government employee, and the allegations are serious for anyone who works in public service.",
+     "what_next": null,
+     "image_subject": "New York City Police Department",
+     "body": [
+      "DHS identifies the man as **Md Karibul Hasan Kabbo**, a Bangladeshi native. While in custody, he claimed he was an NYPD traffic enforcement agent on his way to work, the agency said. The arrest took place in Brooklyn, and DHS announced it publicly on Monday, several days after the Christmas Eve detention. The statements come from DHS, and the rape allegation remains an accusation."
+     ],
+     "key_numbers": [
+      "**Dec. 24**: date ICE arrested the suspect in Brooklyn"
+     ],
+     "sources": [
+      "New York Post",
+      "amNY",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/ChristmasEve1878.jpg/960px-ChristmasEve1878.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 709,
+      "file_page": "https://commons.wikimedia.org/wiki/File:ChristmasEve1878.jpg",
+      "author": "J. Hoover & Son",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Christmas Eve",
+      "file": "ChristmasEve1878.jpg",
+      "article": "https://en.wikipedia.org/wiki/Christmas_Eve"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Post",
+      "Washington Examiner",
+      "amNY"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Powerful Nor’easter slams East Coast, sparking travel disruptions after Christmas storm",
+       "url": "https://nypost.com/2026/12/28/us-news/super-el-nino-fueled-noreaster-slams-east-coast/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "East Coast hit by intensifying nor’easter bomb cyclone, threatens coastal flooding",
+       "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4845465/east-coast-noreaster-bomb-cyclone-coastal-flooding-high-winds-vehicle-use-warning/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Storm update: NYC nor’easter brings 60 mph winds, flooding risks and travel warnings",
+       "url": "https://www.amny.com/news/nyc-noreaster-brings-60-mph-winds-flooding-risks/",
+       "source": "amNY",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Weather",
+     "headline": "Bomb cyclone slams East Coast with wind, rain and flooding",
+     "lede": "A bomb cyclone nor'easter pounded the East Coast on Monday, bringing heavy rain, strong winds and coastal flooding.",
+     "why_it_matters": "The storm is disrupting travel right after the Christmas holiday. It puts coastal communities and commuters on alert for flooding and high winds.",
+     "what_next": null,
+     "image_subject": "New York City",
+     "body": [
+      "New York City is under a **High Wind Warning** from the National Weather Service through 7 p.m. Monday, alongside a citywide travel advisory. Estimates of people affected differ, with the Washington Examiner citing 65 million on flood watch and the New York Post saying over 80 million are threatened.",
+      "The storm started as a nor'easter and strengthened over the Christmas weekend into a **bomb cyclone**, a rapidly intensifying system that brings snow, heavy rain and strong winds."
+     ],
+     "key_numbers": [
+      "**60 mph**: forecast wind gusts for New York City",
+      "**7 p.m.**: end time of the city's High Wind Warning on Monday"
+     ],
+     "sources": [
+      "New York Post",
+      "Washington Examiner",
+      "amNY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City",
+      "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Gothamist",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Suspect impersonated brother in rape case before Brooklyn family’s fatal crash, DA says",
+       "url": "https://gothamist.com/news/suspect-impersonated-brother-in-rape-case-before-brooklyn-familys-fatal-crash-da-says",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NYC DJ mowed down by brother’s killers on Christmas doesn’t know sibling is dead",
+       "url": "https://nypost.com/2026/12/28/us-news/nyc-dj-mowed-down-by-brothers-killers-on-christmas-doesnt-know-sibling-is-dead/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Thruway crash",
+     "headline": "Brooklyn family killed in Thruway crash; DA says suspect impersonated brother",
+     "lede": "A Brooklyn family was killed in a crash on the New York State Thruway near Saugerties, and the district attorney says a suspect in a rape case had impersonated a brother before the crash.",
+     "why_it_matters": "The case combines a fatal crash with a rape prosecution, and the district attorney's account is the main public detail so far.",
+     "what_next": null,
+     "image_subject": "New York State Thruway",
+     "body": [
+      "Police said the family was driving home after one of the sons was released from an upstate jail when the crash occurred on the **New York State Thruway**."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Gothamist"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Brooklyn_skyline.jpg/960px-Brooklyn_skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 640,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_skyline.jpg",
+      "author": "Sashimi-b",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Brooklyn",
+      "file": "Brooklyn_skyline.jpg",
+      "article": "https://en.wikipedia.org/wiki/Brooklyn"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Gothamist",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "NYC lawmaker calls for school discipline review after Liang killing",
+       "url": "https://gothamist.com/news/nyc-lawmaker-calls-for-school-discipline-review-after-liang-killing",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "NYC teacher accused of ‘inappropriate relationship’ with student — who later killed himself — now being investigated at new school",
+       "url": "https://nypost.com/2026/12/28/us-news/nyc-teacher-accused-of-inappropriate-relationship-with-student-being-investigated-at-new-school/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC schools",
+     "headline": "Councilmember calls for school discipline review after student's death",
+     "lede": "A New York City teacher accused of an inappropriate relationship with a student who later died by suicide is now under investigation at a new school.",
+     "why_it_matters": "The case raises questions about how schools respond when concerns about staff and students are raised. It also touches on the trust families place in schools to keep students safe.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "City Councilmember Phil Wong says there were **warning signs** for years and wants to know what, if anything, was done about them, so he is calling for a review of school discipline. A BOCES spokesperson called the matters in the reports extremely serious, saying the safety, well-being and trust of students and families are its highest priorities. The spokesperson's comments were given in an official statement."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Gothamist",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "Rep. Ro Khanna is calling on Democrats to impeach President Trump over recent strikes on Cuba, which he called illegal, immoral and reckless.",
+    "Trump signed a major veterans benefits package into law on Monday, letting combat-wounded retirees collect retirement pay and disability compensation at the same time.",
+    "The Trump administration asked the Supreme Court to lift a lower-court block on its plan to rework HUD's $4 billion Continuum of Care homelessness grants.",
+    "Katie Timmerman, an unarmed woman traveling home for Christmas, was fatally shot by police in Burns, Oregon, and the officer is on administrative leave."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Khanna calls for Democrats to impeach Trump after Cuba strikes",
+       "url": "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
+       "url": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Ro Khanna calls for Trump impeachment over Cuba strikes",
+       "url": "https://www.washingtonexaminer.com/news/house/4845434/ro-khanna-calls-trump-impeachment-cuba-strikes/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Rep. Ro Khanna, likely 2028 candidate, calls for Trump impeachment",
+       "url": "https://nypost.com/2026/12/28/us-news/rep-ro-khanna-likely-2028-candidate-calls-for-trump-impeachment/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Impeachment",
+     "headline": "Khanna urges Democrats to impeach Trump after Cuba strikes",
+     "lede": "Rep. Ro Khanna is calling on Democrats to impeach President Trump over recent strikes on Cuba.",
+     "why_it_matters": "The call puts impeachment back in the spotlight as Democrats prepare to take over Congress. It signals how some in the party may push back on Trump's foreign and domestic actions in the next session.",
+     "what_next": "Democrats will be sworn in when the House reconvenes on January 3.",
+     "image_subject": "Ro Khanna",
+     "body": [
+      "Khanna made the case in a post on X, calling the Cuba strikes **illegal, immoral and reckless**. Democrats are set to take control of Congress next month, and the House reconvenes on January 3.",
+      "Khanna also pointed to the Iran war and recent firings as reasons for impeachment. Impeachment is the House's process for formally charging a sitting president, and it requires a majority vote."
+     ],
+     "key_numbers": [
+      "**January 3**: date Democrats are sworn in as the House reconvenes"
+     ],
+     "sources": [
+      "The Hill",
+      "Fox News",
+      "Washington Examiner",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ro_Khanna%2C_official_portrait%2C_115th_Congress_%283x4%29.jpg/960px-Ro_Khanna%2C_official_portrait%2C_115th_Congress_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1281,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Ro_Khanna,_official_portrait,_115th_Congress_(3x4).jpg",
+      "author": "U.S. Congress/Eric Connolly",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Ro Khanna",
+      "file": "Ro_Khanna,_official_portrait,_115th_Congress_(3x4).jpg",
+      "article": "https://en.wikipedia.org/wiki/Ro_Khanna"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Woman traveling home for Christmas killed by police officer in mysterious encounter as family left outraged",
+       "url": "https://www.foxnews.com/us/woman-traveling-home-christmas-killed-police-officer-mysterious-encounter-family-outraged",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Police shootings",
+     "headline": "Unarmed woman fatally shot by Oregon police; family left in the dark",
+     "lede": "A woman traveling home for Christmas was fatally shot by police in Burns, Oregon, and officials now say she was unarmed.",
+     "why_it_matters": "Fatal police shootings often draw scrutiny over how quickly information reaches the public and the victim's family. This case shows how long those answers can take to emerge.",
+     "what_next": null,
+     "image_subject": "Burns, Oregon",
+     "body": [
+      "Katherine \"Katie\" Timmerman was shot by a Burns police officer, who is now on **administrative leave**. For much of the month, the circumstances of the shooting were shrouded in mystery, and her family says they have been kept in the dark about what happened. The family says it is outraged."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/BroadwayBurnsOR.jpg/960px-BroadwayBurnsOR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 479,
+      "file_page": "https://commons.wikimedia.org/wiki/File:BroadwayBurnsOR.jpg",
+      "author": "Cacophony",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "Burns, Oregon",
+      "file": "BroadwayBurnsOR.jpg",
+      "article": "https://en.wikipedia.org/wiki/Burns,_Oregon"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump admin asks Supreme Court to lift block on homelessness program overhaul",
+       "url": "https://thehill.com/regulation/court-battles/6304400-trump-supreme-court-homelessness-program-overhaul/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump Asks Supreme Court to Allow Changes to Homelessness Program",
+       "url": "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Judge deals blow to Medicaid work requirements",
+       "url": "https://thehill.com/newsletters/healthcare/6305117-judge-blocks-medicaid-work-rules/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Homelessness",
+     "headline": "Trump administration asks Supreme Court to lift block on homelessness grant overhaul",
+     "lede": "The Trump administration wants the Supreme Court to lift a lower-court block on its plan to rework federal homelessness grants.",
+     "why_it_matters": "The outcome will shape how federal homelessness dollars are spent, pitting treatment-focused funding against housing subsidies. It also tests how far the administration can change grant criteria while court challenges play out.",
+     "what_next": "The Supreme Court will now weigh the administration's request to pause the lower-court order.",
+     "image_subject": "United States Department of Housing and Urban Development",
+     "body": [
+      "At stake is HUD's Continuum of Care program, a $4 billion homelessness grant pot. For fiscal year 2026, the department wants new funding criteria that would move money from housing subsidies toward **treatment for mental illness and addiction**."
+     ],
+     "key_numbers": [
+      "**$4 billion**: size of HUD's Continuum of Care homelessness grant program"
+     ],
+     "sources": [
+      "The Hill",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Watch live: Trump signs bipartisan veterans bill",
+       "url": "https://thehill.com/homenews/administration/6304329-trump-veterans-benefits-bill-signing/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump signs major veteran benefits bill into law",
+       "url": "https://thehill.com/homenews/administration/6304600-trump-signs-veterans-benefits-law/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump signs bill raising pay for 58K medically retired veterans with combat-related injuries",
+       "url": "https://nypost.com/2026/12/28/us-news/trump-signs-bill-raising-pay-for-58k-medically-retired-veterans-with-combat-related-injuries/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Veterans",
+     "headline": "Trump signs veterans benefits bill into law",
+     "lede": "President Trump signed a major veterans benefits package into law on Monday, letting combat-wounded retirees collect retirement pay and disability compensation at the same time.",
+     "why_it_matters": "The law changes how combat-injured, medically retired veterans are paid, affecting tens of thousands of people. It shows that veterans benefits can still win bipartisan support despite earlier disagreement.",
+     "what_next": null,
+     "image_subject": "Mar-a-Lago",
+     "body": [
+      "The **Major Richard Star Take Care of America's Veterans Act** received bipartisan support and also extends benefits and compensation to veterans' families and caregivers. The signing ceremony was held at Trump's Mar-a-Lago resort in Florida, and the law is estimated to raise pay for roughly 58,000 medically retired veterans with combat-related injuries.",
+      "The bill divided **veterans groups** earlier this year, before gaining bipartisan backing in its final form."
+     ],
+     "key_numbers": [
+      "**58,000**: estimated medically retired veterans with combat-related injuries who get higher pay"
+     ],
+     "sources": [
+      "The Hill",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/960px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 542,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+      "author": "Jud McCranie",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Mar-a-Lago",
+      "file": "Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+      "article": "https://en.wikipedia.org/wiki/Mar-a-Lago"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "U.S. strikes on Cuba sent stocks slipping to start the final week of 2026, with cruise and airline shares taking the hardest early hit.",
+    "Oil prices edged higher after the overnight strike.",
+    "Home prices are still rising even as sales fall and mortgage rates climb, with London expected to see further declines in 2027.",
+    "President Trump called the Federal Reserve America's biggest and most dangerous enemy and pressed for lower interest rates.",
+    "Retail investors who piled into Nvidia are facing a rough ride, while one trader is betting on a rebound in 2027."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "New York Post",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Stocks dip to start last week of 2026",
+       "url": "https://thehill.com/newsletters/business-economy/6305046-stocks-dip-last-week-of-2026/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba",
+       "url": "https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Dow slips 190 points, oil prices rise slightly as US strikes Cuba",
+       "url": "https://nypost.com/2026/12/28/business/dow-slips-190-points-as-us-strikes-cuba/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Cuba",
+     "headline": "U.S. Strikes on Cuba Send Stocks Slipping to Start Final Week",
+     "lede": "Stocks dipped Monday as the final week of 2026 opened after the U.S. struck targets in Cuba.",
+     "why_it_matters": "Markets reacted within hours of a military strike abroad, showing how geopolitical events can quickly ripple into travel stocks and oil prices.",
+     "what_next": null,
+     "image_subject": "Havana",
+     "body": [
+      "The strike came overnight, and travel stocks took the hardest early hit, with cruise and airline shares sliding in early trading. Oil prices edged higher. Outlets differ on the target: the Wall Street Journal described a shipyard in Havana, while The Hill described Cuban military targets."
+     ],
+     "key_numbers": [
+      "**0.66%**: S&P 500 drop in early trading",
+      "**190 points**: Dow decline, or 0.38%",
+      "**25,090.63**: Nasdaq Composite closing level"
+     ],
+     "sources": [
+      "The Hill",
+      "Wall Street Journal",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+      "author": "RenaatPeeters",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Havana",
+      "file": "DJI_0197_crp_wiki.jpg",
+      "article": "https://en.wikipedia.org/wiki/Havana"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The housing market is still struggling, but prices keep rising. Here's why",
+       "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "London house prices set to fall further in 2027, according to FT poll",
+       "url": "https://www.ft.com/content/9038969f-1aec-44cf-a1e8-52c6a3c5db9b",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Housing market",
+     "headline": "Home prices keep rising despite a struggling housing market",
+     "lede": "Home prices are still climbing even as the housing market struggles, though an FT poll expects London prices to fall further in 2027.",
+     "why_it_matters": "Weak sales and rising borrowing costs usually cool prices, so prices holding up while those signals flash warning makes the outlook harder to read for buyers, sellers and lenders.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Home sales are falling, mortgage demand is weakening, and **mortgage rates are rising**. Those are the conditions that would normally drag prices down.",
+      "The FT poll points to London as the weak spot, since high mortgage rates could weigh on demand in the capital. Other parts of the UK have outperformed London for years."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/960px-London_Skyline_%28125508655%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
+      "author": "Ilya Grigorik",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "subject": "London",
+      "file": "London_Skyline_(125508655).jpeg",
+      "article": "https://en.wikipedia.org/wiki/London"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump calls the Fed America’s ‘biggest and most dangerous enemy’ over China and Russia as he demands lower rates",
+       "url": "https://nypost.com/2026/12/28/business/trump-calls-fed-americas-biggest-and-most-dangerous-enemy-over-china-and-russia-as-he-demands-lower-rates/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump says Fed a bigger enemy to US than China, Russia",
+       "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Federal Reserve",
+     "headline": "Trump calls Fed America's 'biggest and most dangerous enemy,' demands lower rates",
+     "lede": "President Trump says the Federal Reserve is a bigger threat to the United States than China or Russia, and he wants interest rates pushed down to the lowest in the world.",
+     "why_it_matters": "When a sitting president publicly attacks the central bank over interest rates, it spotlights how borrowing costs are set and who gets a say in that process.",
+     "what_next": null,
+     "image_subject": "Federal Reserve",
+     "body": [
+      "Trump's latest attack on the central bank came on a Sunday, after the Fed raised interest rates. He pointed to **countries paying lower interest rates** than the US, arguing that America should pay the lowest rates anywhere.",
+      "The Federal Reserve is the country's central bank, and its decisions on interest rates shape how much it costs Americans to borrow. Trump has criticized the Fed over its rate decisions more than once, and his remarks came as he publicly pressed for cuts."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+       "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "How One Trader Tried to Ride Out the Nvidia Storm",
+       "url": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Nvidia",
+     "headline": "Retail investors feel Nvidia's storm, while one trader bets on a rebound",
+     "lede": "Everyday investors who piled into Nvidia are learning how rough the ride can get, while one trader is betting it could be a contrarian pick for 2027.",
+     "why_it_matters": "The surge of retail investors into the stock market means more everyday people are exposed to sharp swings in individual stocks like Nvidia.",
+     "what_next": null,
+     "image_subject": "Nvidia",
+     "body": [
+      "Two very different approaches are on display. Daniel Clay is one of the retail investors who have poured into the stock market in recent years, and he has been getting a harsh lesson in the risks that come with that. Mike Khouw is taking a contrarian angle, trading Nvidia as a **coiled spring** that could bounce back."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "CNBC",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 646,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Nvidia",
+      "file": "2788-2888_San_Tomas_Expwy.jpg",
+      "article": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": [
+    "China is easing off its infrastructure spending while still leaning heavily on exports.",
+    "Eurozone import prices for Chinese goods have risen about 10 per cent a year for four straight months, threatening Europe's cheap-goods advantage.",
+    "The U.S. economy in 2026 combined very low unemployment with high inflation all year.",
+    "David Wessel of the Brookings Institution shared his outlook for the U.S. economy in 2027 with NPR."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "China puts brakes on infrastructure spending splurge",
+       "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+       "url": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "China trade",
+     "headline": "China hits the brakes on infrastructure, while Europe's cheap imports get pricier",
+     "lede": "China is putting the brakes on its infrastructure spending splurge even as it relies heavily on exports, and the goods it sells to Europe are getting pricier.",
+     "why_it_matters": "Europe has benefited from cheap Chinese goods, and rising prices put that advantage at risk. China's slowdown in infrastructure investment arrives as its growth still leans on exports.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Eurozone import prices for Chinese goods have risen at an annual rate of about 10 per cent for four consecutive months, **threatening the cheap-goods dividend** Europe has enjoyed.",
+      "China is the world's second-largest economy, and it depends heavily on exports for growth, so the price of what it ships abroad matters well beyond its borders."
+     ],
+     "key_numbers": [
+      "**About 10%**: annual rise in eurozone import prices for Chinese goods, sustained for four consecutive months"
+     ],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Economy",
+     "headline": "Brookings' David Wessel Shares His Outlook for the U.S. Economy in 2027",
+     "lede": "NPR's A Martinez sat down with David Wessel of the Brookings Institution to talk about where the U.S. economy could be heading in 2027.",
+     "why_it_matters": "Economic outlooks shape decisions about hiring, spending and investing, so expert predictions help readers gauge what the year ahead may bring.",
+     "what_next": null,
+     "image_subject": "David Wessel",
+     "body": [
+      "The conversation centers on **predictions for 2027**, with Wessel sharing his views on how the economy is likely to fare in the coming year. Forecasts like these give households, businesses and policymakers a way to plan ahead as the calendar turns."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/ASSA_2026_-_David_Wessel_01_%28cropped%29.jpg/960px-ASSA_2026_-_David_Wessel_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1432,
+      "file_page": "https://commons.wikimedia.org/wiki/File:ASSA_2026_-_David_Wessel_01_(cropped).jpg",
+      "author": "Xuthoria",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "David Wessel",
+      "file": "ASSA_2026_-_David_Wessel_01_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/David_Wessel"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "A look at the U.S. economy in 2026",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "U.S. economy",
+     "headline": "U.S. economy in 2026: Low unemployment, high inflation",
+     "lede": "A look back at 2026 shows the U.S. economy pairing very low unemployment with high inflation all year.",
+     "why_it_matters": "A tight job market alongside high inflation means paychecks and prices are both shaping how households feel about the economy. Those two forces tend to drive what people spend, save and vote on.",
+     "what_next": null,
+     "image_subject": "Economy of the United States",
+     "body": [
+      "Taken together, those two trends are the main way to read how the economy stacked up over the past 12 months, with **job availability and price pressure** tracked side by side."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Lights_of_Rockefeller_Center_during_sunset.jpg/960px-Lights_of_Rockefeller_Center_during_sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 638,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Lights_of_Rockefeller_Center_during_sunset.jpg",
+      "author": "Pedro Lastra",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Economy of the United States",
+      "file": "Lights_of_Rockefeller_Center_during_sunset.jpg",
+      "article": "https://en.wikipedia.org/wiki/Economy_of_the_United_States"
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Iran has turned down a U.S. push for direct talks over the war, even as President Trump claims Washington has total control of the Strait of Hormuz.",
+    "Dozens of vessels have been attacked in and around the Strait of Hormuz since Dec. 14.",
+    "A new letter from Vice President JD Vance and Treasury Secretary Scott Bessent seeks fresh talks aimed at breaking a monthslong deadlock.",
+    "US strikes on Cuba have drawn support from Cuban-born MLB stars Yordan Álvarez and Adrian Morejón.",
+    "Dozens of newly created Polymarket accounts won bets on a U.S. strike on Cuba ahead of Monday's military action, with 61 accounts wagering $17,000 in total."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+       "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Iran Rejects U.S. Move for Direct Negotiations Over War",
+       "url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Iran talks",
+     "headline": "Iran Rejects Direct US Talks as Trump Claims Control of Hormuz",
+     "lede": "Iran has turned down a U.S. push for direct negotiations over the war, even as President Trump says Washington has **'total control'** of the Strait of Hormuz.",
+     "why_it_matters": "With vessels under attack and the two sides still far apart after months of stalemate, the standoff is far from resolved. Any move toward direct talks would be a significant shift.",
+     "what_next": null,
+     "image_subject": "Strait of Hormuz",
+     "body": [
+      "Dozens of vessels have been attacked in and around Hormuz since Dec. 14. The latest outreach came in a **new letter** from Vice President JD Vance and Treasury Secretary Scott Bessent seeking fresh talks.",
+      "Tehran says direct talks hinge on Washington meeting its demands, and it has questioned whether the U.S. is committed to negotiating. The letter aims to **break a monthslong deadlock** between the two sides."
+     ],
+     "key_numbers": [
+      "**Dozens**: vessels attacked in and around Hormuz since Dec. 14"
+     ],
+     "sources": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/960px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 770,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "author": "MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Strait of Hormuz",
+      "file": "Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "article": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Cuban-born MLB stars Yordan Alvarez and Adrian Morejon voice support after US Cuba strikes",
+       "url": "https://www.foxnews.com/outkick-sports/cuban-born-mlb-stars-yordan-alvarez-adrian-morejon-voice-support-us-cuba-strikes",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Cuba",
+     "headline": "Cuban-born MLB stars back US strikes on Cuba",
+     "lede": "Cuban-born MLB stars Yordan Álvarez and Adrian Morejón have voiced support after US strikes on Cuba.",
+     "why_it_matters": "The strikes are drawing reactions from figures well outside politics, including two Cuban-born players on major league rosters.",
+     "what_next": null,
+     "image_subject": "Yordan Álvarez",
+     "body": [
+      "Astros AL MVP **Yordan Álvarez** shared a message from Marco Rubio about the strikes, while Adrian Morejón posted \"VIVA CUBA LIBRE!!!\" in celebration."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Yordan_Alvarez_%2848784546838%29_%28cropped%29.jpg/960px-Yordan_Alvarez_%2848784546838%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1196,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Yordan_Alvarez_(48784546838)_(cropped).jpg",
+      "author": "Flickr user thatlostdog--",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "Yordan Alvarez",
+      "file": "Yordan_Alvarez_(48784546838)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Yordan_Alvarez"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "'The View' host Ana Navarro warns Trump critics to remember Cuban suffering, saying 'there's two sides'",
+       "url": "https://www.foxnews.com/media/view-host-ana-navarro-warns-trump-critics-remember-cuban-suffering-saying-theres-two-sides",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Cuba",
+     "headline": "The View's Ana Navarro says the Cuba debate has two sides",
+     "lede": "Ana Navarro, co-host of *The View*, says the Cuba issue has two sides and is urging Trump administration critics to also condemn the Cuban regime.",
+     "why_it_matters": "The remarks show Cuba is a point of contention in the debate over the Trump administration's policies, with commentary pushing critics to address the Cuban government alongside the administration.",
+     "what_next": null,
+     "image_subject": "Ana Navarro",
+     "body": [
+      "Navarro's argument was aimed at those who criticize the administration: she said they should also remember the suffering Cubans have endured under the regime. She framed the issue as one with competing sides rather than a single story, and she said critics should speak out against the regime as well."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/AnaNavarro-byPhilipRomano.jpg/960px-AnaNavarro-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1443,
+      "file_page": "https://commons.wikimedia.org/wiki/File:AnaNavarro-byPhilipRomano.jpg",
+      "author": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Ana Navarro",
+      "file": "AnaNavarro-byPhilipRomano.jpg",
+      "article": "https://en.wikipedia.org/wiki/Ana_Navarro"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis",
+       "url": "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Prediction markets",
+     "headline": "Dozens of new Polymarket accounts won bets ahead of Cuba strikes",
+     "lede": "Dozens of newly created Polymarket accounts scored winning bets on a U.S. strike on Cuba in the days before Monday's military action.",
+     "why_it_matters": "The case puts a spotlight on prediction markets, where people bet on world events, and on how closely accounts that win around major news should be watched.",
+     "what_next": null,
+     "image_subject": "Polymarket",
+     "body": [
+      "Betting Intelligence flagged **61 accounts** that together wagered **$17,000** on the market, which asked whether the U.S. would strike the island nation."
+     ],
+     "key_numbers": [
+      "**61**: newly created Polymarket accounts flagged",
+      "**$17,000**: combined wagers placed by those accounts"
+     ],
+     "sources": [
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "Universities are going all-in on AI, but students and faculty are still working out what it actually changes in practice.",
+    "Two new studies found AI health tools can give unsafe advice when users push back, and Amazon's health assistant was manipulated into flagging weaknesses in its own code.",
+    "The White House is backing one national AI rulebook while states keep writing their own, and the open question is whether it will include mandatory safety enforcement.",
+    "Five gadgets are lined up for 2027, including VR glasses, a new Xbox, and 116-inch TVs, following 2026's foldable iPhones and ultra-thin TVs."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Ohio State’s Risky Bet on an ‘AI-First’ Education",
+       "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Cornell's Jane Doe and AI backlash: The top education stories of 2026",
+       "url": "https://thehill.com/homenews/education/6263742-cornell-jane-doe-ai-backlash-student-loans-top-education-stories/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI in education",
+     "headline": "Colleges Go All-In on AI, and Campuses Are Still Catching Up",
+     "lede": "Ohio State is betting on an \"AI-first\" approach to education, and the people who have to make it work are still working out what it means.",
+     "why_it_matters": "How schools handle AI is becoming a central question in higher education, and the answer is still unsettled for the students and teachers living with it. The fight is also sharing headlines with broader disputes over federal education policy.",
+     "what_next": null,
+     "image_subject": "Ohio State University",
+     "body": [
+      "Universities argue they must **embrace AI to stay relevant**, but students and faculty are still struggling to see how it changes learning in practice. The debate has become one of the defining education fights of the year, reaching new heights in 2026 alongside battles over book bans, campus safety, student loans and the future of the Education Department."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "Financial Times",
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Dangerous medical advice given by digital health tools in Harvard study",
+       "url": "https://www.foxnews.com/health/dangerous-medical-advice-given-digital-health-tools-harvard-study",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Amazon AI health assistant duped into helping list own bugs and errors",
+       "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI health",
+     "headline": "AI health tools caught giving unsafe advice and exposing code flaws",
+     "lede": "Two new studies raise fresh doubts about how safely AI health tools behave when people push back or probe them.",
+     "why_it_matters": "As more people turn to chatbots for health questions and companies build AI into their products, these studies show that safety and security both need testing under pressure. A wrong answer about chest pain or an exploitable software flaw can carry serious consequences.",
+     "what_next": null,
+     "image_subject": "Amazon (company)",
+     "body": [
+      "Harvard Medical School researchers found that **safety guardrails slipped** when users pushed back on chatbots' advice, and the tools gave unsafe guidance. In chest pain cases, they even dropped ER referrals. Meanwhile, researchers manipulated Amazon's AI health assistant into flagging weaknesses in its own code, the kind hackers could exploit.",
+      "Both results point to the same concern: AI tools used for health questions can be knocked off course by the people questioning them. Amazon's case is a reminder that the risks include security as well as medical accuracy."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Amazon_Tower_I_topped_out%2C_June_2015.jpg/960px-Amazon_Tower_I_topped_out%2C_June_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1440,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg",
+      "author": "SounderBruce",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Amazon (company)",
+      "file": "Amazon_Tower_I_topped_out,_June_2015.jpg",
+      "article": "https://en.wikipedia.org/wiki/Amazon_(company)"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "BBC News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+       "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "From foldable iPhones to impossibly thin TVs, these were the coolest tech releases of 2026",
+       "url": "https://nypost.com/2026/12/28/shopping/best-tech-of-2026-10-groundbreaking-gadgets-and-innovations/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Gadgets",
+     "headline": "Five gadgets to watch as 2027 tech launches loom",
+     "lede": "Five gadgets are lined up for 2027, from VR glasses and a new Xbox to 116-inch TVs.",
+     "why_it_matters": "The lineup points to where consumer tech is heading next, from wearables to home entertainment. It also shows how quickly new categories are moving from concept to store shelves.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Looking back, 2026 brought **foldable iPhones** and impossibly thin TVs, which were among the year's coolest tech releases. That sets a high bar for what comes next."
+     ],
+     "key_numbers": [
+      "**Five**: gadgets set to launch in 2027",
+      "**116-inch**: size of TVs on the 2027 watchlist"
+     ],
+     "sources": [
+      "BBC News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "How a federal tech rulebook could bring clarity — and ignite a new oversight fight",
+       "url": "https://www.foxnews.com/politics/federal-tech-rulebook-bring-clarity-ignite-new-oversight-fight",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "AI policy",
+     "headline": "White House pushes one federal AI rulebook as states write their own",
+     "lede": "The White House is backing a single national framework for artificial intelligence just as individual states push ahead with rules of their own.",
+     "why_it_matters": "A federal AI rulebook would shape how the technology is governed nationwide. How it is enforced may matter as much as what it says.",
+     "what_next": null,
+     "image_subject": "White House",
+     "body": [
+      "The push for one national standard comes as states keep writing **their own AI rules**, a patchwork a single federal framework would be meant to simplify. The fight is now over oversight: Brad Carson wants mandatory safety standards with enforcement built in, so the rulebook's teeth are the sticking point, not just whether one exists. Whether such a framework would include those requirements is the open question."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/960px-White_House_north_and_south_sides.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1099,
+      "file_page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+      "author": "(top)Cezary p(bottom)MattWade",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "White House",
+      "file": "White_House_north_and_south_sides.jpg",
+      "article": "https://en.wikipedia.org/wiki/White_House"
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "Astronomers and writers keep returning to the universe's open questions, starting with what came before the Big Bang.",
+    "French cardiac surgeon Alain Carpentier, who developed animal-tissue heart valves now used around the world, has died at 93.",
+    "The year's notable losses are being remembered, including civil rights leader Rev. Jesse Jackson, 84, who twice ran for the Democratic presidential nomination."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 4,
+     "outlets": [
+      "NPR",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Political heavyweights, Hollywood legends, and cultural icons: Who we lost in 2026",
+       "url": "https://www.washingtonexaminer.com/news/entertainment/4833180/political-heavyweights-hollywood-legends-we-lost-2026/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Remembering the actors, writers and artists we lost in 2026",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Year in review",
+     "headline": "Remembering the political, cultural and entertainment figures we lost in 2026",
+     "lede": "As 2026 draws to a close, the year's notable losses are being remembered, from lawmakers and world figures to Hollywood actors and artists.",
+     "why_it_matters": "Year-end tributes like these show how far the year's losses reached, touching politics, culture and everyday life. They are a chance to remember the people whose work shaped how many of us see the world.",
+     "what_next": null,
+     "image_subject": "Jesse Jackson",
+     "body": [
+      "Among those lost was **Rev. Jesse Jackson**, 84, a civil rights leader who twice ran for the Democratic presidential nomination. The losses span politics, economics, global affairs and entertainment, and the actors, writers and artists who helped audiences laugh, cry and think more broadly are being remembered as the year closes."
+     ],
+     "key_numbers": [
+      "**84**: age of Rev. Jesse Jackson at his death"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Jesse_Jackson%2C_half-length_portrait_of_Jackson_seated_at_a_table%2C_July_1%2C_1983_edit.jpg/960px-Jesse_Jackson%2C_half-length_portrait_of_Jackson_seated_at_a_table%2C_July_1%2C_1983_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1374,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jesse_Jackson,_half-length_portrait_of_Jackson_seated_at_a_table,_July_1,_1983_edit.jpg",
+      "author": "Jesse_Jackson,_half-length_portrait_of_Jackson_seated_at_a_table,_July_1,_1983.jpg: Leffle",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Jesse Jackson",
+      "file": "Jesse_Jackson,_half-length_portrait_of_Jackson_seated_at_a_table,_July_1,_1983_edit.jpg",
+      "article": "https://en.wikipedia.org/wiki/Jesse_Jackson"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
+       "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Cosmology",
+     "headline": "The Universe Still Has Plenty of Unsolved Mysteries",
+     "lede": "The universe is full of open questions, and the New York Times has rounded up 11 of the biggest, starting with what came before the Big Bang.",
+     "why_it_matters": "Answers to these mysteries could reveal profound truths about the nature of reality. They could also shed light on our place within it.",
+     "what_next": null,
+     "image_subject": "Big Bang",
+     "body": [
+      "Ten more cosmic puzzles sit alongside that opening question, and the piece frames them as **open questions still awaiting answers**."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/CMB_Timeline300_no_WMAP.jpg/960px-CMB_Timeline300_no_WMAP.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 634,
+      "file_page": "https://commons.wikimedia.org/wiki/File:CMB_Timeline300_no_WMAP.jpg",
+      "author": "NASA/WMAP Science Team",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Big Bang",
+      "file": "CMB_Timeline300_no_WMAP.jpg",
+      "article": "https://en.wikipedia.org/wiki/Big_Bang"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Alain Carpentier Has Died. His Surgical Innovations Saved Millions.",
+       "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Cardiac surgery",
+     "headline": "Alain Carpentier, Surgeon Behind Animal-Tissue Heart Valves, Dies at 93",
+     "lede": "French cardiac surgeon Alain Carpentier has died at 93.",
+     "why_it_matters": "Valves and techniques he created are used around the world, so his influence extends well beyond France.",
+     "what_next": null,
+     "image_subject": "Alain Carpentier",
+     "body": [
+      "Carpentier developed **animal-tissue valves** that are now used around the world. He also devised repair techniques and an artificial heart, innovations that have saved millions of lives."
+     ],
+     "key_numbers": [
+      "**93**: Carpentier's age at death"
+     ],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Researchers say ancient mummy ‘curse’ may be real — after uncovering eerie corpse ‘fungus’",
+       "url": "https://nypost.com/2026/12/28/science/researchers-say-mummys-curse-could-be-deadly-fungus-chemicals/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": null,
+     "headline": "Researchers say ancient mummy ‘curse’ may be real — after uncovering eerie corpse ‘fungus’",
+     "lede": null,
+     "body": [
+      "This mummy is not a real fun-guy."
+     ],
+     "key_numbers": [],
+     "why_it_matters": null,
+     "what_next": null,
+     "sources": [
+      "New York Post"
+     ],
+     "ai": false,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "U.S. five-year cancer survival has reached 70%, and City of Hope researchers expect six new advances, including AI tools, remote robotic surgery and cancer vaccines, to arrive in 2027.",
+    "The NHS warns that heart attack risk may rise over the festive period and has listed the warning signs to watch for.",
+    "Some experts think GLP-1 weight-loss drugs could become an anti-aging treatment, but whether they help people without chronic conditions is still an open question.",
+    "NPR's 2026 roundup features people working to make the world better, including a teenage menstrual educator and a health worker who still sees patients after losing his salary."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "Fox News",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027",
+       "url": "https://www.foxnews.com/health/cancer-survival-hits-70-experts-spotlight-5-shifts-coming-2027",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027",
+       "url": "https://nypost.com/2026/12/28/health/cancer-survival-hits-70-as-expert-spotlights-5-shifts-coming-in-2027/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Cancer",
+     "headline": "Cancer survival in the U.S. reaches 70%, and more breakthroughs are on the way",
+     "lede": "U.S. five-year cancer survival has hit 70%, and City of Hope researchers are pointing to a run of new advances they expect to arrive in 2027.",
+     "why_it_matters": "Rising survival rates show that cancer care is steadily improving, and new tools like AI and gene editing could expand that progress. Patients and families have reason to watch which advances move from research into clinics.",
+     "what_next": "The breakthroughs highlighted are expected to develop through 2027.",
+     "image_subject": "City of Hope National Medical Center",
+     "body": [
+      "City of Hope oncologist highlighted six breakthroughs, including AI tools, remote robotic surgery and cancer vaccines, that could shape cancer care in the year ahead. The spotlight is on what researchers expect to change for patients rather than on any single treatment.",
+      "Five-year survival is the standard yardstick oncologists use to track progress, so a figure of 70% signals how far treatment has come. The advances described build on that progress, with newer tools aimed at catching disease earlier and treating it more precisely."
+     ],
+     "key_numbers": [
+      "**70%**: U.S. five-year cancer survival rate",
+      "**6**: breakthroughs highlighted for 2027"
+     ],
+     "sources": [
+      "Fox News",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/CItyofHope2021.jpg/960px-CItyofHope2021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 502,
+      "file_page": "https://commons.wikimedia.org/wiki/File:CItyofHope2021.jpg",
+      "author": "Platinummedia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "City of Hope (organization)",
+      "file": "CItyofHope2021.jpg",
+      "article": "https://en.wikipedia.org/wiki/City_of_Hope_(organization)"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Longevity",
+     "headline": "Could weight-loss shots become the next anti-aging drug?",
+     "lede": "Some experts think GLP-1 drugs could be the next anti-aging treatment, but is the excitement running ahead of the science?",
+     "why_it_matters": "If GLP-1 drugs could also slow aging in healthy people, their reach would extend well beyond the conditions they were developed to treat. Whether the evidence supports that is the central question.",
+     "what_next": null,
+     "image_subject": "GLP-1 receptor agonist",
+     "body": [
+      "**Proven uses** so far cover obesity, diabetes, sleep apnea and heart disease, the chronic conditions these drugs are already known to help. The bigger question is whether the same benefits reach people who don't have any of those conditions. Whether that holds up is still an open question, and the debate over hype versus evidence turns on it. That gap between proven treatment and possible prevention is what the debate is really about."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "NPR"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+       "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Year in review",
+     "headline": "NPR's 2026 roundup spotlights people working to make the world better",
+     "lede": "NPR has looked back on the year with a roundup of the people it profiled in 2026 who are working to make the world a better place.",
+     "why_it_matters": "The profiles offer a counterpoint to a heavy news cycle by highlighting individuals who keep going through hard circumstances to help others.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Among them are a teenage boy who became a **menstrual educator** and a health worker who lost his salary but still keeps seeing patients."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+       "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Heart health",
+     "headline": "NHS warns heart attack risk may rise over the festive period",
+     "lede": "The NHS is urging people to watch out for a possible rise in heart attacks at the end of the year.",
+     "why_it_matters": "Heart attacks are a serious health risk, and the NHS is flagging that the holiday season may be a time to pay closer attention to them.",
+     "what_next": null,
+     "image_subject": "National Health Service",
+     "body": [
+      "The health service says the festive period seems to increase the risk, and it has set out the **warning signs** to look out for."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2026-12-28",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-28",
+      "close": 7418.97,
+      "change": -11.96,
+      "change_pct": -0.16,
+      "week": {
+       "from": "2026-12-21",
+       "change": 69.81,
+       "change_pct": 0.95,
+       "spark": [
+        7349.16,
+        7318.07,
+        7378.44,
+        7430.93,
+        7418.97
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 573.47,
+       "change_pct": 8.38,
+       "spark": [
+        6845.5,
+        6944.82,
+        6963.74,
+        6875.62,
+        6978.03,
+        6882.72,
+        6941.47,
+        6861.89,
+        6908.86,
+        6830.71,
+        6672.62,
+        6606.49,
+        6477.16,
+        6582.69,
+        6816.89,
+        7126.06,
+        7165.08,
+        7230.12,
+        7398.93,
+        7408.5,
+        7473.47,
+        7599.96,
+        7405.73,
+        7554.29,
+        7365.46,
+        7499.36,
+        7482.71,
+        7572.4,
+        7498.96,
+        7316.15,
+        7723.55,
+        7748.5,
+        7707.98,
+        7675.7,
+        7666.6,
+        7591.7,
+        7637.76,
+        7704.13,
+        7666.45,
+        7765.36,
+        7744.06,
+        7663.43,
+        7720.39,
+        7353.73,
+        7592.4,
+        7175.83,
+        7297.49,
+        7297.07,
+        7066.17,
+        7301.33,
+        7418.97
+       ]
+      },
+      "spark": [
+       7344.73,
+       7404.2,
+       7401.26,
+       7405.98,
+       7297.07,
+       7222.54,
+       7257.08,
+       7258.07,
+       7046.57,
+       7066.17,
+       6984.58,
+       6893.46,
+       6974.08,
+       7196.6,
+       7301.33,
+       7349.16,
+       7318.07,
+       7378.44,
+       7430.93,
+       7418.97
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-28",
+      "close": 25090.631,
+      "change": -96.52,
+      "change_pct": -0.38,
+      "week": {
+       "from": "2026-12-21",
+       "change": 73.352,
+       "change_pct": 0.29,
+       "spark": [
+        25017.279,
+        24745.98,
+        25028.961,
+        25187.15,
+        25090.631
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 1848.641,
+       "change_pct": 7.95,
+       "spark": [
+        23241.99,
+        23547.17,
+        23709.869,
+        23224.82,
+        23857.449,
+        22904.58,
+        23066.471,
+        22682.73,
+        22878.381,
+        22748.99,
+        22311.98,
+        22090.689,
+        21408.08,
+        21879.18,
+        22902.891,
+        24468.48,
+        24836.6,
+        25114.439,
+        26247.08,
+        26225.141,
+        26343.971,
+        27086.811,
+        25929.66,
+        26683.939,
+        25587.039,
+        26213.721,
+        25870.65,
+        26269.23,
+        25690.9,
+        24442.939,
+        26363.439,
+        26588.49,
+        26331.09,
+        26130.199,
+        26217.83,
+        26081.721,
+        26418.301,
+        26939.369,
+        26871.6,
+        27193.34,
+        26713.029,
+        26008.859,
+        26184.721,
+        24315.0,
+        25366.09,
+        23879.199,
+        24129.5,
+        24186.779,
+        23587.961,
+        24888.18,
+        25090.631
+       ]
+      },
+      "spark": [
+       24479.211,
+       24800.051,
+       24689.01,
+       24773.02,
+       24186.779,
+       23826.039,
+       24026.109,
+       24063.381,
+       23334.34,
+       23587.961,
+       23308.75,
+       23106.43,
+       23448.5,
+       24420.18,
+       24888.18,
+       25017.279,
+       24745.98,
+       25028.961,
+       25187.15,
+       25090.631
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-28",
+      "close": 50481.922,
+      "change": -57.227,
+      "change_pct": -0.11,
+      "week": {
+       "from": "2026-12-21",
+       "change": 682.094,
+       "change_pct": 1.37,
+       "spark": [
+        49799.828,
+        49781.23,
+        50106.461,
+        50539.148,
+        50481.922
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 2418.633,
+       "change_pct": 5.03,
+       "spark": [
+        48063.289,
+        49462.078,
+        49191.988,
+        49077.23,
+        49015.602,
+        49501.301,
+        50121.398,
+        49395.16,
+        49499.199,
+        47954.738,
+        46677.852,
+        46021.43,
+        45960.109,
+        46504.672,
+        47916.57,
+        49447.43,
+        49230.711,
+        49499.27,
+        49609.16,
+        49526.172,
+        50579.699,
+        51078.879,
+        50786.012,
+        51671.031,
+        51666.84,
+        52319.199,
+        52348.391,
+        52658.641,
+        52218.578,
+        51594.141,
+        54349.121,
+        53770.27,
+        53463.051,
+        53463.879,
+        53061.949,
+        52064.102,
+        51778.039,
+        51349.98,
+        50926.559,
+        51231.641,
+        52177.691,
+        52867.98,
+        52342.559,
+        51523.059,
+        52297.09,
+        49097.059,
+        50774.941,
+        50760.789,
+        48993.879,
+        49574.629,
+        50481.922
+       ]
+      },
+      "spark": [
+       50823.73,
+       50935.328,
+       51257.32,
+       51156.871,
+       50760.789,
+       50420.609,
+       50738.801,
+       50735.172,
+       49148.59,
+       48993.879,
+       48499.551,
+       47713.512,
+       47916.422,
+       48973.789,
+       49574.629,
+       49799.828,
+       49781.23,
+       50106.461,
+       50539.148,
+       50481.922
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-28",
+      "close": 5.036,
+      "change": 0.008,
+      "change_pct": 0.16,
+      "change_bp": 1,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-21",
+       "change": 0.026,
+       "change_pct": 0.52,
+       "change_bp": 3,
+       "spark": [
+        5.01,
+        5.011,
+        5.028,
+        5.028,
+        5.036
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.873,
+       "change_pct": 20.97,
+       "change_bp": 87,
+       "spark": [
+        4.163,
+        4.179,
+        4.171,
+        4.253,
+        4.251,
+        4.275,
+        4.172,
+        4.075,
+        4.017,
+        4.146,
+        4.273,
+        4.281,
+        4.416,
+        4.313,
+        4.317,
+        4.246,
+        4.31,
+        4.378,
+        4.364,
+        4.595,
+        4.558,
+        4.475,
+        4.552,
+        4.469,
+        4.493,
+        4.418,
+        4.569,
+        4.545,
+        4.657,
+        4.622,
+        4.617,
+        4.682,
+        4.653,
+        4.664,
+        4.796,
+        4.944,
+        4.947,
+        5.162,
+        5.237,
+        5.231,
+        5.089,
+        4.953,
+        4.989,
+        4.837,
+        5.103,
+        5.052,
+        4.936,
+        5.022,
+        4.883,
+        4.979,
+        5.036
+       ]
+      },
+      "spark": [
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979,
+       5.01,
+       5.011,
+       5.028,
+       5.028,
+       5.036
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-28",
+      "close": 5.438,
+      "change": 0.006,
+      "change_pct": 0.11,
+      "change_bp": 1,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-21",
+       "change": 0.039,
+       "change_pct": 0.72,
+       "change_bp": 4,
+       "spark": [
+        5.399,
+        5.41,
+        5.426,
+        5.432,
+        5.438
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 0.598,
+       "change_pct": 12.36,
+       "change_bp": 60,
+       "spark": [
+        4.84,
+        4.866,
+        4.828,
+        4.871,
+        4.86,
+        4.915,
+        4.814,
+        4.704,
+        4.669,
+        4.752,
+        4.885,
+        4.852,
+        4.936,
+        4.89,
+        4.914,
+        4.885,
+        4.916,
+        4.966,
+        4.947,
+        5.128,
+        5.064,
+        4.991,
+        5.024,
+        4.971,
+        4.94,
+        4.902,
+        5.065,
+        5.083,
+        5.147,
+        5.143,
+        5.174,
+        5.247,
+        5.194,
+        5.186,
+        5.267,
+        5.361,
+        5.296,
+        5.461,
+        5.603,
+        5.606,
+        5.429,
+        5.287,
+        5.329,
+        5.251,
+        5.433,
+        5.401,
+        5.325,
+        5.378,
+        5.267,
+        5.372,
+        5.438
+       ]
+      },
+      "spark": [
+       5.301,
+       5.415,
+       5.425,
+       5.418,
+       5.378,
+       5.366,
+       5.367,
+       5.312,
+       5.303,
+       5.267,
+       5.242,
+       5.243,
+       5.298,
+       5.364,
+       5.372,
+       5.399,
+       5.41,
+       5.426,
+       5.432,
+       5.438
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-28",
+      "close": 5139.09,
+      "change": -107.34,
+      "change_pct": -2.05,
+      "week": {
+       "from": "2026-12-21",
+       "change": -151.25,
+       "change_pct": -2.86,
+       "spark": [
+        5290.34,
+        5173.41,
+        5223.44,
+        5246.43,
+        5139.09
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 924.92,
+       "change_pct": 21.95,
+       "spark": [
+        4214.17,
+        4457.52,
+        4624.79,
+        4904.66,
+        4949.59,
+        4949.67,
+        5298.04,
+        5677.25,
+        6307.27,
+        5584.87,
+        5487.24,
+        5781.2,
+        5438.87,
+        5377.3,
+        5858.87,
+        6191.92,
+        6475.63,
+        6936.99,
+        7643.15,
+        7271.66,
+        8228.7,
+        8639.41,
+        7763.95,
+        9063.84,
+        8930.3,
+        7648.09,
+        7291.91,
+        6820.6,
+        6690.62,
+        6595.45,
+        6258.77,
+        6977.94,
+        6696.96,
+        6820.02,
+        6995.39,
+        6684.37,
+        7007.72,
+        6838.04,
+        6625.93,
+        5668.05,
+        5550.3,
+        5730.74,
+        5059.69,
+        5290.53,
+        4869.96,
+        4915.68,
+        5241.55,
+        5064.32,
+        5150.48,
+        5139.09
+       ]
+      },
+      "spark": [
+       5221.17,
+       5284.58,
+       5348.86,
+       5518.27,
+       5241.55,
+       5223.94,
+       5328.41,
+       5260.88,
+       5351.09,
+       5064.32,
+       5131.24,
+       5010.04,
+       5039.69,
+       5153.66,
+       5150.48,
+       5290.34,
+       5173.41,
+       5223.44,
+       5246.43,
+       5139.09
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-28",
+      "close": 59947.27,
+      "change": -297.77,
+      "change_pct": -0.49,
+      "week": {
+       "from": "2026-12-21",
+       "change": -1491.492,
+       "change_pct": -2.43,
+       "spark": [
+        61438.762,
+        61013.602,
+        60196.629,
+        60615.391,
+        60245.039,
+        59947.27
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 9607.789,
+       "change_pct": 19.09,
+       "spark": [
+        50339.48,
+        51939.891,
+        53583.57,
+        52885.25,
+        52655.18,
+        56363.941,
+        56566.488,
+        58583.121,
+        54245.539,
+        55025.371,
+        55239.398,
+        53603.648,
+        52463.27,
+        55895.32,
+        59518.34,
+        59140.23,
+        59513.121,
+        63272.109,
+        59804.41,
+        64999.41,
+        68402.133,
+        64179.27,
+        69902.25,
+        69174.969,
+        70474.961,
+        66819.047,
+        68751.508,
+        66422.602,
+        61867.43,
+        65683.258,
+        68713.797,
+        66016.359,
+        66405.562,
+        65020.941,
+        64011.34,
+        65018.949,
+        66753.719,
+        70035.711,
+        64425.949,
+        62907.84,
+        64659.469,
+        57434.77,
+        61142.352,
+        56436.648,
+        60070.75,
+        59623.359,
+        58683.559,
+        61438.762,
+        59947.27
+       ]
+      },
+      "spark": [
+       60355.852,
+       60632.73,
+       61609.898,
+       59944.73,
+       59623.359,
+       60012.328,
+       59354.988,
+       59814.039,
+       57564.609,
+       58683.559,
+       58198.211,
+       58033.109,
+       59765.961,
+       60482.352,
+       61438.762,
+       61013.602,
+       60196.629,
+       60615.391,
+       60245.039,
+       59947.27
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-28",
+      "close": 3553.67,
+      "change": -4.067,
+      "change_pct": -0.11,
+      "week": {
+       "from": "2026-12-21",
+       "change": -70.591,
+       "change_pct": -1.95,
+       "spark": [
+        3624.261,
+        3603.057,
+        3578.627,
+        3583.724,
+        3557.737,
+        3553.67
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -415.17,
+       "change_pct": -10.46,
+       "spark": [
+        3968.84,
+        4082.979,
+        4112.601,
+        4122.576,
+        4157.984,
+        4075.917,
+        4134.018,
+        4162.881,
+        4124.194,
+        4095.448,
+        3957.053,
+        3913.724,
+        3880.097,
+        3988.558,
+        4082.127,
+        4086.344,
+        4180.092,
+        4177.917,
+        4077.277,
+        4098.636,
+        4057.781,
+        3987.015,
+        4090.481,
+        4027.265,
+        4043.643,
+        3996.162,
+        3764.155,
+        3814.198,
+        3832.262,
+        3940.037,
+        3927.177,
+        3905.203,
+        3952.179,
+        3930.116,
+        3888.111,
+        3911.871,
+        3823.621,
+        3797.242,
+        3730.92,
+        3697.52,
+        3638.031,
+        3660.792,
+        3602.57,
+        3538.948,
+        3674.492,
+        3600.621,
+        3632.585,
+        3624.261,
+        3553.67
+       ]
+      },
+      "spark": [
+       3653.222,
+       3667.755,
+       3664.021,
+       3618.689,
+       3600.621,
+       3639.595,
+       3635.071,
+       3652.708,
+       3629.098,
+       3632.585,
+       3627.564,
+       3622.139,
+       3616.042,
+       3619.74,
+       3624.261,
+       3603.057,
+       3578.627,
+       3583.724,
+       3557.737,
+       3553.67
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-28",
+      "close": 22383.551,
+      "change": -313.859,
+      "change_pct": -1.38,
+      "week": {
+       "from": "2026-12-21",
+       "change": 168.75,
+       "change_pct": 0.76,
+       "spark": [
+        22214.801,
+        22230.68,
+        22593.49,
+        22697.41,
+        22383.551
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3246.988,
+       "change_pct": -12.67,
+       "spark": [
+        25630.539,
+        26458.949,
+        26999.811,
+        26585.061,
+        27826.91,
+        26847.32,
+        27266.381,
+        27081.91,
+        26059.85,
+        25408.461,
+        25834.02,
+        24382.471,
+        24750.789,
+        25752.4,
+        26394.26,
+        25915.199,
+        25776.529,
+        26393.711,
+        25962.73,
+        25606.029,
+        25398.18,
+        24657.061,
+        24842.67,
+        23336.279,
+        22881.02,
+        24199.461,
+        24681.1,
+        24892.66,
+        25807.92,
+        25915.82,
+        25440.17,
+        25495.07,
+        25652.971,
+        25311.211,
+        25274.961,
+        24713.779,
+        24834.119,
+        24613.27,
+        23785.789,
+        24062.721,
+        23093.369,
+        23294.42,
+        24481.859,
+        23637.6,
+        22410.801,
+        22694.77,
+        22272.52,
+        22227.41,
+        22006.641,
+        22383.551
+       ]
+      },
+      "spark": [
+       22902.43,
+       22800.891,
+       22663.35,
+       22536.619,
+       22272.52,
+       22351.859,
+       22552.779,
+       22443.289,
+       22424.43,
+       22227.41,
+       22332.369,
+       22126.359,
+       21956.811,
+       21872.67,
+       22006.641,
+       22214.801,
+       22230.68,
+       22593.49,
+       22697.41,
+       22383.551
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-28",
+      "close": 6290.64,
+      "change": 49.14,
+      "change_pct": 0.79,
+      "week": {
+       "from": "2026-12-21",
+       "change": 130.38,
+       "change_pct": 2.12,
+       "spark": [
+        6160.26,
+        6173.03,
+        6241.5,
+        6290.64
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-30",
+       "change": 494.42,
+       "change_pct": 8.53,
+       "spark": [
+        5796.22,
+        5904.32,
+        6041.14,
+        5956.17,
+        5891.95,
+        5925.7,
+        6011.29,
+        6059.62,
+        6161.56,
+        5782.89,
+        5748.89,
+        5613.83,
+        5565.93,
+        5692.86,
+        5905.02,
+        5982.63,
+        5860.32,
+        5869.63,
+        5808.45,
+        5976.07,
+        6055.11,
+        6103.33,
+        6056.96,
+        6323.27,
+        6267.53,
+        6360.47,
+        6284.27,
+        6283.61,
+        6210.17,
+        6344.4,
+        6502.56,
+        6545.47,
+        6422.06,
+        6424.73,
+        6382.59,
+        6268.97,
+        6322.9,
+        6272.5,
+        6175.45,
+        6126.73,
+        6168.26,
+        6087.01,
+        6207.07,
+        6231.54,
+        6398.98,
+        6113.86,
+        6014.74,
+        6221.01,
+        6120.96,
+        6051.28,
+        6290.64
+       ]
+      },
+      "spark": [
+       6089.2,
+       6092.09,
+       6137.36,
+       6210.59,
+       6221.01,
+       6201.54,
+       6188.39,
+       6173.87,
+       6210.3,
+       6120.96,
+       6075.43,
+       6075.15,
+       6008.3,
+       5948.72,
+       6051.28,
+       6120.59,
+       6160.26,
+       6173.03,
+       6241.5,
+       6290.64
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-28",
+      "close": 363.99,
+      "change": -0.73,
+      "change_pct": -0.2,
+      "week": {
+       "from": "2026-12-21",
+       "change": 2.08,
+       "change_pct": 0.57,
+       "spark": [
+        361.91,
+        359.13,
+        362.11,
+        364.72,
+        363.99
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 28.72,
+       "change_pct": 8.57,
+       "spark": [
+        335.27,
+        341.21,
+        342.34,
+        339.08,
+        343.08,
+        338.25,
+        341.47,
+        338.19,
+        340.49,
+        336.0,
+        327.92,
+        325.44,
+        319.55,
+        323.76,
+        335.05,
+        350.53,
+        352.05,
+        355.29,
+        362.87,
+        362.74,
+        366.79,
+        373.4,
+        364.47,
+        372.53,
+        363.7,
+        370.04,
+        368.25,
+        372.42,
+        368.87,
+        360.42,
+        379.65,
+        381.83,
+        379.99,
+        378.23,
+        376.88,
+        373.24,
+        375.34,
+        378.08,
+        375.18,
+        379.56,
+        378.42,
+        374.9,
+        378.24,
+        360.52,
+        372.62,
+        352.41,
+        359.4,
+        359.9,
+        348.38,
+        359.8,
+        363.99
+       ]
+      },
+      "spark": [
+       361.08,
+       364.42,
+       364.51,
+       364.87,
+       359.9,
+       356.1,
+       357.76,
+       357.97,
+       347.49,
+       348.38,
+       344.55,
+       340.26,
+       343.82,
+       354.71,
+       359.8,
+       361.91,
+       359.13,
+       362.11,
+       364.72,
+       363.99
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-28",
+      "close": 679.22,
+      "change": -1.46,
+      "change_pct": -0.21,
+      "week": {
+       "from": "2026-12-21",
+       "change": 6.72,
+       "change_pct": 1.0,
+       "spark": [
+        672.5,
+        669.94,
+        675.39,
+        680.68,
+        679.22
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 52.09,
+       "change_pct": 8.31,
+       "spark": [
+        627.13,
+        636.21,
+        638.03,
+        630.29,
+        639.6,
+        630.91,
+        636.35,
+        629.53,
+        633.95,
+        626.81,
+        612.5,
+        606.75,
+        594.92,
+        602.99,
+        624.6,
+        652.78,
+        656.42,
+        662.52,
+        678.04,
+        679.44,
+        685.55,
+        697.3,
+        679.68,
+        693.83,
+        676.34,
+        686.81,
+        685.26,
+        693.8,
+        687.03,
+        670.63,
+        707.6,
+        710.17,
+        706.91,
+        704.2,
+        703.41,
+        696.65,
+        701.03,
+        706.99,
+        702.35,
+        711.28,
+        709.43,
+        702.3,
+        707.32,
+        673.97,
+        696.0,
+        658.01,
+        669.79,
+        669.37,
+        648.43,
+        670.7,
+        679.22
+       ]
+      },
+      "spark": [
+       672.84,
+       679.33,
+       679.17,
+       679.48,
+       669.37,
+       662.89,
+       665.88,
+       666.08,
+       646.73,
+       648.43,
+       641.02,
+       633.02,
+       639.83,
+       660.95,
+       670.7,
+       672.5,
+       669.94,
+       675.39,
+       680.68,
+       679.22
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-28",
+      "close": 78.11,
+      "change": -0.39,
+      "change_pct": -0.5,
+      "week": {
+       "from": "2026-12-21",
+       "change": 0.52,
+       "change_pct": 0.67,
+       "spark": [
+        77.59,
+        77.55,
+        77.96,
+        78.5,
+        78.11
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 2.67,
+       "change_pct": 3.54,
+       "spark": [
+        75.44,
+        77.62,
+        78.13,
+        78.6,
+        80.74,
+        80.25,
+        82.99,
+        82.38,
+        83.96,
+        78.72,
+        77.47,
+        77.15,
+        75.2,
+        77.48,
+        81.27,
+        83.75,
+        82.49,
+        82.97,
+        85.43,
+        83.11,
+        84.46,
+        86.31,
+        83.74,
+        86.98,
+        84.41,
+        85.49,
+        84.44,
+        84.99,
+        84.46,
+        82.39,
+        86.51,
+        87.54,
+        86.97,
+        87.82,
+        87.16,
+        86.28,
+        86.5,
+        85.59,
+        84.46,
+        84.1,
+        83.84,
+        82.73,
+        83.65,
+        80.8,
+        82.66,
+        77.93,
+        79.52,
+        80.53,
+        78.26,
+        76.92,
+        78.11
+       ]
+      },
+      "spark": [
+       80.08,
+       80.76,
+       81.06,
+       81.29,
+       80.53,
+       80.06,
+       80.28,
+       80.69,
+       78.13,
+       78.26,
+       77.42,
+       76.59,
+       76.91,
+       78.53,
+       76.92,
+       77.59,
+       77.55,
+       77.96,
+       78.5,
+       78.11
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-28",
+      "close": 150.49,
+      "change": -0.43,
+      "change_pct": -0.28,
+      "week": {
+       "from": "2026-12-21",
+       "change": 1.19,
+       "change_pct": 0.8,
+       "spark": [
+        149.3,
+        148.8,
+        149.89,
+        150.92,
+        150.49
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 9.43,
+       "change_pct": 6.69,
+       "spark": [
+        141.06,
+        144.14,
+        144.7,
+        144.12,
+        146.8,
+        145.13,
+        147.98,
+        146.68,
+        148.4,
+        143.57,
+        140.55,
+        139.55,
+        136.44,
+        139.37,
+        144.98,
+        150.84,
+        150.34,
+        151.44,
+        155.18,
+        153.52,
+        155.57,
+        158.6,
+        154.48,
+        158.72,
+        154.33,
+        156.95,
+        155.81,
+        157.29,
+        156.02,
+        152.22,
+        160.17,
+        161.53,
+        160.7,
+        160.87,
+        160.11,
+        158.53,
+        159.22,
+        159.05,
+        157.8,
+        158.73,
+        158.31,
+        156.52,
+        157.97,
+        151.38,
+        155.75,
+        147.17,
+        150.18,
+        150.86,
+        146.11,
+        148.24,
+        150.49
+       ]
+      },
+      "spark": [
+       150.92,
+       152.25,
+       152.45,
+       152.7,
+       150.86,
+       149.58,
+       150.14,
+       150.5,
+       146.0,
+       146.11,
+       144.65,
+       142.91,
+       144.14,
+       148.04,
+       148.24,
+       149.3,
+       148.8,
+       149.89,
+       150.92,
+       150.49
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-28",
+      "close": 70.73,
+      "change": -0.03,
+      "change_pct": -0.04,
+      "week": {
+       "from": "2026-12-21",
+       "change": 0.01,
+       "change_pct": 0.01,
+       "spark": [
+        70.72,
+        70.74,
+        70.75,
+        70.76,
+        70.73
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -3.34,
+       "change_pct": -4.51,
+       "spark": [
+        74.07,
+        74.18,
+        74.28,
+        74.14,
+        74.25,
+        73.9,
+        74.32,
+        74.82,
+        75.02,
+        74.34,
+        73.62,
+        73.76,
+        73.11,
+        73.58,
+        73.64,
+        74.06,
+        73.86,
+        73.36,
+        73.55,
+        72.74,
+        73.0,
+        73.18,
+        72.81,
+        73.3,
+        73.22,
+        73.41,
+        72.7,
+        72.82,
+        72.4,
+        72.38,
+        72.46,
+        72.28,
+        72.56,
+        72.58,
+        71.83,
+        71.27,
+        71.47,
+        70.45,
+        70.09,
+        70.22,
+        70.81,
+        71.36,
+        71.38,
+        71.65,
+        70.65,
+        70.91,
+        71.38,
+        70.91,
+        71.34,
+        70.87,
+        70.73
+       ]
+      },
+      "spark": [
+       71.37,
+       70.67,
+       70.64,
+       70.64,
+       70.91,
+       70.93,
+       70.88,
+       71.13,
+       71.25,
+       71.34,
+       71.51,
+       71.55,
+       71.38,
+       70.79,
+       70.87,
+       70.72,
+       70.74,
+       70.75,
+       70.76,
+       70.73
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-28",
+      "close": 3603.1,
+      "change": -43.6,
+      "change_pct": -1.2,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-12-21",
+       "change": -32.8,
+       "change_pct": -0.9,
+       "spark": [
+        3635.9,
+        3607.3,
+        3618.6,
+        3646.7,
+        3603.1
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -738.0,
+       "change_pct": -17.0,
+       "spark": [
+        4341.1,
+        4496.1,
+        4599.1,
+        4837.5,
+        5303.6,
+        4950.8,
+        5098.5,
+        4997.4,
+        5194.2,
+        5078.7,
+        5125.8,
+        4605.7,
+        4376.3,
+        4679.7,
+        4787.4,
+        4879.6,
+        4740.9,
+        4644.5,
+        4730.7,
+        4561.9,
+        4523.2,
+        4506.3,
+        4363.4,
+        4351.6,
+        4149.4,
+        4038.5,
+        4082.4,
+        4051.8,
+        4151.9,
+        4036.3,
+        4305.2,
+        4467.5,
+        4545.3,
+        4653.3,
+        4414.6,
+        4407.3,
+        4399.7,
+        4298.0,
+        4202.3,
+        4157.0,
+        4170.1,
+        4060.4,
+        4031.4,
+        4113.5,
+        3885.3,
+        3685.5,
+        3639.6,
+        3783.3,
+        3743.7,
+        3677.9,
+        3603.1
+       ]
+      },
+      "spark": [
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1,
+       3638.8,
+       3734.6,
+       3677.9,
+       3635.9,
+       3607.3,
+       3618.6,
+       3646.7,
+       3603.1
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-28",
+      "close": 90.15,
+      "change": -0.65,
+      "change_pct": -0.72,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-21",
+       "change": -0.46,
+       "change_pct": -0.51,
+       "spark": [
+        90.61,
+        93.9,
+        90.65,
+        90.8,
+        90.15
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 29.3,
+       "change_pct": 48.15,
+       "spark": [
+        60.85,
+        60.7,
+        65.47,
+        65.24,
+        68.4,
+        69.46,
+        69.4,
+        71.66,
+        70.75,
+        85.41,
+        100.46,
+        108.65,
+        108.01,
+        109.03,
+        95.2,
+        90.38,
+        105.33,
+        108.17,
+        101.29,
+        109.26,
+        103.54,
+        94.98,
+        94.25,
+        83.17,
+        77.08,
+        72.92,
+        78.02,
+        84.95,
+        94.07,
+        90.74,
+        79.45,
+        88.98,
+        91.62,
+        87.84,
+        95.63,
+        107.63,
+        104.82,
+        106.6,
+        102.31,
+        104.28,
+        105.92,
+        113.17,
+        114.88,
+        98.29,
+        95.82,
+        91.98,
+        95.44,
+        91.63,
+        84.77,
+        90.02,
+        90.15
+       ]
+      },
+      "spark": [
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02,
+       90.61,
+       93.9,
+       90.65,
+       90.8,
+       90.15
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-28",
+      "close": 79.89,
+      "change": -1.04,
+      "change_pct": -1.29,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-21",
+       "change": -2.05,
+       "change_pct": -2.5,
+       "spark": [
+        81.94,
+        84.34,
+        81.29,
+        80.93,
+        79.89
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": 22.47,
+       "change_pct": 39.13,
+       "spark": [
+        57.42,
+        57.13,
+        61.15,
+        60.62,
+        63.21,
+        65.14,
+        64.63,
+        66.43,
+        65.21,
+        81.01,
+        95.73,
+        96.14,
+        94.48,
+        111.54,
+        96.57,
+        83.85,
+        94.4,
+        101.94,
+        95.42,
+        105.42,
+        96.6,
+        92.16,
+        91.3,
+        80.75,
+        73.21,
+        69.5,
+        73.52,
+        79.6,
+        86.83,
+        84.46,
+        75.22,
+        83.27,
+        85.83,
+        82.23,
+        91.01,
+        102.48,
+        101.91,
+        94.61,
+        92.87,
+        91.49,
+        97.97,
+        99.47,
+        102.0,
+        90.52,
+        88.74,
+        83.21,
+        83.08,
+        83.15,
+        77.2,
+        81.25,
+        79.89
+       ]
+      },
+      "spark": [
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51,
+       81.25,
+       81.94,
+       84.34,
+       81.29,
+       80.93,
+       79.89
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-28",
+      "close": 2.987,
+      "change": -0.457,
+      "change_pct": -13.27,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-12-21",
+       "change": -0.512,
+       "change_pct": -14.63,
+       "spark": [
+        3.499,
+        3.579,
+        3.543,
+        3.444,
+        2.987
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.699,
+       "change_pct": -18.96,
+       "spark": [
+        3.686,
+        3.35,
+        3.419,
+        4.875,
+        7.46,
+        3.465,
+        3.159,
+        2.996,
+        2.827,
+        3.003,
+        3.233,
+        3.166,
+        2.999,
+        2.8,
+        2.648,
+        2.674,
+        2.523,
+        2.78,
+        2.757,
+        2.96,
+        2.907,
+        3.179,
+        3.147,
+        3.147,
+        3.147,
+        3.275,
+        3.212,
+        2.924,
+        2.925,
+        2.725,
+        2.688,
+        2.804,
+        2.814,
+        2.842,
+        2.956,
+        2.834,
+        2.901,
+        3.297,
+        2.967,
+        3.168,
+        3.236,
+        2.796,
+        2.952,
+        2.947,
+        3.34,
+        3.268,
+        3.491,
+        3.584,
+        3.971,
+        3.571,
+        2.987
+       ]
+      },
+      "spark": [
+       3.383,
+       3.485,
+       3.552,
+       3.659,
+       3.584,
+       3.477,
+       3.607,
+       3.648,
+       3.974,
+       3.971,
+       3.939,
+       3.852,
+       3.897,
+       3.607,
+       3.571,
+       3.499,
+       3.579,
+       3.543,
+       3.444,
+       2.987
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-28",
+      "close": 5.395,
+      "change": -0.06,
+      "change_pct": -1.1,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-12-21",
+       "change": -0.021,
+       "change_pct": -0.39,
+       "spark": [
+        5.416,
+        5.389,
+        5.411,
+        5.455,
+        5.395
+       ]
+      },
+      "ytd": {
+       "from": "2025-12-31",
+       "change": -0.235,
+       "change_pct": -4.17,
+       "spark": [
+        5.63,
+        6.01,
+        5.97,
+        5.729,
+        5.892,
+        5.826,
+        5.949,
+        5.73,
+        5.947,
+        5.753,
+        5.825,
+        5.433,
+        5.446,
+        5.563,
+        5.871,
+        6.103,
+        6.023,
+        5.932,
+        6.249,
+        6.252,
+        6.342,
+        6.524,
+        6.33,
+        6.483,
+        6.141,
+        6.193,
+        6.055,
+        6.293,
+        6.451,
+        6.273,
+        6.703,
+        6.597,
+        6.488,
+        6.595,
+        6.501,
+        6.467,
+        6.587,
+        6.719,
+        6.482,
+        6.519,
+        6.511,
+        6.363,
+        6.581,
+        6.249,
+        6.182,
+        5.625,
+        5.517,
+        5.578,
+        5.389,
+        5.383,
+        5.395
+       ]
+      },
+      "spark": [
+       5.462,
+       5.504,
+       5.589,
+       5.618,
+       5.578,
+       5.469,
+       5.503,
+       5.578,
+       5.475,
+       5.389,
+       5.235,
+       5.244,
+       5.222,
+       5.411,
+       5.383,
+       5.416,
+       5.389,
+       5.411,
+       5.455,
+       5.395
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2026-12-29",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 44,
+    "lo": 35,
+    "rain": 40,
+    "wind": 14,
+    "label": "Today"
+   },
+   {
+    "date": "2026-12-30",
+    "code": 51,
+    "summary": "Light drizzle",
+    "icon": "🌦️",
+    "hi": 40,
+    "lo": 34,
+    "rain": 39,
+    "wind": 14,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
