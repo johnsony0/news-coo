@@ -1,0 +1,3281 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-02T05:18:24+00:00",
+ "model": "haiku",
+ "item_count": 448,
+ "event_count": 257,
+ "usage": {
+  "input_tokens": 88,
+  "output_tokens": 71246,
+  "cache_creation_input_tokens": 73024,
+  "cache_read_input_tokens": 0,
+  "thinking_tokens": 55698,
+  "cost_usd": 0.0502,
+  "calls": 44,
+  "total_tokens": 144358
+ },
+ "sections": [
+  {
+   "id": "top",
+   "label": "Top stories",
+   "intro": null,
+   "overview": null,
+   "quiz": [
+    {
+     "q": "What did the US and Israel launch on Iran on Friday, and what did Tehran do in response?",
+     "options": [
+      "Ground troops into Mashhad; Tehran surrendered its bunkers",
+      "A naval blockade; Tehran agreed to a new sanctions deal",
+      "Fresh strikes on Iran; Tehran retaliated with its own attacks",
+      "Cyberattacks on energy grids; Tehran suspended talks"
+     ],
+     "answer": 2,
+     "why": "The US and Israel launched fresh strikes on Iran, and Tehran answered with attacks of its own, including strikes on Israel and the UAE.",
+     "story": 1
+    },
+    {
+     "q": "What did US intelligence chiefs send to Congress about Cuba?",
+     "options": [
+      "A report showing Cuba has dismantled its military",
+      "A proposal to lift sanctions on Havana",
+      "Declassified material on Cuba's drone program",
+      "Evidence of a Cuban nuclear weapons program"
+     ],
+     "answer": 2,
+     "why": "US intelligence chiefs sent Congress declassified material on Cuba's drone program, which is the backdrop to recent US strikes on a Havana shipyard.",
+     "story": 2
+    },
+    {
+     "q": "What does New York's RAISE Act require AI developers to do?",
+     "options": [
+      "Store all training data inside the state",
+      "Report critical incidents within 72 hours",
+      "License every AI model before release",
+      "Pay a fine for each user of their chatbot"
+     ],
+     "answer": 1,
+     "why": "New York's RAISE Act requires developers to report critical incidents within 72 hours and covers six major AI labs.",
+     "story": 3
+    },
+    {
+     "q": "Why was the Rose Bowl postponed?",
+     "options": [
+      "Both teams requested more time to prepare",
+      "A power outage hit the entire Pasadena area",
+      "A stadium roof collapsed during pregame warmups",
+      "Storms and flooding swept through Pasadena, leaving the field under water"
+     ],
+     "answer": 3,
+     "why": "Storms and flooding swept through Pasadena, leaving the field under water, so organizers postponed the game for the first time ever.",
+     "story": 4
+    },
+    {
+     "q": "What lesson do commentators keep returning to as forecasters look ahead to 2027?",
+     "options": [
+      "Predictions are often wrong",
+      "Presidential races are decided early",
+      "Government shutdowns always last a year",
+      "Russia's war will end by spring"
+     ],
+     "answer": 0,
+     "why": "Commentators keep returning to the lesson that predictions are often wrong, a reminder as forecasters look at a possibly even less predictable 2027.",
+     "story": 5
+    },
+    {
+     "q": "What happened to JetBlue flight 1784 in Fort Lauderdale?",
+     "options": [
+      "It was struck by lightning while taxiing to the gate",
+      "It diverted to Miami after an engine fire mid-flight",
+      "It landed with its nose gear collapsed and passengers evacuated onto the runway",
+      "It landed safely but the crew was hospitalized"
+     ],
+     "answer": 2,
+     "why": "JetBlue 1784, which had left Cartagena, Colombia, landed with its nose gear collapsed, forcing passengers to evacuate onto the runway.",
+     "story": 6
+    }
+   ],
+   "events": [
+    {
+     "score": 11,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+       "url": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump's Iran strikes set up showdown with incoming Democratic Congress",
+       "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Airstrikes on Tehran Target Iran’s Senior Leadership",
+       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump says the U.S. has launched airstrikes against Iran",
+       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump confirms US strikes on Iran, warns regime’s energy infrastructure could be ‘obliterated’",
+       "url": "https://nypost.com/2027/01/01/us-news/trump-confirms-us-strikes-on-iran-issues-threat-to-islamic-republic/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump renews strikes on Iran",
+       "url": "https://www.washingtonexaminer.com/news/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump renews strikes on Iran, cites ‘vast lethal plotting and assassination campaign’",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The U.S. and Israel have launched new strikes against Iran",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+       "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Iran hits Israel and the UAE in retaliatory strikes",
+       "url": "https://www.washingtonexaminer.com/news/world/4849922/iran-hits-israel-uae-retaliatory-strikes-air-defense-system-detected-threat/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
+       "url": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+       "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump says Iran planned to disperse ‘aerosolized fentanyl’ over population centers",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4849901/trump-says-iran-planned-to-disperse-aerosolized-fentanyl-over-population-centers/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "U.S. and Israel Launch Airstrikes Against Iran",
+       "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
+       "url": "https://nypost.com/2027/01/01/world-news/trump-orders-new-strikes-on-iran-escalating-war-after-10-months-of-fighting/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The Israeli military announce a joint U.S. operation against Iran.",
+       "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Iran issues vehement threat to US as Trump renews strikes: ‘Unprecedented global economic crisis’",
+       "url": "https://nypost.com/2027/01/01/us-news/iran-issues-vehement-threat-to-us-as-trump-renews-strikes/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+       "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US resumes major attacks against Iran",
+       "url": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+       "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+       "url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "U.S. targets include Iran’s nuclear sites and military facilities.",
+       "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+       "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Trump expected to green light more strikes on Iran: sources",
+       "url": "https://nypost.com/2027/01/01/world-news/trump-expected-to-green-light-more-strikes-on-iran-source/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Iran",
+     "headline": "US and Israel launch new strikes on Iran, and Tehran retaliates",
+     "lede": "The United States and Israel launched fresh strikes on Iran on Friday, and Tehran has answered with attacks of its own.",
+     "why_it_matters": "The renewed strikes reignite a Middle East war that had stalled, and they put Iran policy at the center of the new Congress's early days. They also show how quickly the conflict can spread to Israel and Gulf states.",
+     "what_next": "No end date has been set for the strikes.",
+     "image_subject": "Mashhad",
+     "body": [
+      "The strikes hit **military assets across the country**, and Iranian officials said a bunker sheltering Supreme Leader Mojtaba Khamenei and other senior leaders was struck. Other reports say he was believed to be sheltering in Mashhad, Iran's second-largest city, which was among the areas targeted. Iran says it retaliated against American and Israeli targets, launching Fateh al-Mobin strikes on Israel and the UAE.",
+      "The strikes came less than 48 hours before **new Democratic majorities take power in Washington**. Earlier, Trump warned that the US would obliterate Iran's energy infrastructure if Tehran targets regional energy assets. Officials say intelligence on Iran's alleged chemical weapons push, including orders to weaponize agents, drove the new strikes."
+     ],
+     "key_numbers": [
+      "**48 hours**: lead time before new Democratic majorities take power in Congress"
+     ],
+     "sources": [
+      "Fox News",
+      "The Hill",
+      "New York Times",
+      "CNBC",
+      "New York Post",
+      "Washington Examiner",
+      "NPR",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Aerial_View_of_Koohsangi_street%2C_Mashhad%2C_Iran.png/960px-Aerial_View_of_Koohsangi_street%2C_Mashhad%2C_Iran.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 582,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Koohsangi_street,_Mashhad,_Iran.png",
+      "author": "ALI0513",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Mashhad",
+      "file": "Aerial_View_of_Koohsangi_street,_Mashhad,_Iran.png",
+      "article": "https://en.wikipedia.org/wiki/Mashhad"
+     }
+    },
+    {
+     "score": 11,
+     "outlets": [
+      "BBC News",
+      "Financial Times",
+      "Fox News",
+      "NPR",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+       "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+       "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert",
+       "url": "https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+       "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Intelligence chiefs warn Congress that China aiding Cuba’s drone buildup",
+       "url": "https://www.washingtonexaminer.com/policy/defense/4849706/intelligence-chiefs-warn-congress-china-russia-aiding-cuba-drone-development/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+       "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba says drones destroyed by US were 'purely defensive'",
+       "url": "https://thehill.com/policy/international/6312090-cuban-official-drones-defensive-u-s-strike/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
+       "url": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Cuba ramped up drone program after US captured Maduro, rely on China for parts: intel report",
+       "url": "https://nypost.com/2027/01/01/us-news/cuba-ramped-up-drone-program-after-us-captured-maduro-rely-on-china-for-parts-intel-report/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+       "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Cuba started drone development as early as 2022, intel officials tell lawmakers",
+       "url": "https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Cuba",
+     "headline": "US intelligence details Cuba's drone buildup as strikes on Havana draw scrutiny",
+     "lede": "US intelligence chiefs have sent Congress declassified material on Cuba's drone program, the backdrop to recent US strikes on a Havana shipyard.",
+     "why_it_matters": "The dispute shows how hard it is to judge a rival's military capabilities from the outside, and it is feeding a debate in Washington over whether the strikes were justified. Both sides are working from the same broad picture but reading it differently.",
+     "what_next": "Lawmakers are expected to keep weighing the intelligence as they assess the strikes and Cuba's program.",
+     "image_subject": "Port of Havana",
+     "body": [
+      "Havana says the drones hit in the strike were purely defensive. Cuba's Granma Military Industrial Enterprise director, Lázaro Hernández Gómez, said the site housed up to 30 aerial and 50 naval drones, none meant for offensive use, and walked reporters through the damage. U.S. intelligence chiefs describe the accelerated development as partly defensive, but they say it could still threaten America, with Cuba able to expand rapidly if threatened. Democrats in Congress are skeptical, and outside experts question how large the threat really is.",
+      "Cuba began domestically producing drones as early as 2022, and officials say it has likely been testing unmanned systems for over a year. Those systems include surface vessels, underwater vehicles and aerial drones, some modifiable for one-way attacks. Cuban officials and military experts frame the program as part of an asymmetric warfare doctrine against a possible invasion. Intelligence reports also tie the buildup to Chinese technology, and to ramped-up activity after the US captured Venezuela's Nicolas Maduro last year."
+     ],
+     "key_numbers": [
+      "**30**: aerial drones Cuba says were housed at the military complex",
+      "**50**: naval drones Cuba says were housed at the military complex",
+      "**2022**: year Cuba began domestically producing drones, per intelligence officials"
+     ],
+     "sources": [
+      "Financial Times",
+      "Fox News",
+      "New York Times",
+      "Washington Examiner",
+      "BBC News",
+      "The Hill",
+      "Wall Street Journal",
+      "New York Post",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/La_Habana_Nasa.jpg/960px-La_Habana_Nasa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 631,
+      "file_page": "https://commons.wikimedia.org/wiki/File:La_Habana_Nasa.jpg",
+      "author": "U.S. Government, NASA - Upload User:Shaka",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Havana Harbor",
+      "file": "La_Habana_Nasa.jpg",
+      "article": "https://en.wikipedia.org/wiki/Havana_Harbor"
+     }
+    },
+    {
+     "score": 8,
+     "outlets": [
+      "CNBC",
+      "Financial Times",
+      "New York Post",
+      "The Hill",
+      "Wall Street Journal",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "China calls on AI developers to ‘control extreme risks’",
+       "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+       "url": "https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "China looks to tighten government control over AI with new draft law",
+       "url": "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "NY ushers in New Year with laws imposing more oversight of AI, Big Tech",
+       "url": "https://nypost.com/2027/01/01/us-news/ny-ushers-in-new-year-with-laws-imposing-oversight-of-ai-big-tech/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+       "url": "https://nypost.com/2027/01/01/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+       "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+       "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+       "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "AI regulation",
+     "headline": "China drafts sweeping AI law as New York's safety rules take effect",
+     "lede": "China released a draft of its first comprehensive AI law on Friday, the same day New York's new AI safety rules took effect.",
+     "why_it_matters": "Two major jurisdictions are now setting legal duties for AI developers, from controlling models to reporting incidents quickly. It signals that AI oversight is moving from discussion to enforceable rules.",
+     "what_next": "China's draft remains under consideration by the Standing Committee of the National People's Congress, and the incoming Congress is looking at tighter regulations.",
+     "image_subject": null,
+     "body": [
+      "Beijing's draft would apply to all AI provided or used in China, with legal and financial penalties for providers that fail to keep their models under control. The proposal is still under review by the Standing Committee of the National People's Congress, and it says it aims to ensure AI is **people-centered**.",
+      "New York's **RAISE Act**, passed in 2025, requires developers to report critical incidents within 72 hours and covers six major AI labs, including OpenAI, Anthropic, Google and Meta. Illinois has also passed legislation taking effect, and the incoming US Congress is looking at tightening federal rules for the industry."
+     ],
+     "key_numbers": [
+      "**72 hours**: deadline for developers to report critical incidents under New York's law",
+      "**6**: major AI labs, including OpenAI, Anthropic, Google and Meta, covered by New York's law"
+     ],
+     "sources": [
+      "Financial Times",
+      "The Hill",
+      "Washington Examiner",
+      "New York Post",
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 540,
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "New York City",
+      "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/New_York_City"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "Fox News",
+      "NPR",
+      "The Hill",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Rose Bowl game postponed due to Southern California storm",
+       "url": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Rose Bowl Game postponed for first time in history as storms and flooding hit Pasadena",
+       "url": "https://www.foxnews.com/outkick-sports/rose-bowl-game-postponed-first-time-history-storms-flooding-hit-pasadena",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Rose Bowl Postponed as Storms, Floods Sweep Through Southern California",
+       "url": "https://www.wsj.com/us-news/climate-environment/rose-bowl-postponed-as-storms-floods-sweep-through-southern-california-7898bc91",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Texas Longhorns favored over Wake Forest Demon Deacons in Rose Bowl with serious rain concerns",
+       "url": "https://www.foxnews.com/outkick-betting/texas-longhorns-favored-wake-forest-demon-deacons-rose-bowl-serious-rain-concerns",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Rose Bowl field looks like an ocean as biblical rains hit Pasadena before College Football Playoff game",
+       "url": "https://www.foxnews.com/outkick-sports/rose-bowl-field-looks-like-ocean-biblical-rains-hit-pasadena-college-football-playoff-game",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Rose Bowl",
+     "headline": "Rose Bowl postponed for first time as storms flood Pasadena",
+     "lede": "The Rose Bowl was postponed for the first time ever as storms and flooding swept through Pasadena.",
+     "why_it_matters": "A postponement of this scale is unusual for a marquee bowl game, and it shows how quickly severe weather can reshape a major sporting event. It also moves a high-stakes playoff game to a new day for players, fans and broadcasters.",
+     "what_next": "Wake Forest and Texas will now play the Rose Bowl on Saturday at 4 p.m. ET.",
+     "image_subject": "Rose Bowl Stadium",
+     "body": [
+      "Organizers made the call as another band of storms was set to roll through the area, after heavy rain and flooding overnight and Friday morning left the field under water. Warnings went out for flash floods, mud flows and strong winds, and at least one tornado touched down.",
+      "Texas had entered as the favorite, but rain concerns were already affecting the point spread. The game is a **College Football Playoff** matchup, which makes the delay especially significant for both teams and the wider bowl season. A rare NOAA flash flood threat had been in play as well."
+     ],
+     "key_numbers": [
+      "**4 p.m. ET**: rescheduled kickoff time, Saturday"
+     ],
+     "sources": [
+      "The Hill",
+      "Fox News",
+      "Wall Street Journal",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2018.06.17_Over_the_Rose_Bowl%2C_Pasadena%2C_CA_USA_0039_%2842855669451%29_%28cropped%29.jpg/960px-2018.06.17_Over_the_Rose_Bowl%2C_Pasadena%2C_CA_USA_0039_%2842855669451%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 603,
+      "file_page": "https://commons.wikimedia.org/wiki/File:2018.06.17_Over_the_Rose_Bowl,_Pasadena,_CA_USA_0039_(42855669451)_(cropped).jpg",
+      "author": "Ted Eytan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Rose Bowl (stadium)",
+      "file": "2018.06.17_Over_the_Rose_Bowl,_Pasadena,_CA_USA_0039_(42855669451)_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Rose_Bowl_(stadium)"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "NPR",
+      "New York Times",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+       "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+       "url": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "5 predictions for politics in 2027",
+       "url": "https://thehill.com/newsletters/whole-hog-politics/6310831-trump-democratic-congress-2027/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+       "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "The year ahead: What the world can expect in 2027",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Predictions for 2027: AI, presidential race, Trump and Iran",
+       "url": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6296416-2027-predictions-ai-trump-iran-2028-presidential-election-discussion/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "2027 outlook",
+     "headline": "Forecasters Say 2027 Could Be Even More Unpredictable Than 2026",
+     "lede": "Forecasters are bracing for a 2027 that could be even less predictable than the year that just ended, which closed with a U.S. military intervention targeting Cuba.",
+     "why_it_matters": "Wars, sanctions and shifting U.S. policy will shape diplomacy, security and daily life around the world in 2027. Even careful forecasts carry a lot of uncertainty.",
+     "what_next": "Analysts differ on whether a ceasefire with Iran can happen in 2027.",
+     "image_subject": "Iran",
+     "body": [
+      "The Iran war is the sharpest flashpoint. A June deal has come apart, and Washington and Tehran are at odds over sanctions and a naval blockade. In Moscow, Russians are weighing hopes and fears as their country's war drags on. Across American politics, attention is turning to **President Trump's approval rating**, the possibility of a government shutdown, and the early jockeying for the 2028 presidential race.",
+      "The year ahead follows a turbulent start to 2026, when a U.S. military operation in Venezuela ended Nicolás Maduro's presidency. Commentators keep returning to one lesson: **predictions are often wrong**. Artificial intelligence could also bring disruptions that nobody has mapped yet."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News",
+      "New York Times",
+      "The Hill",
+      "CNBC",
+      "NPR"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "New York Times",
+      "Wall Street Journal"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+       "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
+       "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale",
+       "url": "https://www.wsj.com/business/airlines/jetblue-flight-makes-emergency-landing-after-malfunction-in-fort-lauderdale-1cd249c6",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      },
+      {
+       "title": "Touchdown scare forces nearly 200 off Boeing 737 after landing gear gives way",
+       "url": "https://www.foxnews.com/travel/touchdown-scare-forces-nearly-200-off-boeing-737-landing-gear-gives-way",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "At least 3 injured after JetBlue flight’s landing gear collapses at Florida airport",
+       "url": "https://nypost.com/2027/01/01/us-news/3-injured-in-jetblue-crash-at-fort-lauderdale-airport/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "JetBlue",
+     "headline": "JetBlue jet lands with nose gear collapsed in Fort Lauderdale, passengers evacuated",
+     "lede": "A JetBlue flight from Colombia landed in Fort Lauderdale with its nose gear collapsed, forcing passengers to evacuate onto the runway.",
+     "why_it_matters": "A landing-gear problem turned an ordinary arrival into an emergency evacuation on the runway, a reminder of how quickly routine flights can go wrong.",
+     "what_next": null,
+     "image_subject": "Fort Lauderdale–Hollywood International Airport",
+     "body": [
+      "The flight was JetBlue 1784, which had left Cartagena, Colombia, and the pilots declared an emergency before the plane came down. The New York Times and Wall Street Journal reported five people injured, with the Times saying five were taken to a hospital, while the New York Post reported at least three injured."
+     ],
+     "key_numbers": [
+      "**3 to 5**: people reported injured"
+     ],
+     "sources": [
+      "New York Times",
+      "Fox News",
+      "Wall Street Journal",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Fort_Lauderdale%E2%80%93Hollywood_International_Airport.jpg/960px-Fort_Lauderdale%E2%80%93Hollywood_International_Airport.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 686,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Fort_Lauderdale%E2%80%93Hollywood_International_Airport.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "subject": "Fort Lauderdale–Hollywood International Airport",
+      "file": "Fort_Lauderdale–Hollywood_International_Airport.jpg",
+      "article": "https://en.wikipedia.org/wiki/Fort_Lauderdale–Hollywood_International_Airport"
+     }
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "New York",
+   "intro": null,
+   "overview": [
+    "A propane tank inside a box truck is the likely cause of a Manhattan explosion on New Year's Day that injured eight people, two of them critically.",
+    "Mayor Zohran Mamdani's household at Gracie Mansion added two rescue cats, Lovey and Dovey, adopted from the city's Animal Care Centers.",
+    "Andy Cohen and Bill de Blasio hugged it out on CNN's live New Year's Eve broadcast, ending a five-year feud.",
+    "A woman who threatened a man on a San Francisco train has been fired from her job."
+   ],
+   "quiz": [
+    {
+     "q": "What did Mayor Zohran Mamdani say preliminary findings point to as the likely cause of the Manhattan box truck explosion?",
+     "options": [
+      "A gas leak in a nearby building",
+      "A faulty battery in the vehicle",
+      "A propane tank inside the truck",
+      "A deliberate bombing"
+     ],
+     "answer": 2,
+     "why": "Mamdani said preliminary findings point to a propane tank inside the truck, with the investigation so far suggesting the explosion was accidental.",
+     "story": 1
+    },
+    {
+     "q": "Where did Mayor Mamdani's two rescue cats, Lovey and Dovey, come from?",
+     "options": [
+      "A local pet store",
+      "The city's Animal Care Centers",
+      "A private breeder in New Jersey",
+      "A rescue group in Brooklyn"
+     ],
+     "answer": 1,
+     "why": "The pair were adopted from the city's Animal Care Centers and debuted in a video the mayor shared online.",
+     "story": 2
+    },
+    {
+     "q": "How did Andy Cohen and Bill de Blasio reconcile on New Year's Eve?",
+     "options": [
+      "They signed a joint statement on social media",
+      "They hugged it out in Times Square during CNN's broadcast",
+      "They shook hands at a charity gala in Manhattan",
+      "They appeared together on a live panel about politics"
+     ],
+     "answer": 1,
+     "why": "The two hugged it out in Times Square during CNN's live New Year's Eve broadcast, five years after Cohen's on-air rant about de Blasio.",
+     "story": 3
+    },
+    {
+     "q": "What did the man targeted on the San Francisco train say about the incident?",
+     "options": [
+      "He said he forgave the woman and wanted no further action",
+      "He said he had been harassed on trains many times before",
+      "He said nobody should be treated like that, regardless of age, occupation, background or language",
+      "He said the woman had been provoked"
+     ],
+     "answer": 2,
+     "why": "He said nobody should be treated like that, no matter their age, occupation, background or language, and the woman was fired from her job.",
+     "story": 4
+    }
+   ],
+   "events": [
+    {
+     "score": 10,
+     "outlets": [
+      "BBC News",
+      "Fox News",
+      "Gothamist",
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "Washington Examiner",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Box Truck Explosion in NYC Leaves 8 Injured",
+       "url": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Truck explosion in New York City injures eight people",
+       "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
+       "url": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "NYC truck explosion that left at least 8 injured caused by propane tank linked to makeshift stove in vehicle",
+       "url": "https://nypost.com/2027/01/01/us-news/nyc-truck-explosion-caused-by-propane-tank-linked-to-stove/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Watch NYC box truck explode, blow out windows in stunning video from East Village street",
+       "url": "https://nypost.com/2027/01/01/us-news/watch-nyc-box-truck-explode-blow-out-windows-in-stunning-video-from-east-village-street/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Multiple people hurt after vehicle explodes in New York City: FDNY",
+       "url": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Eight sent to hospital after reported vehicle explosion in NYC: FDNY",
+       "url": "https://www.washingtonexaminer.com/news/4849787/eight-hospitalized-vehicle-explosion-new-york-city/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Officials investigate East Village truck explosion that injured 8",
+       "url": "https://gothamist.com/news/police-are-investigating-a-truck-explosion-in-east-village",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "East Village box truck explosion leaves eight people injured: FDNY",
+       "url": "https://www.amny.com/news/box-truck-explosion-east-village-01012027/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Mamdani: Preliminary findings show NYC explosion was accidental",
+       "url": "https://thehill.com/homenews/state-watch/6312118-manhattan-truck-explosion-accidental-findings-mamdani/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Truck explodes in NYC, blowing out windows and sending debris flying in terrifying scene",
+       "url": "https://nypost.com/2027/01/01/us-news/box-truck-explodes-in-nyc-at-least-3-injured/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "NYC",
+     "headline": "Propane tank blamed for Manhattan box truck explosion that injured eight",
+     "lede": "A box truck blew apart on a Manhattan street on New Year's Day, sending eight people to hospitals with injuries.",
+     "why_it_matters": "Propane is common in everyday cooking and heating, but this incident shows how quickly an improvised setup can turn dangerous in a dense city. It is also a reminder of how much damage a single vehicle fire can do to people and buildings nearby.",
+     "what_next": "Officials are continuing the investigation into what led to the explosion.",
+     "image_subject": "East Village, Manhattan",
+     "body": [
+      "The blast happened around 11:30 a.m. near East 10th Street and Second Avenue in the East Village, scattering debris across the block and blowing out windows in nearby buildings. Surveillance video captured the moment the truck went up. Two of the injured women were hurt badly enough that their injuries were described as life-threatening. Mayor Zohran Mamdani said preliminary findings point to **a propane tank inside the truck** as the likely cause, and the investigation so far suggests the explosion was accidental.",
+      "The tank was reportedly attached to a makeshift stove inside the vehicle. Fire department crews and police responded to a large debris field, and the blast drew attention because it happened on a busy holiday morning in one of Manhattan's most crowded neighborhoods. Officials have not suggested anything beyond an accident."
+     ],
+     "key_numbers": [
+      "**8**: people injured in the blast",
+      "**11:30 a.m.**: time the truck exploded",
+      "**2**: women with life-threatening injuries"
+     ],
+     "sources": [
+      "New York Times",
+      "BBC News",
+      "Fox News",
+      "New York Post",
+      "The Hill",
+      "Washington Examiner",
+      "Gothamist",
+      "amNY"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/East_Village_Second_Avenue.jpg/960px-East_Village_Second_Avenue.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:East_Village_Second_Avenue.jpg",
+      "author": "Postdlf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "subject": "East Village, Manhattan",
+      "file": "East_Village_Second_Avenue.jpg",
+      "article": "https://en.wikipedia.org/wiki/East_Village,_Manhattan"
+     }
+    },
+    {
+     "score": 6,
+     "outlets": [
+      "New York Post",
+      "New York Times",
+      "The Hill",
+      "amNY"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Mamdani introduces new cats, Lovey and Dovey",
+       "url": "https://thehill.com/blogs/in-the-know/6311762-mamdani-adopts-acc-cats/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "First felines of NYC: Mamdani and Duwaji debut their new cats at Gracie Mansion",
+       "url": "https://www.amny.com/news/mamdani-duwaji-cats-gracie-mansion-adopt/",
+       "source": "amNY",
+       "bias": "Center"
+      },
+      {
+       "title": "Meowxist Zohran Mamdani welcomes two cats to Gracie Mansion — even though he’s deathly allergic to them",
+       "url": "https://nypost.com/2027/01/01/us-news/meowxist-zohran-mamdani-welcomes-two-cats-to-nycs-gracie-mansion-even-though-hes-deathly-allergic-to-them/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Zohran Mamdani Adopts Cats Lovey and Dovey After Months of Allergy Treatments",
+       "url": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-cats-lovey-dovey.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "NYC",
+     "headline": "NYC's mayor welcomes two rescue cats to Gracie Mansion",
+     "lede": "New York City Mayor Zohran Mamdani has added two rescue cats, Lovey and Dovey, to his household at Gracie Mansion.",
+     "why_it_matters": "It's a lighthearted moment for City Hall, and the pets came from the city's own shelter system.",
+     "what_next": null,
+     "image_subject": "Gracie Mansion",
+     "body": [
+      "The pair were **adopted from the city's Animal Care Centers**, and their debut came in a video the mayor shared online, showing them curled up together in a large plant pot and gazing at the ceiling. First lady Rama Duwaji also lives at the mansion, so the cats join a household that now includes the city's first felines.",
+      "The New York Post describes the mayor as **deathly allergic** to cats, while the New York Times reports he spent months on allergy treatments before the adoption."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "amNY",
+      "New York Post",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Gracie_Mansion_snow_jeh.jpg/960px-Gracie_Mansion_snow_jeh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 681,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gracie_Mansion_snow_jeh.jpg",
+      "author": "Jim.henderson",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "subject": "Gracie Mansion",
+      "file": "Gracie_Mansion_snow_jeh.jpg",
+      "article": "https://en.wikipedia.org/wiki/Gracie_Mansion"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "Gothamist",
+      "New York Post"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Andy Cohen squashes beef with ex-NYC Mayor Bill de Blasio — 5 years after viral New Year’s rant",
+       "url": "https://nypost.com/2027/01/01/us-news/andy-cohen-squashes-beef-with-ex-nyc-mayor-bill-de-blasio-5-years-after-viral-new-years-rant/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Andy Cohen and Bill de Blasio hug it out in Times Square 5 years after TV rant",
+       "url": "https://gothamist.com/news/andy-cohen-and-bill-de-blasio-hug-it-out-in-times-square-5-years-after-tv-rant",
+       "source": "Gothamist",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Andy Cohen declares 'MAGA is dead,' squashes 5-year de Blasio grudge",
+       "url": "https://www.foxnews.com/media/andy-cohen-declares-maga-dead-squashes-5-year-de-blasio-grudge",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Media",
+     "headline": "Andy Cohen and Bill de Blasio bury the hatchet on New Year's Eve",
+     "lede": "Andy Cohen and Bill de Blasio have buried the hatchet, five years after Cohen's on-air rant about the former New York City mayor.",
+     "why_it_matters": "A feud that played out on a CNN broadcast ended on one, a reminder of how much of the New Year's news cycle unfolds live on television. It also shows how a public clash can be turned into a very public truce.",
+     "what_next": null,
+     "image_subject": "Andy Cohen",
+     "body": [
+      "The two **hugged it out** in Times Square during CNN's live New Year's Eve broadcast, which Cohen co-hosts with Anderson Cooper. Cohen said the beef was squashed, then quickly pivoted the show toward politics. He directed his apology straight at de Blasio, and the reconciliation was captured on camera during the network's coverage of the celebration in New York City."
+     ],
+     "key_numbers": [
+      "**2021**: year of the original on-air rant"
+     ],
+     "sources": [
+      "New York Post",
+      "Gothamist",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/AndyCohen-byPhilipRomano2.jpg/960px-AndyCohen-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1443,
+      "file_page": "https://commons.wikimedia.org/wiki/File:AndyCohen-byPhilipRomano2.jpg",
+      "author": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Andy Cohen",
+      "file": "AndyCohen-byPhilipRomano2.jpg",
+      "article": "https://en.wikipedia.org/wiki/Andy_Cohen"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "New York Post",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Major new fallout for woman who hurled racist abuse at Asian man on California train",
+       "url": "https://nypost.com/2027/01/01/us-news/major-new-fallout-for-woman-who-hurled-racist-abuse-at-asian-man-on-california-train/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Woman filmed harassing California train passenger fired by employer",
+       "url": "https://thehill.com/homenews/state-watch/6311778-woman-fired-caltrain-racist-harassment/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Racism",
+     "headline": "Woman filmed harassing train passenger in California loses her job",
+     "lede": "A woman who allegedly kicked an Asian man on a San Francisco train and told him he'd be \"the next one\" has been fired from her job.",
+     "why_it_matters": "The case shows how a recorded incident on public transit can spread quickly and lead to real consequences for the person involved. It also puts a spotlight on harassment aimed at people because of their race.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The man she targeted put it simply: **nobody should be treated like that**, no matter their age, occupation, background or language. His words have become part of the fallout, as the incident continues to draw attention well beyond the train car."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "The Hill"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/960px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 600,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "San Francisco",
+      "file": "Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+      "article": "https://en.wikipedia.org/wiki/San_Francisco"
+     }
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "label": "Politics",
+   "intro": null,
+   "overview": [
+    "Democrats take control of Congress on Sunday, with Hakeem Jeffries set to become House Speaker.",
+    "Trump urged unity in a string of posts, touting 2026 wins and pledging a bold agenda on healthcare costs and crime.",
+    "Incoming Democrats' plans for universal healthcare and a Green New Deal face a steep price tag, with funding the main hurdle.",
+    "Xi renewed his call for Taiwan's reunification, and Taiwan pushed back on Trump's remarks suggesting the island is part of China.",
+    "A federal planning commission advanced four Trump projects in a marathon New Year's Eve meeting, just before Democrats gain seats on the panel."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "New York Post",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Trump touts last year’s accomplishments in New Year’s Day message",
+       "url": "https://www.washingtonexaminer.com/news/4849867/trump-touts-last-years-accomplishments-in-new-years-day-message/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump touts last year’s accomplishments in New Year’s Day message",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4849867/trump-touts-last-years-accomplishments-in-new-years-day-message/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Donald Trump rings in the new year calling on Democrats and Republicans to 'unify' in 2027",
+       "url": "https://www.foxnews.com/media/donald-trump-rings-new-year-calling-democrats-republicans-unify-2027",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Trump preaches ‘unity’ on New Year’s Day: America ready to ‘rock and roll’",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4849648/trump-preaches-unity-new-years-day-america-ready-rock-roll/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump in New Year’s Eve message: 'We are just getting started'",
+       "url": "https://thehill.com/homenews/administration/6311426-donald-trump-new-years-eve-message/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump pledges to make 2027 ‘the greatest year’ in US history in powerful NYE video message",
+       "url": "https://nypost.com/2027/01/01/us-news/trump-pledges-to-make-2027-the-greatest-year-in-us-history-in-nye-message/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Trump: 'Records will be broken' in 2027 if Democrats, GOP unify",
+       "url": "https://thehill.com/homenews/administration/6311544-trump-predicts-record-growth-2027/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Trump",
+     "headline": "Trump Urges Unity as Democrats Take Over Congress",
+     "lede": "President Trump rang in 2027 with a string of social media posts urging Democrats and Republicans to work together.",
+     "why_it_matters": "Trump is heading into the second half of his second term with opposition control of Congress, which will test whether he can get anything done with the other party. His call for unity marks a shift in tone from a divided 2026.",
+     "what_next": "Democrats take control of Congress on Sunday, January 3.",
+     "image_subject": "Donald Trump",
+     "body": [
+      "Trump touted 2026 wins, including **border crackdowns**, trade deals, and energy and immigration actions, and claimed incomes are at an all-time high and poverty at an all-time low. He said records \"will be broken\" in 2027 and pledged a \"bold agenda\" on healthcare costs and crime.",
+      "Democratic majorities take control of Congress on Sunday, with Hakeem Jeffries set to become House Speaker. The shift follows a **bruising midterm defeat** for Trump's party and leaves him facing what could be one of the toughest periods of his political career."
+     ],
+     "key_numbers": [
+      "**Jan. 3**: date new Democratic majorities take control of Congress"
+     ],
+     "sources": [
+      "Washington Examiner",
+      "Fox News",
+      "The Hill",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "New York Times",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Congressional Dems mull how to pay for Trump policy-reversals as new majority",
+       "url": "https://www.washingtonexaminer.com/premium/4845754/congressional-democrats-now-in-the-majority-wrestle-with-how-to-pay-for-trump-policy-reversal-proposals-some-suggest-ditching-fiscal-offsets/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+       "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Congress",
+     "headline": "Incoming Democrats' big health and climate plans face a steep price tag",
+     "lede": "Congressional Democrats entering the majority want universal healthcare and a Green New Deal, but finding the money to pay for them looks like a major hurdle.",
+     "why_it_matters": "The fiscal limits of a new majority can shape which ambitious promises become law. Big campaign goals now have to compete with the practical question of how to pay for them.",
+     "what_next": null,
+     "image_subject": "United States Congress",
+     "body": [
+      "**The math** is the sticking point. Just undoing the policies President Donald Trump implemented over the past two years would cost the Treasury Department more, and Democrats will first need to find the revenue to cover that cost before paying for any big new programs. Expanding health care is also hard to do without squeezing older Americans, which puts Social Security squarely in the picture."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Washington Examiner",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "Fox News",
+      "NPR"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+       "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+       "source": "Fox News",
+       "bias": "Right"
+      },
+      {
+       "title": "Morning news brief",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Taiwan",
+     "headline": "Xi renews Taiwan reunification call as Taiwan pushes back on Trump",
+     "lede": "Chinese President Xi Jinping has renewed his call for Taiwan's reunification, while Taiwan pushes back on Trump's remarks suggesting the island is part of China.",
+     "why_it_matters": "The standoff over Taiwan's status is a central test of how Washington and Beijing manage their rivalry. Doubts about American resolve add uncertainty to an already sensitive issue.",
+     "what_next": null,
+     "image_subject": "Taiwan",
+     "body": [
+      "Experts say Xi's decision may hinge on **Congress** as much as on the People's Liberation Army's readiness to act, a point that makes the debate as much about politics as about military force. That puts the spotlight on Washington, where questions are mounting over how firmly the United States will confront China on the issue. Lawmakers' choices, as much as battlefield preparations, could shape what Beijing decides to do next."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Xi_Jinping_on_14_December_2026_%28cropped%29.jpg/960px-Xi_Jinping_on_14_December_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1271,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_on_14_December_2026_(cropped).jpg",
+      "author": "Lauren Hurley / No 10 Downing Street (Number 10)",
+      "license": "OGL 3",
+      "license_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+      "subject": "Xi Jinping",
+      "file": "Xi_Jinping_on_14_December_2026_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Xi_Jinping"
+     }
+    },
+    {
+     "score": 3,
+     "outlets": [
+      "NPR",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "How a Trump appointee is trying to keep power over DC projects",
+       "url": "https://thehill.com/homenews/administration/6311140-ncpc-trump-allies-power-proposal/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+       "source": "NPR",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "DC projects",
+     "headline": "Planning commission advances Trump projects in marathon New Year's Eve meeting",
+     "lede": "A federal planning commission pushed Trump's construction agenda forward in a marathon New Year's Eve session, despite hours of public pushback.",
+     "why_it_matters": "The commission's membership shapes which major construction projects in the nation's capital move forward, so the shift in control carries real consequences for the city's future development.",
+     "what_next": null,
+     "image_subject": "National Capital Planning Commission",
+     "body": [
+      "**Chair Mark Paoletta** surprised the rest of the board with a proposal that would let President Trump's allies keep power after Democrats take control of Congress on Sunday. The Thursday meeting sat outside the usual calendar, a final push to approve four of Trump's projects before the handover.",
+      "Democrats are set to gain seats on the commission in the coming days, so the vote lands just before the panel's makeup changes. That timing is why the session drew so much attention in the capital."
+     ],
+     "key_numbers": [
+      "**4**: Trump projects the commission moved to approve"
+     ],
+     "sources": [
+      "The Hill",
+      "NPR"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/NCPC_newlogo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 437,
+      "file_page": "https://commons.wikimedia.org/wiki/File:NCPC_newlogo.jpg",
+      "author": "National Capital Planning Commission, Paul Jutton",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "National Capital Planning Commission",
+      "file": "NCPC_newlogo.jpg",
+      "article": "https://en.wikipedia.org/wiki/National_Capital_Planning_Commission"
+     }
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "label": "Business",
+   "intro": null,
+   "overview": [
+    "Trump raised tariffs on Canadian cars and auto parts to 35%, a day after signing a law banning Chinese vehicles from US sales.",
+    "Five Democratic governors published a Washington Post op-ed urging states to step up with tougher AI guardrails if Washington doesn't act.",
+    "The NSA wants encryption upgraded to post-quantum sooner, citing recent discoveries disclosed by AI firms; Virtru's John Ackerly urges skepticism about the alarm.",
+    "Gucci CEO Luca de Meo faces ethics questions after reportedly calling customers 'crazies' and staff 'depressed' at a town hall."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "Financial Times",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+       "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+       "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Trump raises tariffs on Canadian cars to 35% — one day after signing ban on vehicles from China",
+       "url": "https://nypost.com/2027/01/01/business/trump-raises-tariffs-on-canadian-cars-to-35-one-day-after-signing-ban-on-vehicles-from-china/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Trade war",
+     "headline": "Trump Hikes Tariffs on Canadian Cars to 35%",
+     "lede": "President Trump has raised tariffs on Canadian cars and auto parts to 35%, escalating the trade fight with Canada.",
+     "why_it_matters": "The move deepens a trade dispute with one of America's largest trading partners. It also shows how tariffs can create costs that weigh on the very industries they are meant to help.",
+     "what_next": "Canada is still weighing whether to push back.",
+     "image_subject": "Donald Trump",
+     "body": [
+      "Canadian Prime Minister Mark Carney is weighing whether to **push back**, and many Canadians say they would rather stand firm than give in to what they see as coercion.",
+      "The increase came a day after Trump signed a law banning Chinese vehicles from being sold in the US. Meanwhile, US auto suppliers are looking for business beyond carmaking, as rising costs and fears of weak demand undercut the president's drive to **revive manufacturing**."
+     ],
+     "key_numbers": [
+      "**35%**: tariff rate on Canadian cars and auto parts"
+     ],
+     "sources": [
+      "New York Times",
+      "Financial Times",
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Five Democratic governors call for checks on AI development in op-ed",
+       "url": "https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails/",
+       "source": "The Hill",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI",
+     "headline": "Five Democratic governors call for tougher AI checks, saying states must act",
+     "lede": "Five Democratic governors are pushing for stronger guardrails on artificial intelligence, arguing that states need to step up if Washington doesn't.",
+     "why_it_matters": "The push signals that state leaders want a bigger role in setting rules for AI, a technology with wide reach. It puts pressure on the federal government to act on the issue.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The call appeared in a **Washington Post opinion piece** co-written by Govs. Mikie Sherrill of New Jersey, Josh Shapiro of Pennsylvania, Matt Meyer of Delaware, Abigail Spanberger of Virginia and Wes Moore of Maryland, published earlier this week."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Could AI crack encryption that protects your money?",
+       "url": "https://www.foxnews.com/tech/could-ai-crack-encryption-protects-your-money",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Cybersecurity",
+     "headline": "NSA urges faster move to post-quantum encryption after AI discoveries",
+     "lede": "The National Security Agency wants encryption upgraded sooner, and it's pointing to recent discoveries disclosed by AI firms as the reason.",
+     "why_it_matters": "Encryption is what keeps online banking and payments private, so any push to upgrade it touches everyday money. The story is a reminder that the tools protecting finances are under constant review.",
+     "what_next": null,
+     "image_subject": "National Security Agency",
+     "body": [
+      "Virtru's John Ackerly, though, says readers should be **skeptical** of the alarm."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
+       "url": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49",
+       "source": "Financial Times",
+       "bias": "Center"
+      },
+      {
+       "title": "Kering chief’s comments could breach code of ethics, experts say",
+       "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Gucci",
+     "headline": "Gucci boss's town hall remarks about customers draw ethics questions",
+     "lede": "Luca de Meo is facing questions about his conduct after reportedly calling Gucci's customers 'crazies' and its staff 'depressed' at a recent town hall.",
+     "why_it_matters": "Leadership comments about customers and staff can quickly become a public ethics issue, especially at a luxury group whose brands depend on customer loyalty.",
+     "what_next": null,
+     "image_subject": "Luca de Meo",
+     "body": [
+      "Experts say the comments could breach the group's code of ethics, which would turn a **blunt office remark** into a governance question."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Luca_de_Meo_%28headshot%29.jpg/960px-Luca_de_Meo_%28headshot%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1288,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Luca_de_Meo_(headshot).jpg",
+      "author": "Original: Y.Leclercq / Derivative work: Danyele",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Luca de Meo",
+      "file": "Luca_de_Meo_(headshot).jpg",
+      "article": "https://en.wikipedia.org/wiki/Luca_de_Meo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy",
+   "intro": null,
+   "overview": null,
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "Financial Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "UN tax chief pushes for global deal on digital services",
+       "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Digital tax",
+     "headline": "UN tax chief wants a global deal on digital services",
+     "lede": "The UN's tax chief, Ramy Youssef, is pushing for a global agreement on digital services.",
+     "why_it_matters": "The push reflects concern that countries without major AI companies could lose out on the economic benefits of the technology. A shared international approach would be one way to address that.",
+     "what_next": null,
+     "image_subject": "United Nations",
+     "body": [
+      "Youssef's warning is that most countries risk becoming **export markets** for US and Chinese AI companies."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/RamyYoussef-byPhilipRomano.jpg/960px-RamyYoussef-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1443,
+      "file_page": "https://commons.wikimedia.org/wiki/File:RamyYoussef-byPhilipRomano.jpg",
+      "author": "PhilipRomanoPhoto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Ramy Youssef",
+      "file": "RamyYoussef-byPhilipRomano.jpg",
+      "article": "https://en.wikipedia.org/wiki/Ramy_Youssef"
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "intro": null,
+   "overview": [
+    "Britain has pulled embassy staff out of Iran, which is now operating remotely, as fears grow that the US could launch a fresh wave of strikes.",
+    "President Trump has insisted nothing imminent is planned, though he has been weighing renewed strikes against Iran.",
+    "Rep. Ro Khanna says he and incoming Rep.-elect Angela Gonzales-Torres will introduce articles of impeachment against Trump over the resumed strikes on Iran, with introduction slated for Sunday.",
+    "Avalanches buried a remote village in India's Gurez valley, with more than 40 bodies recovered and five survivors pulled out so far.",
+    "Pope Leo XIV opened the new year calling for peace and expressed deep sorrow over attacks on Christian communities in northern Mozambique."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "BBC News",
+      "CNBC",
+      "Financial Times",
+      "The Hill"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "UK pulls embassy staff from Iran amid tensions",
+       "url": "https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+       "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+       "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+       "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Iran",
+     "headline": "UK pulls embassy staff from Iran as US strike fears grow",
+     "lede": "Britain has pulled embassy staff out of Iran as fears grow that the US could launch a fresh wave of strikes.",
+     "why_it_matters": "The move shows how quickly tensions over Iran can turn into real-world steps for diplomats and the governments sending them.",
+     "what_next": "Trump is expected to meet with his national security team on Friday to discuss Iran.",
+     "image_subject": "Donald Trump",
+     "body": [
+      "The embassy is still operating, but **remotely**, and the UK's advice against all travel to Iran remains in place. The Foreign, Commonwealth and Development Office published the notice on Friday, making clear the move is temporary.",
+      "At the center is US President Donald Trump, who has been weighing renewed strikes against the Islamic republic. Trump has insisted there is **nothing imminent** planned, but the reports have kept diplomats on edge."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "The Hill",
+      "BBC News",
+      "CNBC",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1200,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Donald Trump",
+      "file": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "article": "https://en.wikipedia.org/wiki/Donald_Trump"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Khanna calls for impeachment articles against Trump.",
+       "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
+       "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/",
+       "source": "The Hill",
+       "bias": "Center"
+      },
+      {
+       "title": "Ro Khanna pledges to ‘introduce articles of impeachment’ against Trump over Iran and Cuba",
+       "url": "https://www.washingtonexaminer.com/news/house/4849917/ro-khanna-articles-of-impeachment-trump-iran-cuba/",
+       "source": "Washington Examiner",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Impeachment",
+     "headline": "Khanna Pushes Impeachment Articles Against Trump Over Iran Strikes",
+     "lede": "Rep. Ro Khanna says he and incoming Rep.-elect Angela Gonzales-Torres will introduce articles of impeachment against President Trump over the resumption of U.S. military strikes on Iran.",
+     "why_it_matters": "Impeachment articles are a formal step that puts a sitting president's use of military force under House scrutiny. The fight over war powers is a major test of how Congress checks the executive branch.",
+     "what_next": "The articles are due to be introduced Sunday, the next formal step in the impeachment push.",
+     "image_subject": "Ro Khanna",
+     "body": [
+      "The articles are slated for introduction Sunday, at the very start of the **120th Congress**. Khanna describes the measure as a response to the renewed fighting, which fits a broader clash between Congress and the White House over war powers.",
+      "The Hill describes the strikes as targeting Iran, while Washington Examiner says they reached Cuba as well, so coverage differs on how far the campaign extends. Khanna frames the push as part of a **war-powers showdown** that has been building."
+     ],
+     "key_numbers": [
+      "**Sunday**: planned date for introducing the articles"
+     ],
+     "sources": [
+      "New York Times",
+      "The Hill",
+      "Washington Examiner"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ro_Khanna%2C_official_portrait%2C_115th_Congress_%283x4%29.jpg/960px-Ro_Khanna%2C_official_portrait%2C_115th_Congress_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1281,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Ro_Khanna,_official_portrait,_115th_Congress_(3x4).jpg",
+      "author": "U.S. Congress/Eric Connolly",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Ro Khanna",
+      "file": "Ro_Khanna,_official_portrait,_115th_Congress_(3x4).jpg",
+      "article": "https://en.wikipedia.org/wiki/Ro_Khanna"
+     }
+    },
+    {
+     "score": 5,
+     "outlets": [
+      "Fox News",
+      "NPR",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+       "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+       "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique",
+       "url": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "Pope Leo XIV",
+     "headline": "Pope Leo XIV Calls for Peace as Attacks on Christians Draw Concern",
+     "lede": "Pope Leo XIV opened the new year calling for peace and salvation, and voiced deep sorrow over attacks on Christian communities in northern Mozambique.",
+     "why_it_matters": "The pope's remarks link a global call for peace with a specific appeal over violence against a religious minority. They show the Vatican using its platform to speak to both broad moral concerns and a particular crisis.",
+     "what_next": null,
+     "image_subject": "Pope Leo XIV",
+     "body": [
+      "The pope framed his New Year message around a world he said is driven by a thirst for technological progress, where power is too often treated as something to worship. He appealed to authorities in northern Mozambique to protect **religious freedom** for the communities caught in the violence."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times",
+      "NPR",
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pope_Leo_XIV_3_%283x4_cropped%29.png/960px-Pope_Leo_XIV_3_%283x4_cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1281,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_3_(3x4_cropped).png",
+      "author": "Edgar Beltrán, The Pillar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Pope Leo XIV",
+      "file": "Pope_Leo_XIV_3_(3x4_cropped).png",
+      "article": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
+     }
+    },
+    {
+     "score": 4,
+     "outlets": [
+      "BBC News",
+      "NPR",
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+       "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+       "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+       "source": "BBC News",
+       "bias": "Center"
+      },
+      {
+       "title": "Avalanches kill dozens in the Indian Himalayas",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+       "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "Kashmir",
+     "headline": "Avalanches bury Kashmir village as rescuers search for survivors",
+     "lede": "Avalanches buried a remote village in India's Gurez valley this week, and dozens of people have died or gone missing.",
+     "why_it_matters": "The disaster highlights how remote Himalayan communities depend on their own neighbors when communication and transport fail. It also raises questions about whether warnings and protective measures are taken seriously.",
+     "what_next": null,
+     "image_subject": "Gurez",
+     "body": [
+      "Indian rescuers have so far pulled five survivors from the snow and recovered more than 40 bodies. Stranded tourists in the wider region say local residents stepped in to help, and villagers say they spent days digging through the snow themselves while mobile networks were down and roads were blocked.",
+      "Some residents say the local government had ignored requests to build barriers on a ridge above the village. Heavy snowfall has also left tourists stuck across Indian-administered Kashmir, and the warnings raised before the disaster now sit at the center of the questions being asked."
+     ],
+     "key_numbers": [
+      "**5**: survivors found so far by Indian rescuers",
+      "**40+**: bodies recovered so far"
+     ],
+     "sources": [
+      "BBC News",
+      "NPR",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Habba_Khatoon.jpg/960px-Habba_Khatoon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 720,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Habba_Khatoon.jpg",
+      "author": "Zahid samoon",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "subject": "Gurez",
+      "file": "Habba_Khatoon.jpg",
+      "article": "https://en.wikipedia.org/wiki/Gurez"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "intro": null,
+   "overview": [
+    "Incoming House Speaker Hakeem Jeffries is calling for a pause on advanced AI model development, citing repeated incidents of rogue model behavior and an economic bubble.",
+    "Jeffries will lead the House once the new Congress is seated, giving his AI stance extra weight as Democrats take over the chamber.",
+    "Comedian Dave Chappelle says he isn't worried about AI and urged optimism about the future during a New Year's Eve CNN broadcast.",
+    "The Wall Street Journal says giving AI humanlike rights is risky, and the debate is drawing growing attention.",
+    "New York Times readers are sharing their 2027 anti-resolutions, the habits they plan to leave behind."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 3,
+     "outlets": [
+      "Financial Times",
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Hakeem Jeffries calls for pause on advanced AI development days before Democrats take control of Congress",
+       "url": "https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "Hakeem Jeffries calls for pause of advanced AI models",
+       "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+       "source": "Financial Times",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI regulation",
+     "headline": "Incoming House Speaker Jeffries Urges Pause on Advanced AI Development",
+     "lede": "Incoming House Speaker Hakeem Jeffries is calling for a pause on advanced AI model development just days before Democrats take control of Congress.",
+     "why_it_matters": "Jeffries's call puts AI safety and economic risk at the center of the political conversation as Democrats take control of Congress. It signals that concerns about advanced models are moving into the mainstream of lawmaking.",
+     "what_next": null,
+     "image_subject": "Hakeem Jeffries",
+     "body": [
+      "Jeffries argued that unfettered AI development has led to \"repeated incidents of rogue behavior\" by models and created a \"bubble\" in the economy. Speaking to the Financial Times, he said the priority should be the **\"safety of the American people and humanity.\"**",
+      "Jeffries will lead the House once the new Congress is seated, which gives his position on AI extra weight as Democrats take over the chamber."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post",
+      "Financial Times"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg/960px-Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1333,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
+      "author": "Office of Representative Hakeem Jeffries",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Hakeem Jeffries",
+      "file": "Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Hakeem_Jeffries"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "Fox News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Dave Chappelle says he 'never worried about AI' and urges people to 'believe in the future'",
+       "url": "https://www.foxnews.com/media/dave-chappelle-never-worried-about-ai-urges-people-believe-future",
+       "source": "Fox News",
+       "bias": "Right"
+      }
+     ],
+     "kicker": "AI",
+     "headline": "Dave Chappelle says he's never worried about AI",
+     "lede": "Comedian Dave Chappelle brushed off fears about artificial intelligence and urged people to believe in the future.",
+     "why_it_matters": "Celebrity views on AI can shape how the public feels about a technology many people are still trying to understand. This is one comedian's personal outlook, not a new development in the technology itself.",
+     "what_next": null,
+     "image_subject": "Dave Chappelle",
+     "body": [
+      "The comments came during a **New Year's Eve broadcast on CNN**, where Chappelle argued for optimism rather than alarm about what lies ahead."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Fox News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Dave_Chappelle_at_Preamiere_of_%22Dave_Chappelle_In_Real_Life%22_%282%29_%28cropped_2%29.jpg/960px-Dave_Chappelle_at_Preamiere_of_%22Dave_Chappelle_In_Real_Life%22_%282%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1279,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_at_Preamiere_of_%22Dave_Chappelle_In_Real_Life%22_(2)_(cropped_2).jpg",
+      "author": "Kolby Ari",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "subject": "Dave Chappelle",
+      "file": "Dave_Chappelle_at_Preamiere_of_\"Dave_Chappelle_In_Real_Life\"_(2)_(cropped_2).jpg",
+      "article": "https://en.wikipedia.org/wiki/Dave_Chappelle"
+     }
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "New York Times"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Your Anti-Resolutions",
+       "url": "https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "New Year",
+     "headline": "Readers Share What They're Resolving Not to Do in 2027",
+     "lede": "New York Times readers are sharing the things they plan to avoid in 2027.",
+     "why_it_matters": "It's a lighthearted take on the usual New Year's resolutions, focusing on what people want to stop doing rather than what they want to start.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The New York Times has gathered readers' **anti-resolutions**, the habits and commitments they've pledged to leave behind as the new year begins."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Thinking AI Is a Person Isn’t Just Weird—It’s Risky",
+       "url": "https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12",
+       "source": "Wall Street Journal",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "AI ethics",
+     "headline": "Growing Concern Over Giving AI Humanlike Rights",
+     "lede": "Worry is building over the idea that artificial intelligence deserves rights like those of a human, and the Wall Street Journal says treating AI as a person is risky, not just odd.",
+     "why_it_matters": "As AI systems grow more capable, whether they should be treated as persons is becoming a live question. How society answers it could shape laws and expectations about technology.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The debate is gaining attention, and the concern is that treating AI as a person carries real risks rather than being merely strange. The articles provide no further details on who is pressing the argument or what rights are being discussed."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "Wall Street Journal"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "intro": null,
+   "overview": [
+    "A powerful New Year's storm drenched California, cut power to thousands, and buried mountains under deep snow.",
+    "A strong El Niño could push up shipping and grocery costs in 2027.",
+    "Storm Eric has brought snow and wind warnings to parts of the UK as the new year begins.",
+    "This past year, archaeologists uncovered artifacts tied to Biblical stories, including a possible burial site for Jesus and a link to Noah's Ark."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 5,
+     "outlets": [
+      "NPR",
+      "New York Post",
+      "New York Times"
+     ],
+     "both_sides": true,
+     "links": [
+      {
+       "title": "Tens of thousands left without power as extremely dangerous storm batters California",
+       "url": "https://nypost.com/2027/01/01/us-news/california-storm-wipes-out-power-to-tens-of-thousands-of-sdge-pge-customers/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      },
+      {
+       "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+       "source": "NPR",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "Southern California Braces for Peak of an Already Powerful Storm System",
+       "url": "https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      },
+      {
+       "title": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
+       "url": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html",
+       "source": "New York Times",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "California",
+     "headline": "Powerful New Year's storm drenches California, cuts power and buries mountains in snow",
+     "lede": "A monster storm system pounded California on New Year's Day, leaving thousands of customers in the dark.",
+     "why_it_matters": "Severe weather this widespread shows how a single storm system can strain power grids, transportation and local communities all at once. Repeated rounds of heavy rain also raise the risk of flooding and mudslides even after the worst passes.",
+     "what_next": "Forecasters expected the worst of the storm to last until the afternoon of New Year's Day.",
+     "image_subject": "2027 California storms",
+     "body": [
+      "The heaviest rain has hit southern California, where downpours flooded streets, triggered mudslides and even spawned a tornado. In the mountains, snow piled up so deep that it's being measured in feet rather than inches. Residents and businesses across the state are dealing with days of heavy rain and snow, and forecasters expected the worst to arrive by afternoon.",
+      "**Storm systems** like this one often bring flooding and mudslide risks to hillsides and burn areas, and the combination of rain and snow has disrupted travel. Power outages and road conditions are the immediate concerns for many people as the system continues to move through the region."
+     ],
+     "key_numbers": [
+      "**Tens of thousands**: customers left without power at the storm's peak"
+     ],
+     "sources": [
+      "New York Post",
+      "NPR",
+      "New York Times"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 2,
+     "outlets": [
+      "CNBC"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+       "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+       "source": "CNBC",
+       "bias": "Lean Left"
+      }
+     ],
+     "kicker": "El Niño",
+     "headline": "Strongest El Niño in Decades Could Squeeze Shipping and Food Prices",
+     "lede": "A strong El Niño could make shipping and grocery costs climb in 2027.",
+     "why_it_matters": "Shipping and food costs feed into many other prices, so a weather shock can reach household budgets well beyond the grocery aisle.",
+     "what_next": null,
+     "image_subject": "El Niño",
+     "body": [
+      "The trouble starts with the weather itself, which can disrupt crop production and make freight routes harder to run. Both pressures can push prices up at the same time."
+     ],
+     "key_numbers": [
+      "**1950**: the year the span this El Niño is measured against begins"
+     ],
+     "sources": [
+      "CNBC"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/NOAA_Nino.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 949,
+      "file_page": "https://commons.wikimedia.org/wiki/File:NOAA_Nino.jpg",
+      "author": "Content published by Rebecca Lindsey and reviewed by Tom Di Liberto. Image credit to NOAA ",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "El Niño–Southern Oscillation",
+      "file": "NOAA_Nino.jpg",
+      "article": "https://en.wikipedia.org/wiki/El_Niño–Southern_Oscillation"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The 5 most epic Biblical discoveries of the year — from Jesus’ possible burial site to Noah’s Ark",
+       "url": "https://nypost.com/2027/01/01/science/the-5-most-epic-biblical-discoveries-of-2026/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Archaeology",
+     "headline": "Archaeologists Uncovered Artifacts Tied to Biblical Stories This Year",
+     "lede": "This past year, archaeologists turned up a trove of artifacts linked to the Bible, narrowing the gap between scripture and historical evidence.",
+     "why_it_matters": "The finds add to the ongoing effort to connect biblical texts with physical evidence. They show how archaeology can bring historical context to sacred stories.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Among the highlights are a **possible burial site for Jesus** and a link to Noah's Ark."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg/960px-Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 600,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+      "author": "NYC Wanderer (Kevin Eng)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "subject": "Bible",
+      "file": "Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+      "article": "https://en.wikipedia.org/wiki/Bible"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "UK weather",
+     "headline": "Storm Eric brings snow and wind warnings to parts of UK",
+     "lede": "Storm Eric has swept into the UK with strong wind warnings as 2027 gets under way.",
+     "why_it_matters": "Severe weather at the start of the year can disrupt travel and plans, so it's worth checking warnings before heading out.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "Snow has already fallen in **the west of England, the Midlands and south Wales**, areas where the new year has opened with wintry conditions."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label": "Health",
+   "intro": null,
+   "overview": [
+    "Canadian scientists say they have found evidence that 'man flu' may reflect a real difference rather than just exaggeration.",
+    "After cancer left their best friend infertile, Jordan went through three rounds of IVF to try to carry a child for them.",
+    "Angela Aumonier, who represents Great Britain, says competing in Miss Universe has been life-changing and has given her a stronger voice.",
+    "Five small health habits are offered as New Year resolutions, as an alternative to sweeping overhauls."
+   ],
+   "quiz": [],
+   "events": [
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+       "url": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Fertility",
+     "headline": "Jordan undergoes three IVF rounds to be surrogate for best friend",
+     "lede": "After cancer left one friend infertile, Jordan went through three rounds of IVF to try to carry a child for them.",
+     "why_it_matters": "It shows how cancer treatment can affect fertility and how friends may step in to help when that happens.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The story is a first-person account from the friend who could not conceive, so it follows their side of a **deeply personal** effort rather than a clinical one. Each of the three attempts was a full round of IVF, undertaken in the hope of a child for someone Jordan loves."
+     ],
+     "key_numbers": [
+      "**Three**: rounds of IVF Jordan went through to act as surrogate"
+     ],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": null
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "The ‘man flu’ may actually be real, Canadian scientists find",
+       "url": "https://nypost.com/2027/01/01/health/the-man-flu-may-actually-be-real-canadian-scientists-finds/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Health",
+     "headline": "Canadian scientists find evidence 'man flu' may be real",
+     "lede": "Canadian scientists say they have found evidence that 'man flu' may have some truth to it.",
+     "why_it_matters": "The finding gives a scientific look at a familiar argument about how men and women experience common illnesses.",
+     "what_next": null,
+     "image_subject": "Man flu",
+     "body": [
+      "**Man flu** describes men who say they are much sicker than their wives or girlfriends seem to be when they catch the same kind of bug. The new findings suggest the complaint may reflect a real difference rather than just exaggeration."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Plakat_om_vaner_som_forebygger_influensa_%28page_1_crop%29.jpg/960px-Plakat_om_vaner_som_forebygger_influensa_%28page_1_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 739,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Plakat_om_vaner_som_forebygger_influensa_(page_1_crop).jpg",
+      "author": "Folkehelseinstituttet",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Man flu",
+      "file": "Plakat_om_vaner_som_forebygger_influensa_(page_1_crop).jpg",
+      "article": "https://en.wikipedia.org/wiki/Man_flu"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "New York Post"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "5 micro New Year’s resolutions you should actually make for your health",
+       "url": "https://nypost.com/2027/01/01/health/5-micro-new-years-resolutions-you-should-make-for-your-health/",
+       "source": "New York Post",
+       "bias": "Lean Right"
+      }
+     ],
+     "kicker": "Health",
+     "headline": "Five micro health resolutions to try this New Year",
+     "lede": "A New York Post piece offers five small health resolutions for the new year, with a playful nudge not to overdo the fresh-start pressure.",
+     "why_it_matters": "New Year's is a popular time to set health goals, and the article's focus on small, manageable changes speaks to how often ambitious resolutions fall away.",
+     "what_next": null,
+     "image_subject": null,
+     "body": [
+      "The article lays out five small health habits readers could adopt in place of sweeping overhauls. Its teaser takes a lighthearted tone, asking whether a **new year, new you** really needs to happen right away."
+     ],
+     "key_numbers": [
+      "**5**: micro health resolutions suggested for the new year"
+     ],
+     "sources": [
+      "New York Post"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Rio_New_Year_Fireworks.jpg/960px-Rio_New_Year_Fireworks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 946,
+      "file_page": "https://commons.wikimedia.org/wiki/File:Rio_New_Year_Fireworks.jpg",
+      "author": "Porto Bay Hotels & Resorts",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "subject": "New Year",
+      "file": "Rio_New_Year_Fireworks.jpg",
+      "article": "https://en.wikipedia.org/wiki/New_Year"
+     }
+    },
+    {
+     "score": 1,
+     "outlets": [
+      "BBC News"
+     ],
+     "both_sides": false,
+     "links": [
+      {
+       "title": "Competing in Miss Universe was 'life-changing'",
+       "url": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo",
+       "source": "BBC News",
+       "bias": "Center"
+      }
+     ],
+     "kicker": "Miss Universe",
+     "headline": "Miss Universe was 'life-changing' for Great Britain's Angela Aumonier",
+     "lede": "Angela Aumonier, who represents Great Britain, says competing in Miss Universe has been life-changing.",
+     "why_it_matters": "Her firsthand account offers a personal look at what taking part in the competition can mean for a contestant.",
+     "what_next": null,
+     "image_subject": "Miss Universe",
+     "body": [
+      "The experience has left her with a **stronger voice**, she says."
+     ],
+     "key_numbers": [],
+     "sources": [
+      "BBC News"
+     ],
+     "ai": true,
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/MODIS_-_Great_Britain_-_2012-06-04_during_heat_wave_%28cropped%29.jpg/960px-MODIS_-_Great_Britain_-_2012-06-04_during_heat_wave_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 960,
+      "height": 1542,
+      "file_page": "https://commons.wikimedia.org/wiki/File:MODIS_-_Great_Britain_-_2012-06-04_during_heat_wave_(cropped).jpg",
+      "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC (Goddard Space Flight Center)",
+      "license": "Public domain",
+      "license_url": null,
+      "subject": "Great Britain",
+      "file": "MODIS_-_Great_Britain_-_2012-06-04_during_heat_wave_(cropped).jpg",
+      "article": "https://en.wikipedia.org/wiki/Great_Britain"
+     }
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "date": "2027-01-01",
+  "groups": [
+   {
+    "label": "US",
+    "items": [
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-31",
+      "close": 7265.61,
+      "change": -65.83,
+      "change_pct": -0.9,
+      "week": {
+       "from": "2026-12-24",
+       "change": -165.32,
+       "change_pct": -2.22,
+       "spark": [
+        7430.93,
+        7418.97,
+        7393.4,
+        7331.44,
+        7265.61
+       ]
+      },
+      "spark": [
+       7405.98,
+       7297.07,
+       7222.54,
+       7257.08,
+       7258.07,
+       7046.57,
+       7066.17,
+       6984.58,
+       6893.46,
+       6974.08,
+       7196.6,
+       7301.33,
+       7349.16,
+       7318.07,
+       7378.44,
+       7430.93,
+       7418.97,
+       7393.4,
+       7331.44,
+       7265.61
+      ]
+     },
+     {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "date": "2026-12-31",
+      "close": 24493.17,
+      "change": -236.65,
+      "change_pct": -0.96,
+      "week": {
+       "from": "2026-12-24",
+       "change": -693.98,
+       "change_pct": -2.76,
+       "spark": [
+        25187.15,
+        25090.631,
+        24936.33,
+        24729.82,
+        24493.17
+       ]
+      },
+      "spark": [
+       24773.02,
+       24186.779,
+       23826.039,
+       24026.109,
+       24063.381,
+       23334.34,
+       23587.961,
+       23308.75,
+       23106.43,
+       23448.5,
+       24420.18,
+       24888.18,
+       25017.279,
+       24745.98,
+       25028.961,
+       25187.15,
+       25090.631,
+       24936.33,
+       24729.82,
+       24493.17
+      ]
+     },
+     {
+      "symbol": "^DJI",
+      "name": "Dow",
+      "date": "2026-12-31",
+      "close": 49520.781,
+      "change": -441.73,
+      "change_pct": -0.88,
+      "week": {
+       "from": "2026-12-24",
+       "change": -1018.367,
+       "change_pct": -2.02,
+       "spark": [
+        50539.148,
+        50481.922,
+        50455.941,
+        49962.512,
+        49520.781
+       ]
+      },
+      "spark": [
+       51156.871,
+       50760.789,
+       50420.609,
+       50738.801,
+       50735.172,
+       49148.59,
+       48993.879,
+       48499.551,
+       47713.512,
+       47916.422,
+       48973.789,
+       49574.629,
+       49799.828,
+       49781.23,
+       50106.461,
+       50539.148,
+       50481.922,
+       50455.941,
+       49962.512,
+       49520.781
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "10Y Treasury",
+      "date": "2026-12-31",
+      "close": 5.2,
+      "change": 0.144,
+      "change_pct": 2.85,
+      "change_bp": 14,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-24",
+       "change": 0.172,
+       "change_pct": 3.42,
+       "change_bp": 17,
+       "spark": [
+        5.028,
+        5.036,
+        5.064,
+        5.056,
+        5.2
+       ]
+      },
+      "spark": [
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979,
+       5.01,
+       5.011,
+       5.028,
+       5.028,
+       5.036,
+       5.064,
+       5.056,
+       5.2
+      ]
+     },
+     {
+      "symbol": "^TYX",
+      "name": "30Y Treasury",
+      "date": "2026-12-31",
+      "close": 5.581,
+      "change": 0.11,
+      "change_pct": 2.01,
+      "change_bp": 11,
+      "kind": "yield",
+      "week": {
+       "from": "2026-12-24",
+       "change": 0.149,
+       "change_pct": 2.74,
+       "change_bp": 15,
+       "spark": [
+        5.432,
+        5.438,
+        5.46,
+        5.471,
+        5.581
+       ]
+      },
+      "spark": [
+       5.418,
+       5.378,
+       5.366,
+       5.367,
+       5.312,
+       5.303,
+       5.267,
+       5.242,
+       5.243,
+       5.298,
+       5.364,
+       5.372,
+       5.399,
+       5.41,
+       5.426,
+       5.432,
+       5.438,
+       5.46,
+       5.471,
+       5.581
+      ]
+     }
+    ]
+   },
+   {
+    "label": "World",
+    "items": [
+     {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "date": "2026-12-30",
+      "close": 5177.8,
+      "change": -60.64,
+      "change_pct": -1.16,
+      "week": {
+       "from": "2026-12-23",
+       "change": -45.64,
+       "change_pct": -0.87,
+       "spark": [
+        5223.44,
+        5246.43,
+        5139.09,
+        5238.44,
+        5177.8
+       ]
+      },
+      "spark": [
+       5348.86,
+       5518.27,
+       5241.55,
+       5223.94,
+       5328.41,
+       5260.88,
+       5351.09,
+       5064.32,
+       5131.24,
+       5010.04,
+       5039.69,
+       5153.66,
+       5150.48,
+       5290.34,
+       5173.41,
+       5223.44,
+       5246.43,
+       5139.09,
+       5238.44,
+       5177.8
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "date": "2026-12-30",
+      "close": 61060.461,
+      "change": 304.652,
+      "change_pct": 0.5,
+      "week": {
+       "from": "2026-12-23",
+       "change": 863.832,
+       "change_pct": 1.44,
+       "spark": [
+        60196.629,
+        60615.391,
+        60245.039,
+        59947.27,
+        60755.809,
+        61060.461
+       ]
+      },
+      "spark": [
+       61609.898,
+       59944.73,
+       59623.359,
+       60012.328,
+       59354.988,
+       59814.039,
+       57564.609,
+       58683.559,
+       58198.211,
+       58033.109,
+       59765.961,
+       60482.352,
+       61438.762,
+       61013.602,
+       60196.629,
+       60615.391,
+       60245.039,
+       59947.27,
+       60755.809,
+       61060.461
+      ]
+     },
+     {
+      "symbol": "000001.SS",
+      "name": "Shanghai",
+      "date": "2026-12-31",
+      "close": 3610.972,
+      "change": 27.403,
+      "change_pct": 0.76,
+      "week": {
+       "from": "2026-12-24",
+       "change": 27.248,
+       "change_pct": 0.76,
+       "spark": [
+        3583.724,
+        3557.737,
+        3553.67,
+        3562.502,
+        3583.569,
+        3610.972
+       ]
+      },
+      "spark": [
+       3618.689,
+       3600.621,
+       3639.595,
+       3635.071,
+       3652.708,
+       3629.098,
+       3632.585,
+       3627.564,
+       3622.139,
+       3616.042,
+       3619.74,
+       3624.261,
+       3603.057,
+       3578.627,
+       3583.724,
+       3557.737,
+       3553.67,
+       3562.502,
+       3583.569,
+       3610.972
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "date": "2026-12-31",
+      "close": 22773.48,
+      "change": 49.67,
+      "change_pct": 0.22,
+      "week": {
+       "from": "2026-12-24",
+       "change": 76.07,
+       "change_pct": 0.34,
+       "spark": [
+        22697.41,
+        22383.551,
+        22496.09,
+        22723.811,
+        22773.48
+       ]
+      },
+      "spark": [
+       22536.619,
+       22272.52,
+       22351.859,
+       22552.779,
+       22443.289,
+       22424.43,
+       22227.41,
+       22332.369,
+       22126.359,
+       21956.811,
+       21872.67,
+       22006.641,
+       22214.801,
+       22230.68,
+       22593.49,
+       22697.41,
+       22383.551,
+       22496.09,
+       22723.811,
+       22773.48
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Stoxx 50",
+      "date": "2026-12-31",
+      "close": 6300.81,
+      "change": -10.51,
+      "change_pct": -0.17,
+      "week": {
+       "from": "2026-12-23",
+       "change": 59.31,
+       "change_pct": 0.95,
+       "spark": [
+        6241.5,
+        6290.64,
+        6296.88,
+        6311.32,
+        6300.81
+       ]
+      },
+      "spark": [
+       6210.59,
+       6221.01,
+       6201.54,
+       6188.39,
+       6173.87,
+       6210.3,
+       6120.96,
+       6075.43,
+       6075.15,
+       6008.3,
+       5948.72,
+       6051.28,
+       6120.59,
+       6160.26,
+       6173.03,
+       6241.5,
+       6290.64,
+       6296.88,
+       6311.32,
+       6300.81
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Vanguard",
+    "items": [
+     {
+      "symbol": "VTI",
+      "name": "VTI",
+      "date": "2026-12-31",
+      "close": 356.39,
+      "change": -3.13,
+      "change_pct": -0.87,
+      "week": {
+       "from": "2026-12-24",
+       "change": -8.33,
+       "change_pct": -2.28,
+       "spark": [
+        364.72,
+        363.99,
+        362.76,
+        359.52,
+        356.39
+       ]
+      },
+      "spark": [
+       364.87,
+       359.9,
+       356.1,
+       357.76,
+       357.97,
+       347.49,
+       348.38,
+       344.55,
+       340.26,
+       343.82,
+       354.71,
+       359.8,
+       361.91,
+       359.13,
+       362.11,
+       364.72,
+       363.99,
+       362.76,
+       359.52,
+       356.39
+      ]
+     },
+     {
+      "symbol": "VOO",
+      "name": "VOO",
+      "date": "2026-12-31",
+      "close": 665.01,
+      "change": -5.85,
+      "change_pct": -0.87,
+      "week": {
+       "from": "2026-12-24",
+       "change": -15.67,
+       "change_pct": -2.3,
+       "spark": [
+        680.68,
+        679.22,
+        676.87,
+        670.86,
+        665.01
+       ]
+      },
+      "spark": [
+       679.48,
+       669.37,
+       662.89,
+       665.88,
+       666.08,
+       646.73,
+       648.43,
+       641.02,
+       633.02,
+       639.83,
+       660.95,
+       670.7,
+       672.5,
+       669.94,
+       675.39,
+       680.68,
+       679.22,
+       676.87,
+       670.86,
+       665.01
+      ]
+     },
+     {
+      "symbol": "VXUS",
+      "name": "VXUS",
+      "date": "2026-12-31",
+      "close": 77.28,
+      "change": -0.29,
+      "change_pct": -0.37,
+      "week": {
+       "from": "2026-12-24",
+       "change": -1.22,
+       "change_pct": -1.55,
+       "spark": [
+        78.5,
+        78.11,
+        77.97,
+        77.57,
+        77.28
+       ]
+      },
+      "spark": [
+       81.29,
+       80.53,
+       80.06,
+       80.28,
+       80.69,
+       78.13,
+       78.26,
+       77.42,
+       76.59,
+       76.91,
+       78.53,
+       76.92,
+       77.59,
+       77.55,
+       77.96,
+       78.5,
+       78.11,
+       77.97,
+       77.57,
+       77.28
+      ]
+     },
+     {
+      "symbol": "VT",
+      "name": "VT",
+      "date": "2026-12-31",
+      "close": 148.18,
+      "change": -0.8,
+      "change_pct": -0.54,
+      "week": {
+       "from": "2026-12-24",
+       "change": -2.74,
+       "change_pct": -1.82,
+       "spark": [
+        150.92,
+        150.49,
+        150.06,
+        148.98,
+        148.18
+       ]
+      },
+      "spark": [
+       152.7,
+       150.86,
+       149.58,
+       150.14,
+       150.5,
+       146.0,
+       146.11,
+       144.65,
+       142.91,
+       144.14,
+       148.04,
+       148.24,
+       149.3,
+       148.8,
+       149.89,
+       150.92,
+       150.49,
+       150.06,
+       148.98,
+       148.18
+      ]
+     },
+     {
+      "symbol": "BND",
+      "name": "BND",
+      "date": "2026-12-31",
+      "close": 70.1,
+      "change": -0.55,
+      "change_pct": -0.78,
+      "week": {
+       "from": "2026-12-24",
+       "change": -0.66,
+       "change_pct": -0.93,
+       "spark": [
+        70.76,
+        70.73,
+        70.66,
+        70.65,
+        70.1
+       ]
+      },
+      "spark": [
+       70.64,
+       70.91,
+       70.93,
+       70.88,
+       71.13,
+       71.25,
+       71.34,
+       71.51,
+       71.55,
+       71.38,
+       70.79,
+       70.87,
+       70.72,
+       70.74,
+       70.75,
+       70.76,
+       70.73,
+       70.66,
+       70.65,
+       70.1
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Commodities",
+    "items": [
+     {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "date": "2026-12-31",
+      "close": 3596.7,
+      "change": 63.1,
+      "change_pct": 1.79,
+      "prefix": "$",
+      "unit": "/oz",
+      "week": {
+       "from": "2026-12-24",
+       "change": -50.0,
+       "change_pct": -1.37,
+       "spark": [
+        3646.7,
+        3603.1,
+        3564.2,
+        3533.6,
+        3596.7
+       ]
+      },
+      "spark": [
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1,
+       3638.8,
+       3734.6,
+       3677.9,
+       3635.9,
+       3607.3,
+       3618.6,
+       3646.7,
+       3603.1,
+       3564.2,
+       3533.6,
+       3596.7
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "date": "2026-12-31",
+      "close": 90.33,
+      "change": 3.3,
+      "change_pct": 3.79,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-24",
+       "change": -0.47,
+       "change_pct": -0.52,
+       "spark": [
+        90.8,
+        90.15,
+        89.37,
+        87.03,
+        90.33
+       ]
+      },
+      "spark": [
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02,
+       90.61,
+       93.9,
+       90.65,
+       90.8,
+       90.15,
+       89.37,
+       87.03,
+       90.33
+      ]
+     },
+     {
+      "symbol": "CL=F",
+      "name": "WTI crude",
+      "date": "2026-12-31",
+      "close": 80.87,
+      "change": 4.51,
+      "change_pct": 5.91,
+      "prefix": "$",
+      "unit": "/bbl",
+      "week": {
+       "from": "2026-12-24",
+       "change": -0.06,
+       "change_pct": -0.07,
+       "spark": [
+        80.93,
+        79.89,
+        78.93,
+        76.36,
+        80.87
+       ]
+      },
+      "spark": [
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51,
+       81.25,
+       81.94,
+       84.34,
+       81.29,
+       80.93,
+       79.89,
+       78.93,
+       76.36,
+       80.87
+      ]
+     },
+     {
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "date": "2026-12-31",
+      "close": 2.689,
+      "change": -0.059,
+      "change_pct": -2.15,
+      "prefix": "$",
+      "unit": "/MMBtu",
+      "week": {
+       "from": "2026-12-24",
+       "change": -0.755,
+       "change_pct": -21.92,
+       "spark": [
+        3.444,
+        2.987,
+        3.08,
+        2.748,
+        2.689
+       ]
+      },
+      "spark": [
+       3.659,
+       3.584,
+       3.477,
+       3.607,
+       3.648,
+       3.974,
+       3.971,
+       3.939,
+       3.852,
+       3.897,
+       3.607,
+       3.571,
+       3.499,
+       3.579,
+       3.543,
+       3.444,
+       2.987,
+       3.08,
+       2.748,
+       2.689
+      ]
+     },
+     {
+      "symbol": "HG=F",
+      "name": "Copper",
+      "date": "2026-12-31",
+      "close": 5.982,
+      "change": 0.549,
+      "change_pct": 10.11,
+      "prefix": "$",
+      "unit": "/lb",
+      "week": {
+       "from": "2026-12-24",
+       "change": 0.527,
+       "change_pct": 9.65,
+       "spark": [
+        5.455,
+        5.395,
+        5.378,
+        5.432,
+        5.982
+       ]
+      },
+      "spark": [
+       5.618,
+       5.578,
+       5.469,
+       5.503,
+       5.578,
+       5.475,
+       5.389,
+       5.235,
+       5.244,
+       5.222,
+       5.411,
+       5.383,
+       5.416,
+       5.389,
+       5.411,
+       5.455,
+       5.395,
+       5.378,
+       5.432,
+       5.982
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "weather": {
+  "place": "New York",
+  "units": "F",
+  "wind_units": "mph",
+  "days": [
+   {
+    "date": "2027-01-02",
+    "code": 3,
+    "summary": "Cloudy",
+    "icon": "☁️",
+    "hi": 38,
+    "lo": 30,
+    "rain": 16,
+    "wind": 13,
+    "label": "Today"
+   },
+   {
+    "date": "2027-01-03",
+    "code": 0,
+    "summary": "Clear",
+    "icon": "☀️",
+    "hi": 37,
+    "lo": 29,
+    "rain": 1,
+    "wind": 14,
+    "label": "Tomorrow"
+   }
+  ]
+ }
+}
